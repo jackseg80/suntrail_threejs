@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-10T19:52:02.508Z",
+  "passed": 5,
+  "failed": 0,
+  "rows": [
+    {
+      "name": "pre-UI injection waits and triggers one existing DOM handler when early state becomes ready",
+      "passed": true
+    },
+    {
+      "name": "candidate with identical partial entry triggers",
+      "passed": true
+    },
+    {
+      "name": "unmatched entry misses instead of testing settled 2D",
+      "passed": true
+    },
+    {
+      "name": "resource work already dispatched cannot satisfy preparation condition",
+      "passed": true
+    },
+    {
+      "name": "foreign observer survives acquisition failure",
+      "passed": true
+    }
+  ],
+  "realChromium": true,
+  "syntheticTilesAndNativeFlag": true,
+  "realAndroid": false,
+  "productLoadingQualified": false
+}
