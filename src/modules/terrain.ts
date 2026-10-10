@@ -52,6 +52,26 @@ const _candidateBounds = new THREE.Box3();
 export const fadingOutTiles = new Set<Tile>();
 // Only the preceding zoom-out generation is retained while its parents load.
 const zoomOutReplacements = new Map<Tile, string>();
+// Reuse only loaded flat images, without scheduling preview data or meshes.
+const zoomInReplacements = new Map<Tile, Set<string>>();
+
+function refreshZoomInReplacements(): void {
+    if (zoomInReplacements.size === 0) return;
+    const retainedByKey = new Map<string, Tile>();
+    let oldZoom = state.ZOOM;
+    for (const [tile, keys] of zoomInReplacements) {
+        retainedByKey.set(tile.key, tile);
+        keys.clear();
+        oldZoom = tile.zoom;
+    }
+    const scale = 2 ** (state.ZOOM - oldZoom);
+    for (const tile of activeTiles.values()) {
+        if (tile.zoom !== state.ZOOM) continue;
+        const key = `${state.MAP_SOURCE}_${Math.floor(tile.tx / scale)}_${Math.floor(tile.ty / scale)}_${oldZoom}`;
+        const retained = retainedByKey.get(key);
+        if (retained) zoomInReplacements.get(retained)!.add(tile.key);
+    }
+}
 let lastRenderedZoom: number = -1;
 let lastMapSource: string = '';
 const prefetchKeys = new Set<string>();
@@ -127,6 +147,7 @@ export function resetTerrain(): void {
     }
     fadingOutTiles.clear();
     zoomOutReplacements.clear();
+    zoomInReplacements.clear();
     prefetchKeys.clear();
     lastRenderedZoom = -1;
     for (const tile of activeTiles.values()) {
@@ -268,6 +289,29 @@ export function animateTiles(delta: number): boolean {
         const deltaMs = delta * 1000;
         const toRemove: Tile[] = [];
         for (const tile of fadingOutTiles) {
+            const childKeys = zoomInReplacements.get(tile);
+            if (childKeys) {
+                let requested = false;
+                let waiting = false;
+                for (const key of childKeys) {
+                    const child = activeTiles.get(key);
+                    if (!child) continue;
+                    requested = true;
+                    if (
+                        !child.mesh ||
+                        child.isFadingIn ||
+                        child.usesFallbackColor
+                    )
+                        waiting = true;
+                }
+                if (!requested) {
+                    toRemove.push(tile);
+                    continue;
+                }
+                // A static fallback does not keep the frame loop running.
+                if (state.IS_2D_MODE && waiting) continue;
+                zoomInReplacements.delete(tile);
+            }
             const replacementKey = zoomOutReplacements.get(tile);
             if (replacementKey) {
                 const replacement = activeTiles.get(replacementKey);
@@ -291,6 +335,7 @@ export function animateTiles(delta: number): boolean {
             markCacheKeyInactive(tile.cacheKey);
             fadingOutTiles.delete(tile);
             zoomOutReplacements.delete(tile);
+            zoomInReplacements.delete(tile);
             tile.dispose();
         }
     }
@@ -386,12 +431,16 @@ export async function updateVisibleTiles(
 
         if (lodChanging) {
             // Bound retained coverage to one transition, including rapid gestures.
-            for (const tile of zoomOutReplacements.keys()) {
+            for (const tile of [
+                ...zoomOutReplacements.keys(),
+                ...zoomInReplacements.keys(),
+            ]) {
                 markCacheKeyInactive(tile.cacheKey);
                 fadingOutTiles.delete(tile);
                 tile.dispose();
             }
             zoomOutReplacements.clear();
+            zoomInReplacements.clear();
             prioritizeNewZoom(zoom);
             purgeOldPixelData();
         }
@@ -478,6 +527,14 @@ export async function updateVisibleTiles(
                     if (!fadingOutTiles.has(tile)) {
                         fadingOutTiles.add(tile);
                         tile.startFadeOut(isZoomingOut ? 200 : 2500);
+                        if (
+                            !isZoomingOut &&
+                            state.IS_2D_MODE &&
+                            tile.dataMode2D &&
+                            !tile.usesFallbackColor
+                        ) {
+                            zoomInReplacements.set(tile, new Set());
+                        }
                         if (isZoomingOut) {
                             const scale = 2 ** (tile.zoom - zoom);
                             zoomOutReplacements.set(
@@ -494,6 +551,7 @@ export async function updateVisibleTiles(
             }
         }
 
+        refreshZoomInReplacements();
         processLoadQueue();
     } finally {
         isUpdating = false;

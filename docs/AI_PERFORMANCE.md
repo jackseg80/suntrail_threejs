@@ -23,6 +23,32 @@ la RAM, l'énergie ou le chargement global. Le bilan et les limites sont conserv
 `outputs/progressive-terrain/loading-camera-navigation-2026-10-10/BILAN_FINAL.md` ; les contrôles
 du dépôt receveur sont dans `outputs/progressive-terrain/loading-camera-main-integration-2026-10-10/`.
 
+## Correctif local post-5.92.2 — continuité du zoom avant 2D
+
+Le zoom avant garde les images plates déjà chargées jusqu'à ce que les descendants demandés
+aient leur véritable image et aient terminé leur fondu. Il reprend ensuite le fondu existant.
+Aucune nouvelle charge d'aperçu ou géométrie n'est ajoutée. Les demandes sont actualisées avec la
+vue ; les fonds sans descendant demandé, les générations précédentes et les changements de
+source/reset sont nettoyés. L'attente seule ne maintient pas la boucle de rendu active. Le mode
+3D conserve son chemin actuel ; quitter le mode 2D libère l'attente par le fondu usuel.
+
+Sur l'A53, quatre passages Diagnostic et deux retours 2D/3D qualifient ce comportement ciblé.
+Sous retard contrôlé, A perd la carte alors que le candidat conserve le fond et laisse apparaître
+les nouveaux détails ; en chargement naturel rapide, le défaut ne se reproduit pas. Les mêmes
+38 charges de niveau 14 sont observées dans chaque passage. Tous les fonds retenus sont libérés
+à convergence. La PSS varie fortement au démarrage ; trois mesures par passage ne bornent pas
+le pic et ne démontrent aucune économie mémoire, accélération globale, amélioration FPS ou GPU.
+
+Le propriétaire a autorisé l'intégration locale après cette comparaison. Les 351 fichiers source
+correspondent byte pour byte au candidat Diagnostic qualifié. Les 2 015 tests, dont 13 nouveaux
+cas de continuité, et six smoke Chromium passent, ainsi que TypeScript, ESLint, le format des
+fichiers modifiés, les builds standard/relatif et leurs budgets. Le check global reste interrompu
+par sept défauts de format préexistants, byte-identiques ; il n'est pas entièrement vert.
+
+Le moteur reste Three.js. Ce correctif n'est pas publié ou installé en production. Le bilan est
+dans `docs/research/ZOOM_IN_2D_CONTINUITY_LOCAL_2026-10-10.md` ; les contrôles d'intégration sont
+dans `outputs/progressive-terrain/loading-zoom-in-continuity-main-integration-2026-10-10/`.
+
 > La synthèse de clôture ci-dessous décrit l'état actuel. Les sous-sections datées qui suivent
 > conservent la chronologie du diagnostic 5.88 ; leurs mentions « prêt », « non installé » ou
 > « ouvert » étaient vraies au moment de la mesure et ne remplacent pas la synthèse finale.

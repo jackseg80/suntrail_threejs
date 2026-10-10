@@ -4,7 +4,7 @@ Date : 2026-10-10. Base : **f909fb009797be83222f061aa76617ea4c826450**, correcti
 
 ## Décision
 
-**Candidat qualifié localement et fonctionnellement sur A53 pour la continuité du zoom 2D ; intégration ciblée recommandée, patch encore expérimental et non activé dans le produit.** La comparaison autorisée et la restauration sont terminées. Aucun gain global de vitesse, fluidité ou mémoire, ni qualification globale du relief 3D, ne sont démontrés.
+**Correctif intégré localement dans le moteur Three.js après qualification locale et A53, avec accord du propriétaire.** Il conserve la carte pendant le chargement des détails d'un zoom avant 2D. La comparaison autorisée et la restauration sont terminées ; l'intégration est contrôlée et commitée localement, sans publication ni installation en production. Aucun gain global de vitesse, fluidité ou mémoire, ni qualification globale du relief 3D, ne sont démontrés. Les sections datées ci-dessous conservent les étapes précédentes ; l'état courant est celui de la dernière section d'intégration.
 
 ## Défaut et correction proposée
 
@@ -103,3 +103,18 @@ Le pilote v2 attend deux secondes consécutives de vue identique, entièrement c
 **Recommander l'intégration locale de ce patch limité au zoom avant 2D dans le moteur Three.js existant.** La comparaison ciblée demandée est terminée ; pas besoin de rejouer cette campagne inchangée. L'autorisation de cette étape portait sur l'installation/comparaison, donc le candidat reste non activé. La prochaine étape, après décision d'intégration, est l'application du patch qualifié puis les contrôles du checkout principal ; les essais locaux existants couvrent déjà les zooms rapides, changements de source, reset et sortie du mode 2D. La qualification globale du chargement progressif/relief 3D du plan initial reste distincte et ouverte.
 
 Reprise : outputs/progressive-terrain/loading-zoom-in-continuity-android-prepared-2026-10-10/. Lire **qualification-native-final.json**, **analysis-native-v2.json**, **native-v2-zoom/execution.json**, **native-v2-zoom/cleanup.json**, **native-v2-zoom/settings-durability.json**, **PROTOCOLE_NATIVE_V2.md**, **run-comparison-v2.mjs** et le dernier **handoff-final.json**. Le fichier original-settings-private.json est une sauvegarde privée à ne pas imprimer. native-v1-zoom et native-v2-zoom sont des identités consommées.
+
+## Intégration locale autorisée et vérifiée — 2026-10-10
+
+Après la recommandation d'intégration du bilan A53, le propriétaire répond « ok, go ». Le patch qualifié est appliqué au dépôt principal : terrain.ts et son fichier de treize tests, sans autre différence produit. Git avait écrit ces deux fichiers en CRLF ; leur contenu normalisé étant exactement celui du candidat, seuls leurs fins de ligne sont remises en LF. Les **351 fichiers source** sont ensuite byte-identiques au manifeste du candidat Diagnostic testé sur l'A53. Le contrôle inverse du patch passe ; aucun code solaire expérimental, pont Diagnostic, version ou réglage produit supplémentaire n'est intégré.
+
+- Suite complète : **2 015 tests réussis, zéro échec ou test ignoré**, dont treize cas de continuité 2D.
+- TypeScript et ESLint sur tout src, format des deux fichiers du patch, compilation standard, compilation à chemins relatifs et budgets des deux bundles réussis.
+- **Six smoke Chromium réussis** sur le build relatif intégré. Le premier lancement npm/Playwright s'était bloqué avant le serveur et avant tout test ; seul son processus identifié est arrêté et sa trace conservée. Le lancement direct avec la configuration locale de réception utilisée pour la caméra termine les six parcours. Le serveur de preview privé est fermé à la fin.
+- Le check global reste interrompu par exactement les sept défauts de format préexistants, byte-identiques à la référence : elevationParentTile.test.ts, elevationParentTile.ts, terrain/normalEncoding.ts, terrain/Tile.ts, terrainNormals.test.ts, terrainNormals.ts et tileWorker.ts. Aucun nettoyage étranger à ce correctif ; ce check n'est pas présenté comme entièrement vert.
+
+Les preuves A53 restent valides pour ce code identique ; elles ne sont pas rejouées. Aucun accès ou changement au téléphone dans ce lot. La correction caméra précédemment intégrée reste présente, Three.js reste le moteur actuel et la source 3D conserve son comportement. La conservation plus longue des textures, la variabilité de PSS et les limites des gestes CDP décrites plus haut restent applicables ; aucun gain mémoire, FPS, énergie ou vitesse globale n'est annoncé.
+
+Le code, ses treize tests et les deux documents du domaine sont commités localement conformément à la consigne de commits après validation. Les sept chemins étrangers et les quatre autres checkouts sont préservés. Aucun push, tag, release, synchronisation Android, nouvel APK ou installation dans ce lot. La qualification globale du chargement progressif/relief 3D du plan initial reste ouverte ; cette intégration clôt seulement le lot de continuité du zoom 2D.
+
+Preuves d'intégration : **outputs/progressive-terrain/loading-zoom-in-continuity-main-integration-2026-10-10/**. Lire qualification-final.json, handoff-final.json, tests.json, check.log, e2e-v2.json, e2e-v2.log, application.json et commit-result.json. La prochaine étape du projet est de reprendre les critères encore ouverts du plan global à partir de son relais, sans répéter les comparaisons 2D clôturées ni confondre intégration locale et publication.
