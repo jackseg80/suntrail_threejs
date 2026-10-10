@@ -696,7 +696,11 @@ export async function initScene(): Promise<void> {
     let lastSunAnimTime = 0;
     let sunAnimFractMins = 0;
 
+    let autoTiltManualLimit: number | null = null;
+    let autoTiltPending = false;
+
     function updateAutoTilt(distToTarget: number): boolean {
+        autoTiltManualLimit = null;
         if (!state.controls) return false;
 
         const targetH =
@@ -710,6 +714,7 @@ export async function initScene(): Promise<void> {
 
         const interacting = state.isUserInteracting;
         const currentTilt = state.controls.getPolarAngle();
+        if (state.isFlyingTo) return false;
 
         if (state.IS_2D_MODE || state.ZOOM <= 10) {
             if (state.isTiltTransitioning && currentTilt > 0.005) {
@@ -724,31 +729,39 @@ export async function initScene(): Promise<void> {
                     state.isTiltTransitioning = false;
                 return false;
             }
+        } else if (interacting) {
+            // Manual navigation owns the camera as soon as a gesture starts.
+            state.isTiltTransitioning = false;
+            state.controls.minPolarAngle = 0.05;
+            state.controls.maxPolarAngle = tiltCap;
+            return false;
         } else if (state.isTiltTransitioning) {
-            const desiredTilt = Math.max(tiltCap * 0.85, 0.5);
+            autoTiltManualLimit = tiltCap;
+            const desiredTilt = THREE.MathUtils.clamp(
+                Math.max(tiltCap * 0.85, 0.5),
+                0.05,
+                tiltCap
+            );
             if (Math.abs(currentTilt - desiredTilt) > 0.01) {
                 const newTilt = THREE.MathUtils.lerp(
                     currentTilt,
                     desiredTilt,
                     0.07
                 );
-                state.controls.minPolarAngle = Math.max(0.05, newTilt - 0.01);
-                state.controls.maxPolarAngle = Math.min(
-                    tiltCap,
-                    newTilt + 0.01
-                );
+                // Clamp to the interpolated angle. A band containing the
+                // current angle leaves MapControls stationary indefinitely.
+                const nextTilt = THREE.MathUtils.clamp(newTilt, 0.05, tiltCap);
+                state.controls.minPolarAngle = nextTilt;
+                state.controls.maxPolarAngle = nextTilt;
                 return true;
             } else {
                 state.isTiltTransitioning = false;
-                state.controls.minPolarAngle = 0.05;
-                state.controls.maxPolarAngle = tiltCap;
-                return false;
+                state.controls.minPolarAngle = desiredTilt;
+                state.controls.maxPolarAngle = desiredTilt;
+                return true;
             }
-        } else if (interacting) {
-            state.controls.minPolarAngle = 0.05;
-            state.controls.maxPolarAngle = tiltCap;
-            return false;
         } else {
+            autoTiltManualLimit = tiltCap;
             const hFactor = THREE.MathUtils.clamp(
                 (distToTarget - 2000) / 100000,
                 0,
@@ -767,12 +780,27 @@ export async function initScene(): Promise<void> {
                     desiredTilt,
                     0.02
                 );
-                state.controls.minPolarAngle = Math.max(0.05, newTilt - 0.2);
-                state.controls.maxPolarAngle = Math.min(tiltCap, newTilt + 0.2);
+                const nextTilt = THREE.MathUtils.clamp(newTilt, 0.05, tiltCap);
+                state.controls.minPolarAngle = nextTilt;
+                state.controls.maxPolarAngle = nextTilt;
                 return true;
             }
+            // Finish once at the target, then stop requesting idle renders.
+            // The interaction branch restores the manual range before updates.
+            state.controls.minPolarAngle = desiredTilt;
+            state.controls.maxPolarAngle = desiredTilt;
+            return Math.abs(currentTilt - desiredTilt) > 0.000001;
         }
-        return false;
+    }
+
+    function releaseAutoTiltConstraints(): void {
+        if (autoTiltManualLimit !== null && state.controls) {
+            // The temporary clamp belongs to this one update; gestures and
+            // other camera owners retain the ordinary range between frames.
+            state.controls.minPolarAngle = 0.05;
+            state.controls.maxPolarAngle = autoTiltManualLimit;
+        }
+        autoTiltManualLimit = null;
     }
 
     function updateTerrainPhysics(interacting: boolean): void {
@@ -860,6 +888,7 @@ export async function initScene(): Promise<void> {
             !state.isFlyingTo &&
             !state.isFollowingUser &&
             !state.isTiltTransitioning &&
+            !autoTiltPending &&
             !state.isSunAnimating &&
             !state.isInteractingWithUI &&
             !(isWeatherActive && weatherFrameDue) &&
@@ -908,10 +937,12 @@ export async function initScene(): Promise<void> {
         const tiltAnimating = cameraFollowActive
             ? false
             : updateAutoTilt(distToTarget);
+        autoTiltPending = tiltAnimating;
 
         const controlsDirty = cameraFollowActive
             ? false
             : state.controls.update();
+        releaseAutoTiltConstraints();
         const needsUpdate =
             (controlsDirty &&
                 (state.isUserInteracting || now - lastInteractionTime < 800)) ||

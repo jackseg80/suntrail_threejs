@@ -2,6 +2,27 @@
 
 Dictionary of "Magic Numbers" and thresholds used in SunTrail.
 
+## Correctif local post-5.92.2 — convergence de la caméra
+
+L'inclinaison automatique impose son angle interpolé pendant une seule mise à jour des contrôles,
+puis rend immédiatement les limites usuelles aux gestes. Elle termine ainsi la transition et
+cesse de demander des rendus au repos ; une plage contenant l'angle courant pouvait auparavant
+laisser la caméra bloquée tout en demandant continuellement un rendu. La boucle reste active
+jusqu'à la convergence. Les gestes, le déplacement automatique et le suivi gardent chacun leur
+propriétaire de caméra ; l'animation solaire conserve ses réveils.
+
+Le pilote A53 du 10 octobre 2026 observe 134 soumissions résiduelles sur environ cinq secondes
+avec la référence A, contre zéro avec le candidat. Le contrôle de navigation confirme la reprise
+des rendus pendant les gestes et huit fenêtres de repos sans soumission ; l'utilisateur rapporte
+aucun saut gênant pendant son essai manuel. Les gestes automatiques à deux doigts sont injectés
+par CDP dans la WebView native, distincts du pan Android réel et du témoignage humain.
+
+Ce correctif est intégré localement, sans changement de moteur ni publication. L'appareil a été
+remis sur A et ses réglages ont été restaurés. Ces preuves ne qualifient pas les FPS présentés,
+la RAM, l'énergie ou le chargement global. Le bilan et les limites sont conservés dans
+`outputs/progressive-terrain/loading-camera-navigation-2026-10-10/BILAN_FINAL.md` ; les contrôles
+du dépôt receveur sont dans `outputs/progressive-terrain/loading-camera-main-integration-2026-10-10/`.
+
 > La synthèse de clôture ci-dessous décrit l'état actuel. Les sous-sections datées qui suivent
 > conservent la chronologie du diagnostic 5.88 ; leurs mentions « prêt », « non installé » ou
 > « ouvert » étaient vraies au moment de la mesure et ne remplacent pas la synthèse finale.
