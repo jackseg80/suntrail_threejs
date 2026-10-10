@@ -1,0 +1,126 @@
+diff --git a/src/modules/terrain.ts b/src/modules/terrain.ts
+index 6c428bb2..2b628254 100644
+--- a/src/modules/terrain.ts
++++ b/src/modules/terrain.ts
+@@ -1,6 +1,7 @@
+ import * as THREE from 'three';
+ import { disposeObject } from './memory';
+ import { state, isProActive } from './state';
++import { resetAnalysisCache } from './analysis';
+ import { isMobileDevice } from './utils';
+ import { worldToLngLat, lngLatToTile, EARTH_CIRCUMFERENCE } from './geo';
+ import {
+@@ -54,6 +55,25 @@ export const fadingOutTiles = new Set<Tile>();
+ const zoomOutReplacements = new Map<Tile, string>();
+ // Reuse only loaded flat images, without scheduling preview data or meshes.
+ const zoomInReplacements = new Map<Tile, Set<string>>();
++// Local prototype: only already-loaded imagery, outside the physical tile index.
++// One generation at the current LOD; no preview requests or copied textures.
++const modeBackdrops = new Map<Tile, boolean>();
++
++function restoreBackdropMaterial(tile: Tile): void {
++    const depthWrite = modeBackdrops.get(tile);
++    if (depthWrite === undefined) return;
++    if (tile.mesh?.material instanceof THREE.Material)
++        tile.mesh.material.depthWrite = depthWrite;
++    modeBackdrops.delete(tile);
++}
++
++function clearModeBackdrops(): void {
++    for (const tile of [...modeBackdrops.keys()]) {
++        restoreBackdropMaterial(tile);
++        fadingOutTiles.delete(tile);
++        tile.dispose();
++    }
++}
+ 
+ function refreshZoomInReplacements(): void {
+     if (zoomInReplacements.size === 0) return;
+@@ -141,6 +161,7 @@ function isTileCandidateVisible(
+ export function resetTerrain(): void {
+     clearLabels();
+     clearLoadQueue(); // v5.29.28 : Annuler les chargements en cours de l'ancienne source/LOD
++    clearModeBackdrops();
+     for (const tile of fadingOutTiles) {
+         markCacheKeyInactive(tile.cacheKey);
+         tile.dispose();
+@@ -161,6 +182,7 @@ export function resetTerrain(): void {
+ export function rebuildActiveTiles(): void {
+     const toReload: string[] = [];
+     const is2D = state.IS_2D_MODE;
++    if (is2D) clearModeBackdrops();
+ 
+     for (const tile of activeTiles.values()) {
+         // Retirer aussi les tuiles 2D encore en vol avant le garde-fou sur les
+@@ -204,9 +226,30 @@ export function rebuildActiveTiles(): void {
+         const tile = activeTiles.get(key);
+         if (!tile) continue;
+         removeTile(tile);
+-        tile.dispose();
+         activeTiles.delete(key);
++        if (
++            !shouldLoadTileAs2D(tile.zoom) &&
++            tile.status === 'loaded' &&
++            tile.mesh?.material instanceof THREE.Material &&
++            tile.colorTex &&
++            !tile.isFadingIn &&
++            !tile.usesFallbackColor
++        ) {
++            const material = tile.mesh.material;
++            modeBackdrops.set(tile, material.depthWrite);
++            fadingOutTiles.add(tile);
++            tile.startFadeOut();
++            // Opaque background drawn first, without depth writes. Real 3D
++            // replaces it even below sea level, and while fading in.
++            material.transparent = false;
++            material.depthWrite = false;
++        } else {
++            tile.dispose();
++        }
+     }
++    // A retained visual tile stays alive, so invalidate the sampler's last-tile
++    // shortcut after removing it from the physical index and active grid.
++    if (toReload.length > 0) resetAnalysisCache();
+ }
+ 
+ export function repositionAllTiles(): void {
+@@ -289,6 +332,23 @@ export function animateTiles(delta: number): boolean {
+         const deltaMs = delta * 1000;
+         const toRemove: Tile[] = [];
+         for (const tile of fadingOutTiles) {
++            if (modeBackdrops.has(tile)) {
++                const replacement = activeTiles.get(tile.key);
++                if (
++                    state.IS_2D_MODE ||
++                    tile.cacheKey !==
++                        getTileCacheKey(tile.key, tile.zoom, true) ||
++                    !replacement ||
++                    replacement.status === 'failed' ||
++                    (!replacement.dataMode2D &&
++                        replacement.mesh &&
++                        !replacement.isFadingIn &&
++                        !replacement.usesFallbackColor)
++                )
++                    toRemove.push(tile);
++                // A static visual backdrop never drives the frame loop.
++                continue;
++            }
+             const childKeys = zoomInReplacements.get(tile);
+             if (childKeys) {
+                 let requested = false;
+@@ -332,6 +392,7 @@ export function animateTiles(delta: number): boolean {
+             }
+         }
+         for (const tile of toRemove) {
++            restoreBackdropMaterial(tile);
+             markCacheKeyInactive(tile.cacheKey);
+             fadingOutTiles.delete(tile);
+             zoomOutReplacements.delete(tile);
+@@ -430,6 +491,7 @@ export async function updateVisibleTiles(
+             lastRenderedZoom !== -1 && zoom !== lastRenderedZoom;
+ 
+         if (lodChanging) {
++            clearModeBackdrops();
+             // Bound retained coverage to one transition, including rapid gestures.
+             for (const tile of [
+                 ...zoomOutReplacements.keys(),

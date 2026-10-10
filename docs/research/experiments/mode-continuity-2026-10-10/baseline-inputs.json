@@ -1,0 +1,1814 @@
+{
+  "at": "2026-10-10T17:34:55.152Z",
+  "sourceHEAD": "794a8e00033adde052a4bec98a2f59623b0f7d3c",
+  "sharedDependencies": "D:/Python/suntrail_threejs/node_modules",
+  "copiedBytes": 4127411,
+  "files": [
+    {
+      "file": ".prettierrc",
+      "bytes": 115,
+      "sha256": "434cf7f1ad3ff1092ec5b698c60226d5d7e8d98e1663fc094511071a05af23d3"
+    },
+    {
+      "file": "eslint.config.mjs",
+      "bytes": 2381,
+      "sha256": "1bac329f56717c79f92dd7cafbad8e78fbb5f67c34c4ece1741b623b78b52ba2"
+    },
+    {
+      "file": "package.json",
+      "bytes": 4535,
+      "sha256": "9ae2f0c976b7d833e2f0b0c908774f87a9823ab0f3785af17cc2c16f234d10ce"
+    },
+    {
+      "file": "src/constants/storage.test.ts",
+      "bytes": 1106,
+      "sha256": "87eaf000a825d11998a3db97d040bc10b13b6a8ac4f13eb3d8820a0d89fdbab1"
+    },
+    {
+      "file": "src/constants/storage.ts",
+      "bytes": 1225,
+      "sha256": "0ed15d1688f0ffa9cad7d4f958a4e87262e2729cc745186764ab60593b3d672d"
+    },
+    {
+      "file": "src/data/countries.ts",
+      "bytes": 442805,
+      "sha256": "f7ebadcdbc4699576b4a6938227a22a23c7181951f56885640a63793464c84c8"
+    },
+    {
+      "file": "src/i18n/i18nService.test.ts",
+      "bytes": 6618,
+      "sha256": "81bbd13258ac3d8fbad59319f1a252ae56ce0688168d92db74481e8f5cab84f0"
+    },
+    {
+      "file": "src/i18n/I18nService.ts",
+      "bytes": 4642,
+      "sha256": "2195ae975ef60551db21aae66e20dd646a8ffa49493258b0c2ae77ef9c6b9552"
+    },
+    {
+      "file": "src/i18n/locales/de.json",
+      "bytes": 63559,
+      "sha256": "b0b9b6153ad32eb47b996373835d74e4d9bb4e658ac9695b3a91a04e0060e082"
+    },
+    {
+      "file": "src/i18n/locales/en.json",
+      "bytes": 59332,
+      "sha256": "c1536c32c2c86392fa216c0bf10eb49e0c77570eab74bbcd8b86daff73f5c6e4"
+    },
+    {
+      "file": "src/i18n/locales/fr.json",
+      "bytes": 64383,
+      "sha256": "2da482389764b74ba04594f28e24715236a9c193989ccb970fab2b3f0788d528"
+    },
+    {
+      "file": "src/i18n/locales/it.json",
+      "bytes": 63248,
+      "sha256": "ff8303228dfd1848ec165dd954fd288b080a57b9dd03df5d0eca950b13cdd437"
+    },
+    {
+      "file": "src/main.test.ts",
+      "bytes": 1718,
+      "sha256": "0a9d04a8e3fb712156b2b0b5e10e7db74800e5e0bc70f0600ec502c813b1a6f0"
+    },
+    {
+      "file": "src/main.ts",
+      "bytes": 6054,
+      "sha256": "6e2a144bb9feb5ffcaee40cb7b2f0e3712112550465535ea91f7a1fb2bbb6711"
+    },
+    {
+      "file": "src/modules/acceptanceWall.test.ts",
+      "bytes": 5786,
+      "sha256": "186da0e687944b5c74e645b3419f282ac8f6505b8c4ee896702f8588e0e68c39"
+    },
+    {
+      "file": "src/modules/acceptanceWall.ts",
+      "bytes": 11487,
+      "sha256": "44a8b0f49ae829a989445866d82dfb20d9b6e34b692f8dfccbb8711a95d0870b"
+    },
+    {
+      "file": "src/modules/analysis.test.ts",
+      "bytes": 3138,
+      "sha256": "6187b6ab6b62b6d09f82fd713c1bff28d2ca20c44ed7971395be494cab46f2c1"
+    },
+    {
+      "file": "src/modules/analysis.ts",
+      "bytes": 13365,
+      "sha256": "9729b7a4b920f02a60fe5277dabbec1be8d69216bccf9a16820064b40017c811"
+    },
+    {
+      "file": "src/modules/appInit.test.ts",
+      "bytes": 22391,
+      "sha256": "42d9a6e7658d88945f1138ef0e3fbe9134bf57356a839cdb5ba8b1e329b965ed"
+    },
+    {
+      "file": "src/modules/appInit.ts",
+      "bytes": 51653,
+      "sha256": "d987f3ed04fd6c666a6e98441b9df010bcb0b23b077eb4400b2986428c15f06f"
+    },
+    {
+      "file": "src/modules/appShellRecovery.test.ts",
+      "bytes": 2772,
+      "sha256": "03a164b9fa32f8465e0cc8b12055d9193762caad9009612a9083ef0afa648417"
+    },
+    {
+      "file": "src/modules/appShellRecovery.ts",
+      "bytes": 2480,
+      "sha256": "355b44d59cdd5bb59e4852311262b5a7f55a6a6512ff03fe393605f617321e36"
+    },
+    {
+      "file": "src/modules/authService.test.ts",
+      "bytes": 6528,
+      "sha256": "d47ffa0e842242083ff2b7790a6f631470e8af34bcc413f4c6fd052006cf1520"
+    },
+    {
+      "file": "src/modules/authService.ts",
+      "bytes": 4136,
+      "sha256": "c449ee6ad82d3f3df8d3a3a113195b857d578a34c0940774962bb08aded12840"
+    },
+    {
+      "file": "src/modules/benchmark.test.ts",
+      "bytes": 5222,
+      "sha256": "121f8f9b28f2af2c5a0d082e6acd92d2d775212281aef2efccaa885b25cadde5"
+    },
+    {
+      "file": "src/modules/benchmark.ts",
+      "bytes": 6446,
+      "sha256": "18d442dcc256ab85151e8ab2fe90cfd90bb80f965505ff9a1ac3584f5d719013"
+    },
+    {
+      "file": "src/modules/boundedCache.test.ts",
+      "bytes": 2134,
+      "sha256": "17a15bf8f64f97e8b706f88be603d7b6d670706bd280cd6b97e166b172ea44d5"
+    },
+    {
+      "file": "src/modules/boundedCache.ts",
+      "bytes": 3740,
+      "sha256": "f7a4a293fd6282e65851e8958a57674f0922cedf15164f3a1e76ed4fd9ce6e0c"
+    },
+    {
+      "file": "src/modules/boundedCache.v2.test.ts",
+      "bytes": 3396,
+      "sha256": "856ff989023dd7c6f0dcf44df1c75b91090cdb2cc95ac1974c04dc713323d5de"
+    },
+    {
+      "file": "src/modules/buildings.integration.test.ts",
+      "bytes": 3884,
+      "sha256": "30911f59d9c6aac71381bb766760f0b242dbaad010f12f9e07cb0de72b9684c2"
+    },
+    {
+      "file": "src/modules/buildings.test.ts",
+      "bytes": 2247,
+      "sha256": "4a0bc43be5922877b74892e15fcb56600560f8e978da91c17710cd8f13d71e84"
+    },
+    {
+      "file": "src/modules/buildings.ts",
+      "bytes": 8207,
+      "sha256": "5f8c93b9324aa8cc92dabd95cf496d034e58349edd432be3a1dc79225ccf112f"
+    },
+    {
+      "file": "src/modules/cachedZones.test.ts",
+      "bytes": 4522,
+      "sha256": "1532569d697362739d7145ff05f1b6a585433919c0cde0eff5ce7341f4f16603"
+    },
+    {
+      "file": "src/modules/cachedZones.ts",
+      "bytes": 1734,
+      "sha256": "43ddcf0f54bf8289a9e3d7b9c5c8b6fe58048ef3268383c600a1bc2fd5232599"
+    },
+    {
+      "file": "src/modules/cameraConvergence.test.ts",
+      "bytes": 6638,
+      "sha256": "64ca439d4617cb029182f1f5138f2f5e510e76774560c43efad79b7867c1fda7"
+    },
+    {
+      "file": "src/modules/cameraFit.test.ts",
+      "bytes": 1989,
+      "sha256": "20208d50757c203777ceda4908f1eb04e2ae620f5df4ccd316e2d376103aa95e"
+    },
+    {
+      "file": "src/modules/cameraFit.ts",
+      "bytes": 1794,
+      "sha256": "3fd6b00b104c92ab0ca04820e01cfc052d14cb8c4d6b1493f896703268d783fa"
+    },
+    {
+      "file": "src/modules/cameraManager.test.ts",
+      "bytes": 3279,
+      "sha256": "de0f40130093a6a89d4fec874672ffb38547add60e5a565098098b3e1e09cee1"
+    },
+    {
+      "file": "src/modules/cameraManager.ts",
+      "bytes": 7277,
+      "sha256": "5fb408e229fd76b4942a71416784ab5ef585e6044b703b9eb7c1020724a891f2"
+    },
+    {
+      "file": "src/modules/cameraTilt.ts",
+      "bytes": 658,
+      "sha256": "00daf0257ca22787796e87b6bd36ad88d966b8590ec74024c0933f79006e3226"
+    },
+    {
+      "file": "src/modules/compass.test.ts",
+      "bytes": 3932,
+      "sha256": "2155a74ce7b4ef3dba9551ae714b0e21be0059005c91ba826e2ca79a15f8982a"
+    },
+    {
+      "file": "src/modules/compass.ts",
+      "bytes": 5155,
+      "sha256": "f467f4caa9a72ff04f3b4adb92e24150d99ab86fe9fd7724b3ca9d182dd8043b"
+    },
+    {
+      "file": "src/modules/config.test.ts",
+      "bytes": 3149,
+      "sha256": "60ffc5eba84849a45ba2de96b161fa4bc2bb6ad6c30cd59aaee1d1fb43351553"
+    },
+    {
+      "file": "src/modules/config.ts",
+      "bytes": 8904,
+      "sha256": "5cdf67e4e05f4714bb3632fe7d5d75279f8d10e73494a3599017706023d541dc"
+    },
+    {
+      "file": "src/modules/contextualHelp.test.ts",
+      "bytes": 3083,
+      "sha256": "b9a1401821f86aa2fb48d88a6e489393ee86e56e7c403f30c8213507007231de"
+    },
+    {
+      "file": "src/modules/contextualHelp.ts",
+      "bytes": 7382,
+      "sha256": "fd1dd908ac82117b4f389781da089f4a3d2d770175d3ae9b4d5d1680c2f8dacc"
+    },
+    {
+      "file": "src/modules/elevationParentTile.test.ts",
+      "bytes": 5879,
+      "sha256": "10594852af77c7c3cee8c013fb74af64c994fb3994e062195fee95f8ca1667a0"
+    },
+    {
+      "file": "src/modules/elevationParentTile.ts",
+      "bytes": 5038,
+      "sha256": "21b46d0acb1ae4eedd0929c9477635937bf35657bf99a774b28c3db297ca638a"
+    },
+    {
+      "file": "src/modules/embeddedAssetSource.test.ts",
+      "bytes": 2934,
+      "sha256": "79b5fe3a52d07cd0945c888387c0bb7640c9088afc9a672173fcece9a9f0a772"
+    },
+    {
+      "file": "src/modules/embeddedAssetSource.ts",
+      "bytes": 3767,
+      "sha256": "30231001e1ca5ed3427e396cf35747d224dc7f9677ba10db2e8b1957c8c907ba"
+    },
+    {
+      "file": "src/modules/environment.test.ts",
+      "bytes": 2398,
+      "sha256": "28429b0e82e11d21952e1d0213160c105a4610abfea8aac584a3bcb06724111c"
+    },
+    {
+      "file": "src/modules/environment.ts",
+      "bytes": 3597,
+      "sha256": "10997479d20a780b264e720a4442dba6c859d086e933f35bd1c3d86a058ebfb7"
+    },
+    {
+      "file": "src/modules/eventBus.test.ts",
+      "bytes": 1049,
+      "sha256": "b34645c31a9d04035fe32ea2be0b21a743c679c119cef1ae65dd0be99a56e932"
+    },
+    {
+      "file": "src/modules/eventBus.ts",
+      "bytes": 1933,
+      "sha256": "5325ab2bed9b18c3406d4819ce15f9d01ecb9e06796d0682b050ca2e14307142"
+    },
+    {
+      "file": "src/modules/expertService.test.ts",
+      "bytes": 4016,
+      "sha256": "3828ca2e3453b6b815293b10cfe4e929e97790b62e813b5129425518740ad9fb"
+    },
+    {
+      "file": "src/modules/expertService.ts",
+      "bytes": 5770,
+      "sha256": "03f9256bcb1c175f1514a3f502538bbb93978b9b9ddc38bb601d40570780210b"
+    },
+    {
+      "file": "src/modules/featureFlags.test.ts",
+      "bytes": 1360,
+      "sha256": "d0b6c9ed9aa5f06817f4440ca5e5109e19ce257c2a09b474482c84b8a3412a18"
+    },
+    {
+      "file": "src/modules/featureFlags.ts",
+      "bytes": 1416,
+      "sha256": "2049d745a9aadfaa647ef8b26d180be117232b456b00b482ea42cb0d3be2e60f"
+    },
+    {
+      "file": "src/modules/foregroundService.test.ts",
+      "bytes": 2912,
+      "sha256": "6951fa76aa67185c12f2379f2eeb59426277ef80fc6278167bdef2192c50aa26"
+    },
+    {
+      "file": "src/modules/foregroundService.ts",
+      "bytes": 5989,
+      "sha256": "75d1e02b97c9326825bf128b895750b7c7a5ecf5171c8b9047040d3132935076"
+    },
+    {
+      "file": "src/modules/geo.test.ts",
+      "bytes": 10713,
+      "sha256": "08f415304e01e98167164700250ad49966a9f09885e7308f480d6138b46d37b4"
+    },
+    {
+      "file": "src/modules/geo.ts",
+      "bytes": 18123,
+      "sha256": "fc5eab516d7e85edca1b31e80fa6c1ce1f655453b481e5b520ec60dc450d8e5d"
+    },
+    {
+      "file": "src/modules/geocodingService.test.ts",
+      "bytes": 8103,
+      "sha256": "d785a843310fe091ed14af38b0bb010e89c9d824898d91890f475f78125673b8"
+    },
+    {
+      "file": "src/modules/geocodingService.ts",
+      "bytes": 9829,
+      "sha256": "ea92dad60910aa86934da3359d2ba93deeb4d5934235f4bf96017b30de82d376"
+    },
+    {
+      "file": "src/modules/geometryCache.test.ts",
+      "bytes": 2170,
+      "sha256": "9be969ccfa2757be2f637ee1e983453fd7301438a555418cba6fb663c07592f1"
+    },
+    {
+      "file": "src/modules/geometryCache.ts",
+      "bytes": 4708,
+      "sha256": "91071e70bd646eaf30110d5da80b9f93f872beb71004b783a892d737ffc21b6e"
+    },
+    {
+      "file": "src/modules/geoPrecision.test.ts",
+      "bytes": 3209,
+      "sha256": "e5ae5ff1e778022cd5c81dce0e373f0b03fd56ff31bc61a8d92c584fc8e8f2da"
+    },
+    {
+      "file": "src/modules/geoSlope.test.ts",
+      "bytes": 2055,
+      "sha256": "f33c6301838fe449717f0c4bb562a3514bf541902d7e06cef970a42337a89eb8"
+    },
+    {
+      "file": "src/modules/geoStats.test.ts",
+      "bytes": 7418,
+      "sha256": "f8ab3896c95f90150a568b418fe85074efd8edaee46f3db8abc71b62d72437ee"
+    },
+    {
+      "file": "src/modules/geoStats.ts",
+      "bytes": 3314,
+      "sha256": "2bbdc72d575ffe5475332d5af2902962971de3116ae96c199f626644242662c9"
+    },
+    {
+      "file": "src/modules/gps.integration.test.ts",
+      "bytes": 3275,
+      "sha256": "a3f0dcf20c2ce1cab406f20956b52bffc66cf8d6f9f357ccd30c0a01f0900776"
+    },
+    {
+      "file": "src/modules/gpsDeduplication.test.ts",
+      "bytes": 3247,
+      "sha256": "0239de632835a69815e2efc54b8180b9c1114613284e0a703660cf4ab7ba1340"
+    },
+    {
+      "file": "src/modules/gpsDeduplication.ts",
+      "bytes": 3653,
+      "sha256": "f839006a2804cd6e88924646c2ec71e2ca2b3c9e0da68b14a508182cc89742b5"
+    },
+    {
+      "file": "src/modules/gpsDisclosure.test.ts",
+      "bytes": 7242,
+      "sha256": "562df028f86a086e93d3a98fbd7f1fa354ebee5aff818ed25f03fe5fd17b1f1e"
+    },
+    {
+      "file": "src/modules/gpsDisclosure.ts",
+      "bytes": 5446,
+      "sha256": "1f152e42e1deb21dafe0244953310f06f9a2fa7ddeaf1a8ee194efeb4705c9f7"
+    },
+    {
+      "file": "src/modules/gpxHistoryService.test.ts",
+      "bytes": 2406,
+      "sha256": "681c21edde614aa8f55d3c9e8881b96781dd32c1d841fcaaa1281f704a0f1f37"
+    },
+    {
+      "file": "src/modules/gpxHistoryService.ts",
+      "bytes": 7490,
+      "sha256": "f2bf5205080c3e5a9a6a0aba5fd5e8c86243354b1bfd9207226a7a15d4f26f60"
+    },
+    {
+      "file": "src/modules/gpxImportFlow.test.ts",
+      "bytes": 4232,
+      "sha256": "d29f86682d9ccc627e9018674ba47890d22457fcb26479df15004048bff9e45e"
+    },
+    {
+      "file": "src/modules/gpxImportFlow.ts",
+      "bytes": 2491,
+      "sha256": "9175507ae5da424db2694335ad85eddaf062c0ee1e106ca740414114d971d751"
+    },
+    {
+      "file": "src/modules/gpxImportIntake.test.ts",
+      "bytes": 4611,
+      "sha256": "aa704964c4e83bb11b747d2cd6cbaf168e3a4fe494a98df5284768982086879d"
+    },
+    {
+      "file": "src/modules/gpxImportIntake.ts",
+      "bytes": 3727,
+      "sha256": "588a978259c1618ecbf7d8162bb4339c7f2d2161c542223d347bcb80da9e8dd2"
+    },
+    {
+      "file": "src/modules/gpxLayers.test.ts",
+      "bytes": 23870,
+      "sha256": "199a6fe350fb198473001a7ed93d0e9a2b49e3aa51b64933a3a00fe06d9c9745"
+    },
+    {
+      "file": "src/modules/gpxLayers.ts",
+      "bytes": 31047,
+      "sha256": "422a7b96422d9a8f2f02e100b21627084bc6ee22ebdf085d84b371727ad450a1"
+    },
+    {
+      "file": "src/modules/gpxService.test.ts",
+      "bytes": 15589,
+      "sha256": "c7d1ffc7c0d973c24bb0590f9b92d71158035a1423e3cd3ae8ebd2be5e0a220d"
+    },
+    {
+      "file": "src/modules/gpxService.ts",
+      "bytes": 5810,
+      "sha256": "d4e2e08dfc232a16052ac7aca50d2119d49bdccdcd52d72b9729f48faa7dc7da"
+    },
+    {
+      "file": "src/modules/gpxTypes.test.ts",
+      "bytes": 2766,
+      "sha256": "4f751a8d62cb49f6310c53360abdc26af648447636141d2823a4b5a72636e9d7"
+    },
+    {
+      "file": "src/modules/gpxTypes.ts",
+      "bytes": 1112,
+      "sha256": "f7a0a198fb35204f83338fa518252f4d5dbc648188dfaa584488b524a88c491f"
+    },
+    {
+      "file": "src/modules/guidance/fixtures/guidance-fixtures.json",
+      "bytes": 7709,
+      "sha256": "35ee180214a290bd2c819f077d6895383a83d24076b25f705fcfbca00902bdaf"
+    },
+    {
+      "file": "src/modules/guidance/fixtures/guidance-parity-v5.84.json",
+      "bytes": 3141,
+      "sha256": "5ded64fb68380016c153e49570f3fc958d441b14233022a77749430d4edf9a6d"
+    },
+    {
+      "file": "src/modules/guidance/GuidanceEngine.test.ts",
+      "bytes": 7283,
+      "sha256": "c4a28d339b95394d7db9e7a43ba6663bc022579f803b2f81d9fab4b6ddd01bd5"
+    },
+    {
+      "file": "src/modules/guidance/GuidanceEngine.ts",
+      "bytes": 20265,
+      "sha256": "e8fee2ed0ee31b10b1f8da0d7f6fde45b9dea9f2c69f7dce5eae0f13d63dd2a5"
+    },
+    {
+      "file": "src/modules/guidance/GuidanceForegroundService.test.ts",
+      "bytes": 9419,
+      "sha256": "6eb68909a518b6d637dd64da0f7291cadeadb8f2fda8cdc82e4f31ec81a193d8"
+    },
+    {
+      "file": "src/modules/guidance/GuidanceForegroundService.ts",
+      "bytes": 32059,
+      "sha256": "1dbab1c07952843f307688743d0520329b011abfd7b7306b908beab062d902b1"
+    },
+    {
+      "file": "src/modules/guidance/guidancePlan.test.ts",
+      "bytes": 5676,
+      "sha256": "9cc24f732e693f1c7000554d076213e526eb18183a515a3d81ae3637d8d49b7c"
+    },
+    {
+      "file": "src/modules/guidance/guidancePlan.ts",
+      "bytes": 12908,
+      "sha256": "c0d8be1fa65b0b54992c3e8093f455b6d82a549ec7410bd38c3d59497ee97ffd"
+    },
+    {
+      "file": "src/modules/guidance/guidanceTypes.ts",
+      "bytes": 3065,
+      "sha256": "09af5cee7d7604ff89f431c9431ccaa49edeba804cc280b866a1177b3f4f3e0f"
+    },
+    {
+      "file": "src/modules/haptics.test.ts",
+      "bytes": 1997,
+      "sha256": "f3fa9b42c07f8b01ed4aad2a3e9d2662ee4a06c30bbbe42c943d15439eb00648"
+    },
+    {
+      "file": "src/modules/haptics.ts",
+      "bytes": 1171,
+      "sha256": "e46931d5a1751a60dd0888b6c9db925bdc396c69156b4a5c38cbd3776cb76df8"
+    },
+    {
+      "file": "src/modules/hydrology.integration.test.ts",
+      "bytes": 3951,
+      "sha256": "3daeee16ea0c2d4e2a991944357ad85064687e2eed3b2998d56fc2a36cc3bfa1"
+    },
+    {
+      "file": "src/modules/hydrology.ts",
+      "bytes": 4815,
+      "sha256": "c0b60670be13c3400325a664ecaaf1fc382bff03e5c910e387c1916b281d24e6"
+    },
+    {
+      "file": "src/modules/iap.reactive.test.ts",
+      "bytes": 896,
+      "sha256": "b910ff9f2161c2013f9d81c9dc060d353ad7a64e5ccb924c1ee3db7696dfecd3"
+    },
+    {
+      "file": "src/modules/iap.test.ts",
+      "bytes": 5558,
+      "sha256": "eedc51050309c16e7552b1493d057dff5e60779a47e8ec19cdb39a2193f874ba"
+    },
+    {
+      "file": "src/modules/iap.ts",
+      "bytes": 2830,
+      "sha256": "5ed235c2129cfa5a959d7b45a5fdbd37fac79fb66ed2f2b15d5e2dcb2fe56d37"
+    },
+    {
+      "file": "src/modules/iapService.test.ts",
+      "bytes": 14460,
+      "sha256": "3a37ba9cab5254d57f4a3cb321b287bea34573d930991a3165ee4d6a186a4b18"
+    },
+    {
+      "file": "src/modules/iapService.ts",
+      "bytes": 25838,
+      "sha256": "2b6b7792e94ae0fb378135d525126195abee9ed33572f51e39886ec8098effdd"
+    },
+    {
+      "file": "src/modules/init_integrity.test.ts",
+      "bytes": 3457,
+      "sha256": "080f05adab8e38cbf8da0a4a4887106618f7702bd74de64a2715b5085377fde4"
+    },
+    {
+      "file": "src/modules/landcover.test.ts",
+      "bytes": 4334,
+      "sha256": "e34a770179ddf3bd47490fbacd90261dcc1f89ad530314907883e26289443339"
+    },
+    {
+      "file": "src/modules/landcover.ts",
+      "bytes": 13786,
+      "sha256": "21eaf1a548106d1595fc26694212e578dc9426173e23b41b7333933b787c9e14"
+    },
+    {
+      "file": "src/modules/location.controls.test.ts",
+      "bytes": 6691,
+      "sha256": "9bd8b89d65c9552ed0af8b1ff293620380f797e067c499690c16d24d62e78a29"
+    },
+    {
+      "file": "src/modules/location.test.ts",
+      "bytes": 13868,
+      "sha256": "bf8e71e2823b9054fa5cc492358bf1d267ab19117d59720a93cdc6ff4d04f3d5"
+    },
+    {
+      "file": "src/modules/location.ts",
+      "bytes": 20702,
+      "sha256": "d2c5cfcb709a92e9db9946322e005ee290d774a1e362aa363f68fcd8ebe7abc4"
+    },
+    {
+      "file": "src/modules/materialPool.test.ts",
+      "bytes": 2066,
+      "sha256": "a375e69de737df5d8a0e6b14aca594a86d4694603e517cfc9425382a58f5ab0b"
+    },
+    {
+      "file": "src/modules/materialPool.ts",
+      "bytes": 5195,
+      "sha256": "741fbb82fdf9604903d99135acaf51a7bf2dcbd4a7369970ccec2c414a42abdf"
+    },
+    {
+      "file": "src/modules/memory.test.ts",
+      "bytes": 1867,
+      "sha256": "6eeb0d4fceb172846676e57f707d29d863f83d6fcdb3a40c65a40d2a8b574c1a"
+    },
+    {
+      "file": "src/modules/memory.ts",
+      "bytes": 1368,
+      "sha256": "da52bcdf5818b67d3293d56b4e5498f887fcafb1d52d0dc09f5c87aba8a1ecaf"
+    },
+    {
+      "file": "src/modules/nativeGPSService.persistence.test.ts",
+      "bytes": 3767,
+      "sha256": "e197a4770375916ccb7d6070166f443fb6729b6bcd76462d2ffb794129f22a92"
+    },
+    {
+      "file": "src/modules/nativeGPSService.test.ts",
+      "bytes": 12119,
+      "sha256": "358a3c24596c86887c15a287b51603a7030be407bba67a9b4b00b4bb1fd8627f"
+    },
+    {
+      "file": "src/modules/nativeGPSService.ts",
+      "bytes": 34072,
+      "sha256": "2ad26e35d6ad331f7485da3dc7cdbafd80489d3e766fdfa637e80f24c0edd9f3"
+    },
+    {
+      "file": "src/modules/networkMonitor.ts",
+      "bytes": 6441,
+      "sha256": "282c5c81ec864ea68a1a36011f0b21d62b1bf65d2e047ccbd6f0dff24e35b06e"
+    },
+    {
+      "file": "src/modules/onboardingTutorial.test.ts",
+      "bytes": 5705,
+      "sha256": "9fa0642bdf8537fe77ead8806cc3942ebbae22f00d0eef1b711027b16a0d00d8"
+    },
+    {
+      "file": "src/modules/onboardingTutorial.ts",
+      "bytes": 6704,
+      "sha256": "f2fd801825896bf8f8a39b131235fe336d0e43bd6c3695ec1bfa7406c84452d5"
+    },
+    {
+      "file": "src/modules/outing/outingDashboard.test.ts",
+      "bytes": 4923,
+      "sha256": "eee64e03ee151403e5124d9dc23bbf75c03b1b5a2c760ef87b92d51a6f5acaac"
+    },
+    {
+      "file": "src/modules/outing/outingDashboard.ts",
+      "bytes": 4341,
+      "sha256": "fddb6044359e4afcba22a24d48f4bf55bd8fa90df0600b2a6beafb69f733cc17"
+    },
+    {
+      "file": "src/modules/packCatalog.test.ts",
+      "bytes": 12671,
+      "sha256": "d085964da6787737fdab4d815e436dc8bb688744a296e87ffb25744ab8b0cd0d"
+    },
+    {
+      "file": "src/modules/packCatalog.ts",
+      "bytes": 12346,
+      "sha256": "ddf74455024b8f37f1d44070a839179f05ba034dd06812142d0fbb9daded3947"
+    },
+    {
+      "file": "src/modules/packManager.integration.test.ts",
+      "bytes": 43777,
+      "sha256": "16621db40247f7ac98ba86974f13894c7927e2c8ab48dad2a06657e367ac835a"
+    },
+    {
+      "file": "src/modules/packManager.ts",
+      "bytes": 41148,
+      "sha256": "d8209a37d07b92d69d27ec3364248aa38a18046fc44545620ecb210476fcd5b1"
+    },
+    {
+      "file": "src/modules/packTypes.test.ts",
+      "bytes": 1892,
+      "sha256": "631cee15b7acd3007a2bb92794c498351109dadc86d1ad06d033eabc710a6c1e"
+    },
+    {
+      "file": "src/modules/packTypes.ts",
+      "bytes": 1212,
+      "sha256": "1f6c547c3d00be9d271de5ae94677565a82767c348b2e723a9b4a42d4b0dbffb"
+    },
+    {
+      "file": "src/modules/peaks.test.ts",
+      "bytes": 3867,
+      "sha256": "98abea0fb34d68bf3f7083ecce9f4f87abe3605dc41f4d5198e6d07ac5c55b33"
+    },
+    {
+      "file": "src/modules/peaks.ts",
+      "bytes": 6115,
+      "sha256": "1d0b2f2699d742d0a6a2a1d20ad88dfc917ec302d9ddbbb69f9a6ae3bac550dc"
+    },
+    {
+      "file": "src/modules/performance.adaptive.test.ts",
+      "bytes": 2066,
+      "sha256": "e33b74830f9afcb13ac03e748dde19b400d7732f7921095f9b4ff0225d96c71c"
+    },
+    {
+      "file": "src/modules/performance.integration.test.ts",
+      "bytes": 5350,
+      "sha256": "1d148ec50341c6f9cc374bab2659c65e1de82b08c72a81802d5c03858fd2d036"
+    },
+    {
+      "file": "src/modules/performance.test.ts",
+      "bytes": 13965,
+      "sha256": "5f8e725c48dacc42e63e8b4e0042e40de3880a0125e1f6dc385d6bdbe92ee34f"
+    },
+    {
+      "file": "src/modules/performance.ts",
+      "bytes": 15609,
+      "sha256": "d5b9eae0aba6293d999a630c6b429d5b19b1080ddcfbb989ed223a3900972d26"
+    },
+    {
+      "file": "src/modules/poi.integration.test.ts",
+      "bytes": 3966,
+      "sha256": "4ce7b0b0dd7e00baa01b081fce60edb57ee4b7d85e6772a8c3fbf556276963fb"
+    },
+    {
+      "file": "src/modules/poi.test.ts",
+      "bytes": 6229,
+      "sha256": "5aa9fab2d33d9be164a40e3b924500765e1ba82102d373ff314b373157c40b1b"
+    },
+    {
+      "file": "src/modules/poi.ts",
+      "bytes": 18663,
+      "sha256": "8e433d09aef5c65cd007fd0a71e794a1489a8bf5cd12a9ddd80ffe2da5e073c1"
+    },
+    {
+      "file": "src/modules/preparedRoutes/preparedRoute.test.ts",
+      "bytes": 8602,
+      "sha256": "982d0b4ae1b560ecc647f5af5d75c02bed3bc2836d727be6da920050d6badb09"
+    },
+    {
+      "file": "src/modules/preparedRoutes/preparedRoute.ts",
+      "bytes": 22473,
+      "sha256": "779facfdc386dad5910b172d3698897f30115839af35d86cf6b3543680eb10ee"
+    },
+    {
+      "file": "src/modules/preparedRoutes/preparedRouteService.test.ts",
+      "bytes": 5816,
+      "sha256": "53144d5801fcc632745873a6270a839a1353b3ccb9314d0a87c58c9c0b8e7fe1"
+    },
+    {
+      "file": "src/modules/preparedRoutes/preparedRouteService.ts",
+      "bytes": 13045,
+      "sha256": "b18f54475f97d728e0da5d4662879c996b22c8d33a84c53a058717c545bfbec7"
+    },
+    {
+      "file": "src/modules/preparedRoutes/preparedRouteUI.ts",
+      "bytes": 19785,
+      "sha256": "084cfbf02e3076c8a87b7f0af7b377b01324560d8c9bed1c374553ccb0e241a4"
+    },
+    {
+      "file": "src/modules/preparedRoutes/routeDifficulty.test.ts",
+      "bytes": 3003,
+      "sha256": "e1569f1882e37812251aed031016a004a05b2e2b11b9b42998bbf49e5e090ee1"
+    },
+    {
+      "file": "src/modules/preparedRoutes/routeDifficulty.ts",
+      "bytes": 3528,
+      "sha256": "c8ccbb29c716056280a4d56428c7e107d99710b04a6022acef4d3c3fec19b1a1"
+    },
+    {
+      "file": "src/modules/preparedRoutes/routeDraftHistory.test.ts",
+      "bytes": 1761,
+      "sha256": "46e039df8d92d2834a4e1f2888f3d619a2032f452789c3dca2045a86efdc21e8"
+    },
+    {
+      "file": "src/modules/preparedRoutes/routeDraftHistory.ts",
+      "bytes": 1966,
+      "sha256": "325fbb9b9173060668cfc4e159483f3b8971e36daff413f4a0c399a7e1c8ae4d"
+    },
+    {
+      "file": "src/modules/preparedRoutes/RouteRepository.test.ts",
+      "bytes": 9416,
+      "sha256": "93392f230a7352a16032561e3fd6932ebca1cfce6e556c420907e539dd217f7b"
+    },
+    {
+      "file": "src/modules/preparedRoutes/RouteRepository.ts",
+      "bytes": 13491,
+      "sha256": "f5e287ce5a3e93331d1fa3f748aa77dc1e916f7bba6bbcd8814a49509df4c266"
+    },
+    {
+      "file": "src/modules/profile.test.ts",
+      "bytes": 31159,
+      "sha256": "8785e620527cec13b27d28d713d1861cdbdaaaf5399fdd5bbdb1f490c77c77a2"
+    },
+    {
+      "file": "src/modules/profile.ts",
+      "bytes": 35712,
+      "sha256": "27433e861e2edb874d913c428a231608b3e66db8df4dabf622ce0e61403a542d"
+    },
+    {
+      "file": "src/modules/readiness/CorridorManifestRepository.test.ts",
+      "bytes": 3696,
+      "sha256": "6e6acacdaeaa0d8870a2809f8341255e255aec117d28f6a1370ba41a61f96af2"
+    },
+    {
+      "file": "src/modules/readiness/CorridorManifestRepository.ts",
+      "bytes": 12345,
+      "sha256": "936d39aa83ad36a592873ce3788928eb9f1d066ab27bbd4d0d8526e6fbd40253"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridor.test.ts",
+      "bytes": 4238,
+      "sha256": "e36716e6532210431d8a80d6bfaa0e16d445c411bc67104b5bbee62f1504829e"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridor.ts",
+      "bytes": 13045,
+      "sha256": "88a32ae14c097ba1d4a085aa753c5643ac12a53eb1b1ce45df5b49b0dd46a41a"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorDownload.test.ts",
+      "bytes": 5195,
+      "sha256": "abab257adf4a974da60130f5443a204cc69b664c8cfa09aa9e1a006d7f20cf75"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorDownload.ts",
+      "bytes": 6493,
+      "sha256": "8765d8133f4e78929388ecb9c89aa8105503a21398433a3dd232c238a65beccc"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorInstall.test.ts",
+      "bytes": 10901,
+      "sha256": "36a2f3ca246145c83a44397384b490388cd207c27ee02f7c5de8b8565ee82b0f"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorInstall.ts",
+      "bytes": 12587,
+      "sha256": "f5c50306bde5da8869c02c2dd35e9170b232541337928ca246ca564c814b4daf"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorPreflight.test.ts",
+      "bytes": 2628,
+      "sha256": "9c3771163b3fb386c473b2a1c85f88cca7dfb7f5693afba9797a891a5f1bf6d5"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorPreflight.ts",
+      "bytes": 2687,
+      "sha256": "cdfdc2843991b4eb787853c2b61996679a0dbf1c0092869dabe09adf66d42a82"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorReadiness.test.ts",
+      "bytes": 3645,
+      "sha256": "d3f636702e40896ebf4900850423aa8de81851fdf0cae625d0b99f0ea9618e2f"
+    },
+    {
+      "file": "src/modules/readiness/routeCorridorReadiness.ts",
+      "bytes": 5678,
+      "sha256": "389255df9af0f38bbfaef432fb99b89354a383fcf2e58aeab364a9807adc4ea2"
+    },
+    {
+      "file": "src/modules/readiness/routeReadiness.test.ts",
+      "bytes": 6364,
+      "sha256": "47c3b90b1fb08480e24211ed4bb82508dd6f130d748315a5b74dc75cfcb0e50a"
+    },
+    {
+      "file": "src/modules/readiness/routeReadiness.ts",
+      "bytes": 9982,
+      "sha256": "c9247e9b951d25beb1efaa5f260a76e3da7a9d96503eaee43d0b5522882080d3"
+    },
+    {
+      "file": "src/modules/recordedPoints.test.ts",
+      "bytes": 6112,
+      "sha256": "828fe36067154773d9ef48e9178d9aef255c60428a59f8bdcdb60b4bfd1053fe"
+    },
+    {
+      "file": "src/modules/recordingService.test.ts",
+      "bytes": 15479,
+      "sha256": "dd11b88e4dc140caa53b71a2f2903ad4eb47898be8243ae835e36ce9b4973dae"
+    },
+    {
+      "file": "src/modules/recordingService.ts",
+      "bytes": 16024,
+      "sha256": "86f2fd8deb8a4e23e97b3445b8c18ebf84ddfd0526fcef763ee3f7ce44eae14a"
+    },
+    {
+      "file": "src/modules/recordingStopFlow.ts",
+      "bytes": 7755,
+      "sha256": "8dfcb47824cccc09bcfd5d778fd38488adfe0bd870ae4721ac43ada35c41870c"
+    },
+    {
+      "file": "src/modules/releaseFlags.test.ts",
+      "bytes": 4621,
+      "sha256": "900d2a4a49ed81716b98c0518dc4cf975941598c782891f1c5e31c06d7079220"
+    },
+    {
+      "file": "src/modules/releaseFlags.ts",
+      "bytes": 8003,
+      "sha256": "83765b24a7f05eb5bb77a7acf871f2d1649a04fa6379b7d10009747a4360e724"
+    },
+    {
+      "file": "src/modules/routeManager.test.ts",
+      "bytes": 21760,
+      "sha256": "d22b2114ac62ea319484cf3cdb0e4a650db370ab1e62545267da9432682bc448"
+    },
+    {
+      "file": "src/modules/routeManager.ts",
+      "bytes": 24291,
+      "sha256": "cc2410dabb820e12bfede6d47156e9b65b21cf37460d0a3491fdebc04c1cd454"
+    },
+    {
+      "file": "src/modules/routeTerrain.test.ts",
+      "bytes": 4921,
+      "sha256": "0cf4c349e83f3063e55feda628b9a3c6bb66aa778dabb50e48c27d07719e2d7b"
+    },
+    {
+      "file": "src/modules/routeTerrain.ts",
+      "bytes": 9311,
+      "sha256": "8e4964a4955778a852f25956fa60d3a6bfc25eaa42610fbd94e7bbfd71018498"
+    },
+    {
+      "file": "src/modules/routingService.test.ts",
+      "bytes": 31462,
+      "sha256": "2d1d17a1a0bcd62dd9186779c059b348fd03ca3c724c0d5a82ca82ade6a7c039"
+    },
+    {
+      "file": "src/modules/routingService.ts",
+      "bytes": 15732,
+      "sha256": "cc8ff21ebda929ed032a9c8057e6d34da3d8df096295643a11ba396ee2f0f393"
+    },
+    {
+      "file": "src/modules/scene.test.ts",
+      "bytes": 26216,
+      "sha256": "ee49752f55cf8e27347d30389bb64a95accdc61f797cc22eb53da93a95e6d775"
+    },
+    {
+      "file": "src/modules/scene.ts",
+      "bytes": 39993,
+      "sha256": "0e8e001953f7d725053da7bb6e3e6e9613be9c1d2021cade95ac12e08b5e333b"
+    },
+    {
+      "file": "src/modules/solarAnalysis.test.ts",
+      "bytes": 7163,
+      "sha256": "5a4d0520761d8307b8027e4b133e8ec2712a3045fa7ca1bff05be41c6f79362a"
+    },
+    {
+      "file": "src/modules/solarPhases.test.ts",
+      "bytes": 1464,
+      "sha256": "497088dcc68d3a279e6f1a6c048856b41d0628598bca3b3d3c7de46581282e56"
+    },
+    {
+      "file": "src/modules/solarPhases.ts",
+      "bytes": 1196,
+      "sha256": "ec68be47d8422146d48c171e228331bd9fcbb47f16b12e4ac3384fe480ba016e"
+    },
+    {
+      "file": "src/modules/solarRoute.test.ts",
+      "bytes": 30031,
+      "sha256": "f480a14e98bcac2a2cfb0cce3523785b621dd91fc095c1b72da11de8a54ec8e1"
+    },
+    {
+      "file": "src/modules/solarRoute.ts",
+      "bytes": 36640,
+      "sha256": "939df3a01ad29d9f1494136a3e4c19af31822a7c92bb4ac13bec25cf6735837f"
+    },
+    {
+      "file": "src/modules/state.persistence.test.ts",
+      "bytes": 2745,
+      "sha256": "5595fd6cc752914920ac2c1e7abfae5d077cad5f0f26ffa86b2ebfb51663e0bb"
+    },
+    {
+      "file": "src/modules/state.test.ts",
+      "bytes": 8186,
+      "sha256": "50b38d563df2bfc31185835f95f0a283cea74c6722c4b2e91cf9b9f24e0642cf"
+    },
+    {
+      "file": "src/modules/state.ts",
+      "bytes": 23753,
+      "sha256": "7c1609c76807512b74e57458d22a8eeaade258b4ce722e08d92c8ba83bcdbe92"
+    },
+    {
+      "file": "src/modules/sun.test.ts",
+      "bytes": 5044,
+      "sha256": "e5a1266d0d0784195012af11e16f0efe914cb5d66063ec452dcf93d24815089f"
+    },
+    {
+      "file": "src/modules/sun.ts",
+      "bytes": 10891,
+      "sha256": "cb6e5d8ae4f0d60f48bface4290c9a44493c9f4e2fe8091f5d259f9b4b293b97"
+    },
+    {
+      "file": "src/modules/suncalcCompat.ts",
+      "bytes": 2693,
+      "sha256": "8dc462e70cad2693fe946e376f575b8953d1d53e928b3999d9a5b69a1ff2f967"
+    },
+    {
+      "file": "src/modules/terrain/multiTrack.stress.test.ts",
+      "bytes": 2054,
+      "sha256": "1b90ef9e10988184ce2103642607919b5b6b9a7a27b2bed0a407b1144eded7b0"
+    },
+    {
+      "file": "src/modules/terrain/normalEncoding.ts",
+      "bytes": 479,
+      "sha256": "77847551bfaa61cdba4ca7d06b13f7a07ed08c5f21d95329610d16b10a8fc922"
+    },
+    {
+      "file": "src/modules/terrain/Tile.test.ts",
+      "bytes": 17910,
+      "sha256": "cbc69bd535e3b012e9270ab1de80b5d9d9bccd61bab5968232cad82b00b04515"
+    },
+    {
+      "file": "src/modules/terrain/Tile.ts",
+      "bytes": 39894,
+      "sha256": "2157dea3757cfeccb3fc02e7847bcbf820efa48bba6fd3cb7909a197f46671e6"
+    },
+    {
+      "file": "src/modules/terrain/tileQueue.test.ts",
+      "bytes": 11667,
+      "sha256": "bcc930302956a643d20672df8b8dc4783cb8f208a1afdf19e3c7df79f0dd221a"
+    },
+    {
+      "file": "src/modules/terrain/tileQueue.ts",
+      "bytes": 9802,
+      "sha256": "b898dab2790cf5016e52020fd39d14dedcbf16649a9fbcbdee92d14119739c12"
+    },
+    {
+      "file": "src/modules/terrain.coverage.test.ts",
+      "bytes": 3419,
+      "sha256": "6878e98021f215337e0f9caee8dbfdeec98e90adfb780366e17ec35f056a1b47"
+    },
+    {
+      "file": "src/modules/terrain.prefetch.test.ts",
+      "bytes": 4746,
+      "sha256": "8fa52ed56197a369eb4db289ec1942cdbeca80e7b13098aebc2a65d9b27b3008"
+    },
+    {
+      "file": "src/modules/terrain.source.test.ts",
+      "bytes": 4035,
+      "sha256": "66d0d3d2cf712caf8ecde5d3e120fd39a21f792f3541baa5ef7ef332b6917827"
+    },
+    {
+      "file": "src/modules/terrain.test.ts",
+      "bytes": 15490,
+      "sha256": "5c2931118393f3b414eea91a53b76575597d89abe8957b349d401e5b87009b2a"
+    },
+    {
+      "file": "src/modules/terrain.ts",
+      "bytes": 25809,
+      "sha256": "01450687708a515f5b56db617c2802044f1835150f93ba07406fb68e0135a010"
+    },
+    {
+      "file": "src/modules/terrain.zoomIn.coverage.test.ts",
+      "bytes": 6966,
+      "sha256": "6eedb173dcb5bb4aa397b0987e4f83147e1c9b502a71239e402997d54fb1a81c"
+    },
+    {
+      "file": "src/modules/theme.test.ts",
+      "bytes": 3901,
+      "sha256": "376a8966bf8d6a7144a188d2a37f0f8575a0a9793d27d1510909c1a382c440ed"
+    },
+    {
+      "file": "src/modules/theme.ts",
+      "bytes": 1835,
+      "sha256": "08d03a068e29512ba45266c18562eea823dd32023c6c60f17ac69cf89dd98598"
+    },
+    {
+      "file": "src/modules/tileCache.pixels.test.ts",
+      "bytes": 2930,
+      "sha256": "04f0750262da5fed1ac5bdefa5028964b9f41be660e896c7730d113f322b34d1"
+    },
+    {
+      "file": "src/modules/tileCache.test.ts",
+      "bytes": 18717,
+      "sha256": "73beb64f9004250a83e086692fa769b246cc06ff4bf69d3beac5543e50a4a55d"
+    },
+    {
+      "file": "src/modules/tileCache.ts",
+      "bytes": 12840,
+      "sha256": "6e4fac35c21efc7a5683c26e6cfd24c1f33e3c0ca24b1c112c5285a4369b819d"
+    },
+    {
+      "file": "src/modules/tileDiagnostics.test.ts",
+      "bytes": 4246,
+      "sha256": "898081b15cc07df1749d613a1dbf8314c1209ffe0dbec422e49d719bb3deec02"
+    },
+    {
+      "file": "src/modules/tileDiagnostics.ts",
+      "bytes": 11200,
+      "sha256": "3f5b4a4d6c608ec2f17a60b474db85918fe21c2187ea4c28793576918a6835d6"
+    },
+    {
+      "file": "src/modules/tileLoader.blocking.test.ts",
+      "bytes": 14627,
+      "sha256": "7e8042681134fc6bc35fec3e039fd92e6ae7a1054fd1f87cf150971a675fb329"
+    },
+    {
+      "file": "src/modules/tileLoader.integration.test.ts",
+      "bytes": 28687,
+      "sha256": "ea6ae3fae39b3ee7a7da67f71f0b350e8c8bcd27aac1ea32b080633e2fa7ded3"
+    },
+    {
+      "file": "src/modules/tileLoader.stress.test.ts",
+      "bytes": 2178,
+      "sha256": "cf18e9fdeafae1b5d814a2f3141582c7245c8c2f2dd348db2aeb481712bf56f4"
+    },
+    {
+      "file": "src/modules/tileLoader.test.ts",
+      "bytes": 12923,
+      "sha256": "0d6a8dc612e90470a8bffbe4e8961c85f59009a4b8023df53b64441fd1241d83"
+    },
+    {
+      "file": "src/modules/tileLoader.ts",
+      "bytes": 50236,
+      "sha256": "5403b9f85c82d50c3b528920e5717f8ca4b81e57f8d85b302aa77b9222e5abde"
+    },
+    {
+      "file": "src/modules/tileQueue_robustness.test.ts",
+      "bytes": 1618,
+      "sha256": "ce3d01dd9e2a490bbe7bcab4c35872ba4824500b81875b98d74207cdd1c191d2"
+    },
+    {
+      "file": "src/modules/tileResponseMerge.test.ts",
+      "bytes": 3151,
+      "sha256": "15d3e63c9408e45af7cd691ca2fc6ab240a7e4a6d33a25e9033d2b95b6fc59c3"
+    },
+    {
+      "file": "src/modules/tileResponseMerge.ts",
+      "bytes": 2253,
+      "sha256": "78dc18d23a41cf639f2171d7a740c2c7b038d376ba50c3705aeefb2f016400a4"
+    },
+    {
+      "file": "src/modules/tileSources.test.ts",
+      "bytes": 6623,
+      "sha256": "f20fdac13e1bd53c7c894c4d918e161fb767ff1ae19ea8369acb0381b2149a37"
+    },
+    {
+      "file": "src/modules/tileSources.ts",
+      "bytes": 7538,
+      "sha256": "c9fd325f693f108af8ea9797424987e50a14ea4f2fd621d2bd464ef5f400d813"
+    },
+    {
+      "file": "src/modules/tileSpatialIndex.test.ts",
+      "bytes": 3962,
+      "sha256": "c2b81394e77880028a27029ca093c1d085349ce40e7ca4dc49ad97df3ae3970e"
+    },
+    {
+      "file": "src/modules/tileSpatialIndex.ts",
+      "bytes": 3119,
+      "sha256": "343857cb1bb1b562ff07ad848d0d724e9ec59e4b8c3453f8cc15bc35c980cf21"
+    },
+    {
+      "file": "src/modules/toast.test.ts",
+      "bytes": 2717,
+      "sha256": "3beba20aae7df1841e00094ebf0aa3b2e17e42c8042a31a6bf089dd6721be321"
+    },
+    {
+      "file": "src/modules/toast.ts",
+      "bytes": 1350,
+      "sha256": "005fb3abc46c5d48164c2d874c8e77fe1091e37e8467e064bdbfac7c10e97efc"
+    },
+    {
+      "file": "src/modules/touchControls.test.ts",
+      "bytes": 4832,
+      "sha256": "039792904f07e2e3a88ddb07ee99e228aca5c4cd8f72860ef803f424082ab8a7"
+    },
+    {
+      "file": "src/modules/touchControls.ts",
+      "bytes": 14735,
+      "sha256": "7127368a1bb6563321e3a8cf422d8f22895540381a95844b7ff1a1efaee26e31"
+    },
+    {
+      "file": "src/modules/trackName.test.ts",
+      "bytes": 546,
+      "sha256": "6cd8d817b9790e12012a1b8abe9e76476265a8fc6607e4dc8d5bfbe65338d81f"
+    },
+    {
+      "file": "src/modules/trackName.ts",
+      "bytes": 1019,
+      "sha256": "fedce7e416d39c7a8445fbd4c153d74bc27d389001150522cfb38f3af3d61738"
+    },
+    {
+      "file": "src/modules/trackRender.test.ts",
+      "bytes": 3775,
+      "sha256": "dee11b60224fd7d3d58edbb728c32344eaa1e356438cae67c476dd214f9954eb"
+    },
+    {
+      "file": "src/modules/trackRender.ts",
+      "bytes": 8447,
+      "sha256": "03aa6522cff82bb8a2995a05d1172a9444a783ff0c642bdbe12efac308fe43ac"
+    },
+    {
+      "file": "src/modules/tracks/storedTrack.test.ts",
+      "bytes": 2813,
+      "sha256": "0224165c5137a3e5e98c1936395733837e8b0813d0e9def8ad531e94f8f0480a"
+    },
+    {
+      "file": "src/modules/tracks/storedTrack.ts",
+      "bytes": 11141,
+      "sha256": "e3c5cfc70373991b85e3f8ec50aa48bffba20ee72b011c00d87025436bbc2a9d"
+    },
+    {
+      "file": "src/modules/tracks/trackCatalogAdapter.ts",
+      "bytes": 1797,
+      "sha256": "d97b55ff545c62a0d5013145f1031e001e0035e9d64b4bb8a2eed52e44086ed7"
+    },
+    {
+      "file": "src/modules/tracks/trackDisplayName.ts",
+      "bytes": 178,
+      "sha256": "37cc067aad8afc2693152e33d597a89610419fcabbbe1d36e50b4a79a29ea12f"
+    },
+    {
+      "file": "src/modules/tracks/TrackRepository.test.ts",
+      "bytes": 8467,
+      "sha256": "84dbb71d73dcbde2907b0dc0325bd85cef7598928486446d040525ebe80b48e7"
+    },
+    {
+      "file": "src/modules/tracks/TrackRepository.ts",
+      "bytes": 15018,
+      "sha256": "4d9aea6e2433653066279342831bf79360122b9944d9fde0ee7d9d4d55bb1435"
+    },
+    {
+      "file": "src/modules/tracks/trackService.test.ts",
+      "bytes": 4618,
+      "sha256": "43df0e1e0e8e00fda2020a019148434e48a17a1147808b67e4d6977dfe30cc64"
+    },
+    {
+      "file": "src/modules/tracks/trackService.ts",
+      "bytes": 11029,
+      "sha256": "7cb9bba7849e4920313f2ac649d1e6f9a87fdfb7b31c13d5dfdab16fceb28093"
+    },
+    {
+      "file": "src/modules/ui/autoHide.test.ts",
+      "bytes": 4610,
+      "sha256": "2a1b942f6c405d8c7c4d900edd710e28cdf1a9fd4702e0e54d2bd547e75a415c"
+    },
+    {
+      "file": "src/modules/ui/autoHide.ts",
+      "bytes": 1748,
+      "sha256": "af0474c1ddac152f50dcb04efdc32aa1aac2e055729fe7caab42e107fffd1ac3"
+    },
+    {
+      "file": "src/modules/ui/components/ConnectivitySheet.test.ts",
+      "bytes": 5685,
+      "sha256": "9bcf00ee4c2d14eded65afe01f81d979d126ab481fe26c8502ae8e17e01705d4"
+    },
+    {
+      "file": "src/modules/ui/components/ConnectivitySheet.ts",
+      "bytes": 15548,
+      "sha256": "cfbf568971dd35157f5fe3ae113969069c9250343b2e9cbbfe902dab3174d99e"
+    },
+    {
+      "file": "src/modules/ui/components/InclinometerWidget.test.ts",
+      "bytes": 6343,
+      "sha256": "0f91732b5d77bceb5c6ca08a040efda1db0480a1b4f18c1c34e9c94c16bc97aa"
+    },
+    {
+      "file": "src/modules/ui/components/InclinometerWidget.ts",
+      "bytes": 20278,
+      "sha256": "ccaf2502896a044415070fb9ca04dafb84e3980ef056462836950c5273d077e2"
+    },
+    {
+      "file": "src/modules/ui/components/LayersSheet.test.ts",
+      "bytes": 8010,
+      "sha256": "e6d180c4881d1820c194d938366264e0b977bd35b3741a0c0da9137d48981774"
+    },
+    {
+      "file": "src/modules/ui/components/LayersSheet.ts",
+      "bytes": 6942,
+      "sha256": "725796dc363d096193b18638f28e54d307c8716a73280122426352e26d727c6d"
+    },
+    {
+      "file": "src/modules/ui/components/NavigationBar.test.ts",
+      "bytes": 11208,
+      "sha256": "cde6f98555a9c9f135321301496d78f48b69717b4fbd44b60e9bab47fa2a228d"
+    },
+    {
+      "file": "src/modules/ui/components/NavigationBar.ts",
+      "bytes": 14553,
+      "sha256": "8515f0f17b89b9af65746eef0e7faac30281b2d3af9dcaa7c7c37b3069e6efda"
+    },
+    {
+      "file": "src/modules/ui/components/PacksSheet.test.ts",
+      "bytes": 4708,
+      "sha256": "9179863e1e8b93f32b17c03b93c9b6a017d5972713a327eb6a51c3afe4f0d878"
+    },
+    {
+      "file": "src/modules/ui/components/PacksSheet.ts",
+      "bytes": 16528,
+      "sha256": "5228149bdcb0c0aa0f9c5acdf4764771aefb5f2a6492dae917fe27629aecbbde"
+    },
+    {
+      "file": "src/modules/ui/components/SearchSheet.test.ts",
+      "bytes": 11106,
+      "sha256": "33d73794d71a4ffb0aad4e5faa686b306adba695341394612936115ef5c20bc0"
+    },
+    {
+      "file": "src/modules/ui/components/SearchSheet.ts",
+      "bytes": 22792,
+      "sha256": "e02dbec17bc3900f81157a7d3bee1af5453cf87e304d75b6f3bf46bbd23cd652"
+    },
+    {
+      "file": "src/modules/ui/components/settings/SettingsAccountSection.ts",
+      "bytes": 3055,
+      "sha256": "dc34f57bb07ff95f50527ecd0de8d4115a6f6c28003a18572fa76f05bb0c32b4"
+    },
+    {
+      "file": "src/modules/ui/components/settings/SettingsCategoryNavigation.test.ts",
+      "bytes": 4012,
+      "sha256": "87bf9a791859099d154b586f04627c6e2824cf3b985ea3054e939a8eff26fbbd"
+    },
+    {
+      "file": "src/modules/ui/components/settings/SettingsCategoryNavigation.ts",
+      "bytes": 4413,
+      "sha256": "9960b569e10742cee96497f503ca4a25677e179b3a2923299da50b760ad4879c"
+    },
+    {
+      "file": "src/modules/ui/components/SettingsSheet.test.ts",
+      "bytes": 15417,
+      "sha256": "b36bd61f0606668241271cf17bee301cfea3978b811d937444cf15f5a354b564"
+    },
+    {
+      "file": "src/modules/ui/components/SettingsSheet.ts",
+      "bytes": 39223,
+      "sha256": "5099108375e468217bd78583efa9e90e2ab0ba83e932bed1b5aa7f7bab3ca992"
+    },
+    {
+      "file": "src/modules/ui/components/SharedAPIKeyComponent.test.ts",
+      "bytes": 6267,
+      "sha256": "d5c3197d373199ea47968505aaa0a3a2372cc35fd07280b1d21d18debaf44e81"
+    },
+    {
+      "file": "src/modules/ui/components/SharedAPIKeyComponent.ts",
+      "bytes": 1688,
+      "sha256": "00bafeabe0eacda29466f3aef66d3014570d63e638a1b9e00fdae5ef7f90bf6a"
+    },
+    {
+      "file": "src/modules/ui/components/solarprobe/SolarLockedItem.test.ts",
+      "bytes": 1975,
+      "sha256": "3fb0ccee1cc63e4ae05e569725844ce5baff0235bbfc2a5728b206f5af343cb1"
+    },
+    {
+      "file": "src/modules/ui/components/solarprobe/SolarLockedItem.ts",
+      "bytes": 996,
+      "sha256": "37f843301027d2c23defb943595caa7f2135e1d8630c2d25a5e8ad6aee7c45f2"
+    },
+    {
+      "file": "src/modules/ui/components/solarprobe/SolarTimeline.test.ts",
+      "bytes": 4426,
+      "sha256": "09b04035317b70179d11f5bcf36ad39929fa8898652e0daa5b727ee8eec4a456"
+    },
+    {
+      "file": "src/modules/ui/components/solarprobe/SolarTimeline.ts",
+      "bytes": 2965,
+      "sha256": "2f2422294650e57030d80af6a850e2c439fb11431d0c19051c2c8992b2604bc7"
+    },
+    {
+      "file": "src/modules/ui/components/SolarProbeSheet.test.ts",
+      "bytes": 12827,
+      "sha256": "48f52c37cbfd577515f3f8323660a3f8f6a9998da4b8b75335ea442ba475c4ca"
+    },
+    {
+      "file": "src/modules/ui/components/SolarProbeSheet.ts",
+      "bytes": 57376,
+      "sha256": "40d2b4e30919515b63b148372c144fba4bf39961578c863be4fc79c88db9a5d4"
+    },
+    {
+      "file": "src/modules/ui/components/SOSSheet.test.ts",
+      "bytes": 6754,
+      "sha256": "d1fe0318b6a1eb3b7a5d6f4c30d6e824674e1fc939344102df30b51c6dcb68a9"
+    },
+    {
+      "file": "src/modules/ui/components/SOSSheet.ts",
+      "bytes": 2921,
+      "sha256": "974f5e07fe76ccdc285f1d5837f614eaf2ae02de2d439dbe5dafff339738a51f"
+    },
+    {
+      "file": "src/modules/ui/components/TimelineComponent.test.ts",
+      "bytes": 14958,
+      "sha256": "ef06f7cdd656435e31d93daa7b6db653efcf9674bd816f6bd8bde5228382edf9"
+    },
+    {
+      "file": "src/modules/ui/components/TimelineComponent.ts",
+      "bytes": 16696,
+      "sha256": "d891475976edd9e95be1e9bd7710c8773d9dbc2f99e2d11fe82f752e3c8b4f3f"
+    },
+    {
+      "file": "src/modules/ui/components/TopStatusBar.test.ts",
+      "bytes": 18921,
+      "sha256": "a7611b42e992dae985f73a71c35845bda9b6e048a0206f84da50a37748999954"
+    },
+    {
+      "file": "src/modules/ui/components/TopStatusBar.ts",
+      "bytes": 17040,
+      "sha256": "f13073ecb30f5741cfbe0dd91ee0b2c195280896092c15d996143de3309a70bd"
+    },
+    {
+      "file": "src/modules/ui/components/TrackSheet.test.ts",
+      "bytes": 57387,
+      "sha256": "fa26c3d09c5516628e5ced8209ddef5b08cbe2541784acad23bad7d5e2eb51c6"
+    },
+    {
+      "file": "src/modules/ui/components/TrackSheet.ts",
+      "bytes": 109832,
+      "sha256": "7f18425be390ddc99ff22e80279c7b94c5c106c0832a4473fa4454f87eb9dc22"
+    },
+    {
+      "file": "src/modules/ui/components/UpgradeSheet.test.ts",
+      "bytes": 3505,
+      "sha256": "a808dcb41f45873fb2deb5a65a264f3827e12028b7bdb4099467c891e178936b"
+    },
+    {
+      "file": "src/modules/ui/components/UpgradeSheet.ts",
+      "bytes": 5862,
+      "sha256": "30055fa08668514af1e9bd9c6428df1d5a77a81a57016161fff2b81efebf4280"
+    },
+    {
+      "file": "src/modules/ui/components/UpsellModal.test.ts",
+      "bytes": 4237,
+      "sha256": "ceaae2ca833148a8b31134ed374b5f4be6c026ebca858da1eff9e96418b5e4b6"
+    },
+    {
+      "file": "src/modules/ui/components/UpsellModal.ts",
+      "bytes": 2021,
+      "sha256": "700f9653ebc59a5f581d20da636bd9583ba4c81c05ed4ab41411e010b337ab72"
+    },
+    {
+      "file": "src/modules/ui/components/VRAMDashboard.ts",
+      "bytes": 12313,
+      "sha256": "9b940ac7d5d9c1c98170adc40f13aca1e9423dd294a28e8aaf2e2524a066bf3e"
+    },
+    {
+      "file": "src/modules/ui/components/WeatherSheet.test.ts",
+      "bytes": 11058,
+      "sha256": "f75de04e77f1f6a29955c2bd78d23e7ce25303de02e8591f14798a3f7e85b08a"
+    },
+    {
+      "file": "src/modules/ui/components/WeatherSheet.ts",
+      "bytes": 35186,
+      "sha256": "86f97905560ff6dc82e1a17e246e7f734fb6d2c7b11d9c31900b19f1a12df251"
+    },
+    {
+      "file": "src/modules/ui/components/WidgetsComponent.test.ts",
+      "bytes": 1257,
+      "sha256": "7fb992cf9e855fdfd59571077435fe8c5631b29f766349e9596d883c68ad0632"
+    },
+    {
+      "file": "src/modules/ui/components/WidgetsComponent.ts",
+      "bytes": 458,
+      "sha256": "6b35c8484c2fbb9b1178e3e638ee624ce8d0ae022aa3d5f19eff71afee947556"
+    },
+    {
+      "file": "src/modules/ui/components/ZoneSelectToolbar.test.ts",
+      "bytes": 25344,
+      "sha256": "a30e8610657940fd1371895315f2ebcf8112fa935c5ed7afe97655aed1a946c5"
+    },
+    {
+      "file": "src/modules/ui/components/ZoneSelectToolbar.ts",
+      "bytes": 17441,
+      "sha256": "11b1c54b4b4d6a18db615065ad201b6acba050459a8de686bd7e6bdd0f712f50"
+    },
+    {
+      "file": "src/modules/ui/confirmDialog.test.ts",
+      "bytes": 1899,
+      "sha256": "156f36b39417ac2ec861109b43c9e4819c0a500657fcef00919a1e35cec9916e"
+    },
+    {
+      "file": "src/modules/ui/confirmDialog.ts",
+      "bytes": 3812,
+      "sha256": "dfc2a756baec4748a0e3b1b305039a9a5d3ded81300fe4fc5bcb5455b3be7971"
+    },
+    {
+      "file": "src/modules/ui/core/BaseComponent.test.ts",
+      "bytes": 3201,
+      "sha256": "38d82ed39a343b1f3d9725cc35a48a27cebdf7d5fda574de8e3d44fc1524ae9e"
+    },
+    {
+      "file": "src/modules/ui/core/BaseComponent.ts",
+      "bytes": 3024,
+      "sha256": "7274be9ec6000505d1741e61033c1ce7be07eea9fb862e1daa62833cc5be3815"
+    },
+    {
+      "file": "src/modules/ui/core/ReactiveState.test.ts",
+      "bytes": 4061,
+      "sha256": "276288add269010e44ba878ff0eb00b1c921959f26cfeaa598ecfb6470e01fb2"
+    },
+    {
+      "file": "src/modules/ui/core/ReactiveState.ts",
+      "bytes": 4840,
+      "sha256": "a988e7b91b5313453015f5cf888dc970f5da3ae7b529e018ba8a893db59d26cb"
+    },
+    {
+      "file": "src/modules/ui/core/SheetManager.test.ts",
+      "bytes": 8240,
+      "sha256": "56c1acb15a955598e89c4168eefca6f6566e70a62467f39e2af156f6a28370f4"
+    },
+    {
+      "file": "src/modules/ui/core/SheetManager.ts",
+      "bytes": 14438,
+      "sha256": "0ab61b89b379227aa2eeffeeb4523cfbd8c6c37df853d9d8d7a7ddb97e863de8"
+    },
+    {
+      "file": "src/modules/ui/edgeToEdge.test.ts",
+      "bytes": 2533,
+      "sha256": "10010b90c9e8cd684de54562ffb697bde35c3825cb7ba8cf434707f8b7ce020a"
+    },
+    {
+      "file": "src/modules/ui/icons.test.ts",
+      "bytes": 3126,
+      "sha256": "da5013144112d9a97e46c22c1ee6eed54a8c322557119c72a731e7364a35baf1"
+    },
+    {
+      "file": "src/modules/ui/icons.ts",
+      "bytes": 6896,
+      "sha256": "bc987aba5e29d9d1c5c50e1bb750be84f4bd6ad940d72912d8d36d3e059151e0"
+    },
+    {
+      "file": "src/modules/ui/mobile.test.ts",
+      "bytes": 7995,
+      "sha256": "7ea3699d3f5aee2bb1c07ea0c39998c1cf4fa5692be5f19dd12c2b4013460f23"
+    },
+    {
+      "file": "src/modules/ui/mobile.ts",
+      "bytes": 6114,
+      "sha256": "a08d410fa8253fc857538202408d00e7a0ddf3592604940f1c645f6959057088"
+    },
+    {
+      "file": "src/modules/ui/templates/api-key-form.html",
+      "bytes": 1306,
+      "sha256": "ac6d176eadcf244f4571ff68a8d86c78f1e048adf2d65d1b82c43c247bafd936"
+    },
+    {
+      "file": "src/modules/ui/templates/connectivity.html",
+      "bytes": 5588,
+      "sha256": "f577801ee7c3dc0c90e1f9cd65cb18535e2f0cd4d444ee91e90f0fbf44c5b6ec"
+    },
+    {
+      "file": "src/modules/ui/templates/layers.html",
+      "bytes": 5241,
+      "sha256": "716f23ec8b68ccac63b0e2c43a13be848b61799578074dc610e22acfd8678adc"
+    },
+    {
+      "file": "src/modules/ui/templates/nav-bar.html",
+      "bytes": 4512,
+      "sha256": "af3e5933117b16f428058a9762fef1e7e8f04601668d7e9b2e5b19549efc824c"
+    },
+    {
+      "file": "src/modules/ui/templates/packs.html",
+      "bytes": 1950,
+      "sha256": "f65a5c795b0c98cc591380f41b1d355d2d7dfa8492f92521579020634c21c0a1"
+    },
+    {
+      "file": "src/modules/ui/templates/search.html",
+      "bytes": 2134,
+      "sha256": "7653fd7f0b893274902176c2bc808369d95ea9c245d793116a8dc2f4d6a1f1a7"
+    },
+    {
+      "file": "src/modules/ui/templates/settings.html",
+      "bytes": 30228,
+      "sha256": "cc05918093fb8faa9c854c11ccbb8776b62d73ee6ea56fe3435e20292a340fa7"
+    },
+    {
+      "file": "src/modules/ui/templates/solar-probe.html",
+      "bytes": 2566,
+      "sha256": "faf04070b12e6530a9dc301bd1564303552d2cda246891909183b7a4692481db"
+    },
+    {
+      "file": "src/modules/ui/templates/sos.html",
+      "bytes": 1754,
+      "sha256": "42656b4bff9d563b2b1e540c08894145391dcb062dfba7755de822fee7dfd7f1"
+    },
+    {
+      "file": "src/modules/ui/templates/top-status-bar.html",
+      "bytes": 2620,
+      "sha256": "a8d2999936166d5f744460e35afbd263974fb292ec4585c2fa2a42c192446c05"
+    },
+    {
+      "file": "src/modules/ui/templates/track.html",
+      "bytes": 12422,
+      "sha256": "bca338a055f7c2a7fc9176a219e7df9a65e94902c4ad2cb3818037b1048fdf74"
+    },
+    {
+      "file": "src/modules/ui/templates/upgrade.html",
+      "bytes": 17795,
+      "sha256": "b4d6c3ec3a338bd929198d6aa8f90bc9e27934ed9149a53c8608cf173caddb17"
+    },
+    {
+      "file": "src/modules/ui/templates/weather.html",
+      "bytes": 1876,
+      "sha256": "c98d94ff09f50dcb0f5b2b1a26dcaad76f3a7d6c694ed18a59276506965e0afb"
+    },
+    {
+      "file": "src/modules/ui/templates/widgets.html",
+      "bytes": 7899,
+      "sha256": "abd25f4781842bc953c0843e64ea2056bddc30b0320219b0323b1edd7bb302d1"
+    },
+    {
+      "file": "src/modules/ui/templates/zone-select-toolbar.html",
+      "bytes": 2919,
+      "sha256": "668e4551f5f36c08a8367dbf95b1b884a92b66ed99555ce7a5b1df7d0fdee8b3"
+    },
+    {
+      "file": "src/modules/ui/tooltip.test.ts",
+      "bytes": 12014,
+      "sha256": "81591040b49004fb7f18432aec47927da21b7a5b7e08f33855859db47ba265a8"
+    },
+    {
+      "file": "src/modules/ui/tooltip.ts",
+      "bytes": 7137,
+      "sha256": "7792b5fb7074f58167b60f4a5b8b87a4df1559e9682e7e1bc6cac0ca1675f00e"
+    },
+    {
+      "file": "src/modules/ui/trackHelpDialog.test.ts",
+      "bytes": 3508,
+      "sha256": "f57c4e02b396e8c610778e9bd40f596934beb00bf3797e08753598ebc361ef2d"
+    },
+    {
+      "file": "src/modules/ui/trackHelpDialog.ts",
+      "bytes": 6483,
+      "sha256": "4affbcdd5beec1405053ef61755f0b0a1ee6a46cb5ae58404581a9f54ffac1eb"
+    },
+    {
+      "file": "src/modules/ui.test.ts",
+      "bytes": 685,
+      "sha256": "234731febc5e3c49df783a5808fc3a52027ad7c25f59c970ad582a8b59eecf36"
+    },
+    {
+      "file": "src/modules/ui.ts",
+      "bytes": 259,
+      "sha256": "a42f15c49bda9a1b70b079c8efa20119cd7581c5cda13a56922ba76e55342338"
+    },
+    {
+      "file": "src/modules/utils.test.ts",
+      "bytes": 4545,
+      "sha256": "cd390b91ff8ce285c040736c131321916795604b2105af280df090fab8efb498"
+    },
+    {
+      "file": "src/modules/utils.ts",
+      "bytes": 7326,
+      "sha256": "7af602d1c0a2e60ea9ddbd86aae0338fdd40e2928e924bb8bb6ed1f407d89dae"
+    },
+    {
+      "file": "src/modules/vegetation.test.ts",
+      "bytes": 3284,
+      "sha256": "20e25fbe4a5b21d41ecfa7e09d7f6f14120f99faac9e0f81011d6e2045945266"
+    },
+    {
+      "file": "src/modules/vegetation.ts",
+      "bytes": 13394,
+      "sha256": "eb78eb269232c3530056e08c29ad076a99e37f9087e8cce4de897fada2d0f016"
+    },
+    {
+      "file": "src/modules/vramDashboard.test.ts",
+      "bytes": 10368,
+      "sha256": "fbbfda79a06df05aeaf4c6eff9274b2ca6dea3368d2e9f3b58d6637f966897b9"
+    },
+    {
+      "file": "src/modules/weather.test.ts",
+      "bytes": 9608,
+      "sha256": "7f1211d4d229d077f5eb3a31839708d0ac68c97ecad7be1c580e920321e77fe8"
+    },
+    {
+      "file": "src/modules/weather.ts",
+      "bytes": 16435,
+      "sha256": "d2f19be156447a7f67f50ebcfd41c069fcfb9058df14389271b3881d8fa33637"
+    },
+    {
+      "file": "src/modules/weatherPro.test.ts",
+      "bytes": 11442,
+      "sha256": "20e4c259116ba7ac3c40006dc081665f11ad7185f23a2a895b0702cf93736965"
+    },
+    {
+      "file": "src/modules/weatherUtils.test.ts",
+      "bytes": 11089,
+      "sha256": "2d43e73cd4b297a335aafff3b14eb058b23e01d0d13dd37f6d89c67bf80a739f"
+    },
+    {
+      "file": "src/modules/weatherUtils.ts",
+      "bytes": 6189,
+      "sha256": "9c484518dc1c20ddff2645ac7f757a602b5266bd6bb4f202b4ecf0df07501fa0"
+    },
+    {
+      "file": "src/modules/workerManager.test.ts",
+      "bytes": 5981,
+      "sha256": "8274e09b7037e4237a9c4ade6fbcddbda8e398b8680d002743176249609c4d43"
+    },
+    {
+      "file": "src/modules/workerManager.ts",
+      "bytes": 11437,
+      "sha256": "36d7225401e922e700c2f1503934d8179f9f0e60fa2838f3c461eb3a05a8c2d6"
+    },
+    {
+      "file": "src/modules/ZoneOverlay.test.ts",
+      "bytes": 8032,
+      "sha256": "de97ecf9706619a8e097d441aa1dd4094aa0b0c95ccab9dc9f55fabadfcc0d6f"
+    },
+    {
+      "file": "src/modules/ZoneOverlay.ts",
+      "bytes": 6164,
+      "sha256": "7aa2d2ade4014527372c9d529a5b37540ab4c15e10a70bffd98332d2683686a6"
+    },
+    {
+      "file": "src/modules/ZoneSelector.test.ts",
+      "bytes": 8053,
+      "sha256": "f51785e7b07365e312e8d3b0a9fcb66b8e08d9a90643e871555332f4ccb17e13"
+    },
+    {
+      "file": "src/modules/ZoneSelector.ts",
+      "bytes": 6180,
+      "sha256": "a039415039edcc72413c7f6ed8cde0090a7b673fde17a6e9f8b90af12c378f52"
+    },
+    {
+      "file": "src/style.css",
+      "bytes": 214030,
+      "sha256": "b2bdd3254e562f8f3738c47d9e7638560200f8ac46db8bd66e6f7ae8305ec6d8"
+    },
+    {
+      "file": "src/test/a11y.test.ts",
+      "bytes": 9962,
+      "sha256": "1df25de53c8893141a6b5478dd79550c3a366dd4bd6064c0f857ec4444c164d8"
+    },
+    {
+      "file": "src/test/cameraConvergenceHarness.mjs",
+      "bytes": 3152,
+      "sha256": "c018f4cc47fe869a653762eb4b2f5a923c2df18da36b4c82c70a4b57514779c6"
+    },
+    {
+      "file": "src/test/fixtures/camera-auto-tilt-reference.txt",
+      "bytes": 3071,
+      "sha256": "59c18dbd79a4db2d190992e6093a15b88d6fde5bd2f517dab439524eee2bb119"
+    },
+    {
+      "file": "src/test/gpxHistoryService.test.ts",
+      "bytes": 11266,
+      "sha256": "3cc6657bc82e5f4fa83eb6e45eafe6d2b9bb4e48b2f72f5735b64844c5e599e8"
+    },
+    {
+      "file": "src/test/networkMonitor.test.ts",
+      "bytes": 8353,
+      "sha256": "f141bc86ab0d3d0b49de9fa3ad91597824db5b176600a93d1a4c0ca5a50a82d3"
+    },
+    {
+      "file": "src/test/packElevationValidation.test.ts",
+      "bytes": 2931,
+      "sha256": "ebf63eadca3feb41e718c31f76831ab0b26ef24159eed35681c47793b93d6853"
+    },
+    {
+      "file": "src/test/pmtilesWriter.test.ts",
+      "bytes": 12329,
+      "sha256": "4f34b2e800bcaca2ac6cadc7784e8b21f450ca485f63adcf3d7f9e94d2d1b68e"
+    },
+    {
+      "file": "src/test/setup.ts",
+      "bytes": 6685,
+      "sha256": "37bfaa5df0461cae398d3c2e948577d95a86b1fe16daa7c620f81ae3c497e03b"
+    },
+    {
+      "file": "src/test/tileEngine.test.ts",
+      "bytes": 2162,
+      "sha256": "d5ed42931e80d8fcae71a42a0ba3d86e858a04922736eaa4e1ac2d0ed0cc34a6"
+    },
+    {
+      "file": "src/test/upgradeSheet.i18n.test.ts",
+      "bytes": 1951,
+      "sha256": "16a41b77b0629db0b226915ff81988928b7e3112a77084a2d0250f0345873d86"
+    },
+    {
+      "file": "src/types/global.d.ts",
+      "bytes": 1612,
+      "sha256": "31ea7266f5356aef40302e6f2ef652a3e3b48e3161de38a3cc5f81d85d6f4b84"
+    },
+    {
+      "file": "src/types/gpxparser.d.ts",
+      "bytes": 1747,
+      "sha256": "4b701c477dcae7e431b8bf81a89e099592b4a0088a3b7e9a2e99654de40dbcf3"
+    },
+    {
+      "file": "src/types/three-nodes.d.ts",
+      "bytes": 1122,
+      "sha256": "6ba163962cdbe7ffd841a9ebaf1ce7b1f8953260b4994451944cfed8ecb6d42a"
+    },
+    {
+      "file": "src/types/worker.ts",
+      "bytes": 1933,
+      "sha256": "0740176e1dc46d7a73121eb3ca904c0de4b713fdf7a962a809d86c1b2bc711c4"
+    },
+    {
+      "file": "src/vite-env.d.ts",
+      "bytes": 127,
+      "sha256": "5106636101879a8812586603c16eedfe30762f74efd2eb90ab9f6c6733197ff7"
+    },
+    {
+      "file": "src/workers/terrainNormals.test.ts",
+      "bytes": 4359,
+      "sha256": "b5b3341779133b5d9c26b0bedf437a09d33abbc4da95a8f987261948d88a4420"
+    },
+    {
+      "file": "src/workers/terrainNormals.ts",
+      "bytes": 1723,
+      "sha256": "31d55d3527a64e498452eec26f9d55cdde8150c0676c68c098444d9bc20ca99f"
+    },
+    {
+      "file": "src/workers/tileWorker.ts",
+      "bytes": 16308,
+      "sha256": "5ac6bc9a3569ad29ab5d0f7a473e7334a432ac392fac54e12057d6a47a2102c6"
+    },
+    {
+      "file": "src/workers/tileWorkerCore.test.ts",
+      "bytes": 2471,
+      "sha256": "9b8c018122966ea3a24a1726d8810fab6a1c6751ed3c8a89536718648236f97b"
+    },
+    {
+      "file": "src/workers/tileWorkerCore.ts",
+      "bytes": 1870,
+      "sha256": "1d066a3385da05857109e63999c248c9be77bfb8cc62488e73163589243c87c3"
+    },
+    {
+      "file": "tsconfig.json",
+      "bytes": 686,
+      "sha256": "2434c6a08278c775d813f947d029af6f32ef87b95245abe8140d35271030d9e5"
+    },
+    {
+      "file": "vite.config.mts",
+      "bytes": 7559,
+      "sha256": "a14c1ca154af9ed570dc0799cb819d966421113104c8b58e05c904cae05512f8"
+    },
+    {
+      "file": "scripts/pack-tile-encoding.ts",
+      "bytes": 1150,
+      "sha256": "b9a2d0fddc1deedd0d8e85413242fabba356bcaf3091363314dc0f3f04b95b19"
+    },
+    {
+      "file": "scripts/pack-elevation-validation.ts",
+      "bytes": 5339,
+      "sha256": "b2af65ff755ac1f82ab5d3667fc8608cd4cd764a3e73c8d7fb16b168fc70948b"
+    },
+    {
+      "file": "scripts/pmtiles-writer.ts",
+      "bytes": 8586,
+      "sha256": "1d987136a0328a12409b42bc61aa8ccbe038f8c070bc227739be772a31859c50"
+    },
+    {
+      "file": "app.html",
+      "bytes": 36219,
+      "sha256": "25bf61e3e1980c7e6f4191eadeb762128254a7d361b58ab1a0af5b74b7924c6f"
+    },
+    {
+      "file": "android/app/src/main/java/com/suntrail/threejs/MainActivity.java",
+      "bytes": 2886,
+      "sha256": "d190a8bf4393e9ab6353f9ae1fc6813e30169e4d53f3c9d831afa8a8c92e961c"
+    }
+  ],
+  "noPublicPackOrAndroidBuildCopied": true
+}
