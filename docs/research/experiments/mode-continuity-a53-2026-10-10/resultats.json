@@ -1,0 +1,4554 @@
+{
+  "at": "2026-10-10T18:38:12.937Z",
+  "campaign": "native-v1-mode-continuity",
+  "sourceHEAD": "972166772c256dac58009e4eba6fbdff32e91810",
+  "protocolQualified": true,
+  "runs": [
+    {
+      "pass": 1,
+      "variant": "reference",
+      "checks": {
+        "oneDocument": true,
+        "normalTransition": true,
+        "commandBracket": true,
+        "completed": true,
+        "costBounded": true,
+        "profileStable": true,
+        "declaredProfile": true,
+        "contiguousHistory": true,
+        "chronological": true,
+        "sampledFinalQueueEmpty": true,
+        "real3DFinalAndBackdropsReleased": true
+      },
+      "initialLoaded2D": 45,
+      "samples": 115,
+      "timing": {
+        "first3DLoadMs": 159.89999999999964,
+        "first3DMeshMs": 545.7000000000007,
+        "first3DRenderSubmittedMs": 645.9000000000015,
+        "allRealOpaqueActiveQueueEmptyAndReleasedSampleMs": 7282.39999999851
+      },
+      "sampledContinuity": {
+        "emptyImageSamples": 0,
+        "firstEmptyMs": null,
+        "lastEmptyMs": null,
+        "maxRetained2DImages": 0,
+        "maxSampleGapMs": 395.20000000298023,
+        "finalRetained": 0
+      },
+      "memory": {
+        "snapshots": [
+          {
+            "phase": "before-2d",
+            "combinedPssKiB": 483663,
+            "mainPssKiB": 286001,
+            "rendererPssKiB": 197662,
+            "rendererPids": [
+              "24008"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 230
+          },
+          {
+            "phase": "transition-3s",
+            "combinedPssKiB": 1157105,
+            "mainPssKiB": 736459,
+            "rendererPssKiB": 420646,
+            "rendererPids": [
+              "24008"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 230
+          },
+          {
+            "phase": "transition-8s",
+            "combinedPssKiB": 1299473,
+            "mainPssKiB": 901337,
+            "rendererPssKiB": 398136,
+            "rendererPids": [
+              "24008"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 232
+          },
+          {
+            "phase": "after",
+            "combinedPssKiB": 928498,
+            "mainPssKiB": 652418,
+            "rendererPssKiB": 276080,
+            "rendererPids": [
+              "24008"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 232
+          }
+        ],
+        "beforeKiB": 483663,
+        "maxRecordedKiB": 1299473,
+        "maxRecordedIncreaseKiB": 815810,
+        "afterKiB": 928498,
+        "sameRendererPids": true
+      },
+      "nativeCaptureTimes": [
+        {
+          "tag": "transition-3s",
+          "targetMs": 3000,
+          "earliestMs": 3196.39999999851,
+          "latestMs": 5660.80000000447,
+          "memoryEndedMs": 6545.60000000149
+        },
+        {
+          "tag": "transition-8s",
+          "targetMs": 8000,
+          "earliestMs": 8094.30000000447,
+          "latestMs": 10077.70000000298,
+          "memoryEndedMs": 10781.30000000447
+        }
+      ],
+      "timeline": [
+        {
+          "afterCommandMs": 124.30000000447035,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 384.1000000014901,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 671.8999999985099,
+          "activeReal3D": 2,
+          "activeImages": 2,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 47
+        },
+        {
+          "afterCommandMs": 953.6000000014901,
+          "activeReal3D": 6,
+          "activeImages": 6,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 52
+        },
+        {
+          "afterCommandMs": 1284,
+          "activeReal3D": 9,
+          "activeImages": 9,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 46
+        },
+        {
+          "afterCommandMs": 1626.3000000044703,
+          "activeReal3D": 13,
+          "activeImages": 13,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 47
+        },
+        {
+          "afterCommandMs": 1902.8000000044703,
+          "activeReal3D": 17,
+          "activeImages": 17,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 42
+        },
+        {
+          "afterCommandMs": 2210,
+          "activeReal3D": 21,
+          "activeImages": 21,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 38
+        },
+        {
+          "afterCommandMs": 2546.89999999851,
+          "activeReal3D": 27,
+          "activeImages": 27,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 34
+        },
+        {
+          "afterCommandMs": 2942.10000000149,
+          "activeReal3D": 33,
+          "activeImages": 33,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 30
+        },
+        {
+          "afterCommandMs": 3263.7000000029802,
+          "activeReal3D": 37,
+          "activeImages": 37,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 24
+        },
+        {
+          "afterCommandMs": 3522.2000000029802,
+          "activeReal3D": 41,
+          "activeImages": 41,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 20
+        },
+        {
+          "afterCommandMs": 3793.10000000149,
+          "activeReal3D": 44,
+          "activeImages": 44,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 16
+        },
+        {
+          "afterCommandMs": 4064.5,
+          "activeReal3D": 47,
+          "activeImages": 47,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 13
+        },
+        {
+          "afterCommandMs": 4380.39999999851,
+          "activeReal3D": 51,
+          "activeImages": 51,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 9
+        },
+        {
+          "afterCommandMs": 4723.89999999851,
+          "activeReal3D": 58,
+          "activeImages": 58,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 4
+        },
+        {
+          "afterCommandMs": 5087.10000000149,
+          "activeReal3D": 60,
+          "activeImages": 60,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 4
+        },
+        {
+          "afterCommandMs": 5354.20000000298,
+          "activeReal3D": 64,
+          "activeImages": 64,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5611.70000000298,
+          "activeReal3D": 68,
+          "activeImages": 68,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5915.30000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 14
+        },
+        {
+          "afterCommandMs": 6224.10000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 10
+        },
+        {
+          "afterCommandMs": 6497.30000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 8
+        },
+        {
+          "afterCommandMs": 6747.89999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 4
+        },
+        {
+          "afterCommandMs": 7024.20000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7282.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7533.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7793.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8044.10000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8295.30000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8546.80000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8801.70000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9052.10000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9309.70000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9562.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9814.70000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10065.89999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10318,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10569.60000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10820.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11070.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11329.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11580.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11831.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12082.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12344.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12595.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12853.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13104.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13360.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13623.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13873.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14125.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14377.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14641.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14892,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15143.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15394.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15656.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15907.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16157.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16407.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16658.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16909.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17160.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17410.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17661.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17911.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18162.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18412.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18663.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18920.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19170.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19428,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19678.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19930.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20181.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20432,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20682.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20933.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21184.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21434.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21685.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21936,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22186.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22437.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22687.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22937.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23188.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23439.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23689.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23940.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24190.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24441.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24692,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24942.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25192.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25443.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25694,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25944.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26195.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26445.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26696.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26947,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27197.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27447.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27698.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27948.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28199.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28449.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28700.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28951,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29201.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29452.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29703.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29953.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        }
+      ],
+      "evidence": [
+        {
+          "file": "pass-1-reference/after-android.json",
+          "bytes": 28474,
+          "sha256": "e2d9f3ae5b75fa9a9697a25c1fccef9c336c0faf03ae9f712afb29593ad0452f"
+        },
+        {
+          "file": "pass-1-reference/after-memory.json",
+          "bytes": 159,
+          "sha256": "3af99a39cbdca4792bebd0d0b968c7a3b4464fa0ce08e5eac9b6756d0e5ea830"
+        },
+        {
+          "file": "pass-1-reference/after-native.png",
+          "bytes": 3224598,
+          "sha256": "3a88136336e52ca65381906ed4f109d77514de9ccfc68f6736e94d004dbe4a67"
+        },
+        {
+          "file": "pass-1-reference/after-page.json",
+          "bytes": 364576,
+          "sha256": "2f9375600a846e2528e98fd818ad35d7ee2ac0854c60178b2fb2242694516a5b"
+        },
+        {
+          "file": "pass-1-reference/before-2d-android.json",
+          "bytes": 28476,
+          "sha256": "1186c47145b77c64bf2846a5ba390eec2606603bb2eb0e64336f15efaa04ce17"
+        },
+        {
+          "file": "pass-1-reference/before-2d-memory.json",
+          "bytes": 159,
+          "sha256": "3bb99e7818c64056fac3c022cac52d9a7ae9bc4e2f374ce1045aa807b79d8da2"
+        },
+        {
+          "file": "pass-1-reference/before-page.json",
+          "bytes": 123960,
+          "sha256": "fecf06fb199cc92ea887a9ad951d619a79655f082b92610f1530e37f08f0bd26"
+        },
+        {
+          "file": "pass-1-reference/capture-memory-brackets.json",
+          "bytes": 1147,
+          "sha256": "606b8a8a6a1b1db859d693b439246c4939234a311b096f7c138164224a636810"
+        },
+        {
+          "file": "pass-1-reference/command.json",
+          "bytes": 185,
+          "sha256": "f866c422fe8e46ab2df07460f638cf7d6e892053c62a7e8c3633d7b1c3fa3f14"
+        },
+        {
+          "file": "pass-1-reference/initial-grid-and-pose.json",
+          "bytes": 1644,
+          "sha256": "4b0abe8e34563881df17372c0bc764548d93fb58096dd0f26914202aa0f70220"
+        },
+        {
+          "file": "pass-1-reference/native.json",
+          "bytes": 9542,
+          "sha256": "ddc53749b324facb98ae914f7a148a5becd30e580ebf292cd42f77d292f7869e"
+        },
+        {
+          "file": "pass-1-reference/observation.json",
+          "bytes": 1825951,
+          "sha256": "8ffca896ba4b4c78c256969bffd5751c07400225c25ce2ad52c155d7b4b553f2"
+        },
+        {
+          "file": "pass-1-reference/page-checks.json",
+          "bytes": 307,
+          "sha256": "711f62156d6da2c7afce8c511475d1a86a258bcd568b651739c1282923aa7347"
+        },
+        {
+          "file": "pass-1-reference/page-cleanup.json",
+          "bytes": 53,
+          "sha256": "1ea99e0ef219c0ffcb74efeb32934667b473ac61e75237f053f56262649305a1"
+        },
+        {
+          "file": "pass-1-reference/transition-3s-android.json",
+          "bytes": 28476,
+          "sha256": "1df6f3a8e0aee3f3c4ae7d47d3cfa98fb634a174b0c5b5452c8fa3ef6bb34aca"
+        },
+        {
+          "file": "pass-1-reference/transition-3s-memory.json",
+          "bytes": 160,
+          "sha256": "1511287b9b540f213bcde116c412e2e020a51f215538c85724001ad5321204b7"
+        },
+        {
+          "file": "pass-1-reference/transition-3s-native.png",
+          "bytes": 2210791,
+          "sha256": "3afd72426bcb578e33fd1d8aa8a7aae6fc046538ef1909a420e69404de378c6c"
+        },
+        {
+          "file": "pass-1-reference/transition-8s-android.json",
+          "bytes": 28475,
+          "sha256": "9a8e002daf56770e45bc9bab465212fd10aeeac6fbab9fad8a21769f9c78f058"
+        },
+        {
+          "file": "pass-1-reference/transition-8s-memory.json",
+          "bytes": 160,
+          "sha256": "e7e5567521587de82a0e1157094c66e6595c4ddb8f8c35f8b5311618251ff168"
+        },
+        {
+          "file": "pass-1-reference/transition-8s-native.png",
+          "bytes": 2797424,
+          "sha256": "1575be5e6fbe6e1a5f296f2bfd6c46b0641e81171dbf903c02e9c9528ad1ef85"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "variant": "candidate",
+      "checks": {
+        "oneDocument": true,
+        "normalTransition": true,
+        "commandBracket": true,
+        "completed": true,
+        "costBounded": true,
+        "profileStable": true,
+        "declaredProfile": true,
+        "contiguousHistory": true,
+        "chronological": true,
+        "sampledFinalQueueEmpty": true,
+        "real3DFinalAndBackdropsReleased": true
+      },
+      "initialLoaded2D": 45,
+      "samples": 115,
+      "timing": {
+        "first3DLoadMs": 81.09999999552929,
+        "first3DMeshMs": 456.0999999955293,
+        "first3DRenderSubmittedMs": 570.1999999955297,
+        "allRealOpaqueActiveQueueEmptyAndReleasedSampleMs": 7571.79999999702
+      },
+      "sampledContinuity": {
+        "emptyImageSamples": 0,
+        "firstEmptyMs": null,
+        "lastEmptyMs": null,
+        "maxRetained2DImages": 45,
+        "maxSampleGapMs": 450.1000000014901,
+        "finalRetained": 0
+      },
+      "memory": {
+        "snapshots": [
+          {
+            "phase": "before-2d",
+            "combinedPssKiB": 526189,
+            "mainPssKiB": 288264,
+            "rendererPssKiB": 237925,
+            "rendererPids": [
+              "24869"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 235
+          },
+          {
+            "phase": "transition-3s",
+            "combinedPssKiB": 1221126,
+            "mainPssKiB": 772575,
+            "rendererPssKiB": 448551,
+            "rendererPids": [
+              "24869"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 236
+          },
+          {
+            "phase": "transition-8s",
+            "combinedPssKiB": 1206445,
+            "mainPssKiB": 886472,
+            "rendererPssKiB": 319973,
+            "rendererPids": [
+              "24869"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 236
+          },
+          {
+            "phase": "after",
+            "combinedPssKiB": 930569,
+            "mainPssKiB": 658266,
+            "rendererPssKiB": 272303,
+            "rendererPids": [
+              "24869"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 237
+          }
+        ],
+        "beforeKiB": 526189,
+        "maxRecordedKiB": 1221126,
+        "maxRecordedIncreaseKiB": 694937,
+        "afterKiB": 930569,
+        "sameRendererPids": true
+      },
+      "nativeCaptureTimes": [
+        {
+          "tag": "transition-3s",
+          "targetMs": 3000,
+          "earliestMs": 3200.7999999970198,
+          "latestMs": 6050.89999999851,
+          "memoryEndedMs": 6943.5
+        },
+        {
+          "tag": "transition-8s",
+          "targetMs": 8000,
+          "earliestMs": 8091,
+          "latestMs": 10205.69999999553,
+          "memoryEndedMs": 10947.69999999553
+        }
+      ],
+      "timeline": [
+        {
+          "afterCommandMs": 118.89999999850988,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 384.69999999552965,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 658.1999999955297,
+          "activeReal3D": 5,
+          "activeImages": 5,
+          "retained2DImages": 45,
+          "retained": 45,
+          "pending": 46
+        },
+        {
+          "afterCommandMs": 930.0999999940395,
+          "activeReal3D": 5,
+          "activeImages": 5,
+          "retained2DImages": 45,
+          "retained": 45,
+          "pending": 51
+        },
+        {
+          "afterCommandMs": 1235.0999999940395,
+          "activeReal3D": 7,
+          "activeImages": 7,
+          "retained2DImages": 44,
+          "retained": 44,
+          "pending": 46
+        },
+        {
+          "afterCommandMs": 1498.8999999985099,
+          "activeReal3D": 13,
+          "activeImages": 13,
+          "retained2DImages": 41,
+          "retained": 41,
+          "pending": 47
+        },
+        {
+          "afterCommandMs": 1837,
+          "activeReal3D": 18,
+          "activeImages": 18,
+          "retained2DImages": 39,
+          "retained": 39,
+          "pending": 42
+        },
+        {
+          "afterCommandMs": 2142,
+          "activeReal3D": 22,
+          "activeImages": 22,
+          "retained2DImages": 38,
+          "retained": 38,
+          "pending": 37
+        },
+        {
+          "afterCommandMs": 2463.7999999970198,
+          "activeReal3D": 27,
+          "activeImages": 27,
+          "retained2DImages": 32,
+          "retained": 32,
+          "pending": 33
+        },
+        {
+          "afterCommandMs": 2752.89999999851,
+          "activeReal3D": 31,
+          "activeImages": 31,
+          "retained2DImages": 29,
+          "retained": 29,
+          "pending": 32
+        },
+        {
+          "afterCommandMs": 3040.2999999970198,
+          "activeReal3D": 35,
+          "activeImages": 35,
+          "retained2DImages": 26,
+          "retained": 26,
+          "pending": 26
+        },
+        {
+          "afterCommandMs": 3301.5,
+          "activeReal3D": 39,
+          "activeImages": 39,
+          "retained2DImages": 20,
+          "retained": 20,
+          "pending": 22
+        },
+        {
+          "afterCommandMs": 3733.7999999970198,
+          "activeReal3D": 45,
+          "activeImages": 45,
+          "retained2DImages": 17,
+          "retained": 17,
+          "pending": 18
+        },
+        {
+          "afterCommandMs": 3997.0999999940395,
+          "activeReal3D": 50,
+          "activeImages": 50,
+          "retained2DImages": 11,
+          "retained": 11,
+          "pending": 12
+        },
+        {
+          "afterCommandMs": 4269.39999999851,
+          "activeReal3D": 52,
+          "activeImages": 52,
+          "retained2DImages": 9,
+          "retained": 9,
+          "pending": 9
+        },
+        {
+          "afterCommandMs": 4667.39999999851,
+          "activeReal3D": 56,
+          "activeImages": 56,
+          "retained2DImages": 4,
+          "retained": 4,
+          "pending": 4
+        },
+        {
+          "afterCommandMs": 5117.5,
+          "activeReal3D": 61,
+          "activeImages": 61,
+          "retained2DImages": 2,
+          "retained": 2,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5393.39999999851,
+          "activeReal3D": 65,
+          "activeImages": 65,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5645,
+          "activeReal3D": 67,
+          "activeImages": 67,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5975.89999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 13
+        },
+        {
+          "afterCommandMs": 6275.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 8
+        },
+        {
+          "afterCommandMs": 6528,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 8
+        },
+        {
+          "afterCommandMs": 6816.89999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 4
+        },
+        {
+          "afterCommandMs": 7069.5999999940395,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 1
+        },
+        {
+          "afterCommandMs": 7321.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7571.79999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7825.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8075.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8326.79999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8577.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8827.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9078.19999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9328.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9594,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9844.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10096.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10354.79999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10605.29999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10863.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11121.19999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11372.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11624.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11877.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12129.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12379.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12630.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12891.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13143.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13395.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13648.59999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13899.59999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14152,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14407,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14658.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14908.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15164.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15416.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15666.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15917.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16168.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16418.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16668.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16919.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17169.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17420.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17671,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17924.59999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18175.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18425.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18676.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18927.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19177.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19428.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19679.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19930.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20180.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20431.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20681.59999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20934.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21185.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21435.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21686.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21936.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22187.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22438.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22688.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22939.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23189.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23440.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23690.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23941.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24191.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24442.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24693.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24945.59999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25196,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25447.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25697.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25948.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26199.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26449.59999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26700.09999999404,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26950.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27201.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27452.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27704.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27955.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28206.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28457,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28709,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28959.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29213.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29463.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29714.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29964.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        }
+      ],
+      "evidence": [
+        {
+          "file": "pass-2-candidate/after-android.json",
+          "bytes": 28479,
+          "sha256": "41fc9fbc90d54e6370907499c325f4abfd823aa5edc2d2cceba0ff61745083ad"
+        },
+        {
+          "file": "pass-2-candidate/after-memory.json",
+          "bytes": 159,
+          "sha256": "adf94b09dc29b62e95e2a563466b6d5c5786e3589261f6f667d7589643ee5f8a"
+        },
+        {
+          "file": "pass-2-candidate/after-native.png",
+          "bytes": 3223781,
+          "sha256": "72d37e771d1ff4a77b9877e637a3a0271df570e51940a2903bb7033bbc6cc7d6"
+        },
+        {
+          "file": "pass-2-candidate/after-page.json",
+          "bytes": 363450,
+          "sha256": "1035ee9a3d8ad253459b54718bc00b75cd10d64cabadbb0de22542e657e06f69"
+        },
+        {
+          "file": "pass-2-candidate/before-2d-android.json",
+          "bytes": 28478,
+          "sha256": "4455614bd12b1c38f98d49666b5a433aab137d12852e24c8459328df056a4847"
+        },
+        {
+          "file": "pass-2-candidate/before-2d-memory.json",
+          "bytes": 159,
+          "sha256": "345bbbaa932085f71dcd7f877e19c329a374d40f32a71ba7856d4a1cb459ba57"
+        },
+        {
+          "file": "pass-2-candidate/before-page.json",
+          "bytes": 122145,
+          "sha256": "5791760b91076218bee3999d22cbba69d9e7f495263784cc0cb932ccb6ef5a81"
+        },
+        {
+          "file": "pass-2-candidate/capture-memory-brackets.json",
+          "bytes": 1123,
+          "sha256": "a386e06a05c149d33871a4c99c8edb8bf0ab5d758e0e3babcf6b6e18da7461c9"
+        },
+        {
+          "file": "pass-2-candidate/command.json",
+          "bytes": 185,
+          "sha256": "0b3cd68daa7807aec543210252070ca30f580df8c2b3720f6e554c44187faff9"
+        },
+        {
+          "file": "pass-2-candidate/initial-grid-and-pose.json",
+          "bytes": 1644,
+          "sha256": "4b0abe8e34563881df17372c0bc764548d93fb58096dd0f26914202aa0f70220"
+        },
+        {
+          "file": "pass-2-candidate/native.json",
+          "bytes": 9553,
+          "sha256": "2ecdfda4040690c63c71754a885955f643a31c4a4aaa34e44371402643ee936d"
+        },
+        {
+          "file": "pass-2-candidate/observation.json",
+          "bytes": 1919774,
+          "sha256": "a6e3ac4b89687c2c264d184324d083b57745354fdedc6ce3060c6efda0924417"
+        },
+        {
+          "file": "pass-2-candidate/page-checks.json",
+          "bytes": 307,
+          "sha256": "711f62156d6da2c7afce8c511475d1a86a258bcd568b651739c1282923aa7347"
+        },
+        {
+          "file": "pass-2-candidate/page-cleanup.json",
+          "bytes": 53,
+          "sha256": "1ea99e0ef219c0ffcb74efeb32934667b473ac61e75237f053f56262649305a1"
+        },
+        {
+          "file": "pass-2-candidate/transition-3s-android.json",
+          "bytes": 28481,
+          "sha256": "afd8e0c937c9e6e52cd9a961e67741aef439d3419b0ca75fe20a8ae55f9bf28a"
+        },
+        {
+          "file": "pass-2-candidate/transition-3s-memory.json",
+          "bytes": 160,
+          "sha256": "5aabbac711d8a36ce3765f60be0201b663aed8616bd33a5d7fd74e4b7f3c2d33"
+        },
+        {
+          "file": "pass-2-candidate/transition-3s-native.png",
+          "bytes": 2268976,
+          "sha256": "275b766c92f6217a8c1bd8fa6139f1ecdeb02ff666ea05b275df36bc191e0393"
+        },
+        {
+          "file": "pass-2-candidate/transition-8s-android.json",
+          "bytes": 28481,
+          "sha256": "1fde8fe0e7fc5e779129ae9d61ffc70fd3fda8c82f955165a0760db9b95d4430"
+        },
+        {
+          "file": "pass-2-candidate/transition-8s-memory.json",
+          "bytes": 160,
+          "sha256": "16440f0638c51a450ed7a82cb4d94c1274923794d790e17075ba2188cccd1746"
+        },
+        {
+          "file": "pass-2-candidate/transition-8s-native.png",
+          "bytes": 2796144,
+          "sha256": "1aa0170def0edb7281cd0341423132036e08361d0d8490c7de5f7bc0f471a49d"
+        }
+      ]
+    },
+    {
+      "pass": 3,
+      "variant": "candidate",
+      "checks": {
+        "oneDocument": true,
+        "normalTransition": true,
+        "commandBracket": true,
+        "completed": true,
+        "costBounded": true,
+        "profileStable": true,
+        "declaredProfile": true,
+        "contiguousHistory": true,
+        "chronological": true,
+        "sampledFinalQueueEmpty": true,
+        "real3DFinalAndBackdropsReleased": true
+      },
+      "initialLoaded2D": 45,
+      "samples": 117,
+      "timing": {
+        "first3DLoadMs": 128.5999999985088,
+        "first3DMeshMs": 500.3999999985099,
+        "first3DRenderSubmittedMs": 597.1999999985092,
+        "allRealOpaqueActiveQueueEmptyAndReleasedSampleMs": 7200
+      },
+      "sampledContinuity": {
+        "emptyImageSamples": 0,
+        "firstEmptyMs": null,
+        "lastEmptyMs": null,
+        "maxRetained2DImages": 45,
+        "maxSampleGapMs": 427.09999999403954,
+        "finalRetained": 0
+      },
+      "memory": {
+        "snapshots": [
+          {
+            "phase": "before-2d",
+            "combinedPssKiB": 499523,
+            "mainPssKiB": 275343,
+            "rendererPssKiB": 224180,
+            "rendererPids": [
+              "25333"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 237
+          },
+          {
+            "phase": "transition-3s",
+            "combinedPssKiB": 1183896,
+            "mainPssKiB": 763196,
+            "rendererPssKiB": 420700,
+            "rendererPids": [
+              "25333"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 238
+          },
+          {
+            "phase": "transition-8s",
+            "combinedPssKiB": 1373305,
+            "mainPssKiB": 975565,
+            "rendererPssKiB": 397740,
+            "rendererPids": [
+              "25333"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 238
+          },
+          {
+            "phase": "after",
+            "combinedPssKiB": 939596,
+            "mainPssKiB": 663404,
+            "rendererPssKiB": 276192,
+            "rendererPids": [
+              "25333"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 240
+          }
+        ],
+        "beforeKiB": 499523,
+        "maxRecordedKiB": 1373305,
+        "maxRecordedIncreaseKiB": 873782,
+        "afterKiB": 939596,
+        "sameRendererPids": true
+      },
+      "nativeCaptureTimes": [
+        {
+          "tag": "transition-3s",
+          "targetMs": 3000,
+          "earliestMs": 3144.10000000149,
+          "latestMs": 5514.5,
+          "memoryEndedMs": 6484.89999999851
+        },
+        {
+          "tag": "transition-8s",
+          "targetMs": 8000,
+          "earliestMs": 8129.19999999553,
+          "latestMs": 10279.60000000149,
+          "memoryEndedMs": 10926
+        }
+      ],
+      "timeline": [
+        {
+          "afterCommandMs": 168,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 418.19999999552965,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 681.1000000014901,
+          "activeReal3D": 5,
+          "activeImages": 5,
+          "retained2DImages": 45,
+          "retained": 45,
+          "pending": 46
+        },
+        {
+          "afterCommandMs": 1108.1999999955297,
+          "activeReal3D": 7,
+          "activeImages": 7,
+          "retained2DImages": 45,
+          "retained": 45,
+          "pending": 49
+        },
+        {
+          "afterCommandMs": 1419.5,
+          "activeReal3D": 11,
+          "activeImages": 11,
+          "retained2DImages": 43,
+          "retained": 43,
+          "pending": 47
+        },
+        {
+          "afterCommandMs": 1719.5,
+          "activeReal3D": 13,
+          "activeImages": 13,
+          "retained2DImages": 42,
+          "retained": 42,
+          "pending": 46
+        },
+        {
+          "afterCommandMs": 2060.2999999970198,
+          "activeReal3D": 18,
+          "activeImages": 18,
+          "retained2DImages": 40,
+          "retained": 40,
+          "pending": 40
+        },
+        {
+          "afterCommandMs": 2321.60000000149,
+          "activeReal3D": 23,
+          "activeImages": 23,
+          "retained2DImages": 38,
+          "retained": 38,
+          "pending": 36
+        },
+        {
+          "afterCommandMs": 2605.6999999955297,
+          "activeReal3D": 26,
+          "activeImages": 26,
+          "retained2DImages": 32,
+          "retained": 32,
+          "pending": 33
+        },
+        {
+          "afterCommandMs": 2924.2999999970198,
+          "activeReal3D": 32,
+          "activeImages": 32,
+          "retained2DImages": 29,
+          "retained": 29,
+          "pending": 27
+        },
+        {
+          "afterCommandMs": 3178.89999999851,
+          "activeReal3D": 35,
+          "activeImages": 35,
+          "retained2DImages": 23,
+          "retained": 23,
+          "pending": 23
+        },
+        {
+          "afterCommandMs": 3477,
+          "activeReal3D": 40,
+          "activeImages": 40,
+          "retained2DImages": 22,
+          "retained": 22,
+          "pending": 19
+        },
+        {
+          "afterCommandMs": 3735.2999999970198,
+          "activeReal3D": 44,
+          "activeImages": 44,
+          "retained2DImages": 19,
+          "retained": 19,
+          "pending": 18
+        },
+        {
+          "afterCommandMs": 3991.5,
+          "activeReal3D": 48,
+          "activeImages": 48,
+          "retained2DImages": 14,
+          "retained": 14,
+          "pending": 14
+        },
+        {
+          "afterCommandMs": 4249.29999999702,
+          "activeReal3D": 51,
+          "activeImages": 51,
+          "retained2DImages": 12,
+          "retained": 12,
+          "pending": 10
+        },
+        {
+          "afterCommandMs": 4509.39999999851,
+          "activeReal3D": 54,
+          "activeImages": 54,
+          "retained2DImages": 9,
+          "retained": 9,
+          "pending": 7
+        },
+        {
+          "afterCommandMs": 4862.19999999553,
+          "activeReal3D": 61,
+          "activeImages": 61,
+          "retained2DImages": 4,
+          "retained": 4,
+          "pending": 3
+        },
+        {
+          "afterCommandMs": 5156.60000000149,
+          "activeReal3D": 62,
+          "activeImages": 62,
+          "retained2DImages": 1,
+          "retained": 1,
+          "pending": 1
+        },
+        {
+          "afterCommandMs": 5407,
+          "activeReal3D": 66,
+          "activeImages": 66,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5658.19999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 14
+        },
+        {
+          "afterCommandMs": 5920.29999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 13
+        },
+        {
+          "afterCommandMs": 6178.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 9
+        },
+        {
+          "afterCommandMs": 6429.60000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 7
+        },
+        {
+          "afterCommandMs": 6685.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 3
+        },
+        {
+          "afterCommandMs": 6949.60000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7200,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7450.29999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7700.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7953.10000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8204.19999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8468.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8719.19999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8974.29999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9233.89999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9484.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9736.10000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9987.19999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10237.69999999553,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10488,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10738.29999999702,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10997.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11247.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11498.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11751.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12002.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12253,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12504.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12756.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13013.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13275.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13532.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13784.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14034.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14285.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14541.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14791.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15042.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15292.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15543.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15794,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16044.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16295.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16549.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16800.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17050.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17301.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17552,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17802.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18053.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18304.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18555.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18807,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19057.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19308.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19558.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19809.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20061.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20311.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20562,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20812.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21062.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21313.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21563.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21814.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22065.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22316,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22572.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22822.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23073.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23323.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23574.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23824.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24075.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24325.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24576.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24826.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25077.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25327.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25578.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25828.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26079.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26329.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26580.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26832,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27082.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27332.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27583.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27834.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28085.29999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28335.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28586.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28837.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29089.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29340.79999999702,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29606.19999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29856.69999999553,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 30107.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        }
+      ],
+      "evidence": [
+        {
+          "file": "pass-3-candidate/after-android.json",
+          "bytes": 28471,
+          "sha256": "d8a0faca2eaf1abaf9cd6162ee31bd14fa966de7258375f9f117a3dcb813b4f0"
+        },
+        {
+          "file": "pass-3-candidate/after-memory.json",
+          "bytes": 159,
+          "sha256": "b32b97ac18445d6a3c70a67303c14f53f65c5c230a6b9c63b64255ecb1d9eb82"
+        },
+        {
+          "file": "pass-3-candidate/after-native.png",
+          "bytes": 3224568,
+          "sha256": "45858601357de4119800a0a51667d10128a6f1c462befe3c4521539b7008ba49"
+        },
+        {
+          "file": "pass-3-candidate/after-page.json",
+          "bytes": 364470,
+          "sha256": "b50275ed7f85a4c02f9ab8df6dce6273f2eedc98bd978688fc5fb7f752713786"
+        },
+        {
+          "file": "pass-3-candidate/before-2d-android.json",
+          "bytes": 28472,
+          "sha256": "313ff6ca71001056a53f15a47032e31b3c704988b4c7fbe5e70fcc968ec54fb9"
+        },
+        {
+          "file": "pass-3-candidate/before-2d-memory.json",
+          "bytes": 159,
+          "sha256": "3215bb1f4c4cac148920775d44166ae6318c38995792411ca804d465b39d8b1d"
+        },
+        {
+          "file": "pass-3-candidate/before-page.json",
+          "bytes": 123573,
+          "sha256": "72db6c22ea4ae6fc72857a738d951e7e3e116bb53bf6f76200fc6096fd002370"
+        },
+        {
+          "file": "pass-3-candidate/capture-memory-brackets.json",
+          "bytes": 1137,
+          "sha256": "e0b3d1bd49fb0959b29551a823f1a58432ce3a6cd4fa30749e41be13bdaa4df2"
+        },
+        {
+          "file": "pass-3-candidate/command.json",
+          "bytes": 187,
+          "sha256": "432f1b5e9ca11745d5b590ef2e5f768f73a4365f560112bb31dee9454189a1c4"
+        },
+        {
+          "file": "pass-3-candidate/initial-grid-and-pose.json",
+          "bytes": 1644,
+          "sha256": "4b0abe8e34563881df17372c0bc764548d93fb58096dd0f26914202aa0f70220"
+        },
+        {
+          "file": "pass-3-candidate/native.json",
+          "bytes": 9549,
+          "sha256": "62a6964a9bfcfe5e229cdc40e8ddd920614512fda0d7e2d9c53799739934c65b"
+        },
+        {
+          "file": "pass-3-candidate/observation.json",
+          "bytes": 1950334,
+          "sha256": "18b5a81fb1d49894419878a7b026263acf488d5b7e2515c56bf02d30237ca948"
+        },
+        {
+          "file": "pass-3-candidate/page-checks.json",
+          "bytes": 307,
+          "sha256": "711f62156d6da2c7afce8c511475d1a86a258bcd568b651739c1282923aa7347"
+        },
+        {
+          "file": "pass-3-candidate/page-cleanup.json",
+          "bytes": 53,
+          "sha256": "1ea99e0ef219c0ffcb74efeb32934667b473ac61e75237f053f56262649305a1"
+        },
+        {
+          "file": "pass-3-candidate/transition-3s-android.json",
+          "bytes": 28473,
+          "sha256": "443117bc1021ec142f4a079722a280ee6dc39eb199c6832365470eae593e13f4"
+        },
+        {
+          "file": "pass-3-candidate/transition-3s-memory.json",
+          "bytes": 160,
+          "sha256": "18e366c9e95df6f63596864704db093ec4d3fe24f33ad459653015cee19b6099"
+        },
+        {
+          "file": "pass-3-candidate/transition-3s-native.png",
+          "bytes": 1927564,
+          "sha256": "3807b92bef84f9eaedd88477c5cf6bbeea40bd47aa3c41bb5b6ea26b1b4772a7"
+        },
+        {
+          "file": "pass-3-candidate/transition-8s-android.json",
+          "bytes": 28473,
+          "sha256": "e67a97ccef34c413248e932065d38b2f8005a1aa3de8e74b28cfd000affba593"
+        },
+        {
+          "file": "pass-3-candidate/transition-8s-memory.json",
+          "bytes": 160,
+          "sha256": "b6aa6482543b1aa4647d9b088da81d9ac9576de75e1e145c3f0e382c03af9589"
+        },
+        {
+          "file": "pass-3-candidate/transition-8s-native.png",
+          "bytes": 2794732,
+          "sha256": "bda57907c43cd3c1e304c7570fdd09c6999bb2e420658ada0dba38d50dcf7be1"
+        }
+      ]
+    },
+    {
+      "pass": 4,
+      "variant": "reference",
+      "checks": {
+        "oneDocument": true,
+        "normalTransition": true,
+        "commandBracket": true,
+        "completed": true,
+        "costBounded": true,
+        "profileStable": true,
+        "declaredProfile": true,
+        "contiguousHistory": true,
+        "chronological": true,
+        "sampledFinalQueueEmpty": true,
+        "real3DFinalAndBackdropsReleased": true
+      },
+      "initialLoaded2D": 45,
+      "samples": 116,
+      "timing": {
+        "first3DLoadMs": 93.20000000298023,
+        "first3DMeshMs": 541.1000000029799,
+        "first3DRenderSubmittedMs": 623.5000000029795,
+        "allRealOpaqueActiveQueueEmptyAndReleasedSampleMs": 7237
+      },
+      "sampledContinuity": {
+        "emptyImageSamples": 0,
+        "firstEmptyMs": null,
+        "lastEmptyMs": null,
+        "maxRetained2DImages": 0,
+        "maxSampleGapMs": 501.1000000014901,
+        "finalRetained": 0
+      },
+      "memory": {
+        "snapshots": [
+          {
+            "phase": "before-2d",
+            "combinedPssKiB": 472243,
+            "mainPssKiB": 296069,
+            "rendererPssKiB": 176174,
+            "rendererPids": [
+              "25833"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 242
+          },
+          {
+            "phase": "transition-3s",
+            "combinedPssKiB": 1181069,
+            "mainPssKiB": 805382,
+            "rendererPssKiB": 375687,
+            "rendererPids": [
+              "25833"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 242
+          },
+          {
+            "phase": "transition-8s",
+            "combinedPssKiB": 1233383,
+            "mainPssKiB": 841433,
+            "rendererPssKiB": 391950,
+            "rendererPids": [
+              "25833"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 243
+          },
+          {
+            "phase": "after",
+            "combinedPssKiB": 974224,
+            "mainPssKiB": 692307,
+            "rendererPssKiB": 281917,
+            "rendererPids": [
+              "25833"
+            ],
+            "thermal": 0,
+            "batteryDeciC": 244
+          }
+        ],
+        "beforeKiB": 472243,
+        "maxRecordedKiB": 1233383,
+        "maxRecordedIncreaseKiB": 761140,
+        "afterKiB": 974224,
+        "sameRendererPids": true
+      },
+      "nativeCaptureTimes": [
+        {
+          "tag": "transition-3s",
+          "targetMs": 3000,
+          "earliestMs": 3134.3000000044703,
+          "latestMs": 5068.30000000447,
+          "memoryEndedMs": 6079.80000000447
+        },
+        {
+          "tag": "transition-8s",
+          "targetMs": 8000,
+          "earliestMs": 8007.10000000149,
+          "latestMs": 9965.80000000447,
+          "memoryEndedMs": 10724.39999999851
+        }
+      ],
+      "timeline": [
+        {
+          "afterCommandMs": 139.5,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 391.70000000298023,
+          "activeReal3D": 0,
+          "activeImages": 45,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 6
+        },
+        {
+          "afterCommandMs": 681.8999999985099,
+          "activeReal3D": 4,
+          "activeImages": 4,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 50
+        },
+        {
+          "afterCommandMs": 940.3000000044703,
+          "activeReal3D": 6,
+          "activeImages": 6,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 51
+        },
+        {
+          "afterCommandMs": 1257.5,
+          "activeReal3D": 12,
+          "activeImages": 12,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 48
+        },
+        {
+          "afterCommandMs": 1585.3999999985099,
+          "activeReal3D": 13,
+          "activeImages": 13,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 47
+        },
+        {
+          "afterCommandMs": 1848.7000000029802,
+          "activeReal3D": 19,
+          "activeImages": 19,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 42
+        },
+        {
+          "afterCommandMs": 2158,
+          "activeReal3D": 22,
+          "activeImages": 22,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 36
+        },
+        {
+          "afterCommandMs": 2425.60000000149,
+          "activeReal3D": 28,
+          "activeImages": 28,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 35
+        },
+        {
+          "afterCommandMs": 2747.5,
+          "activeReal3D": 33,
+          "activeImages": 33,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 29
+        },
+        {
+          "afterCommandMs": 3048.10000000149,
+          "activeReal3D": 36,
+          "activeImages": 36,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 25
+        },
+        {
+          "afterCommandMs": 3385.10000000149,
+          "activeReal3D": 41,
+          "activeImages": 41,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 22
+        },
+        {
+          "afterCommandMs": 3691.8000000044703,
+          "activeReal3D": 44,
+          "activeImages": 44,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 18
+        },
+        {
+          "afterCommandMs": 4026.60000000149,
+          "activeReal3D": 48,
+          "activeImages": 48,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 13
+        },
+        {
+          "afterCommandMs": 4527.70000000298,
+          "activeReal3D": 54,
+          "activeImages": 54,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 6
+        },
+        {
+          "afterCommandMs": 4863.70000000298,
+          "activeReal3D": 60,
+          "activeImages": 60,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 3
+        },
+        {
+          "afterCommandMs": 5130.60000000149,
+          "activeReal3D": 62,
+          "activeImages": 62,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 1
+        },
+        {
+          "afterCommandMs": 5380.89999999851,
+          "activeReal3D": 64,
+          "activeImages": 64,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 5635.20000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 14
+        },
+        {
+          "afterCommandMs": 5905.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 12
+        },
+        {
+          "afterCommandMs": 6167.60000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 8
+        },
+        {
+          "afterCommandMs": 6454.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 5
+        },
+        {
+          "afterCommandMs": 6735.80000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 2
+        },
+        {
+          "afterCommandMs": 6986.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7237,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7487.20000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 7744.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8001.5,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8251.80000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8502.70000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 8753.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9005.10000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9256.39999999851,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9508.60000000149,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 9760.30000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10010.80000000447,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10261.20000000298,
+          "activeReal3D": 69,
+          "activeImages": 69,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10511.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 10761.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11013.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11263.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11519.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 11772.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12037.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12288.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12539.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 12789.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13051,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13301.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13557.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 13810.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14061,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14313.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14563.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 14814.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15065.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15315.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15565.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 15816.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16066.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16317.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16568.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 16819,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17069.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17320.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17570.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 17821.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18071.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18322.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18572.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 18823.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19073.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19324.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19575,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 19825.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20076.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20327,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20577.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 20828,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21078.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21328.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21579.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 21830.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22080.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22331.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22581.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 22832.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23082.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23333.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23583.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 23834.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24084.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24335.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24585.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 24836.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25087,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25337.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25588.20000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 25839,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26089.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26340.70000000298,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26591.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 26842,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27092.60000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27343.30000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27594.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 27845,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28096,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28347,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28597.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 28848,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29098.5,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29349.10000000149,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29599.80000000447,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 29857.39999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        },
+        {
+          "afterCommandMs": 30107.89999999851,
+          "activeReal3D": 59,
+          "activeImages": 59,
+          "retained2DImages": 0,
+          "retained": 0,
+          "pending": 0
+        }
+      ],
+      "evidence": [
+        {
+          "file": "pass-4-reference/after-android.json",
+          "bytes": 28473,
+          "sha256": "37ef5944905a258974ab6cb143b9ba7a0b56d43efba20e9dc60011696ebe71ee"
+        },
+        {
+          "file": "pass-4-reference/after-memory.json",
+          "bytes": 159,
+          "sha256": "ff6419fa4a3e67deadd2eb37317c79d3f4b2836809d0eb706ce657469db9dcc7"
+        },
+        {
+          "file": "pass-4-reference/after-native.png",
+          "bytes": 3224266,
+          "sha256": "10e33e3e54ee051e6eea8762a2950ffcaccbb023c533be41467e5cdd48103bc3"
+        },
+        {
+          "file": "pass-4-reference/after-page.json",
+          "bytes": 364482,
+          "sha256": "c7a7004f75daeea3cd624cacb90d47da14ebabef207ccc85503fab82f659af60"
+        },
+        {
+          "file": "pass-4-reference/before-2d-android.json",
+          "bytes": 28468,
+          "sha256": "e768e3da78bc2c2fd8df52e45c40eab64a883c3bb3d7d92ce949c875e43085d4"
+        },
+        {
+          "file": "pass-4-reference/before-2d-memory.json",
+          "bytes": 159,
+          "sha256": "415f91d68248957155b428f0ed45ef984a436206887ca63219e70dd180e2e6d6"
+        },
+        {
+          "file": "pass-4-reference/before-page.json",
+          "bytes": 123158,
+          "sha256": "7be6cf1697987f3d20ea378c80caf6b483333eb519704bc09ad7a3777612d23c"
+        },
+        {
+          "file": "pass-4-reference/capture-memory-brackets.json",
+          "bytes": 1147,
+          "sha256": "3c73a02237f32078074518697fa68cbd5881b96049330da3a6563d0a79343e14"
+        },
+        {
+          "file": "pass-4-reference/command.json",
+          "bytes": 197,
+          "sha256": "1359e2a8d86cc0aeb3e091bc5538e0d95df87d35af137144d2d1ddb91558d643"
+        },
+        {
+          "file": "pass-4-reference/initial-grid-and-pose.json",
+          "bytes": 1644,
+          "sha256": "4b0abe8e34563881df17372c0bc764548d93fb58096dd0f26914202aa0f70220"
+        },
+        {
+          "file": "pass-4-reference/native.json",
+          "bytes": 9552,
+          "sha256": "8db85af69c11529047a31bd11023c5af9754f22accba12242e117f10792f0cab"
+        },
+        {
+          "file": "pass-4-reference/observation.json",
+          "bytes": 1844811,
+          "sha256": "cad3e181949da412af90294374b0406fcd5e1b4e5e921ab695624c06a5641a27"
+        },
+        {
+          "file": "pass-4-reference/page-checks.json",
+          "bytes": 307,
+          "sha256": "711f62156d6da2c7afce8c511475d1a86a258bcd568b651739c1282923aa7347"
+        },
+        {
+          "file": "pass-4-reference/page-cleanup.json",
+          "bytes": 53,
+          "sha256": "1ea99e0ef219c0ffcb74efeb32934667b473ac61e75237f053f56262649305a1"
+        },
+        {
+          "file": "pass-4-reference/transition-3s-android.json",
+          "bytes": 28474,
+          "sha256": "7c25e2f45b2eba19fa6fe999f243b97469301fe1bc2579dc34ea0096f9b3535b"
+        },
+        {
+          "file": "pass-4-reference/transition-3s-memory.json",
+          "bytes": 160,
+          "sha256": "656e199e41a38cb2f8f6eb51efdfa5ebf17900447d1abcfc06e460e959516fe0"
+        },
+        {
+          "file": "pass-4-reference/transition-3s-native.png",
+          "bytes": 1671761,
+          "sha256": "49f12baa5b7e57ad602f80f253178678ef5e806528ea9dd26a06039aafacf061"
+        },
+        {
+          "file": "pass-4-reference/transition-8s-android.json",
+          "bytes": 28474,
+          "sha256": "99fec7afd238f7105433c6ed507db570f542be80c51f80ea411b190c28f2a148"
+        },
+        {
+          "file": "pass-4-reference/transition-8s-memory.json",
+          "bytes": 160,
+          "sha256": "7da8c668e7b261a85f611a918ef7dfc148eb4d4f70c0bf414e980ed2defe8495"
+        },
+        {
+          "file": "pass-4-reference/transition-8s-native.png",
+          "bytes": 2794627,
+          "sha256": "e3cc56203119f1442d8a8c01bfcfe0faa0abaf9baee62b7d6a6f6838c5139f9a"
+        }
+      ]
+    }
+  ],
+  "restoration": {
+    "packagesPreserved": true,
+    "forwardsPreserved": true,
+    "brightnessModePreserved": true,
+    "diagnosticStopped": true,
+    "workspacesPreserved": true
+  },
+  "settingsDurable": true,
+  "visualReviewPending": true,
+  "globalQualification": false,
+  "performanceGainQualified": false,
+  "limits": [
+    "Four passages on one A53 with retained caches and settled 2D; not a cold-cache benchmark or general phone result.",
+    "Tile meshes/opacity and retained images are sampled scene state, not presented pixel coverage or frustum proof.",
+    "First render submission is CPU submission, not display presentation. Native screenshots need separate visual review.",
+    "PSS values are four snapshots with capture overhead per passage, not certified peak RAM. No FPS, battery or energy claim.",
+    "Existing prior pilot started with unfinished 2D preparations; its durations are not a directly comparable speed baseline."
+  ]
+}
