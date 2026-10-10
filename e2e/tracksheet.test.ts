@@ -23,13 +23,16 @@ test.describe('TrackSheet Functionality', () => {
         );
         await page.setInputFiles('#gpx-upload', filePath);
 
-        // 4. Verify Import Success
-        // The layer list should appear
-        const layerItem = page.locator('.gpx-layer-item');
-        await expect(layerItem).toBeVisible();
-        await expect(layerItem.locator('.gpx-layer-name')).toHaveText(
+        // 4. Wait for the durable prepared route, after its temporary GPX
+        // layer has been archived and removed by the shared import flow.
+        const routeCard = page.locator('.prepared-route-card');
+        await expect(routeCard).toBeVisible();
+        await expect(routeCard.locator('.prepared-route-name')).toHaveText(
             'E2E-Test-Track'
         );
+        await expect(routeCard).toContainText('1.3 km');
+        await expect(routeCard).toContainText('D+ 200 m');
+        await expect(page.locator('.gpx-layer-item')).toHaveCount(0);
 
         // 5. Sortie only exposes the currently viewed route and its compact stats.
         await page.locator('.nav-tab[data-tab="track"]').click();
