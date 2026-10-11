@@ -1,0 +1,7 @@
+{
+  "receiptUnmodified": true,
+  "reason": "The copied runner's display-only command field omitted its second test file. The actual spawnSync argument list ran both files, and the TAP records 24 tests, not 16.",
+  "actualExecutedArguments": ["node", "--test", "--test-concurrency=1", "prototype.test.mjs", "cache-policy.test.mjs"],
+  "evidence": ["run.mjs spawnSync arguments", "tests.tap 24 pass / 0 fail"],
+  "scope": "Provenance clarification only; test receipt and raw TAP preserved. No extra test campaign or numerical changes."
+}

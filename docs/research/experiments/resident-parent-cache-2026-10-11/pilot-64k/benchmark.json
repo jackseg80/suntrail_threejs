@@ -1,0 +1,1176 @@
+{
+  "at": "2026-10-11T14:54:21.426Z",
+  "inputs": [
+    {
+      "file": "src/modules/analysis.ts",
+      "sha256": "9729b7a4b920f02a60fe5277dabbec1be8d69216bccf9a16820064b40017c811"
+    },
+    {
+      "file": "src/modules/geo.ts",
+      "sha256": "fc5eab516d7e85edca1b31e80fa6c1ce1f655453b481e5b520ec60dc450d8e5d"
+    },
+    {
+      "file": "src/modules/elevationParentTile.ts",
+      "sha256": "21b46d0acb1ae4eedd0929c9477635937bf35657bf99a774b28c3db297ca638a"
+    }
+  ],
+  "scope": "Synthetic local Node forced-hint CPU microbenchmarks. No real pack, application queries, WebView, native timings, GPU or PSS.",
+  "cacheBudgetBytes": 65536,
+  "countPerRun": 20000,
+  "results": [
+    {
+      "name": "hot-128-single",
+      "pointCount": 128,
+      "warmCache": true,
+      "trials": [
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.9284999999999854,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.6293000000000006,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 9.434599999999989,
+              "checksum": 36081189.61856763,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 4,
+                "misses": 508,
+                "collisions": 36,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 68750,
+                "misses": 11762,
+                "collisions": 11290,
+                "peakBytes": 65536
+              },
+              "measuredHits": 68746,
+              "measuredMisses": 11254
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 5.306600000000003,
+              "checksum": 36081189.61856763,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 4,
+                "misses": 508,
+                "collisions": 36,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 68750,
+                "misses": 11762,
+                "collisions": 11290,
+                "peakBytes": 65536
+              },
+              "measuredHits": 68746,
+              "measuredMisses": 11254
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.150199999999984,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 5.857399999999984,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "U",
+            "C",
+            "A"
+          ],
+          "runs": [
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.7479999999999905,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 2.8980000000000246,
+              "checksum": 36081189.61856763,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 4,
+                "misses": 508,
+                "collisions": 36,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 68750,
+                "misses": 11762,
+                "collisions": 11290,
+                "peakBytes": 65536
+              },
+              "measuredHits": 68746,
+              "measuredMisses": 11254
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.1996000000000322,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.1385999999999967,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.308300000000031,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.1796000000000504,
+              "checksum": 36081189.61856763,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 4,
+                "misses": 508,
+                "collisions": 36,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 68750,
+                "misses": 11762,
+                "collisions": 11290,
+                "peakBytes": 65536
+              },
+              "measuredHits": 68746,
+              "measuredMisses": 11254
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.119000000000028,
+              "checksum": 36081189.61856763,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 4,
+                "misses": 508,
+                "collisions": 36,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 472,
+                "hits": 68750,
+                "misses": 11762,
+                "collisions": 11290,
+                "peakBytes": 65536
+              },
+              "measuredHits": 68746,
+              "measuredMisses": 11254
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.078200000000038,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 6.545999999999935,
+              "checksum": 36081189.61856763,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        }
+      ],
+      "referenceMedianMs": 1.150199999999984,
+      "uncachedMedianMs": 4.308300000000031,
+      "cachedMedianMs": 3.1796000000000504,
+      "cachedToReference": 2.76438880194757,
+      "cachedToUncached": 0.7380173154144389
+    },
+    {
+      "name": "hot-16-children",
+      "pointCount": 2048,
+      "warmCache": true,
+      "trials": [
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.3491000000000213,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.091300000000047,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.24369999999999,
+              "checksum": 36084470.94918468,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 64,
+                "misses": 8128,
+                "collisions": 4832,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 10774,
+                "misses": 77418,
+                "collisions": 74122,
+                "peakBytes": 65536
+              },
+              "measuredHits": 10710,
+              "measuredMisses": 69290
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.391499999999951,
+              "checksum": 36084470.94918468,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 64,
+                "misses": 8128,
+                "collisions": 4832,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 10774,
+                "misses": 77418,
+                "collisions": 74122,
+                "peakBytes": 65536
+              },
+              "measuredHits": 10710,
+              "measuredMisses": 69290
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.3023999999999205,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.040899999999965,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "U",
+            "C",
+            "A"
+          ],
+          "runs": [
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.955699999999979,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.1095000000000255,
+              "checksum": 36084470.94918468,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 64,
+                "misses": 8128,
+                "collisions": 4832,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 10774,
+                "misses": 77418,
+                "collisions": 74122,
+                "peakBytes": 65536
+              },
+              "measuredHits": 10710,
+              "measuredMisses": 69290
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.2355000000000018,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.3427000000000362,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.0154,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.880700000000047,
+              "checksum": 36084470.94918468,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 64,
+                "misses": 8128,
+                "collisions": 4832,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 10774,
+                "misses": 77418,
+                "collisions": 74122,
+                "peakBytes": 65536
+              },
+              "measuredHits": 10710,
+              "measuredMisses": 69290
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.503600000000006,
+              "checksum": 36084470.94918468,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 64,
+                "misses": 8128,
+                "collisions": 4832,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 3296,
+                "hits": 10774,
+                "misses": 77418,
+                "collisions": 74122,
+                "peakBytes": 65536
+              },
+              "measuredHits": 10710,
+              "measuredMisses": 69290
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.9225000000000136,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.603899999999953,
+              "checksum": 36084470.94918468,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        }
+      ],
+      "referenceMedianMs": 1.3427000000000362,
+      "uncachedMedianMs": 4.040899999999965,
+      "cachedMedianMs": 6.391499999999951,
+      "cachedToReference": 4.7601847024650175,
+      "cachedToUncached": 1.5817020960677093
+    },
+    {
+      "name": "cold-dispersed-single",
+      "pointCount": 20000,
+      "warmCache": false,
+      "trials": [
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.8664999999999736,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 5.060799999999972,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.096900000000005,
+              "checksum": 36081982.96249948,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 4037,
+                "hits": 160,
+                "misses": 79840,
+                "collisions": 75803,
+                "peakBytes": 65536
+              },
+              "measuredHits": 160,
+              "measuredMisses": 79840
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.643799999999942,
+              "checksum": 36081982.96249948,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 4037,
+                "hits": 160,
+                "misses": 79840,
+                "collisions": 75803,
+                "peakBytes": 65536
+              },
+              "measuredHits": 160,
+              "measuredMisses": 79840
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.3798000000000457,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.560600000000022,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "U",
+            "C",
+            "A"
+          ],
+          "runs": [
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.775700000000029,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.3437999999999874,
+              "checksum": 36081982.96249948,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 4037,
+                "hits": 160,
+                "misses": 79840,
+                "collisions": 75803,
+                "peakBytes": 65536
+              },
+              "measuredHits": 160,
+              "measuredMisses": 79840
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.069599999999923,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 0.9329000000000178,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.7848000000000184,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 5.654799999999909,
+              "checksum": 36081982.96249948,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 4037,
+                "hits": 160,
+                "misses": 79840,
+                "collisions": 75803,
+                "peakBytes": 65536
+              },
+              "measuredHits": 160,
+              "measuredMisses": 79840
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 6.061399999999935,
+              "checksum": 36081982.96249948,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 4037,
+                "hits": 160,
+                "misses": 79840,
+                "collisions": 75803,
+                "peakBytes": 65536
+              },
+              "measuredHits": 160,
+              "measuredMisses": 79840
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.2188000000001011,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.7945000000000846,
+              "checksum": 36081982.96249948,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        }
+      ],
+      "referenceMedianMs": 1.2188000000001011,
+      "uncachedMedianMs": 3.7848000000000184,
+      "cachedMedianMs": 6.096900000000005,
+      "cachedToReference": 5.002379389563094,
+      "cachedToUncached": 1.6108909321496447
+    },
+    {
+      "name": "clustered-scan-single",
+      "pointCount": 16384,
+      "warmCache": false,
+      "trials": [
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 0.9996999999999616,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.44360000000006,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.5436999999999443,
+              "checksum": 36073212.440625,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 1153,
+                "hits": 59614,
+                "misses": 20386,
+                "collisions": 19233,
+                "peakBytes": 65536
+              },
+              "measuredHits": 59614,
+              "measuredMisses": 20386
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.5271000000000186,
+              "checksum": 36073212.440625,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 1153,
+                "hits": 59614,
+                "misses": 20386,
+                "collisions": 19233,
+                "peakBytes": 65536
+              },
+              "measuredHits": 59614,
+              "measuredMisses": 20386
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 1.1155999999999722,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.3976000000000113,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "U",
+            "C",
+            "A"
+          ],
+          "runs": [
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 4.006500000000074,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.2083000000000084,
+              "checksum": 36073212.440625,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 1153,
+                "hits": 59614,
+                "misses": 20386,
+                "collisions": 19233,
+                "peakBytes": 65536
+              },
+              "measuredHits": 59614,
+              "measuredMisses": 20386
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 0.9709000000000287,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        },
+        {
+          "order": [
+            "A",
+            "U",
+            "C"
+          ],
+          "runs": [
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 0.9873000000000047,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.971400000000017,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.469699999999989,
+              "checksum": 36073212.440625,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 1153,
+                "hits": 59614,
+                "misses": 20386,
+                "collisions": 19233,
+                "peakBytes": 65536
+              },
+              "measuredHits": 59614,
+              "measuredMisses": 20386
+            }
+          ]
+        },
+        {
+          "order": [
+            "C",
+            "A",
+            "U"
+          ],
+          "runs": [
+            {
+              "variant": "C",
+              "count": 20000,
+              "elapsedMs": 3.1960000000000264,
+              "checksum": 36073212.440625,
+              "initialCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 0,
+                "hits": 0,
+                "misses": 0,
+                "collisions": 0,
+                "peakBytes": 65536
+              },
+              "finalCache": {
+                "capacity": 4096,
+                "byteBudgetUsed": 65536,
+                "uniqueBuffers": 3,
+                "owners": 16,
+                "entries": 1153,
+                "hits": 59614,
+                "misses": 20386,
+                "collisions": 19233,
+                "peakBytes": 65536
+              },
+              "measuredHits": 59614,
+              "measuredMisses": 20386
+            },
+            {
+              "variant": "A",
+              "count": 20000,
+              "elapsedMs": 0.8735000000000355,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            },
+            {
+              "variant": "U",
+              "count": 20000,
+              "elapsedMs": 3.229600000000005,
+              "checksum": 36073212.440625,
+              "measuredHits": null,
+              "measuredMisses": null
+            }
+          ]
+        }
+      ],
+      "referenceMedianMs": 0.9873000000000047,
+      "uncachedMedianMs": 3.971400000000017,
+      "cachedMedianMs": 3.469699999999989,
+      "cachedToReference": 3.5143320166109313,
+      "cachedToUncached": 0.873671753034188
+    }
+  ],
+  "checks": {
+    "allChecksumsExact": true,
+    "everyCacheReleased": true,
+    "sourceStoreOwnedBytesZero": true
+  },
+  "decision": "REVIEW_ALL_PATTERNS_BEFORE_DECIDING_NO_NATIVE_PROMOTION"
+}

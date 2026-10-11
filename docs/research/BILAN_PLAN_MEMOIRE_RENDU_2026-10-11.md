@@ -25,17 +25,17 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 
 ## Position dans le plan initial
 
-| Étape du plan                            | Preuves et état                                                                                                           | Ce qui reste ouvert                                                                                                                                                        |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 — Référence et attribution             | Référence conservée, diagnostics CPU/ressources, traces et PSS attribuées aux processus sur les périmètres mesurés        | Attribution exhaustive des ressources uniques, uploads et pics ; séparation présentation GPU/CPU ; aucune comptabilité globale définitive                                  |
-| 1 bis — Affichage progressif prioritaire | Aperçus parents et variantes I/J étudiés puis non retenus ; caméra et zoom 2D adoptés ; continuité 2D→3D expérimentale    | Relief grossier rapidement couvrant puis raffinement sans retard final : objectif global non qualifié                                                                      |
-| 2 — Dédupliquer le parent                | F réduit les appels de lecture ; E réduit les intervalles de calcul du relief dans 15 paires natives sur trois scènes     | Aucun gain global régulier de fluidité/RAM ; pas de promotion. Les essais F historiques à horloge figée ne qualifient pas la navigation normale                            |
-| 3 — Buffer CPU et upload communs         | K supprime une représentation bitmap DEM éligible ; preuves locales, tests natifs prolongés et variante minimale corrigée | Les observations mémoire positives du premier prototype ne se transfèrent pas au lot minimal : deux paires corrigées montrent fluidité/PSS variables. K reste expérimental |
-| 4 — Partager les données résidentes      | Le partage réel du relief source est identifié dans l’audit                                                               | Pas de qualification dédiée retrouvée dans les preuves consultées. F partage des données compressées, K une représentation CPU/upload ; aucun ne valide cette étape        |
-| 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                              | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
-| 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                              | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
-| 7 — Formats et durée de vie              | Encodage compact des normales présent ; libération/ownership étudiés dans les prototypes                                  | Un encodage RG ne prouve pas un stockage physique à deux canaux. Formats, budgets en octets et gain natif à qualifier séparément                                           |
-| 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                        | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
+| Étape du plan                            | Preuves et état                                                                                                                 | Ce qui reste ouvert                                                                                                                                                        |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 — Référence et attribution             | Référence conservée, diagnostics CPU/ressources, traces et PSS attribuées aux processus sur les périmètres mesurés              | Attribution exhaustive des ressources uniques, uploads et pics ; séparation présentation GPU/CPU ; aucune comptabilité globale définitive                                  |
+| 1 bis — Affichage progressif prioritaire | Caméra et zoom 2D adoptés ; I/J non retenus ; prototype de continuité 2D→3D clos après deux gardes visuelles échouées sur trois | Objectif global non qualifié ; ne pas relancer ce prototype inchangé                                                                                                       |
+| 2 — Dédupliquer le parent                | F réduit les appels de lecture ; E réduit les intervalles de calcul du relief dans 15 paires natives sur trois scènes           | Aucun gain global régulier de fluidité/RAM ; pas de promotion. Les essais F historiques à horloge figée ne qualifient pas la navigation normale                            |
+| 3 — Buffer CPU et upload communs         | K supprime une représentation bitmap DEM éligible ; preuves locales, tests natifs prolongés et variante minimale corrigée       | Les observations mémoire positives du premier prototype ne se transfèrent pas au lot minimal : deux paires corrigées montrent fluidité/PSS variables. K reste expérimental |
+| 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                            | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
+| 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                    | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
+| 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                    | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
+| 7 — Formats et durée de vie              | Encodage compact des normales présent ; libération/ownership étudiés dans les prototypes                                        | Un encodage RG ne prouve pas un stockage physique à deux canaux. Formats, budgets en octets et gain natif à qualifier séparément                                           |
+| 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                              | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
 
 Ce tableau décrit l’avancement des expériences, pas un pourcentage de livraison.
 Une piste évaluée et écartée n’est pas une optimisation livrée. Les étapes
@@ -62,37 +62,33 @@ de reconstruire les APK inchangés ou de réessayer jusqu’à obtenir deux pass
 La comparaison ABBA à partir d’une 2D complètement chargée est valide pour
 ce scénario, mais elle ne reproduit pas le défaut de chargement précoce.
 
-## Prochaine étape retenue : preuve visuelle locale du cas précoce
+## Étapes locales terminées depuis ce bilan initial
 
-Avant un autre test téléphone, examiner le prototype isolé sur un banc local
-de rendu utilisant les vrais meshes/shaders, avec des textures synthétiques
-identifiables et une préparation contrôlée. Réutiliser les harnais/fixtures
-existants ; ne pas copier l’application ou le pack, ni importer un faux cache
-dans le produit. Cette étape est **définie, pas encore exécutée**.
+Le banc de continuité visuelle locale a été exécuté et clos : 75 contrôles
+fonctionnels passent, mais deux des trois gardes de couverture échouent.
+Le cas partiellement chargé et les contre-exemples de hauteur sont conservés ;
+aucune promotion. Voir `CONTINUITE_2D_3D_PRECOCE_VISUELLE_LOCALE_2026-10-11.md`,
+commit `5b068a5a`. SwiftShader, textures synthétiques et attente simulée ne
+qualifient pas les performances Android.
 
-1. Départ témoin/candidat strictement identique : même pose, projection, grille,
-   images 2D réellement chargées et préparations restantes. Couvrir le cas
-   partiel observé (45 tuiles, une opaque et des préparations en cours), puis
-   un cas où les images disponibles couvrent effectivement la zone examinée.
-2. Déclencher la transition normale 2D→3D. Contrôler la zone réellement couverte
-   par l’image disponible, et la zone sans image : conserver une tuile ne
-   permet pas d’inventer la couleur ou le relief des autres zones.
-3. Comparer des états de rendu contrôlés : avant première tuile 3D, remplacement
-   partiel, convergence finale. Mesurer les pixels dans une région projetée
-   commune, avec profondeur logarithmique et caméra identiques. Distinguer
-   continuité d’image, géométrie physique et relief encore indisponible.
-4. Exiger données physiques finales et demandes identiques, images provisoires
-   exclues des sondes, ressources libérées à convergence, annulation, changement
-   de vue/source et retour rapide 2D/3D. Ne pas assouplir une assertion échouée.
-5. Conserver les preuves négatives. Sans bénéfice visible attribuable, arrêter
-   cette piste. Avec bénéfice local et contrats respectés, préparer seulement
-   alors un protocole natif distinct, avec mesure de présentation/coût validée
-   et appariement défini avant lancement ; demander son autorisation propre.
+L’audit parent `a4e31eca` rejette une lecture parent directe qui changerait les
+altitudes. Le prototype CPU `b888e66c` reproduit les consommateurs physiques et
+les propriétaires, avec une économie de tableaux potentielle mais un surcoût
+de lecture. L’essai suivant de cache borné conserve les valeurs exactes et
+teste trois budgets et quatre profils : aucune médiane n’égale la référence
+actuelle. Cette variante CPU est close, sans campagne appareil ni intégration.
+Voir `PARTAGE_DEM_PARENT_AUDIT_LOCAL_2026-10-11.md`,
+`PARTAGE_DEM_PARENT_PROTOTYPE_CPU_2026-10-11.md` et
+`PARTAGE_DEM_PARENT_CACHE_BORNE_2026-10-11.md`.
 
-Ce banc vérifie un mécanisme et sa portée. SwiftShader et des textures
-synthétiques ne prouvent ni la vitesse du chargement Android, ni le coût GPU,
-la mémoire native ou la réactivité tactile. Une attente simulée reste simulée.
-Aucun essai appareil, nouveau build APK ou promotion n’est autorisé par ce bilan.
+La prochaine action justifiée est un audit local des formats et durées de vie
+réels des textures/bitmaps, en commençant par les normales et leurs allocations
+et uploads dans Three.js (étapes 1 et 7). Vérifier les octets physiques, le
+propriétaire et la restauration avant tout prototype. L’encodage compact RG
+existant ne suffit pas à prouver un stockage GPU à deux canaux. Le pool GPU de
+l’étape 6 et les regroupements de l’étape 8 restent conditionnels aux compteurs.
+Ne pas reconstruire les APK, relancer les campagnes fermées ou combiner M pour
+contourner les résultats. Aucun A53 nécessaire pour cet audit local.
 
 ## Critères globaux restant à qualifier
 

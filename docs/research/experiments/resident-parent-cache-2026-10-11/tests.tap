@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: cache collisions and tiny budgets remain exact across alternating nodes and children
+ok 1 - cache collisions and tiny budgets remain exact across alternating nodes and children
+  ---
+  duration_ms: 4.8218
+  type: 'test'
+  ...
+# Subtest: hits store physical height and preserve changing exaggeration including zero
+ok 2 - hits store physical height and preserve changing exaggeration including zero
+  ---
+  duration_ms: 0.1763
+  type: 'test'
+  ...
+# Subtest: reset forbids stale cache hits and new identical coordinates use a new source
+ok 3 - reset forbids stale cache hits and new identical coordinates use a new source
+  ---
+  duration_ms: 0.4839
+  type: 'test'
+  ...
+# Subtest: eviction cannot read a cached owner and leaves active cached child valid
+ok 4 - eviction cannot read a cached owner and leaves active cached child valid
+  ---
+  duration_ms: 0.2393
+  type: 'test'
+  ...
+# Subtest: global array budget remains fixed with sixty-four live descriptors and returns to zero
+ok 5 - global array budget remains fixed with sixty-four live descriptors and returns to zero
+  ---
+  duration_ms: 2.0288
+  type: 'test'
+  ...
+# Subtest: owner release forbids previously cached results, is idempotent and keeps sibling
+ok 6 - owner release forbids previously cached results, is idempotent and keeps sibling
+  ---
+  duration_ms: 0.1853
+  type: 'test'
+  ...
+# Subtest: invalid queries cannot populate cache or bypass source validation via external getters
+ok 7 - invalid queries cannot populate cache or bypass source validation via external getters
+  ---
+  duration_ms: 0.3202
+  type: 'test'
+  ...
+# Subtest: empty cache reallocation respects budget and failure does not poison an entry
+ok 8 - empty cache reallocation respects budget and failure does not poison an entry
+  ---
+  duration_ms: 0.163
+  type: 'test'
+  ...
+# Subtest: actual CPU/vegetation functions, byte/halo/normal contracts for all small children and hybrid LOD
+ok 9 - actual CPU/vegetation functions, byte/halo/normal contracts for all small children and hybrid LOD
+  ---
+  duration_ms: 131.8439
+  type: 'test'
+  ...
+# Subtest: representative dimensions 256/512/1024 and ratios 1/2/4 keep caller values and route grids
+ok 10 - representative dimensions 256/512/1024 and ratios 1/2/4 keep caller values and route grids
+  ---
+  duration_ms: 136.1156
+  type: 'test'
+  ...
+# Subtest: sixteen children own exactly one 512-square parent snapshot, final release drops it
+ok 11 - sixteen children own exactly one 512-square parent snapshot, final release drops it
+  ---
+  duration_ms: 7.7385
+  type: 'test'
+  ...
+# Subtest: coalescing plus cancellation of one waiter preserves the other request
+ok 12 - coalescing plus cancellation of one waiter preserves the other request
+  ---
+  duration_ms: 2.7797
+  type: 'test'
+  ...
+# Subtest: last waiter cancellation aborts source and late old reply cannot replace a newer same-key request
+ok 13 - last waiter cancellation aborts source and late old reply cannot replace a newer same-key request
+  ---
+  duration_ms: 0.6141
+  type: 'test'
+  ...
+# Subtest: cache eviction preserves active owner; request owner survives until explicit release
+ok 14 - cache eviction preserves active owner; request owner survives until explicit release
+  ---
+  duration_ms: 0.2732
+  type: 'test'
+  ...
+# Subtest: cache-only owner is dropped by eviction; new request can reload exact pixels
+ok 15 - cache-only owner is dropped by eviction; new request can reload exact pixels
+  ---
+  duration_ms: 0.3269
+  type: 'test'
+  ...
+# Subtest: reset invalidates resident descriptors and rejects pending replies across generations
+ok 16 - reset invalidates resident descriptors and rejects pending replies across generations
+  ---
+  duration_ms: 0.9194
+  type: 'test'
+  ...
+# Subtest: canonical source/version/generation/XYZ/dimensions/decode keys do not alias
+ok 17 - canonical source/version/generation/XYZ/dimensions/decode keys do not alias
+  ---
+  duration_ms: 0.3665
+  type: 'test'
+  ...
+# Subtest: byte reservations bound concurrent distinct sources; same parent leases do not consume another raster budget
+ok 18 - byte reservations bound concurrent distinct sources; same parent leases do not consume another raster budget
+  ---
+  duration_ms: 1.2975
+  type: 'test'
+  ...
+# Subtest: loader failure and invalid/detached data return reservations; retry is independent
+ok 19 - loader failure and invalid/detached data return reservations; retry is independent
+  ---
+  duration_ms: 0.3194
+  type: 'test'
+  ...
+# Subtest: source snapshot cannot be changed/detached by a loader caller; oversized backing view does not enter store accounting
+ok 20 - source snapshot cannot be changed/detached by a loader caller; oversized backing view does not enter store accounting
+  ---
+  duration_ms: 0.2271
+  type: 'test'
+  ...
+# Subtest: pre-aborted and immediately cancelled requests do not start loader work
+ok 21 - pre-aborted and immediately cancelled requests do not start loader work
+  ---
+  duration_ms: 0.6231
+  type: 'test'
+  ...
+# Subtest: invalid identities, children and sampling requests do not acquire leaked owners
+ok 22 - invalid identities, children and sampling requests do not acquire leaked owners
+  ---
+  duration_ms: 0.5135
+  type: 'test'
+  ...
+# Subtest: repeat five create/evict/reset cycles return store-owned sources to zero
+ok 23 - repeat five create/evict/reset cycles return store-owned sources to zero
+  ---
+  duration_ms: 0.6723
+  type: 'test'
+  ...
+# Subtest: record guarded results and pinned inputs only after all earlier cases
+ok 24 - record guarded results and pinned inputs only after all earlier cases
+  ---
+  duration_ms: 9.5582
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 863.6357
