@@ -1,0 +1,12 @@
+{
+  "at": "2026-10-11T08:25:05.191Z",
+  "completed": false,
+  "captured": true,
+  "failures": [
+    {
+      "phase": "comparison",
+      "error": "Error: No comparable early entry: guard-failed Gate cost exceeded\n    at runEarlyPass (file:///D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-early-mode-light-local-2026-10-11/page-early.mjs:22:40)\n    at async Object.compare (file:///D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-early-mode-light-local-2026-10-11/native-run.mjs:79:24)\n    at async campaign (file:///D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-camera-convergence-android-prepared-v2-2026-10-09/campaign-lifecycle.mjs:5:82)"
+    }
+  ],
+  "globalQualification": false
+}

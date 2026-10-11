@@ -1,0 +1,140 @@
+{
+  "at": "2026-10-11T08:25:25.510Z",
+  "campaign": "native-v1-early-light",
+  "outcome": "ABORTED_PROTOCOL_COST_LIMIT_KEEP_REFERENCE",
+  "humanAuthorization": "Oui, installe et compare",
+  "protocolCompleted": false,
+  "comparisonQualified": false,
+  "performanceGainQualified": false,
+  "globalQualification": false,
+  "sourceHEAD": "055a7d25b6bf6570ec4fb6a0b1dbd837748cd77c",
+  "gate": {
+    "status": "guard-failed",
+    "installedAtMs": 134.20000000298023,
+    "timeOrigin": 1791707009471.8,
+    "configuredAtMs": 455.40000000596046,
+    "checks": 9,
+    "maxCheckCostMs": 5.5999999940395355,
+    "before": null,
+    "command": null,
+    "error": "Gate cost exceeded",
+    "snapshotCalls": 1,
+    "layoutChecks": 0,
+    "coarseRejections": 0,
+    "detailedThrottled": 0,
+    "detailedCadenceMs": 100,
+    "stageCosts": {
+      "readiness": {
+        "count": 9,
+        "totalMs": 3.0999999791383743,
+        "maxMs": 0.8999999985098839
+      },
+      "tile-prefilter": {
+        "count": 4,
+        "totalMs": 2.0000000074505806,
+        "maxMs": 0.9000000059604645
+      },
+      "snapshot": {
+        "count": 1,
+        "totalMs": 3.5999999940395355,
+        "maxMs": 3.5999999940395355
+      },
+      "phase-validation": {
+        "count": 1,
+        "totalMs": 1,
+        "maxMs": 1
+      }
+    },
+    "lastStageOfSlowestCheck": "phase-validation",
+    "limitMs": 5
+  },
+  "candidateInstalled": false,
+  "transitionTriggered": false,
+  "measured3DPasses": 0,
+  "memoryMeasurement": false,
+  "nativeCapture": false,
+  "restoration": {
+    "packagesPreserved": true,
+    "forwardsPreserved": true,
+    "brightnessModePreserved": true,
+    "diagnosticStopped": true,
+    "workspacesPreserved": true
+  },
+  "settingsDurable": true,
+  "pageCleanup": {
+    "gateAbsent": true,
+    "observerAbsent": true,
+    "markerAbsent": true
+  },
+  "packages": [
+    {
+      "id": "com.suntrail.threejs",
+      "beforeSHA256": "cdc6d04cb852806665513441fda461fca38fd0ac8fd7cd4e34aa47bb5a3ead34",
+      "afterSHA256": "cdc6d04cb852806665513441fda461fca38fd0ac8fd7cd4e34aa47bb5a3ead34",
+      "uid": "10459",
+      "firstInstallTime": "2026-08-02 19:51:20"
+    },
+    {
+      "id": "com.suntrail.threejs.diagnostic",
+      "beforeSHA256": "d69483582600bfe9869e5a5d39bbe9decee5f9976fd79ebe37e39cf22e6de331",
+      "afterSHA256": "d69483582600bfe9869e5a5d39bbe9decee5f9976fd79ebe37e39cf22e6de331",
+      "uid": "10469",
+      "firstInstallTime": "2026-09-13 12:52:05"
+    },
+    {
+      "id": "com.suntrail.threejs.progressive",
+      "beforeSHA256": "430fbde914a68bee20f7a0a6f0bd608c801ebc80d941289b2fa511bfa571d07d",
+      "afterSHA256": "430fbde914a68bee20f7a0a6f0bd608c801ebc80d941289b2fa511bfa571d07d",
+      "uid": "10202",
+      "firstInstallTime": "2026-10-02 10:33:01"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "preflight.json",
+      "sha256": "714109aa605bcc2ca3637bc2cbe5f1c3330fe7d0e75f6aaa939595e87cdac1f9",
+      "bytes": 42611
+    },
+    {
+      "file": "install-pass-1-reference.json",
+      "sha256": "a46862c33885c6cb4678f32dec2ba98c97944c19683933d8dc7a11cc9831211d",
+      "bytes": 502
+    },
+    {
+      "file": "install-original.json",
+      "sha256": "23d2a776f74188a7a8de8a6a752dc0f3d78b422ef6675f21eee4c111d58568ca",
+      "bytes": 502
+    },
+    {
+      "file": "execution.json",
+      "sha256": "8ec335cf2235472027eccf33e9809c5a0d3ee44f080f52f0c16093660fcec8ce",
+      "bytes": 738
+    },
+    {
+      "file": "cleanup.json",
+      "sha256": "bc1b3ee5b2c46c07738baa6bd85b2aa13fb54b9621e6e0e4a5aca04c295833a1",
+      "bytes": 40923
+    },
+    {
+      "file": "settings-durability.json",
+      "sha256": "be820219c7fa69f71f5f8d7d00cbef840509d89925c63e85e29fa8aec52f3730",
+      "bytes": 277
+    },
+    {
+      "file": "pass-1-reference/gate.json",
+      "sha256": "5d96e5c58e151841f0e9413c9bf3223dc62bb951fedc4ffb6e615cf43e117dd8",
+      "bytes": 898
+    },
+    {
+      "file": "pass-1-reference/page-cleanup.json",
+      "sha256": "c5901fa929da26b83aa998bb623915673dd3365c9b8b4e3326cb238ca6a1a36e",
+      "bytes": 75
+    }
+  ],
+  "limits": [
+    "The admission check exceeded its 5 ms budget on the reference before any 3D transition. No A/B comparison was executed.",
+    "The recorded control interval is instrumentation timing, not a product loading or frame-time measurement. Its stage intervals were recorded, including possible preemption; they do not isolate CPU usage.",
+    "No replay, relaxed threshold, cache purge or candidate installation was performed. The campaign remains consumed.",
+    "Local synthetic Chromium tests did not establish native admission feasibility; this attempt failed that native guard."
+  ]
+}
