@@ -1,0 +1,12 @@
+{
+  "result": "Performing Incremental Install\r\nPerforming Streamed Install\r\nSuccess\r\n",
+  "after": {
+    "apk": "/data/app/~~9V15sI_VAy6d4LO84O7K3w==/com.suntrail.threejs.diagnostic-rm2VDAuBHMDKb4zIVV0HnQ==/base.apk",
+    "sha256": "fb553018774465e715407879ac892ad2989abfb961a566a121599ad7a8ff2b44",
+    "versionCode": "920",
+    "versionName": "5.92.2-diagnostic",
+    "uid": "10469",
+    "firstInstallTime": "2026-09-13 12:52:05",
+    "services": "ACTIVITY MANAGER SERVICES (dumpsys activity services)\r\n  (nothing)\r\n"
+  }
+}

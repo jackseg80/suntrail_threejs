@@ -1,0 +1,192 @@
+{
+  "at": "2026-10-11T09:56:49.638Z",
+  "campaign": "native-v1-prefilter-profile",
+  "sourceHEAD": "d4f256e50e4de7bd00b63bbb7a6c81f8c8c28b4b",
+  "decision": "ABORTED_REFERENCE_PHASE_SUMMARY_COST_KEEP_REFERENCE",
+  "comparisonQualified": false,
+  "performanceGainQualified": false,
+  "globalQualification": false,
+  "reference": {
+    "passCompleted": false,
+    "transitionAttempted": false,
+    "gate": {
+      "status": "guard-failed",
+      "installedAtMs": 157,
+      "timeOrigin": 1791712485308.4,
+      "configuredAtMs": 671.8000000044703,
+      "checks": 9,
+      "maxCheckCostMs": 9,
+      "before": null,
+      "command": null,
+      "error": "Gate cost exceeded",
+      "phaseSummaryReads": 1,
+      "layoutChecks": 0,
+      "coarseRejections": 0,
+      "detailedThrottled": 0,
+      "detailedCadenceMs": 100,
+      "stageCosts": {
+        "readiness": {
+          "count": 9,
+          "totalMs": 2.3999999910593033,
+          "maxMs": 0.8999999985098839
+        },
+        "tile-population": {
+          "count": 4,
+          "totalMs": 0.30000000447034836,
+          "maxMs": 0.20000000298023224
+        },
+        "tile-classification": {
+          "count": 3,
+          "totalMs": 0.9000000059604645,
+          "maxMs": 0.6000000014901161
+        },
+        "tile-image-validity": {
+          "count": 1,
+          "totalMs": 0.29999999701976776,
+          "maxMs": 0.29999999701976776
+        },
+        "tile-keys": {
+          "count": 1,
+          "totalMs": 0.3999999985098839,
+          "maxMs": 0.3999999985098839
+        },
+        "profile": {
+          "count": 1,
+          "totalMs": 0.30000000447034836,
+          "maxMs": 0.30000000447034836
+        },
+        "pose": {
+          "count": 1,
+          "totalMs": 0.5,
+          "maxMs": 0.5
+        },
+        "coarse-pairing": {
+          "count": 1,
+          "totalMs": 0.10000000149011612,
+          "maxMs": 0.10000000149011612
+        },
+        "phase-summary": {
+          "count": 1,
+          "totalMs": 6.5,
+          "maxMs": 6.5
+        },
+        "phase-validation": {
+          "count": 1,
+          "totalMs": 0.5999999940395355,
+          "maxMs": 0.5999999940395355
+        }
+      },
+      "lastStageOfSlowestCheck": "phase-validation",
+      "diagnosticSchema": 1,
+      "waitReasons": {
+        "bridge": 2,
+        "ui-or-camera-busy": 3,
+        "empty-grid": 1,
+        "partial-images-not-ready": 2,
+        "preparation-not-ready": 1
+      },
+      "slowestCheck": {
+        "check": 9,
+        "costMs": 9,
+        "lastStage": "phase-validation",
+        "stages": {
+          "readiness": 0.10000000149011612,
+          "tile-population": 0,
+          "tile-classification": 0.10000000149011612,
+          "tile-image-validity": 0.29999999701976776,
+          "tile-keys": 0.3999999985098839,
+          "profile": 0.30000000447034836,
+          "pose": 0.5,
+          "coarse-pairing": 0.10000000149011612,
+          "phase-summary": 6.5,
+          "phase-validation": 0.5999999940395355
+        },
+        "counts": {
+          "tiles": 45,
+          "opaque": 1,
+          "loading": 6
+        },
+        "reason": "preparation-not-ready",
+        "unattributedMs": 0.10000000149011612
+      }
+    },
+    "longestStageOfSlowestCheck": {
+      "stage": "phase-summary",
+      "wallMs": 6.5
+    },
+    "captureOrMemory": false
+  },
+  "candidate": {
+    "installed": false,
+    "passAttempted": false
+  },
+  "restoration": {
+    "packagesPreserved": true,
+    "forwardsPreserved": true,
+    "brightnessModePreserved": true,
+    "diagnosticStopped": true,
+    "workspacesPreserved": true
+  },
+  "settingsDurable": true,
+  "evidence": [
+    {
+      "file": "cleanup.json",
+      "bytes": 40923,
+      "sha256": "2cb81bca1858e085b94aab8d7f9230a446c7f8e78ea177650ee4b4053df2d079"
+    },
+    {
+      "file": "execution.json",
+      "bytes": 748,
+      "sha256": "b87e69681872da238c2df9e071091a7fa5d7afcf200acbd9c4784c55a1d3cfb2"
+    },
+    {
+      "file": "install-original.json",
+      "bytes": 502,
+      "sha256": "1733e87754731800f6db3984e1e2609d696ebb3abf0d1f3456e409e26a285e36"
+    },
+    {
+      "file": "install-pass-1-reference.json",
+      "bytes": 536,
+      "sha256": "0c3a3d92a55dd9a31072661a31a06f6a42598704c6f8a2462589e25a568c9452"
+    },
+    {
+      "file": "pass-1-reference/gate.json",
+      "bytes": 2407,
+      "sha256": "4c1f50c3c864861aea03b555d0ea35983ab58896a13fefcf23bfbc76af342223"
+    },
+    {
+      "file": "pass-1-reference/page-cleanup.json",
+      "bytes": 75,
+      "sha256": "c5901fa929da26b83aa998bb623915673dd3365c9b8b4e3326cb238ca6a1a36e"
+    },
+    {
+      "file": "preflight.json",
+      "bytes": 42669,
+      "sha256": "43e452e5b37a46a2b101eebc81271d394ba33695323f0e504a8ae43d9598ecdb"
+    },
+    {
+      "file": "settings-durability.json",
+      "bytes": 277,
+      "sha256": "be820219c7fa69f71f5f8d7d00cbef840509d89925c63e85e29fa8aec52f3730"
+    }
+  ],
+  "checks": {
+    "preparedDependenciesUnchanged": true,
+    "singleComparisonFailureOnly": true,
+    "stoppedBeforeTransitionAndCandidateInstallation": true,
+    "detailedStageCostsReconciled": true,
+    "referenceAPKAndIncomingAPKVerified": true,
+    "rawSettingsSurviveRestart": true,
+    "threePackagesAndFiveWorkspacesPreserved": true,
+    "ownedInstrumentationRemoved": true,
+    "noPrivateSettingsInEvidence": true
+  },
+  "limits": [
+    "Reference admission exceeded the unchanged 5 ms budget. No 30-second rendering passage or paired comparison occurred.",
+    "One selected phase-summary read had 6.5 ms wall duration, inside a 9 ms check. CPU execution, preemption, scheduling and instrumentation overhead are not separated.",
+    "Phase-validation is the last completed stage, not the longest stage. Preparation was not ready at this observation.",
+    "Candidate was not installed. No rendering, FPS, pixel coverage, PSS peak, energy or engine gain is established.",
+    "No retry, cache purge, prewarming, budget relaxation, or product integration. Previous closed campaigns remain preserved."
+  ],
+  "nextDecision": "Close repeated strict early-admission series. Keep existing engine/reference; define any further product evaluation around a user-visible scenario and unobtrusive end-to-end evidence before requesting another device campaign."
+}
