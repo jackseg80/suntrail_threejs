@@ -1,0 +1,93 @@
+[
+  {
+    "args": [
+      "--check",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/fixture.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/run.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/review.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/finalize.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/commit.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/eslint.config.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "D:/Python/suntrail_threejs/node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "--ignore-path",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/prettier.ignore",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/fixture.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/run.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/review.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/finalize.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/commit.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/eslint.config.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/fixture.html",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/HANDOFF.md",
+      "D:/Python/suntrail_threejs/docs/research/NORMALES_TEXTURES_FORMAT_PROPRIETAIRES_2026-10-11.md",
+      "D:/Python/suntrail_threejs/docs/research/BILAN_PLAN_MEMOIRE_RENDU_2026-10-11.md"
+    ],
+    "exitCode": 0,
+    "stdout": "Checking formatting...\nAll matched files use Prettier code style!\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "D:/Python/suntrail_threejs/node_modules/eslint/bin/eslint.js",
+      "--config",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/eslint.config.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/fixture.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/run.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/review.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/finalize.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/commit.mjs",
+      "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11/eslint.config.mjs"
+    ],
+    "exitCode": 1,
+    "stdout": "\nD:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\normal-texture-audit-local-2026-10-11\\run.mjs\n   49:5   error  Spaces are hard to count. Use {12}  no-regex-spaces\n  121:45  error  'window' is not defined             no-undef\n  125:29  error  'window' is not defined             no-undef\n  125:55  error  'window' is not defined             no-undef\n  169:39  error  'window' is not defined             no-undef\n\n✖ 5 problems (5 errors, 0 warnings)\n  1 error and 0 warnings potentially fixable with the `--fix` option.\n\n",
+    "stderr": ""
+  }
+]

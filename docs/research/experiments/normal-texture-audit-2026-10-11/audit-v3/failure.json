@@ -1,0 +1,6 @@
+{
+  "at": "2026-10-11T15:18:49.729Z",
+  "message": "page.evaluate: Error: WebGL no error after restore: {\"finalError\":1282}\n    at check (http://127.0.0.1:5173/fixture.mjs:66:27)\n    at window.audit (http://127.0.0.1:5173/fixture.mjs:325:5)\n    at async <anonymous>:337:30",
+  "errors": [],
+  "external": []
+}

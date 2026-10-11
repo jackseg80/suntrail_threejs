@@ -1,0 +1,6 @@
+{
+  "at": "2026-10-11T15:19:28.507Z",
+  "message": "page.evaluate: Error: post restore release no error: {\"releaseError\":1282}\n    at check (http://127.0.0.1:5173/fixture.mjs:66:27)\n    at window.audit (http://127.0.0.1:5173/fixture.mjs:320:5)\n    at async <anonymous>:337:30",
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/fixture.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/run.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/review.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/finalize.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/commit.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/eslint.config.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "--check",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/tile-factory.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "--ignore-path",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/prettier.ignore",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/fixture.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/run.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/review.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/finalize.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/commit.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/eslint.config.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/fixture.html",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/HANDOFF.md",
+      "docs/research/NORMALES_TEXTURES_FORMAT_PROPRIETAIRES_2026-10-11.md",
+      "docs/research/BILAN_PLAN_MEMOIRE_RENDU_2026-10-11.md"
+    ],
+    "exitCode": 0,
+    "stdout": "Checking formatting...\nAll matched files use Prettier code style!\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "node_modules/eslint/bin/eslint.js",
+      "--config",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/eslint.config.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/fixture.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/run.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/review.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/finalize.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/commit.mjs",
+      "outputs/progressive-terrain/normal-texture-audit-local-2026-10-11/eslint.config.mjs"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "v1": "Interrupted explicitly while awaiting context recovery. No result or qualification. Initial runner did not save a script copy; no reconstruction claimed as raw proof.",
+  "v2": "Connected canvas and recovery delay plus bounded wall time; final GL guard failed. Current v2 script copies saved before next edit; no numeric final error recorded in v2.",
+  "v3": "Expected context-lost error separated; final unexpected 1282 retained in partial.json.",
+  "v4": "Checkpoints attributed error 1282 to post-restore disposal; no threshold relaxed.",
+  "v5": "Final reference audit, five ordinary cycles completed before deliberate loss. 57 of 58 checks pass; release guard fails 1282. Preserve negative status.",
+  "v6": "Independent control with no wrapped GL methods: one then two dispose listeners, error 0 before and after restore, error 1282 on dispose. Seven fact assertions pass, confirming a negative baseline, not product qualification."
+}

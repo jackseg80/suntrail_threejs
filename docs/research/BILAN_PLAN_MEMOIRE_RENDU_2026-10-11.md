@@ -34,7 +34,7 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 | 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                            | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
 | 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                    | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
 | 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                    | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
-| 7 — Formats et durée de vie              | Encodage compact des normales présent ; libération/ownership étudiés dans les prototypes                                        | Un encodage RG ne prouve pas un stockage physique à deux canaux. Formats, budgets en octets et gain natif à qualifier séparément                                           |
+| 7 — Formats et durée de vie              | Normales RGBA8 confirmées localement ; partage et cinq cycles ordinaires vérifiés ; erreur GL 1282 après restauration           | Libération après restauration à corriger/contre-tester ; RG8 physique seulement théorique, sans gain PSS ou natif qualifié                                                 |
 | 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                              | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
 
 Ce tableau décrit l’avancement des expériences, pas un pourcentage de livraison.
@@ -81,14 +81,22 @@ Voir `PARTAGE_DEM_PARENT_AUDIT_LOCAL_2026-10-11.md`,
 `PARTAGE_DEM_PARENT_PROTOTYPE_CPU_2026-10-11.md` et
 `PARTAGE_DEM_PARENT_CACHE_BORNE_2026-10-11.md`.
 
-La prochaine action justifiée est un audit local des formats et durées de vie
-réels des textures/bitmaps, en commençant par les normales et leurs allocations
-et uploads dans Three.js (étapes 1 et 7). Vérifier les octets physiques, le
-propriétaire et la restauration avant tout prototype. L’encodage compact RG
-existant ne suffit pas à prouver un stockage GPU à deux canaux. Le pool GPU de
-l’étape 6 et les regroupements de l’étape 8 restent conditionnels aux compteurs.
+L’audit local des normales (étapes 1/7) confirme un stockage RGBA8 à quatre
+octets par texel malgré l’encodage compact RG. Les initialisations répétées
+et les propriétaires partageant la même texture ne dupliquent pas l’allocation
+dans ce banc. Les cinq cycles ordinaires reviennent au compteur initial.
+Cependant, 57 contrôles sur 58 passent : la libération après perte/restauration
+du contexte produit l’erreur GL 1282. Un contrôle indépendant sans interception
+GL reproduit l’erreur et le double écouteur de libération. Voir
+`NORMALES_TEXTURES_FORMAT_PROPRIETAIRES_2026-10-11.md`. Aucune preuve de gain
+PSS, de fluidité native ou d’économie RG8 réalisée.
+
+La prochaine action justifiée est un contre-test local borné de la
+libération/restauration avant un prototype de format RG8 distinct. Le pool GPU
+de l’étape 6 et les regroupements de l’étape 8 restent conditionnels : ce banc
+ne montre pas de duplication ordinaire justifiant leur construction.
 Ne pas reconstruire les APK, relancer les campagnes fermées ou combiner M pour
-contourner les résultats. Aucun A53 nécessaire pour cet audit local.
+contourner les résultats. Aucun A53 nécessaire pour cette suite locale.
 
 ## Critères globaux restant à qualifier
 
