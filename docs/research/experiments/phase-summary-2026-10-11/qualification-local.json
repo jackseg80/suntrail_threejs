@@ -1,0 +1,131 @@
+{
+  "at": "2026-10-11T08:42:51.018Z",
+  "checks": {
+    "labCheckPassed": true,
+    "moduleTests16": true,
+    "gateTests25": true,
+    "chromiumTests10": true,
+    "virtualProjectTypes328": true,
+    "generatedHelperMatchesSource": true,
+    "patchRoundtrip": true,
+    "fiveWorkspacesPreserved": true,
+    "priorQualifiedSourcesAndAPKsUnchanged": true,
+    "consumedEvidenceUnchanged": true
+  },
+  "productSource": {
+    "file": "src/modules/tileDiagnostics.ts",
+    "sha256": "3f5b4a4d6c608ec2f17a60b474db85918fe21c2187ea4c28793576918a6835d6"
+  },
+  "dependencies": [
+    {
+      "file": "lab/tileDiagnosticPhases.ts",
+      "sha256": "15e429008314f24d4934427b2df7cbadde605d168c170c3af63708682954d0ff"
+    },
+    {
+      "file": "lab/tileDiagnostics.ts",
+      "sha256": "f1f03761ee537f68abf9888316dee02208054db9c36df5b981cb3bdff197b7e8"
+    },
+    {
+      "file": "lab/tileCache.ts",
+      "sha256": "022d46a99b16fdd49b9a18c272568284173795ccdb24325dd1495761bbbbabcd"
+    },
+    {
+      "file": "lab/tileDiagnosticPhases.test.ts",
+      "sha256": "dec0c30d0fff685237f74c0d43b359bb0eb0ff11cacf1339881cc88b41f509dd"
+    },
+    {
+      "file": "lab/tileDiagnostics.test.ts",
+      "sha256": "2c5a97a8535ddb6fa58119763b583fb004117d1f8577c9e7c099c3a1bc1769c1"
+    },
+    {
+      "file": "lab/phaseApi.test.ts",
+      "sha256": "be63c03dfee2a9f57d4427becf88e1e510dd14bee4fb924088ebe2f3ebcbbac7"
+    },
+    {
+      "file": "package.json",
+      "sha256": "bd0338d25b74d9cedd574325bef9232c41c05365499d67bb49a490662d553121"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "1726946a6bc9839997fd3a2f933b7eb2964cf910f3732ce3b20b8b15ecacfa02"
+    },
+    {
+      "file": "vitest.config.mts",
+      "sha256": "ce7f8a5e2632ed456420200310af031da1d6e6bbc212ba8ac25768791d841bd0"
+    },
+    {
+      "file": "eslint.config.mjs",
+      "sha256": "3ace6d754984ffdffaa3bd2f3328b3bdbc938b2919f233501a19a79bb9ec7e50"
+    },
+    {
+      "file": "project-types.mjs",
+      "sha256": "dc0d6ceabb34cafa78e35caae260a64ebf22442dbc84a7cc064aa622152411d4"
+    },
+    {
+      "file": "project-types.json",
+      "sha256": "3dba969753c2e8655d048b7cc48316e524854487ec0acd84fc2409d7ba754efd"
+    },
+    {
+      "file": "module-tests-final.json",
+      "sha256": "7da5aefa7c90b9ad71619042b8561dfdda5e31126f5d967af85d62b70f670656"
+    },
+    {
+      "file": "local-tests.json",
+      "sha256": "6b4c77ca827aa329f0bf158e8ce88c0603a16d9c0dfe6c19a3b8abe1529002a8"
+    },
+    {
+      "file": "browser-checks.json",
+      "sha256": "51be93df065fb5ddc375fd79c2a08ef19ff80608c67bb8da42e0ff1010e44910"
+    },
+    {
+      "file": "early-gate.mjs",
+      "sha256": "8fff8dee0eeadfb31ccb91aa1e17d32d82e14121e543dd011a82464558af0133"
+    },
+    {
+      "file": "gate.test.mjs",
+      "sha256": "876295842715388509c9539efd784ecb6665ff71baf69ef30e1d5df53a99d890"
+    },
+    {
+      "file": "browser-check.mjs",
+      "sha256": "32b961bae5cebcc3f54eb8bddb0e39df4673d9c5ddfb35403f34b4d9781c55a1"
+    },
+    {
+      "file": "fixture.mjs",
+      "sha256": "86bc1158d9beff15d942034d52838f7b5402221fde624bc0332d2361cce6a4d4"
+    },
+    {
+      "file": "phase-summary.mjs",
+      "sha256": "a630e9c8f1bfb85713024b7fccf5e256604e6727b3898d591eaa9f278ff0d992"
+    },
+    {
+      "file": "qualify.mjs",
+      "sha256": "dce9d150352ed3e7b7c9b42416730d8699f5b616efa41f21981dcef5ad1fdd8f"
+    },
+    {
+      "file": "api-browser.mjs",
+      "sha256": "43db5886340174e9116835544ca984c78c2d5292f9deabec05bdd670d76bb81e"
+    },
+    {
+      "file": "fixture.html",
+      "sha256": "491bf75f76e120afba7308194953117103aa4a0899b008ed1f722f75b95f01b9"
+    },
+    {
+      "file": "pairing.mjs",
+      "sha256": "2df959156baec5085d37d631d737c8864d3edeb6d44b6c0fa47dca06975aa4e2"
+    },
+    {
+      "file": "diagnostic-phase-summary-v2.patch",
+      "sha256": "1aec275afedd456af005263cb2c698f4d696984b111116d4b37f37ecd41c82e3"
+    }
+  ],
+  "nativeReady": false,
+  "newAPKRequired": true,
+  "compatibleWithExistingAPKs": false,
+  "productIntegrated": false,
+  "deviceAccess": false,
+  "newAPK": false,
+  "packCopied": false,
+  "installationAuthorized": false,
+  "comparisonExecuted": false,
+  "globalQualification": false
+}

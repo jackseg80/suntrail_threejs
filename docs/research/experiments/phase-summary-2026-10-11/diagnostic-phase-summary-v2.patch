@@ -1,0 +1,108 @@
+diff --git a/src/modules/tileDiagnostics.ts b/src/modules/tileDiagnostics.ts
+index 74debdb3..4a06e120 100644
+--- a/src/modules/tileDiagnostics.ts
++++ b/src/modules/tileDiagnostics.ts
+@@ -1,3 +1,4 @@
++import { summarizeTilePhases } from './tileDiagnosticPhases';
+ import { getTileCacheStats, type TileCacheStats } from './tileCache';
+ 
+ export type TileDiagnosticPhase =
+@@ -206,6 +207,10 @@ export function recordTileResource(
+     });
+ }
+ 
++export function getTileDiagnosticPhaseSummary(traceIds: readonly number[]) {
++    return summarizeTilePhases(traces, traceIds, enabled);
++}
++
+ export function getTileDiagnosticSnapshot(): TileDiagnosticSnapshot {
+     const width = typeof window === 'undefined' ? 0 : window.innerWidth;
+     const height = typeof window === 'undefined' ? 0 : window.innerHeight;
+@@ -312,6 +317,7 @@ export interface SunTrailTileDiagnosticsApi {
+     disable: typeof disableTileDiagnostics;
+     clear: typeof clearTileDiagnostics;
+     snapshot: typeof getTileDiagnosticSnapshot;
++    phaseSummary: typeof getTileDiagnosticPhaseSummary;
+     download: typeof downloadTileDiagnostics;
+ }
+ 
+@@ -329,6 +335,7 @@ if (typeof window !== 'undefined') {
+         disable: disableTileDiagnostics,
+         clear: clearTileDiagnostics,
+         snapshot: getTileDiagnosticSnapshot,
++        phaseSummary: getTileDiagnosticPhaseSummary,
+         download: downloadTileDiagnostics,
+     };
+     document.documentElement.dataset.tileDiagnostics = enabled
+diff --git a/src/modules/tileDiagnosticPhases.ts b/src/modules/tileDiagnosticPhases.ts
+new file mode 100644
+--- /dev/null
++++ b/src/modules/tileDiagnosticPhases.ts
+@@ -0,0 +1,67 @@
++export interface PhaseTrace {
++    id: number;
++    key: string;
++    mode: '2d' | '3d';
++    cacheOnly: boolean;
++    events: readonly { phase: string }[];
++}
++
++export interface TilePhaseSummary {
++    enabled: boolean;
++    schemaVersion: 1;
++    traces: {
++        id: number;
++        key: string;
++        mode: '2d' | '3d';
++        cacheOnly: boolean;
++        phaseMask: number;
++    }[];
++}
++
++/** Detached admission evidence only; no cache/environment/resource or historical-trace reads. */
++export function summarizeTilePhases(
++    traces: ReadonlyMap<number, PhaseTrace>,
++    traceIds: readonly number[],
++    enabled: boolean
++): TilePhaseSummary {
++    if (
++        !Array.isArray(traceIds) ||
++        traceIds.length > 128 ||
++        traceIds.some((id) => !Number.isSafeInteger(id) || id < 1) ||
++        new Set(traceIds).size !== traceIds.length
++    ) {
++        throw new Error('Bounded unique trace IDs required');
++    }
++    if (!enabled) return { enabled: false, schemaVersion: 1, traces: [] };
++    const bits: Record<string, number> = {
++        'load-started': 1,
++        'memory-cache-hit': 2,
++        'worker-dispatched': 4,
++        'worker-completed': 8,
++        failed: 16,
++        disposed: 32,
++    };
++    return {
++        enabled: true,
++        schemaVersion: 1,
++        traces: traceIds.map((id) => {
++            const trace = traces.get(id);
++            if (!trace || trace.id !== id) {
++                throw new Error('Exact live trace required');
++            }
++            if (trace.events.length > 256) {
++                throw new Error('Bounded selected phase history required');
++            }
++            let phaseMask = 0;
++            for (const event of trace.events)
++                phaseMask |= bits[event.phase] ?? 0;
++            return {
++                id,
++                key: trace.key,
++                mode: trace.mode,
++                cacheOnly: trace.cacheOnly,
++                phaseMask,
++            };
++        }),
++    };
++}

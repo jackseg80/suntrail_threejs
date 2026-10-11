@@ -1,0 +1,147 @@
+[
+  {
+    "file": "lab/tileDiagnosticPhases.ts",
+    "sha256": "15e429008314f24d4934427b2df7cbadde605d168c170c3af63708682954d0ff",
+    "bytes": 1946
+  },
+  {
+    "file": "lab/tileDiagnostics.ts",
+    "sha256": "f1f03761ee537f68abf9888316dee02208054db9c36df5b981cb3bdff197b7e8",
+    "bytes": 11510
+  },
+  {
+    "file": "lab/tileCache.ts",
+    "sha256": "022d46a99b16fdd49b9a18c272568284173795ccdb24325dd1495761bbbbabcd",
+    "bytes": 734
+  },
+  {
+    "file": "lab/tileDiagnosticPhases.test.ts",
+    "sha256": "dec0c30d0fff685237f74c0d43b359bb0eb0ff11cacf1339881cc88b41f509dd",
+    "bytes": 5380
+  },
+  {
+    "file": "lab/tileDiagnostics.test.ts",
+    "sha256": "2c5a97a8535ddb6fa58119763b583fb004117d1f8577c9e7c099c3a1bc1769c1",
+    "bytes": 4313
+  },
+  {
+    "file": "lab/phaseApi.test.ts",
+    "sha256": "be63c03dfee2a9f57d4427becf88e1e510dd14bee4fb924088ebe2f3ebcbbac7",
+    "bytes": 2366
+  },
+  {
+    "file": "package.json",
+    "sha256": "bd0338d25b74d9cedd574325bef9232c41c05365499d67bb49a490662d553121",
+    "bytes": 543
+  },
+  {
+    "file": "tsconfig.json",
+    "sha256": "1726946a6bc9839997fd3a2f933b7eb2964cf910f3732ce3b20b8b15ecacfa02",
+    "bytes": 111
+  },
+  {
+    "file": "vitest.config.mts",
+    "sha256": "ce7f8a5e2632ed456420200310af031da1d6e6bbc212ba8ac25768791d841bd0",
+    "bytes": 246
+  },
+  {
+    "file": "eslint.config.mjs",
+    "sha256": "3ace6d754984ffdffaa3bd2f3328b3bdbc938b2919f233501a19a79bb9ec7e50",
+    "bytes": 164
+  },
+  {
+    "file": "project-types.mjs",
+    "sha256": "dc0d6ceabb34cafa78e35caae260a64ebf22442dbc84a7cc064aa622152411d4",
+    "bytes": 1979
+  },
+  {
+    "file": "project-types.json",
+    "sha256": "3dba969753c2e8655d048b7cc48316e524854487ec0acd84fc2409d7ba754efd",
+    "bytes": 280
+  },
+  {
+    "file": "module-tests-final.json",
+    "sha256": "7da5aefa7c90b9ad71619042b8561dfdda5e31126f5d967af85d62b70f670656",
+    "bytes": 5730
+  },
+  {
+    "file": "local-tests.json",
+    "sha256": "6b4c77ca827aa329f0bf158e8ce88c0603a16d9c0dfe6c19a3b8abe1529002a8",
+    "bytes": 107
+  },
+  {
+    "file": "browser-checks.json",
+    "sha256": "51be93df065fb5ddc375fd79c2a08ef19ff80608c67bb8da42e0ff1010e44910",
+    "bytes": 3674
+  },
+  {
+    "file": "early-gate.mjs",
+    "sha256": "8fff8dee0eeadfb31ccb91aa1e17d32d82e14121e543dd011a82464558af0133",
+    "bytes": 9148
+  },
+  {
+    "file": "gate.test.mjs",
+    "sha256": "876295842715388509c9539efd784ecb6665ff71baf69ef30e1d5df53a99d890",
+    "bytes": 13018
+  },
+  {
+    "file": "browser-check.mjs",
+    "sha256": "32b961bae5cebcc3f54eb8bddb0e39df4673d9c5ddfb35403f34b4d9781c55a1",
+    "bytes": 10995
+  },
+  {
+    "file": "fixture.mjs",
+    "sha256": "86bc1158d9beff15d942034d52838f7b5402221fde624bc0332d2361cce6a4d4",
+    "bytes": 2413
+  },
+  {
+    "file": "phase-summary.mjs",
+    "sha256": "a630e9c8f1bfb85713024b7fccf5e256604e6727b3898d591eaa9f278ff0d992",
+    "bytes": 1439
+  },
+  {
+    "file": "qualify.mjs",
+    "sha256": "dce9d150352ed3e7b7c9b42416730d8699f5b616efa41f21981dcef5ad1fdd8f",
+    "bytes": 5503
+  },
+  {
+    "file": "api-browser.mjs",
+    "sha256": "43db5886340174e9116835544ca984c78c2d5292f9deabec05bdd670d76bb81e",
+    "bytes": 9154
+  },
+  {
+    "file": "fixture.html",
+    "sha256": "491bf75f76e120afba7308194953117103aa4a0899b008ed1f722f75b95f01b9",
+    "bytes": 267
+  },
+  {
+    "file": "pairing.mjs",
+    "sha256": "2df959156baec5085d37d631d737c8864d3edeb6d44b6c0fa47dca06975aa4e2",
+    "bytes": 606
+  },
+  {
+    "file": "diagnostic-phase-summary-v2.patch",
+    "sha256": "1aec275afedd456af005263cb2c698f4d696984b111116d4b37f37ecd41c82e3",
+    "bytes": 3662
+  },
+  {
+    "file": "qualification-local.json",
+    "sha256": "1bb010c7b213875c0efd757ddcb75c57138b88ecaf938bb1ec5be453874f9a6b",
+    "bytes": 4160
+  },
+  {
+    "file": "local-tests.log",
+    "sha256": "22e4d6398a06f78fcf81d47b5584996dbad9a342715c73e3118d9d701ad83235",
+    "bytes": 5251
+  },
+  {
+    "file": "manifest.json",
+    "sha256": "67370ef0f7bc59c9c37a77a4a68c7743af18e40b210b254b7cb8f8a272932b01",
+    "bytes": 3861
+  },
+  {
+    "file": ".gitattributes",
+    "sha256": "9c739498ccfd18e72fafe378119ffc9585251885194a29df52a20cfc918c547a",
+    "bytes": 111
+  }
+]
