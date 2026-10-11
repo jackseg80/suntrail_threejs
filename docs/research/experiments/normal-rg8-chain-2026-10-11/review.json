@@ -1,0 +1,90 @@
+{
+  "at": "2026-10-11T21:12:08.857Z",
+  "sourceHead": "5a18d9d69b9b8a11b469acf98e07397e685f8e91",
+  "decision": "HISTORICAL_SAMPLER_CLEANUP_LOCAL_COUNTERTEST_PASS_NO_PROMOTION",
+  "inputs": [
+    {
+      "file": "src/modules/terrain/Tile.ts",
+      "sha256": "2157dea3757cfeccb3fc02e7847bcbf820efa48bba6fd3cb7909a197f46671e6"
+    },
+    {
+      "file": "src/modules/terrain/tileQueue.ts",
+      "sha256": "b898dab2790cf5016e52020fd39d14dedcbf16649a9fbcbdee92d14119739c12"
+    },
+    {
+      "file": "src/modules/tileCache.ts",
+      "sha256": "6e4fac35c21efc7a5683c26e6cfd24c1f33e3c0ca24b1c112c5285a4369b819d"
+    },
+    {
+      "file": "src/modules/workerManager.ts",
+      "sha256": "36d7225401e922e700c2f1503934d8179f9f0e60fa2838f3c461eb3a05a8c2d6"
+    },
+    {
+      "file": "src/modules/materialPool.ts",
+      "sha256": "741fbb82fdf9604903d99135acaf51a7bf2dcbd4a7369970ccec2c414a42abdf"
+    },
+    {
+      "file": "src/modules/geometryCache.ts",
+      "sha256": "91071e70bd646eaf30110d5da80b9f93f872beb71004b783a892d737ffc21b6e"
+    },
+    {
+      "file": "src/workers/tileWorker.ts",
+      "sha256": "5ac6bc9a3569ad29ab5d0f7a473e7334a432ac392fac54e12057d6a47a2102c6"
+    },
+    {
+      "file": "src/workers/terrainNormals.ts",
+      "sha256": "31d55d3527a64e498452eec26f9d55cdde8150c0676c68c098444d9bc20ca99f"
+    },
+    {
+      "file": "src/modules/elevationParentTile.ts",
+      "sha256": "21b46d0acb1ae4eedd0929c9477635937bf35657bf99a774b28c3db297ca638a"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-rg8-wiring-local-2026-10-11/source-manifest.json",
+      "sha256": "a831799d638849b0d22ee4181498fb0f94c455c2b852936b09b42e6b494bf3c1"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-rg8-wiring-local-2026-10-11/prepare.mjs",
+      "sha256": "94fc5f88b20950e2cec3bdb8342318a78b5c58a93da1980ba30a33bfd62223c8"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-restore-disposal-local-2026-10-11/patch.mjs",
+      "sha256": "2c989fb6dce9013f11696bd0f8703d2dc487941ee3793da9ece0d387574556c1"
+    },
+    {
+      "file": "node_modules/three/build/three.module.js",
+      "sha256": "61134198639a10885daf893fb29669ca26386e2a4cde76e8399f51e329f741f2"
+    },
+    {
+      "file": "node_modules/three/build/three.core.js",
+      "sha256": "368dc78835287709a48939e8eb9a7a61d0732098bdf916e56840d458aae9ccf3"
+    }
+  ],
+  "realChainChecks": 928,
+  "retainerChecks": 459,
+  "cleanupChecks": 464,
+  "actualFrameParityPairs": 15,
+  "maxCollectorMs": 0.30000000074505806,
+  "maxObserverMs": 0.19999999925494194,
+  "cleanupTotalMs": 0.10000000149011612,
+  "checks": {
+    "realChainFunctionalPass": true,
+    "physicalRGResourcesConfirmed": true,
+    "ownersAndWarmCachePreserved": true,
+    "restoredRetentionRecorded": true,
+    "ordinaryVsRestoredCountertest": true,
+    "historicalUniformOwnershipAttributed": true,
+    "isolatedCleanupReleasesRGWithoutTeardown": true,
+    "errorsAndNegativeAttemptsPreserved": true,
+    "scopedSyntaxFormatLint": true,
+    "candidateSourcesAndProductUnchanged": true
+  },
+  "limits": [
+    "Fixture data/ancillary boundaries; shadows/depth render/navigation not qualified",
+    "GC/backing/texel metrics are not native PSS/peak/FPS/energy",
+    "Bitmap wrapper native lifetime remains unknown",
+    "Cleanup adapter not wired to production materialPool",
+    "Dependency disposal guard remains separate",
+    "Global historical formatting faults unchanged"
+  ]
+}

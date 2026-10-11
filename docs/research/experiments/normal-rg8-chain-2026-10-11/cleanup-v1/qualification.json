@@ -1,0 +1,71 @@
+{
+  "at": "2026-10-11T21:06:09.930Z",
+  "decision": "HISTORICAL_SAMPLER_CLEANUP_LOCAL_COUNTERTEST_PASS_NO_PROMOTION",
+  "cycles": 10,
+  "referenceChecks": 232,
+  "candidateChecks": 232,
+  "referenceRetainedRGBytesAfterFive": 2621440,
+  "candidateRetainedRGBytesAfterFive": 0,
+  "actualFrameParityPairs": 5,
+  "cleanupTotalMs": 0.10000000149011612,
+  "transforms": [
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/terrain/Tile.ts",
+      "servedSHA256": "c6d03832a715038b59128ce2241a17859946f3831b63a2406d03796b5590c5db"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/workerManager.ts",
+      "servedSHA256": "94de08c4a832f775c8e432457a936978cbb29112a9f0bb2a8acd17febd1d4619"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/tileResponseMerge.ts",
+      "servedSHA256": "6ecc10f45fd3278e9b946d330e3392cefa1e997600557d013b2930e7e9c9d953"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/terrainNormalTexture.ts",
+      "servedSHA256": "490b6f8a0c8cd32b42f094c76bd892bbb57a71f1359aea8083cd0c745b6ea107"
+    },
+    {
+      "guarded": true,
+      "originalSHA256": "61134198639a10885daf893fb29669ca26386e2a4cde76e8399f51e329f741f2",
+      "servedSHA256": "84cb3184be5d42fd67e484ea3d1de6f8913e36b0022508393a0835ba350f1c50"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/workers/tileWorker.ts?worker_file&type=module",
+      "servedSHA256": "5050519c4944a1d9cacbe881e94ee11e6b1e7603088e02ee19770055b001d88f"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/workers/terrainNormalPacking.ts",
+      "servedSHA256": "77e85c7fdcec666185441c240aed3dfee276d098685f343a007781304ef3c296"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/terrain/Tile.ts",
+      "servedSHA256": "c6d03832a715038b59128ce2241a17859946f3831b63a2406d03796b5590c5db"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/workerManager.ts",
+      "servedSHA256": "94de08c4a832f775c8e432457a936978cbb29112a9f0bb2a8acd17febd1d4619"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/tileResponseMerge.ts",
+      "servedSHA256": "6ecc10f45fd3278e9b946d330e3392cefa1e997600557d013b2930e7e9c9d953"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/modules/terrainNormalTexture.ts",
+      "servedSHA256": "490b6f8a0c8cd32b42f094c76bd892bbb57a71f1359aea8083cd0c745b6ea107"
+    },
+    {
+      "guarded": true,
+      "originalSHA256": "61134198639a10885daf893fb29669ca26386e2a4cde76e8399f51e329f741f2",
+      "servedSHA256": "84cb3184be5d42fd67e484ea3d1de6f8913e36b0022508393a0835ba350f1c50"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/workers/tileWorker.ts?worker_file&type=module",
+      "servedSHA256": "5050519c4944a1d9cacbe881e94ee11e6b1e7603088e02ee19770055b001d88f"
+    },
+    {
+      "virtualId": "D:/Python/suntrail_threejs/src/workers/terrainNormalPacking.ts",
+      "servedSHA256": "77e85c7fdcec666185441c240aed3dfee276d098685f343a007781304ef3c296"
+    }
+  ]
+}
