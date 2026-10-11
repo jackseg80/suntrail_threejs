@@ -1,0 +1,5 @@
+{
+  "exitCode": 1,
+  "errors": ["copied fixture: timeout assigned but unused", "copied fixture: listeners should be const"],
+  "resolution": "Keep the fixture timer observable through a getter; declare listeners const. No product change. Recheck and rerun tests after this fixture edit."
+}

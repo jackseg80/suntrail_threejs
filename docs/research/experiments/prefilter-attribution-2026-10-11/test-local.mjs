@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+assert(!fs.existsSync('local-tests.json'),'Preserve tests');
+const result=spawnSync(process.execPath,['--test','gate.test.mjs','authorization.test.mjs'],{encoding:'utf8',windowsHide:true});
+fs.writeFileSync('local-tests.log',result.stdout+result.stderr,{flag:'wx'});
+const passed=Number(result.stdout.match(/^# pass (\d+)$/m)?.[1]),failed=Number(result.stdout.match(/^# fail (\d+)$/m)?.[1]);
+const receipt={at:new Date().toISOString(),exitCode:result.status,passed,failed};
+fs.writeFileSync('local-tests.json',JSON.stringify(receipt,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(receipt));
+if(result.status!==0)process.exitCode=1;
