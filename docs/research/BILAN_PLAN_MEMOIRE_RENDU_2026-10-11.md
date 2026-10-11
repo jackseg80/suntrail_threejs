@@ -25,17 +25,17 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 
 ## Position dans le plan initial
 
-| Étape du plan                            | Preuves et état                                                                                                                             | Ce qui reste ouvert                                                                                                                                                        |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 — Référence et attribution             | Référence conservée, diagnostics CPU/ressources, traces et PSS attribuées aux processus sur les périmètres mesurés                          | Attribution exhaustive des ressources uniques, uploads et pics ; séparation présentation GPU/CPU ; aucune comptabilité globale définitive                                  |
-| 1 bis — Affichage progressif prioritaire | Caméra et zoom 2D adoptés ; I/J non retenus ; prototype de continuité 2D→3D clos après deux gardes visuelles échouées sur trois             | Objectif global non qualifié ; ne pas relancer ce prototype inchangé                                                                                                       |
-| 2 — Dédupliquer le parent                | F réduit les appels de lecture ; E réduit les intervalles de calcul du relief dans 15 paires natives sur trois scènes                       | Aucun gain global régulier de fluidité/RAM ; pas de promotion. Les essais F historiques à horloge figée ne qualifient pas la navigation normale                            |
-| 3 — Buffer CPU et upload communs         | K supprime une représentation bitmap DEM éligible ; preuves locales, tests natifs prolongés et variante minimale corrigée                   | Les observations mémoire positives du premier prototype ne se transfèrent pas au lot minimal : deux paires corrigées montrent fluidité/PSS variables. K reste expérimental |
-| 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                                        | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
-| 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                                | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
-| 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                                | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
-| 7 — Formats et durée de vie              | Vraie chaîne et rendus validés localement ; rétention après restauration attribuée aux anciens uniformes ; contre-test de nettoyage positif | Raccorder le nettoyage au vrai pool et borner ses générations avant APK ; RG seul non promu, gain mémoire/fluidité natifs non acquis                                       |
-| 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                                          | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
+| Étape du plan                            | Preuves et état                                                                                                                          | Ce qui reste ouvert                                                                                                                                                        |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 — Référence et attribution             | Référence conservée, diagnostics CPU/ressources, traces et PSS attribuées aux processus sur les périmètres mesurés                       | Attribution exhaustive des ressources uniques, uploads et pics ; séparation présentation GPU/CPU ; aucune comptabilité globale définitive                                  |
+| 1 bis — Affichage progressif prioritaire | Caméra et zoom 2D adoptés ; I/J non retenus ; prototype de continuité 2D→3D clos après deux gardes visuelles échouées sur trois          | Objectif global non qualifié ; ne pas relancer ce prototype inchangé                                                                                                       |
+| 2 — Dédupliquer le parent                | F réduit les appels de lecture ; E réduit les intervalles de calcul du relief dans 15 paires natives sur trois scènes                    | Aucun gain global régulier de fluidité/RAM ; pas de promotion. Les essais F historiques à horloge figée ne qualifient pas la navigation normale                            |
+| 3 — Buffer CPU et upload communs         | K supprime une représentation bitmap DEM éligible ; preuves locales, tests natifs prolongés et variante minimale corrigée                | Les observations mémoire positives du premier prototype ne se transfèrent pas au lot minimal : deux paires corrigées montrent fluidité/PSS variables. K reste expérimental |
+| 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                                     | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
+| 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                             | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
+| 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                             | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
+| 7 — Formats et durée de vie              | Vraie chaîne validée ; nettoyage raccordé au vrai pool dans un candidat à quatre slots par matériau ; rétention RG éliminée dans le banc | Préparer l'assemblage Diagnostic puis qualifier sur appareil ; ombres complètes, gain mémoire/fluidité natifs non acquis                                                   |
+| 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                                       | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
 
 Ce tableau décrit l’avancement des expériences, pas un pourcentage de livraison.
 Une piste évaluée et écartée n’est pas une optimisation livrée. Les étapes
@@ -150,6 +150,17 @@ relancer toutes les campagnes des candidats abandonnés. Le plan complet reste
 ouvert ; les lots caméra/zoom 2D sont clos et les preuves antérieures conservées.
 
 ## Conservation et sources
+
+Le candidat suivant raccorde le nettoyage à `materialPool.ts`, avec quatre slots
+de samplers partagés par matériau et aucune liste de générations. Dix cycles et
+652 assertions passent ; les buffers RG retenus après cinq restaurations passent
+de 2,5 Mio à zéro dans le banc, sans destruction complète du renderer. Cinq paires
+de terrain, cinq de profondeur directe et deux de 2D sont exactes. Les samplers
+des matériaux réutilisés et les clés de programmes sont conservés ; aucun code
+produit ni dépendance n'est modifié. La prochaine étape est l'assemblage Diagnostic
+local et sa vérification avant un test A53 autorisé. Voir
+`NORMALES_POOL_SAMPLERS_BORNE_LOCAL_2026-10-11.md`. Les ombres complètes et les
+mesures de mémoire/fluidité natives restent ouvertes.
 
 Base du bilan : `3fedf3c8f6129dedb5d2cee446413138fededd0e`. La revue vérifie
 que `src/` est inchangé depuis le commit du zoom adopté, les empreintes des

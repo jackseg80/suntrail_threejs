@@ -1,0 +1,794 @@
+[
+  {
+    "file": "HANDOFF.md",
+    "source": "HANDOFF.md",
+    "sha256": "71e5db2ac19026cba97863ad2b5c9e8d48ed45c9b2eed3d01e3b7ae7323e9d44",
+    "rawSHA256": "71e5db2ac19026cba97863ad2b5c9e8d48ed45c9b2eed3d01e3b7ae7323e9d44",
+    "bytes": 2162,
+    "rawBytes": 2162,
+    "encoding": "plain"
+  },
+  {
+    "file": "archive.mjs",
+    "source": "archive.mjs",
+    "sha256": "cf21f999ddf11f8ee82d4583871ed5300eaaf052c8f16042b174b5574bd862cb",
+    "rawSHA256": "cf21f999ddf11f8ee82d4583871ed5300eaaf052c8f16042b174b5574bd862cb",
+    "bytes": 1559,
+    "rawBytes": 1559,
+    "encoding": "plain"
+  },
+  {
+    "file": "bootstrap.mjs",
+    "source": "bootstrap.mjs",
+    "sha256": "f57619bd4a8069d49fb563059098347488aa5455b6257eee774795d033b7109f",
+    "rawSHA256": "f57619bd4a8069d49fb563059098347488aa5455b6257eee774795d033b7109f",
+    "bytes": 1446,
+    "rawBytes": 1446,
+    "encoding": "plain"
+  },
+  {
+    "file": "boundaries.mjs",
+    "source": "boundaries.mjs",
+    "sha256": "5bc8d7ea98acd5644d6e524c01cc22a694b00c4ec512e95ffdb0d7c70232c03a",
+    "rawSHA256": "5bc8d7ea98acd5644d6e524c01cc22a694b00c4ec512e95ffdb0d7c70232c03a",
+    "bytes": 500,
+    "rawBytes": 500,
+    "encoding": "plain"
+  },
+  {
+    "file": "candidate/src/modules/materialPool.ts",
+    "source": "candidate/src/modules/materialPool.ts",
+    "sha256": "60ef2820594f7a6d76b7a5212ce55c74239aaa2beb72c3d8d9c3d259a2cd1818",
+    "rawSHA256": "60ef2820594f7a6d76b7a5212ce55c74239aaa2beb72c3d8d9c3d259a2cd1818",
+    "bytes": 7392,
+    "rawBytes": 7392,
+    "encoding": "plain"
+  },
+  {
+    "file": "commit.mjs",
+    "source": "commit.mjs",
+    "sha256": "4a47eeea829a3c4e70f019aafe5627d7589c9fa2917d04021757c1cd7f3ba954",
+    "rawSHA256": "4a47eeea829a3c4e70f019aafe5627d7589c9fa2917d04021757c1cd7f3ba954",
+    "bytes": 2535,
+    "rawBytes": 2535,
+    "encoding": "plain"
+  },
+  {
+    "file": "eslint.config.mjs",
+    "source": "eslint.config.mjs",
+    "sha256": "8a2f55598b64618cbbb737e9b0e73fcbb59c0f66c6555768180c3a5542d421d0",
+    "rawSHA256": "8a2f55598b64618cbbb737e9b0e73fcbb59c0f66c6555768180c3a5542d421d0",
+    "bytes": 668,
+    "rawBytes": 668,
+    "encoding": "plain"
+  },
+  {
+    "file": "final-tools-quality.json.gz",
+    "source": "final-tools-quality.json",
+    "sha256": "b731d46647d7641b7c4337c169c59ba2bf3f718a57448dffca2f8002ab66d876",
+    "rawSHA256": "be3d397cc2433aeeb35ac60be1f04c9972cba3b7a1922cc1d548860bda70390c",
+    "bytes": 265,
+    "rawBytes": 920,
+    "encoding": "gzip"
+  },
+  {
+    "file": "finalize.mjs",
+    "source": "finalize.mjs",
+    "sha256": "8bc0be17569016bb8a0aa61653f9c15b43ef77c18e9524d02e03453049f9a95a",
+    "rawSHA256": "8bc0be17569016bb8a0aa61653f9c15b43ef77c18e9524d02e03453049f9a95a",
+    "bytes": 3549,
+    "rawBytes": 3549,
+    "encoding": "plain"
+  },
+  {
+    "file": "fixture-loader.mjs",
+    "source": "fixture-loader.mjs",
+    "sha256": "f15840bc530bbbd2dafb2107879e89504a6ea817b9e8d65e49185eb2ccb2b8c6",
+    "rawSHA256": "f15840bc530bbbd2dafb2107879e89504a6ea817b9e8d65e49185eb2ccb2b8c6",
+    "bytes": 730,
+    "rawBytes": 730,
+    "encoding": "plain"
+  },
+  {
+    "file": "fixture-state.mjs",
+    "source": "fixture-state.mjs",
+    "sha256": "311ee4193887cc87c5138eef26cca43b0c3a98b82361422870aa9884b7a2967d",
+    "rawSHA256": "311ee4193887cc87c5138eef26cca43b0c3a98b82361422870aa9884b7a2967d",
+    "bytes": 459,
+    "rawBytes": 459,
+    "encoding": "plain"
+  },
+  {
+    "file": "fixture.html",
+    "source": "fixture.html",
+    "sha256": "f74d18192aab4534509c2838646b0895486df8d25e6eb9c8daeb29ea24ea25ad",
+    "rawSHA256": "f74d18192aab4534509c2838646b0895486df8d25e6eb9c8daeb29ea24ea25ad",
+    "bytes": 143,
+    "rawBytes": 143,
+    "encoding": "plain"
+  },
+  {
+    "file": "fixture.mjs",
+    "source": "fixture.mjs",
+    "sha256": "d44329940c6dc3f50765f6adc060821b2c47bb4d3561d2a65d28e4c1ee4d9695",
+    "rawSHA256": "d44329940c6dc3f50765f6adc060821b2c47bb4d3561d2a65d28e4c1ee4d9695",
+    "bytes": 22857,
+    "rawBytes": 22857,
+    "encoding": "plain"
+  },
+  {
+    "file": "format.mjs",
+    "source": "format.mjs",
+    "sha256": "11edc39896bfb563e5ce987e3e972c19399c15fdf97851cf22f80e9e5f094a99",
+    "rawSHA256": "11edc39896bfb563e5ce987e3e972c19399c15fdf97851cf22f80e9e5f094a99",
+    "bytes": 1194,
+    "rawBytes": 1194,
+    "encoding": "plain"
+  },
+  {
+    "file": "overlay.mjs",
+    "source": "overlay.mjs",
+    "sha256": "b49d6bcf96e1deb73ebf1e7e744268e30ec2e9f01af71008727d17cfd6ff59e1",
+    "rawSHA256": "b49d6bcf96e1deb73ebf1e7e744268e30ec2e9f01af71008727d17cfd6ff59e1",
+    "bytes": 3169,
+    "rawBytes": 3169,
+    "encoding": "plain"
+  },
+  {
+    "file": "pool-v1/bootstrap.mjs.gz",
+    "source": "pool-v1/bootstrap.mjs",
+    "sha256": "dbfe3ad68ebdcd1db43716a7538e6a7196e8cad0f1478aefb302196346d6c754",
+    "rawSHA256": "f57619bd4a8069d49fb563059098347488aa5455b6257eee774795d033b7109f",
+    "bytes": 558,
+    "rawBytes": 1446,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/boundaries.mjs.gz",
+    "source": "pool-v1/boundaries.mjs",
+    "sha256": "b179437396bc42392a2e85a0065d0855f0eaabd8559cddf5179e0875568614c8",
+    "rawSHA256": "5bc8d7ea98acd5644d6e524c01cc22a694b00c4ec512e95ffdb0d7c70232c03a",
+    "bytes": 271,
+    "rawBytes": 500,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/failure.json.gz",
+    "source": "pool-v1/failure.json",
+    "sha256": "a0efa4a482b7d45be99220fddb1454019334ecac3f43f05464702ebd217d2bc3",
+    "rawSHA256": "f8512022d60d75ff6d4374fd8116a7580305c55af11f5ff985b3ae9d8d15e215",
+    "bytes": 860,
+    "rawBytes": 2263,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/fixture-loader.mjs.gz",
+    "source": "pool-v1/fixture-loader.mjs",
+    "sha256": "4a6886611555e83840e298d92216057874188e005012fa35d4624aa7a6f710e5",
+    "rawSHA256": "f15840bc530bbbd2dafb2107879e89504a6ea817b9e8d65e49185eb2ccb2b8c6",
+    "bytes": 393,
+    "rawBytes": 730,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/fixture-state.mjs.gz",
+    "source": "pool-v1/fixture-state.mjs",
+    "sha256": "7044e1a4656eb5e2ca7dadb2f0d301974d08e9168fb1d64848413aaef521f768",
+    "rawSHA256": "311ee4193887cc87c5138eef26cca43b0c3a98b82361422870aa9884b7a2967d",
+    "bytes": 278,
+    "rawBytes": 459,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/fixture.html.gz",
+    "source": "pool-v1/fixture.html",
+    "sha256": "e1c181ed5d14c0eeabf04bc936d1bb2f4e75b0bc9e4f497d77317cb628ef84eb",
+    "rawSHA256": "f74d18192aab4534509c2838646b0895486df8d25e6eb9c8daeb29ea24ea25ad",
+    "bytes": 132,
+    "rawBytes": 143,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/fixture.mjs.gz",
+    "source": "pool-v1/fixture.mjs",
+    "sha256": "a50c8706ea647afee520b6c7ff234378a28c7796bb86a3fca66e9c5e7065dc30",
+    "rawSHA256": "841397d4391a11bea995b41ee13670652791a7fcc4b79247f7a74a9c9128bab1",
+    "bytes": 6262,
+    "rawBytes": 22519,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/materialPool.ts.gz",
+    "source": "pool-v1/materialPool.ts",
+    "sha256": "75c4a7e171005b93973a1e7ed230c254fc3e70bf2eddcdb04ba8179bcb31ea7d",
+    "rawSHA256": "04e023c5803b439b5332bcaeb04c086c3a81389b2e5cb9c2b059e8aa14807350",
+    "bytes": 2033,
+    "rawBytes": 7361,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/overlay.mjs.gz",
+    "source": "pool-v1/overlay.mjs",
+    "sha256": "9f9603d766137cc789800f92c10bb126ba8b389acb2c98b3ef4ab42683d16f13",
+    "rawSHA256": "b49d6bcf96e1deb73ebf1e7e744268e30ec2e9f01af71008727d17cfd6ff59e1",
+    "bytes": 1063,
+    "rawBytes": 3169,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/pool.mjs.gz",
+    "source": "pool-v1/pool.mjs",
+    "sha256": "506a4f552d700faf1dc7f19a7ddf20e4891178b0a1948e5ddae2ef41863fb285",
+    "rawSHA256": "7b55fa7095d75ac7d4f90e6647bd6125b6a65dbaa18429f468d77ac607c72313",
+    "bytes": 2177,
+    "rawBytes": 6022,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/preflight.json.gz",
+    "source": "pool-v1/preflight.json",
+    "sha256": "0ce87098e6dd6204338263b33d878447741a1ac68f17c8dbb6fc8d2f4d6b075e",
+    "rawSHA256": "cc88d4561b377bec373ae0c58ffbf678b00d56214077fc9c16d8a13bb536aa55",
+    "bytes": 883,
+    "rawBytes": 2875,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/prepare.mjs.gz",
+    "source": "pool-v1/prepare.mjs",
+    "sha256": "d20109ec76b5412f94bd452a798e5b6203a507e08513eb29d023a3cc2f5585ee",
+    "rawSHA256": "1eeab642f9a25085d9cfed324ec2e8ae9191602ae42ae0b4e708a13af65aba10",
+    "bytes": 1703,
+    "rawBytes": 4704,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v1/source-manifest.json.gz",
+    "source": "pool-v1/source-manifest.json",
+    "sha256": "a31b43e3ab5dc948212a26a67e5d4df81cb46fc6083967535bb23375b56c2630",
+    "rawSHA256": "07da27c2f9d8e67caa907effae97ff67b170a17c6cb9ef33d6ff99cb1614c562",
+    "bytes": 188,
+    "rawBytes": 221,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/bootstrap.mjs.gz",
+    "source": "pool-v2/bootstrap.mjs",
+    "sha256": "dbfe3ad68ebdcd1db43716a7538e6a7196e8cad0f1478aefb302196346d6c754",
+    "rawSHA256": "f57619bd4a8069d49fb563059098347488aa5455b6257eee774795d033b7109f",
+    "bytes": 558,
+    "rawBytes": 1446,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/boundaries.mjs.gz",
+    "source": "pool-v2/boundaries.mjs",
+    "sha256": "b179437396bc42392a2e85a0065d0855f0eaabd8559cddf5179e0875568614c8",
+    "rawSHA256": "5bc8d7ea98acd5644d6e524c01cc22a694b00c4ec512e95ffdb0d7c70232c03a",
+    "bytes": 271,
+    "rawBytes": 500,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/failure.json.gz",
+    "source": "pool-v2/failure.json",
+    "sha256": "44e895a0506cab2643cb2df719c6d53769121e0720a9a2a6dc2aa0537195e105",
+    "rawSHA256": "9f560af70fed8371264b2202285f36b282662ee59fb8bbb59ed2c1cbebdc66d7",
+    "bytes": 1367,
+    "rawBytes": 6602,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/fixture-loader.mjs.gz",
+    "source": "pool-v2/fixture-loader.mjs",
+    "sha256": "4a6886611555e83840e298d92216057874188e005012fa35d4624aa7a6f710e5",
+    "rawSHA256": "f15840bc530bbbd2dafb2107879e89504a6ea817b9e8d65e49185eb2ccb2b8c6",
+    "bytes": 393,
+    "rawBytes": 730,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/fixture-state.mjs.gz",
+    "source": "pool-v2/fixture-state.mjs",
+    "sha256": "7044e1a4656eb5e2ca7dadb2f0d301974d08e9168fb1d64848413aaef521f768",
+    "rawSHA256": "311ee4193887cc87c5138eef26cca43b0c3a98b82361422870aa9884b7a2967d",
+    "bytes": 278,
+    "rawBytes": 459,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/fixture.html.gz",
+    "source": "pool-v2/fixture.html",
+    "sha256": "e1c181ed5d14c0eeabf04bc936d1bb2f4e75b0bc9e4f497d77317cb628ef84eb",
+    "rawSHA256": "f74d18192aab4534509c2838646b0895486df8d25e6eb9c8daeb29ea24ea25ad",
+    "bytes": 132,
+    "rawBytes": 143,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/fixture.mjs.gz",
+    "source": "pool-v2/fixture.mjs",
+    "sha256": "0f2c2ea5a1af6416683680e9145e2f3e109820b5f2af491cabcf4a97a65b75c8",
+    "rawSHA256": "4e80cede2e28c7cfe5b5c1e7ed8139ebf1f61c7b7a156c2ced17ff3094b51ddb",
+    "bytes": 6342,
+    "rawBytes": 22786,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/materialPool.ts.gz",
+    "source": "pool-v2/materialPool.ts",
+    "sha256": "c21b436aa843eac3ed465b057bed2c5efbcf8b8448311b99f13160a22771cc2b",
+    "rawSHA256": "3d8f45512ae84de408e25fb27087c0c17c5990911f1ae58c8c22592ddf30fe32",
+    "bytes": 2039,
+    "rawBytes": 7395,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/overlay.mjs.gz",
+    "source": "pool-v2/overlay.mjs",
+    "sha256": "9f9603d766137cc789800f92c10bb126ba8b389acb2c98b3ef4ab42683d16f13",
+    "rawSHA256": "b49d6bcf96e1deb73ebf1e7e744268e30ec2e9f01af71008727d17cfd6ff59e1",
+    "bytes": 1063,
+    "rawBytes": 3169,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/pool.mjs.gz",
+    "source": "pool-v2/pool.mjs",
+    "sha256": "839585312f87a3100ef985b1a017fef95c1736454dda2222ca82325caeb299cb",
+    "rawSHA256": "7b62ad848ba707bf21394657bd129f06275e73feaa40fbc1fed719e9f7b1e494",
+    "bytes": 2292,
+    "rawBytes": 6447,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/preflight.json.gz",
+    "source": "pool-v2/preflight.json",
+    "sha256": "74cee768db26c27b8aa25abb2f0e833702698103cacb41f33f3dc4dee50ee214",
+    "rawSHA256": "04c32ff2a851ac0685306eff9f679f30aac27cedffbb6483f785eb665abd37f6",
+    "bytes": 885,
+    "rawBytes": 2875,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/prepare.mjs.gz",
+    "source": "pool-v2/prepare.mjs",
+    "sha256": "d20109ec76b5412f94bd452a798e5b6203a507e08513eb29d023a3cc2f5585ee",
+    "rawSHA256": "1eeab642f9a25085d9cfed324ec2e8ae9191602ae42ae0b4e708a13af65aba10",
+    "bytes": 1703,
+    "rawBytes": 4704,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v2/source-manifest.json.gz",
+    "source": "pool-v2/source-manifest.json",
+    "sha256": "3e78690aa29b7c9a644ff11d2b6d0274ab7b0fc23671b27d8cb6e8a113c5f28d",
+    "rawSHA256": "85f1223e2fbae8fff10e1b5eb5b612e52728c3740d14aba74ef43073801c0aad",
+    "bytes": 188,
+    "rawBytes": 221,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/bootstrap.mjs.gz",
+    "source": "pool-v3/bootstrap.mjs",
+    "sha256": "dbfe3ad68ebdcd1db43716a7538e6a7196e8cad0f1478aefb302196346d6c754",
+    "rawSHA256": "f57619bd4a8069d49fb563059098347488aa5455b6257eee774795d033b7109f",
+    "bytes": 558,
+    "rawBytes": 1446,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/boundaries.mjs.gz",
+    "source": "pool-v3/boundaries.mjs",
+    "sha256": "b179437396bc42392a2e85a0065d0855f0eaabd8559cddf5179e0875568614c8",
+    "rawSHA256": "5bc8d7ea98acd5644d6e524c01cc22a694b00c4ec512e95ffdb0d7c70232c03a",
+    "bytes": 271,
+    "rawBytes": 500,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/candidate-cycle-1.json.gz",
+    "source": "pool-v3/candidate-cycle-1.json",
+    "sha256": "0dda8cc7099b740faa55f585ae6be59c76231c000d4e0c608fc0c3c3b74b22b7",
+    "rawSHA256": "b12f0c7b6d5d2db6ca74089e0439ef30bc3f0a8238703d891cc359d624ebd4d8",
+    "bytes": 895,
+    "rawBytes": 5139,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/candidate-cycle-2.json.gz",
+    "source": "pool-v3/candidate-cycle-2.json",
+    "sha256": "56e1a7e39b5b530d99f9c7428a046c209b29988e88afb0a3ed7ab3ccdc6621d0",
+    "rawSHA256": "0e67c7883298c0a8e602c6a7bf4c9745aaf5efcea166c2ea6f283635e163ed60",
+    "bytes": 870,
+    "rawBytes": 5087,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/candidate-cycle-3.json.gz",
+    "source": "pool-v3/candidate-cycle-3.json",
+    "sha256": "85e2eb8eba2108d313ce663115aec3d574b99579df09d30f9c098ba751862e32",
+    "rawSHA256": "117680f16e3ffb9eb90e21402cab3b0f26dede71769042d4e3ccf469c511689e",
+    "bytes": 886,
+    "rawBytes": 5123,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/candidate-cycle-4.json.gz",
+    "source": "pool-v3/candidate-cycle-4.json",
+    "sha256": "29cfd5cefdf0933d178e643ca547c4731c4a4b0ad1f2611f79ac0ad4d4730bde",
+    "rawSHA256": "55e033efd3200eed7e63a0fba27e9320097898c800d52bd5e30a6fcc70769bc6",
+    "bytes": 873,
+    "rawBytes": 5123,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/candidate-cycle-5.json.gz",
+    "source": "pool-v3/candidate-cycle-5.json",
+    "sha256": "306112f608d10f7302d6bb5e4cdb1a20dec6d2846e20d7a62e617fd383c1c0cc",
+    "rawSHA256": "ce156394aeb2196df9bc461a17a1a36513cf68297abe6f2eaca34fba0611fa1a",
+    "bytes": 896,
+    "rawBytes": 5141,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/candidate-results.json.gz",
+    "source": "pool-v3/candidate-results.json",
+    "sha256": "ac2bdeb67327f1d46fc61a1bdf194455f1550e1ce4baeadaf60021bc4212117f",
+    "rawSHA256": "fa1f6a7adfcc297f05f40c6ed9bdb571bbb41f2c0307113be8fbc4297669b05a",
+    "bytes": 2751,
+    "rawBytes": 68264,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/fixture-loader.mjs.gz",
+    "source": "pool-v3/fixture-loader.mjs",
+    "sha256": "4a6886611555e83840e298d92216057874188e005012fa35d4624aa7a6f710e5",
+    "rawSHA256": "f15840bc530bbbd2dafb2107879e89504a6ea817b9e8d65e49185eb2ccb2b8c6",
+    "bytes": 393,
+    "rawBytes": 730,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/fixture-state.mjs.gz",
+    "source": "pool-v3/fixture-state.mjs",
+    "sha256": "7044e1a4656eb5e2ca7dadb2f0d301974d08e9168fb1d64848413aaef521f768",
+    "rawSHA256": "311ee4193887cc87c5138eef26cca43b0c3a98b82361422870aa9884b7a2967d",
+    "bytes": 278,
+    "rawBytes": 459,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/fixture.html.gz",
+    "source": "pool-v3/fixture.html",
+    "sha256": "e1c181ed5d14c0eeabf04bc936d1bb2f4e75b0bc9e4f497d77317cb628ef84eb",
+    "rawSHA256": "f74d18192aab4534509c2838646b0895486df8d25e6eb9c8daeb29ea24ea25ad",
+    "bytes": 132,
+    "rawBytes": 143,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/fixture.mjs.gz",
+    "source": "pool-v3/fixture.mjs",
+    "sha256": "3a71b5ef1952a4edff858831fe503b2f8158eb632cff709b8d21d4eea9fee450",
+    "rawSHA256": "7c52aa36cca7fe6b5a0f542886182be3da7e79aa48c3557b9674a0f99a9502be",
+    "bytes": 6391,
+    "rawBytes": 22908,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/materialPool.ts.gz",
+    "source": "pool-v3/materialPool.ts",
+    "sha256": "c21b436aa843eac3ed465b057bed2c5efbcf8b8448311b99f13160a22771cc2b",
+    "rawSHA256": "3d8f45512ae84de408e25fb27087c0c17c5990911f1ae58c8c22592ddf30fe32",
+    "bytes": 2039,
+    "rawBytes": 7395,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/overlay.mjs.gz",
+    "source": "pool-v3/overlay.mjs",
+    "sha256": "9f9603d766137cc789800f92c10bb126ba8b389acb2c98b3ef4ab42683d16f13",
+    "rawSHA256": "b49d6bcf96e1deb73ebf1e7e744268e30ec2e9f01af71008727d17cfd6ff59e1",
+    "bytes": 1063,
+    "rawBytes": 3169,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/pool.mjs.gz",
+    "source": "pool-v3/pool.mjs",
+    "sha256": "839585312f87a3100ef985b1a017fef95c1736454dda2222ca82325caeb299cb",
+    "rawSHA256": "7b62ad848ba707bf21394657bd129f06275e73feaa40fbc1fed719e9f7b1e494",
+    "bytes": 2292,
+    "rawBytes": 6447,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/preflight.json.gz",
+    "source": "pool-v3/preflight.json",
+    "sha256": "0bfc444357e8a60d9c43275daf984fd70624fb99dac4b33331a8f58cc962e993",
+    "rawSHA256": "c0b5ced9355b995cd64ea52dc466c1825b1ff7b2bb743273042c0fafddc9b532",
+    "bytes": 884,
+    "rawBytes": 2875,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/prepare.mjs.gz",
+    "source": "pool-v3/prepare.mjs",
+    "sha256": "d20109ec76b5412f94bd452a798e5b6203a507e08513eb29d023a3cc2f5585ee",
+    "rawSHA256": "1eeab642f9a25085d9cfed324ec2e8ae9191602ae42ae0b4e708a13af65aba10",
+    "bytes": 1703,
+    "rawBytes": 4704,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/qualification.json.gz",
+    "source": "pool-v3/qualification.json",
+    "sha256": "4959999ee2a4a4dac84a7968af52ab3388fc74777c5166920411c55591495a04",
+    "rawSHA256": "ca84bd0600b29635a19a97959605e8b511cf2f990e80cc82d37133f9c4839d3f",
+    "bytes": 875,
+    "rawBytes": 3251,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/reference-cycle-1.json.gz",
+    "source": "pool-v3/reference-cycle-1.json",
+    "sha256": "d5d1f1852edbe7e9648af0b67135e39acccaf80fb54feb9494c8104e3a2d004f",
+    "rawSHA256": "c9a17095735f56a41b67aef7eac7d8962ecfc8e93d5d68ecd9b957779cd5616a",
+    "bytes": 906,
+    "rawBytes": 5180,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/reference-cycle-2.json.gz",
+    "source": "pool-v3/reference-cycle-2.json",
+    "sha256": "28775754f2acb379f98c1a5074d44d4268a4f82a41870d225730ced7c235e33f",
+    "rawSHA256": "985cef0daff62c21719fa4d7174290bd5696e295080e8e07bc6f8276007dbbc0",
+    "bytes": 889,
+    "rawBytes": 5129,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/reference-cycle-3.json.gz",
+    "source": "pool-v3/reference-cycle-3.json",
+    "sha256": "d24baf7c523a66eaf0547023b872b00c7650f472ccaef2405d2661e31dde0b3b",
+    "rawSHA256": "e141d4e2b8b17f0a3da7028cafb1f49e13836ba817e0b689cc71d8b3deba7e2b",
+    "bytes": 885,
+    "rawBytes": 5093,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/reference-cycle-4.json.gz",
+    "source": "pool-v3/reference-cycle-4.json",
+    "sha256": "74ec0a81197610ecece078db61dfd8cc9993ef1a8ee8e83d1b425983dee4fa04",
+    "rawSHA256": "e2ae7859be83808845c36513620fb23d53a747259592c1048bc9c5914364d476",
+    "bytes": 880,
+    "rawBytes": 5095,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/reference-cycle-5.json.gz",
+    "source": "pool-v3/reference-cycle-5.json",
+    "sha256": "c9ec3f62143831859794dd3dceb08f9bb0ffb4c67ec01d95cc9de668075fd6e6",
+    "rawSHA256": "efc85658a180227ead757e2856578e039555ebaa332ece77a91148f13465d371",
+    "bytes": 874,
+    "rawBytes": 5077,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/reference-results.json.gz",
+    "source": "pool-v3/reference-results.json",
+    "sha256": "a2c6f3264ed82bd7fc433ec7243732050be622ea9d61ec3517e361a0e05c1815",
+    "rawSHA256": "a936980cad08c5a3b557dfcd2618b94537050afd8125b9926c0ed3605cb655a9",
+    "bytes": 2837,
+    "rawBytes": 68154,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool-v3/source-manifest.json.gz",
+    "source": "pool-v3/source-manifest.json",
+    "sha256": "3e78690aa29b7c9a644ff11d2b6d0274ab7b0fc23671b27d8cb6e8a113c5f28d",
+    "rawSHA256": "85f1223e2fbae8fff10e1b5eb5b612e52728c3740d14aba74ef43073801c0aad",
+    "bytes": 188,
+    "rawBytes": 221,
+    "encoding": "gzip"
+  },
+  {
+    "file": "pool.mjs",
+    "source": "pool.mjs",
+    "sha256": "758d16b30714d6d74ce0ac08d9efe89fb857b3f8966ad8c877a2b37d01f6dc8d",
+    "rawSHA256": "758d16b30714d6d74ce0ac08d9efe89fb857b3f8966ad8c877a2b37d01f6dc8d",
+    "bytes": 8828,
+    "rawBytes": 8828,
+    "encoding": "plain"
+  },
+  {
+    "file": "pool.test.ts",
+    "source": "pool.test.ts",
+    "sha256": "9fefd7f705e0b54ddc257ba5d80010853fe3e7b4a7fdfc01205647d2ff1c96db",
+    "rawSHA256": "9fefd7f705e0b54ddc257ba5d80010853fe3e7b4a7fdfc01205647d2ff1c96db",
+    "bytes": 8187,
+    "rawBytes": 8187,
+    "encoding": "plain"
+  },
+  {
+    "file": "prepare-browser.mjs",
+    "source": "prepare-browser.mjs",
+    "sha256": "05d6c32dabba0cc1668f57ea36da508464e7317feb4c3a3a339bc41911bff9d5",
+    "rawSHA256": "05d6c32dabba0cc1668f57ea36da508464e7317feb4c3a3a339bc41911bff9d5",
+    "bytes": 5199,
+    "rawBytes": 5199,
+    "encoding": "plain"
+  },
+  {
+    "file": "prepare.mjs",
+    "source": "prepare.mjs",
+    "sha256": "a919be673aa450581ddd660d6a267d23d8e80ca4cbec4b95b34e0f7a3cfe4754",
+    "rawSHA256": "a919be673aa450581ddd660d6a267d23d8e80ca4cbec4b95b34e0f7a3cfe4754",
+    "bytes": 5089,
+    "rawBytes": 5089,
+    "encoding": "plain"
+  },
+  {
+    "file": "preservation-before.json.gz",
+    "source": "preservation-before.json",
+    "sha256": "32e2591749c7ecf59c4d60eae90a303c72506f49b7e954c8e689651eda18262a",
+    "rawSHA256": "b9eae310dfc6637d53201267ce6ec87d289890faa67c8d1b2c29825274a45cbc",
+    "bytes": 9310,
+    "rawBytes": 37802,
+    "encoding": "gzip"
+  },
+  {
+    "file": "quality.json.gz",
+    "source": "quality.json",
+    "sha256": "369d4153da56179b7586d5121e912223dd2d18f0771fe45e24de8b23b1df1125",
+    "rawSHA256": "78d0c010549a56c1320e061dbd008e89036144fbbd7ee52d03c6db0d31cb982a",
+    "bytes": 347,
+    "rawBytes": 3422,
+    "encoding": "gzip"
+  },
+  {
+    "file": "review.json.gz",
+    "source": "review.json",
+    "sha256": "f8d840595e4a3575879a3d73aa1b816dcab1d6a2270f6caddb205f68f78f49b1",
+    "rawSHA256": "c93990dd34003d1d5376b0c619bc364856775f16d26368563ea4624f14bd9daf",
+    "bytes": 1453,
+    "rawBytes": 5414,
+    "encoding": "gzip"
+  },
+  {
+    "file": "review.mjs",
+    "source": "review.mjs",
+    "sha256": "871a66bfe52e53c24ab2b4d496e83cb8ef0cb6fe170a0f5aefc2558a47c61518",
+    "rawSHA256": "871a66bfe52e53c24ab2b4d496e83cb8ef0cb6fe170a0f5aefc2558a47c61518",
+    "bytes": 6468,
+    "rawBytes": 6468,
+    "encoding": "plain"
+  },
+  {
+    "file": "revise-types.mjs",
+    "source": "revise-types.mjs",
+    "sha256": "d6c8ef7b234234e01e0006cedeaeef0f962e04207aea6e95fbe9968ff6c17ad5",
+    "rawSHA256": "d6c8ef7b234234e01e0006cedeaeef0f962e04207aea6e95fbe9968ff6c17ad5",
+    "bytes": 1144,
+    "rawBytes": 1144,
+    "encoding": "plain"
+  },
+  {
+    "file": "source-manifest.json.gz",
+    "source": "source-manifest.json",
+    "sha256": "daee3c2881dd0681190e4ae18662d6e4aad506124f21e7854a3e552713061008",
+    "rawSHA256": "1ec4335afdb09938dda9b32e22fab5ccf491001fcebbabac89ebc81ee4864f34",
+    "bytes": 188,
+    "rawBytes": 221,
+    "encoding": "gzip"
+  },
+  {
+    "file": "test-source-pins.json.gz",
+    "source": "test-source-pins.json",
+    "sha256": "9fd6a357d72e2da0cd68059ee006f9fbece7c10c0418409712a2c38a26c3ca7b",
+    "rawSHA256": "92c21faa9ce230dadc8f6edd6bf9e3bc8920a76d95260cf783de9c63686ddb1a",
+    "bytes": 252,
+    "rawBytes": 387,
+    "encoding": "gzip"
+  },
+  {
+    "file": "tests-v1.json.gz",
+    "source": "tests-v1.json",
+    "sha256": "4e04946d6c2dc81b8b7e093f554038a797ba34f617bdfb4d455799c74b828e1c",
+    "rawSHA256": "9271fb009c6e178211d6c5478c9e0e14d14cd5fea0aae155c813244da179e607",
+    "bytes": 2269,
+    "rawBytes": 14183,
+    "encoding": "gzip"
+  },
+  {
+    "file": "tests-v2.json.gz",
+    "source": "tests-v2.json",
+    "sha256": "b4e64fb63d0ee98a08f2ad841a0f8fbaef7d25a4304702469d88fd62d6e9d118",
+    "rawSHA256": "9375fd3e05139e6f3cfc5a5418144bdd66190356782f864ada2d92e575606c29",
+    "bytes": 2328,
+    "rawBytes": 15225,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck-v1-materialPool.ts.gz",
+    "source": "typecheck-v1-materialPool.ts",
+    "sha256": "75c4a7e171005b93973a1e7ed230c254fc3e70bf2eddcdb04ba8179bcb31ea7d",
+    "rawSHA256": "04e023c5803b439b5332bcaeb04c086c3a81389b2e5cb9c2b059e8aa14807350",
+    "bytes": 2033,
+    "rawBytes": 7361,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck-v1-source-manifest.json.gz",
+    "source": "typecheck-v1-source-manifest.json",
+    "sha256": "a31b43e3ab5dc948212a26a67e5d4df81cb46fc6083967535bb23375b56c2630",
+    "rawSHA256": "07da27c2f9d8e67caa907effae97ff67b170a17c6cb9ef33d6ff99cb1614c562",
+    "bytes": 188,
+    "rawBytes": 221,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck-v1.json.gz",
+    "source": "typecheck-v1.json",
+    "sha256": "65d4e7a9efe08acfad4f6592027b0e61c212c5c63e45d4ed2b3d40b331c9bbc8",
+    "rawSHA256": "3adce09e4bcb2cd2a4ca16b77651ee0c3c60501cc797f6bdf39a283550cf5d74",
+    "bytes": 224,
+    "rawBytes": 279,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck-v2.json.gz",
+    "source": "typecheck-v2.json",
+    "sha256": "c5be520e88d4cce0b992c6b377d9096bcc1b075cb113206f178be8fa049fd647",
+    "rawSHA256": "5c4c1656eab49c6efc97cf0931cda95661e0196db8443ed3db36acfcb9a19a3b",
+    "bytes": 224,
+    "rawBytes": 279,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck-v3.json.gz",
+    "source": "typecheck-v3.json",
+    "sha256": "10c3a992782222edf7f3b4c0b98a19721e4ec6c0b2826ce3288554e5b5d88de2",
+    "rawSHA256": "a007711c8650609a22ee0f706e069ac576e874fe603e60d5830698e731e615e6",
+    "bytes": 88,
+    "rawBytes": 76,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck-v4.json.gz",
+    "source": "typecheck-v4.json",
+    "sha256": "14d3bec8f579e7cb8e3f4b3dfdd6020022d5479523777ce0e03d2295d99eac0c",
+    "rawSHA256": "5ae6768fa49fcfb90691385308f3ece89f1b8d2170094d4c57b7a39bb787becf",
+    "bytes": 88,
+    "rawBytes": 76,
+    "encoding": "gzip"
+  },
+  {
+    "file": "typecheck.mjs",
+    "source": "typecheck.mjs",
+    "sha256": "63f06d52c50bcdc11be6817ff42297a71a045e5b020e0802809f6a449617d7f5",
+    "rawSHA256": "63f06d52c50bcdc11be6817ff42297a71a045e5b020e0802809f6a449617d7f5",
+    "bytes": 1744,
+    "rawBytes": 1744,
+    "encoding": "plain"
+  },
+  {
+    "file": "vitest.config.mjs",
+    "source": "vitest.config.mjs",
+    "sha256": "4c3e5013ce0dcbb26e9d31fbea0820f136f365489bbf1536d6c3f756ae9a252f",
+    "rawSHA256": "4c3e5013ce0dcbb26e9d31fbea0820f136f365489bbf1536d6c3f756ae9a252f",
+    "bytes": 534,
+    "rawBytes": 534,
+    "encoding": "plain"
+  },
+  {
+    "file": "qualification-final.json",
+    "source": "qualification-final.json",
+    "sha256": "4ca1c78f6c5e8119bace012132399726afa65b819a278d9898d12f3418ebe7b5",
+    "rawSHA256": "4ca1c78f6c5e8119bace012132399726afa65b819a278d9898d12f3418ebe7b5",
+    "bytes": 1660,
+    "rawBytes": 1660,
+    "encoding": "plain"
+  }
+]
