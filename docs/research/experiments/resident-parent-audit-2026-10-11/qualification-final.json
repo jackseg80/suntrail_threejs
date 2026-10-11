@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-11T11:04:57.302Z",
+  "decision": "AUDIT_COMPLETE_REJECT_DIRECT_PARENT_LOOKUP_REQUIRE_VIRTUAL_CHILD_CONTRACT",
+  "checks": {
+    "numericalGuardsPassed": true,
+    "inputSourcesUnchanged": true,
+    "countsReconciled": true,
+    "uniqueBufferPrimitiveChecksPassed": true,
+    "sourceIdenticalToAcceptedZoom": true,
+    "noApplicationChange": true,
+    "fiveGitWorkspacesPreserved": true,
+    "indexEmpty": true,
+    "scopedLocalChecksPassed": true,
+    "rejectedAttemptPreserved": true
+  },
+  "limits": [
+    "8x8 synthetic fixtures, exaggeration 1, no z15+ caller adapter",
+    "No live scene identity census, PSS, GPU equivalence or native performance",
+    "Application owner lifetime and cancellation not implemented or qualified",
+    "Global check not green: seven historical formatting errors"
+  ],
+  "next": "One CPU-only source descriptor prototype, byte budget and owner lifetime tests; keep current renderer unchanged. GPU equivalence and native performance remain separate gates.",
+  "deviceRequiredForNextLocalStep": false
+}

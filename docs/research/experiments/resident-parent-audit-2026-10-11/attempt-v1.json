@@ -1,0 +1,8 @@
+{
+  "attempt": "audit-v1-rejected.mjs",
+  "exitCode": 1,
+  "failedGuard": "Exact normal-map bytes at audit.mjs line 93",
+  "observedDifference": "Multiple red components 127 versus 128; mathematically equivalent weighted source interpolation changed Float64 results near normal encoding half-rounding.",
+  "resolution": "Preserve nested interpolation operation order of the source resampler in v2. Keep strict normal byte equivalence; no threshold relaxation and no application changes.",
+  "scope": "Local synthetic audit, not a native campaign or application failure. v1 stops at the failed guard before recording an aggregate result."
+}

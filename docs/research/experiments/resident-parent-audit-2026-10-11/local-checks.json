@@ -1,0 +1,58 @@
+{
+  "at": "2026-10-11T11:04:57.298Z",
+  "receipts": [
+    {
+      "command": "node",
+      "args": [
+        "--check",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/audit.mjs"
+      ],
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "command": "node",
+      "args": [
+        "--check",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/finalize.mjs"
+      ],
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "command": "node",
+      "args": [
+        "--check",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/commit.mjs"
+      ],
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "command": "node",
+      "args": [
+        "D:/Python/suntrail_threejs/node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/audit.mjs",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/finalize.mjs",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/commit.mjs",
+        "D:/Python/suntrail_threejs/docs/research/PARTAGE_DEM_PARENT_AUDIT_LOCAL_2026-10-11.md"
+      ],
+      "exitCode": 0,
+      "output": "Checking formatting...\nAll matched files use Prettier code style!\n"
+    },
+    {
+      "command": "node",
+      "args": [
+        "D:/Python/suntrail_threejs/node_modules/eslint/bin/eslint.js",
+        "--no-ignore",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/audit.mjs",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/finalize.mjs",
+        "D:\\Python\\suntrail_threejs\\outputs\\progressive-terrain\\resident-parent-audit-local-2026-10-11/commit.mjs"
+      ],
+      "exitCode": 0,
+      "output": ""
+    }
+  ],
+  "globalCheck": "Not rerun: source unchanged; seven pre-existing formatting errors remain, no global green claimed."
+}

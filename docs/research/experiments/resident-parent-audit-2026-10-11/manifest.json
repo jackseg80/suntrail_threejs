@@ -1,0 +1,52 @@
+[
+  {
+    "file": "audit.mjs",
+    "bytes": 9086,
+    "sha256": "62feaec218c475d832e016ba805473912aa63d8a7d87a32da266cdc4d73959d4"
+  },
+  {
+    "file": "audit-v1-rejected.mjs",
+    "bytes": 8745,
+    "sha256": "bd884bad27b523354716920e17e5dcc3b1b0c783e11cea02db963fa0c613f7ab"
+  },
+  {
+    "file": "attempt-v1.json",
+    "bytes": 640,
+    "sha256": "d80c2467433e88dce45dc7f364f3d89a47ee25ee876d128c5ba044469c1cd4ba"
+  },
+  {
+    "file": "results.json",
+    "bytes": 9251,
+    "sha256": "b1e515e803e10fef7d6a4ae30fce6be9df830f5794421e435bf4e557a51e9e40"
+  },
+  {
+    "file": "additional-source-pins.json",
+    "bytes": 647,
+    "sha256": "2a80864181828f05e7e6821256fc6fa6eda80ae3149ea92425aebca4ea1448c0"
+  },
+  {
+    "file": "local-checks.json",
+    "bytes": 2193,
+    "sha256": "13b8d02e4b0102e81307f868e8f5f644591b72f7551f1ab06109e9627e70f755"
+  },
+  {
+    "file": "qualification-final.json",
+    "bytes": 1056,
+    "sha256": "ccbed58e52704aed190d3c62a14fa78e27fea5e7fd791666e3551bb1a04d084c"
+  },
+  {
+    "file": "finalize.mjs",
+    "bytes": 5591,
+    "sha256": "6114d791c90bd98bd9c0da89b79c4a5b4c3743bf5bca99774144fa9bb06592cc"
+  },
+  {
+    "file": "commit.mjs",
+    "bytes": 2687,
+    "sha256": "55ee4ec17dad09a062e7a553f446aede512f5b8e4b053ef793c51af8316efee0"
+  },
+  {
+    "file": "HANDOFF.md",
+    "bytes": 1965,
+    "sha256": "8e2bcd8dc902ad0289c766f1d4970e9c11fef0e9e00f45d7bd51cd4f141694d9"
+  }
+]
