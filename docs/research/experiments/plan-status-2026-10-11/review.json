@@ -1,0 +1,178 @@
+{
+  "at": "2026-10-11T10:06:00.815Z",
+  "baseHEAD": "3fedf3c8f6129dedb5d2cee446413138fededd0e",
+  "engine": "Three.js",
+  "locallyAdopted": [
+    "camera-convergence",
+    "loaded-2d-zoom-continuity"
+  ],
+  "solarScope": "Synchronous point probe only; M opt-in outside main, no global adoption",
+  "globalPlanCompleted": false,
+  "globalPerformanceQualified": false,
+  "steps": [
+    {
+      "id": "1",
+      "status": "PARTIAL_ATTRIBUTION_NO_GLOBAL_MEMORY_PROOF"
+    },
+    {
+      "id": "1bis",
+      "status": "2D_ZOOM_ADOPTED_3D_CONTINUITY_UNQUALIFIED"
+    },
+    {
+      "id": "2",
+      "status": "F_E_STUDIED_NOT_PROMOTED"
+    },
+    {
+      "id": "3",
+      "status": "K_STUDIED_MINIMAL_NATIVE_GAIN_VARIABLE_NOT_PROMOTED"
+    },
+    {
+      "id": "4",
+      "status": "RESIDENT_SOURCE_SHARING_NOT_QUALIFIED_IN_REVIEWED_EVIDENCE"
+    },
+    {
+      "id": "5",
+      "status": "L_LOCAL_M_SOLAR_NATIVE_OPT_IN_NOT_MAIN"
+    },
+    {
+      "id": "6",
+      "status": "CONDITIONAL_GPU_POOL_NO_QUALIFIED_PROTOTYPE_FOUND"
+    },
+    {
+      "id": "7",
+      "status": "ENCODING_PRESENT_PHYSICAL_FORMAT_AND_LIFETIMES_OPEN"
+    },
+    {
+      "id": "8",
+      "status": "CONDITIONAL_GPU_UPLOAD_DUPLICATION_NOT_QUALIFIED"
+    }
+  ],
+  "checks": {
+    "sourceTreeUnchangedSinceAcceptedZoomCommit": true,
+    "cameraSourceHashesExact": true,
+    "qualificationsStillConsistent": true,
+    "previousEarlySeriesClosed": true,
+    "fiveWorkspacesPreserved": true,
+    "unrelatedPlanAndRoadmapPreserved": true,
+    "indexEmptyBeforeOwnedCommit": true,
+    "noDeviceAccess": true,
+    "noAPKOrPackCreated": true
+  },
+  "evidence": [
+    {
+      "file": "D:/Python/suntrail_threejs/docs/plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md",
+      "bytes": 11066,
+      "sha256": "0f082a5f39aa83845c69a3a549fbde1404e3e7f7f94cbc694fbc5a301d94ebcc"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/docs/research/CESIUM_INSPIRED_MEMORY_AUDIT_2026-10-01.md",
+      "bytes": 19411,
+      "sha256": "b725591c116b9482d9f733b48d576a45a4e7f78d6b37a83d290bbbfb4af3ba1d"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/progressive-terrain/suntrail_threejs/docs/research/A53_FULL_PACK_NAVIGATION_RESULTS_2026-10-02.md",
+      "bytes": 9178,
+      "sha256": "b73e2a1763174bdce4c99b6e34651ee84360635c18b4e44a53ebf81c6f3567f9"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/progressive-terrain/suntrail_threejs/docs/research/A53_PARENT_READS_RESULTS_2026-10-02.md",
+      "bytes": 8460,
+      "sha256": "05253f072ebc97bfc918f0dba1b1a37409217f6e0ead06b8a321655893152ba3"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/progressive-terrain/suntrail_threejs/docs/research/LIGHT_PREVIEW_CONTENTION_RESULTS_2026-10-03.md",
+      "bytes": 9332,
+      "sha256": "b6352720123f08bfc6cdfca2e2bb3a5ccbbe3cb6eaa0519ae1064fd1497d7f06"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/progressive-terrain/suntrail_threejs/docs/research/SHARED_ELEVATION_UPLOAD_RESULTS_2026-10-03.md",
+      "bytes": 8636,
+      "sha256": "a4f0335f78dc3266485f27b2acf178cd1457abae69f0e381a224bfd4f9b651fc"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/progressive-terrain/suntrail_threejs/docs/research/CPU_UPLOAD_A53_SOAK_RESULTS_2026-10-03.md",
+      "bytes": 10650,
+      "sha256": "bdae96f3f8811203b5104911acae55f52901b12701d0fec5c5171464da055eb5"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/elevation-upload-minimal/suntrail_threejs/docs/research/CPU_UPLOAD_MINIMAL_PREFETCH_A53_RESULTS_2026-10-04.md",
+      "bytes": 8317,
+      "sha256": "4fd38270297fe8fa70fb0eee75efd928ceee1e4f7cc1a4d2b0bfb4c827284188"
+    },
+    {
+      "file": "C:/Users/jacks/.codex/worktrees/prepared-sampler/suntrail_threejs/docs/research/PREPARED_TERRAIN_SAMPLER_APP_RESULTS_2026-10-05.md",
+      "bytes": 8906,
+      "sha256": "dacb5c13ed22599d59ef3b005f0988338c344f07d8d943be779bf8d8f6851e29"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/solar-envelope-integration-2026-10-08/BILAN_DECISION_ET_INTEGRATION.md",
+      "bytes": 6149,
+      "sha256": "8a3c0a7a6e19b9e0427ec0b4ca8e104fdd63193cdd1f6960b83eb33561b770d4"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/solar-envelope-prepared-long-a53-2026-10-09/BILAN_ET_REPRISE.md",
+      "bytes": 7389,
+      "sha256": "6c18fb27f09761f3ddc55fffd1183f799d915553bda50166de057de9efb04fe0"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/solar-envelope-prepared-long-a53-2026-10-09/qualification-final.json",
+      "bytes": 4591,
+      "sha256": "cef34e96c3092b02334bedf96f88991aee515193e1361139b0c2871ad5a106a5"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-camera-main-integration-2026-10-10/BILAN_COMMIT_ET_REPRISE.md",
+      "bytes": 2342,
+      "sha256": "5aa4d0531d3dc5998f64c0247bb2ad9937a5c150bd5c8cfcf186d18515fd252a"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-camera-main-integration-2026-10-10/qualification-final.json",
+      "bytes": 17530,
+      "sha256": "020dd16d231de211afc56982da3e58c76fb74fc9650e27ff9a868442ce18d80c"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-zoom-in-continuity-main-integration-2026-10-10/qualification-final.json",
+      "bytes": 6556,
+      "sha256": "47276d3202feef628637c96f9ece18e40d9d22f81a391ad213372d2ba80d4b01"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/docs/research/ZOOM_IN_2D_CONTINUITY_LOCAL_2026-10-10.md",
+      "bytes": 18815,
+      "sha256": "500a145e3b18471fb0ecf658ca2ad791c3ccdd54661bf400a8786cbc66ce8b86"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/docs/research/CONTINUITE_2D_3D_A53_RESULTATS_2026-10-10.md",
+      "bytes": 6590,
+      "sha256": "6376206807c782d2f9ca6eca1495804d29851eddb005b8ea8d939af5687dd199"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/docs/research/LOADING_3D_CURRENT_ATTRIBUTION_A53_2026-10-10.md",
+      "bytes": 5155,
+      "sha256": "3cf57276d6208eef1daca267d7c692087b3e3e6c0172cb6091b7d1f440e49a99"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/docs/research/CONTINUITE_2D_3D_PREFILTRE_DETAILLE_A53_2026-10-11.md",
+      "bytes": 4923,
+      "sha256": "4550562e363e0a7596f51544662247d7e2b780c031ad991208edceebf7282765"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-prefilter-attribution-local-2026-10-11/native-v1-prefilter-profile/review.json",
+      "bytes": 6258,
+      "sha256": "341d597cd3aeae73270d2f639cdd769c1a330b7312b89f0513dfc6f17fbe142f"
+    }
+  ],
+  "reportSHA256": "120c58207e90d4798e06dd356dce4002957dd33bf24df29b7e643b7ae3c66897",
+  "reviewScriptSHA256": "954a2b6c88edfe3f4612bcb494debe3678526c01a69f90144baa6a3d7ff85394",
+  "next": {
+    "action": "Local real-mesh visual proof for partially loaded 2D to 3D transition",
+    "executed": false,
+    "comparison": "Same initial scene and projected region; actual retained-image coverage versus missing-image region; same final physical outputs and requests",
+    "nativeCampaignPrepared": false,
+    "nativeCampaignAuthorized": false
+  },
+  "limits": [
+    "Historical reports are re-read and hash-pinned; historical native measurements are not rerun.",
+    "Missing dedicated qualification means not found in the reviewed evidence, not proof that no related code exists.",
+    "Local integration is not device delivery or publication. Seven inherited formatting failures remain.",
+    "A documentary matrix is not a performance experiment. The next local visual protocol is specified but not executed."
+  ]
+}
