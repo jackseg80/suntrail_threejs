@@ -1,0 +1,82 @@
+[
+  {
+    "file": "early-gate.mjs",
+    "sha256": "c0784fda390a9271889293c12fd220e3416754ffe9b7d801b1479bb431673f0a",
+    "bytes": 8814
+  },
+  {
+    "file": "pairing.mjs",
+    "sha256": "2df959156baec5085d37d631d737c8864d3edeb6d44b6c0fa47dca06975aa4e2",
+    "bytes": 606
+  },
+  {
+    "file": "page-early.mjs",
+    "sha256": "095fd91bc9ac219b344d89b4f00f62769c5fc0dac1505e99d40e2b56f87e3cc4",
+    "bytes": 4141
+  },
+  {
+    "file": "native-run.mjs",
+    "sha256": "c4725a0abf6aad61b6663bc96f39f752745777eb3d509b70adbba32422c22d16",
+    "bytes": 8722
+  },
+  {
+    "file": "prepare.mjs",
+    "sha256": "966c20a568fa85b3600d9f617a56ef923a541b1cbf2ab93da389ae8a65b69118",
+    "bytes": 2842
+  },
+  {
+    "file": "gate.test.mjs",
+    "sha256": "1b44d6651e892f221e3cf060a97032b84e0f1d88f831866b821a45ecdcd32fbb",
+    "bytes": 11247
+  },
+  {
+    "file": "browser-check.mjs",
+    "sha256": "23346570154e9a640373f189b6a9cbc747bc2f8fba2b4f09585bebb21d56fde5",
+    "bytes": 8030
+  },
+  {
+    "file": "fixture.html",
+    "sha256": "491bf75f76e120afba7308194953117103aa4a0899b008ed1f722f75b95f01b9",
+    "bytes": 267
+  },
+  {
+    "file": "fixture.mjs",
+    "sha256": "2011daa7e6f9d0523806c774aecd3b25110c6edcead73d3c8bb9568bfbe0a4ad",
+    "bytes": 2181
+  },
+  {
+    "file": "qualify.mjs",
+    "sha256": "404f50c8c337f0742382d6b0978a66243146d36d0aa76e7dc14ef40807512634",
+    "bytes": 2945
+  },
+  {
+    "file": "local-tests.json",
+    "sha256": "95ef36ca5c38c1788fd2181932c3a2ee9f94483667a7906e4eaff4a79521ef03",
+    "bytes": 107
+  },
+  {
+    "file": "local-tests.log",
+    "sha256": "fd46e4f5f73b5078f93799b82344a3dd1aafdc1f9931f4c34882386a27ad8844",
+    "bytes": 4626
+  },
+  {
+    "file": "browser-checks.json",
+    "sha256": "71d6d4de968cf6aa0b1901fe6501f75f7b3ced4e54521f8583069992a6ca2d7e",
+    "bytes": 2797
+  },
+  {
+    "file": "qualification-prepared.json",
+    "sha256": "86da6f7a7fe585f103b83f50b8aaf91247dbaa06ff874546cad73b0bd115a32e",
+    "bytes": 5347
+  },
+  {
+    "file": "qualification-local.json",
+    "sha256": "f797d14989e5ec3d078c6fcedde321dcaf638815174706724536e117d4d87a3b",
+    "bytes": 1274
+  },
+  {
+    "file": "closed-evidence-verification.json",
+    "sha256": "a6fa571a1674d66647c3d1b07c67faee930ba01d9714e7d07a8b31f13b7d2719",
+    "bytes": 1459
+  }
+]
