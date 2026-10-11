@@ -34,7 +34,7 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 | 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                            | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
 | 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                    | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
 | 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                    | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
-| 7 — Formats et durée de vie              | Normales RGBA8 confirmées localement ; partage et cinq cycles ordinaires vérifiés ; erreur GL 1282 après restauration           | Libération après restauration à corriger/contre-tester ; RG8 physique seulement théorique, sans gain PSS ou natif qualifié                                                 |
+| 7 — Formats et durée de vie              | RG8 physique validé localement, normales/rendus exacts ; protection de libération contre-testée séparément                      | Raccordement au vrai worker/Tile, coût du packing et transitoires ; intégration et gain PSS/fluidité natifs non qualifiés                                                  |
 | 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                              | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
 
 Ce tableau décrit l’avancement des expériences, pas un pourcentage de livraison.
@@ -99,9 +99,19 @@ de SunTrail ou des dépendances ; les anciens écouteurs d'une texture encore
 vivante ne sont pas purgés immédiatement. Voir
 `NORMALES_RESTAURATION_LIBERATION_LOCALE_2026-10-11.md`.
 
-La prochaine action justifiée est un prototype de format physique RG8 des
-normales compactes, à calcul inchangé, avec comparaison des octets/pixels,
-rangées impaires, repli non compact, propriétaires et restauration. Le pool GPU
+Le prototype physique RG8 des normales compactes est maintenant validé
+localement : 36 comparaisons, 820 assertions, octets R/G et rendus filtrés
+vertex/fragment exacts, rangées impaires et halo parent conservés. Les normales
+512² demandent 512 Kio de texels au lieu de 1 Mio, avec un buffer CPU RG de
+512 Kio retenu ; le tableau RGBA transitoire avant packing existe encore.
+Aucun gain PSS ou de fluidité native acquis. Le repli non compact garde RGBA8.
+La libération après restauration reste l'axe distinct de protection : erreur
+1282 sans elle pour les deux formats, erreur 0 avec elle. Voir
+`NORMALES_RG8_PROTOTYPE_LOCAL_2026-10-11.md`. Aucun code produit intégré.
+
+La prochaine action justifiée est le raccordement isolé aux contrats du vrai
+TileWorker et de Tile, avec réponses mixtes/replis/annulations, propriétaires,
+réenvois et coût du packing/transitoires avant toute campagne native. Le pool GPU
 de l’étape 6 et les regroupements de l’étape 8 restent conditionnels : ce banc
 ne montre pas de duplication ordinaire justifiant leur construction.
 Ne pas reconstruire les APK, relancer les campagnes fermées ou combiner M pour
