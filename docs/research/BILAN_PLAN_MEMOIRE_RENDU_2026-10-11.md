@@ -91,8 +91,17 @@ GL reproduit l’erreur et le double écouteur de libération. Voir
 `NORMALES_TEXTURES_FORMAT_PROPRIETAIRES_2026-10-11.md`. Aucune preuve de gain
 PSS, de fluidité native ou d’économie RG8 réalisée.
 
-La prochaine action justifiée est un contre-test local borné de la
-libération/restauration avant un prototype de format RG8 distinct. Le pool GPU
+Le contre-test local de libération/restauration est maintenant terminé : vingt
+cas, 636 assertions, dix références avec erreur 1282 et dix candidats avec
+erreur 0. Une protection de suppression des handles invalides conserve les
+pixels et les propriétaires. Elle reste isolée dans le banc, sans modification
+de SunTrail ou des dépendances ; les anciens écouteurs d'une texture encore
+vivante ne sont pas purgés immédiatement. Voir
+`NORMALES_RESTAURATION_LIBERATION_LOCALE_2026-10-11.md`.
+
+La prochaine action justifiée est un prototype de format physique RG8 des
+normales compactes, à calcul inchangé, avec comparaison des octets/pixels,
+rangées impaires, repli non compact, propriétaires et restauration. Le pool GPU
 de l’étape 6 et les regroupements de l’étape 8 restent conditionnels : ce banc
 ne montre pas de duplication ordinaire justifiant leur construction.
 Ne pas reconstruire les APK, relancer les campagnes fermées ou combiner M pour
