@@ -1,0 +1,128 @@
+{
+  "at": "2026-10-11T11:18:41.023Z",
+  "inputs": [
+    {
+      "file": "src/modules/analysis.ts",
+      "sha256": "9729b7a4b920f02a60fe5277dabbec1be8d69216bccf9a16820064b40017c811"
+    },
+    {
+      "file": "src/modules/geo.ts",
+      "sha256": "fc5eab516d7e85edca1b31e80fa6c1ce1f655453b481e5b520ec60dc450d8e5d"
+    },
+    {
+      "file": "src/modules/elevationParentTile.ts",
+      "sha256": "21b46d0acb1ae4eedd0929c9477635937bf35657bf99a774b28c3db297ca638a"
+    }
+  ],
+  "scope": "Local Node synthetic warm CPU microbenchmark, forced hint tile, no real navigation, WebView, GPU or A53 inference.",
+  "pairs": [
+    {
+      "order": [
+        "A",
+        "C"
+      ],
+      "runs": [
+        {
+          "variant": "A",
+          "count": 20000,
+          "elapsedMs": 1.179899999999975,
+          "checksum": 36084919.87205025
+        },
+        {
+          "variant": "C",
+          "count": 20000,
+          "elapsedMs": 15.224300000000028,
+          "checksum": 36084919.87205025
+        }
+      ]
+    },
+    {
+      "order": [
+        "C",
+        "A"
+      ],
+      "runs": [
+        {
+          "variant": "C",
+          "count": 20000,
+          "elapsedMs": 16.129500000000007,
+          "checksum": 36084919.87205025
+        },
+        {
+          "variant": "A",
+          "count": 20000,
+          "elapsedMs": 0.9277000000000157,
+          "checksum": 36084919.87205025
+        }
+      ]
+    },
+    {
+      "order": [
+        "A",
+        "C"
+      ],
+      "runs": [
+        {
+          "variant": "A",
+          "count": 20000,
+          "elapsedMs": 1.081700000000012,
+          "checksum": 36084919.87205025
+        },
+        {
+          "variant": "C",
+          "count": 20000,
+          "elapsedMs": 14.216700000000003,
+          "checksum": 36084919.87205025
+        }
+      ]
+    },
+    {
+      "order": [
+        "C",
+        "A"
+      ],
+      "runs": [
+        {
+          "variant": "C",
+          "count": 20000,
+          "elapsedMs": 14.584599999999966,
+          "checksum": 36084919.87205025
+        },
+        {
+          "variant": "A",
+          "count": 20000,
+          "elapsedMs": 0.8648000000000025,
+          "checksum": 36084919.87205025
+        }
+      ]
+    },
+    {
+      "order": [
+        "A",
+        "C"
+      ],
+      "runs": [
+        {
+          "variant": "A",
+          "count": 20000,
+          "elapsedMs": 0.8261999999999716,
+          "checksum": 36084919.87205025
+        },
+        {
+          "variant": "C",
+          "count": 20000,
+          "elapsedMs": 14.171899999999994,
+          "checksum": 36084919.87205025
+        }
+      ]
+    }
+  ],
+  "referenceMedianMs": 0.9277000000000157,
+  "prototypeMedianMs": 14.584599999999966,
+  "ratio": 15.721246092486492,
+  "checks": {
+    "checksumsExact": true,
+    "finalStoreOwnedBytesZero": true
+  },
+  "decision": "LOCAL_CPU_COST_RISK_KEEP_PROTOTYPE_ISOLATED"
+}

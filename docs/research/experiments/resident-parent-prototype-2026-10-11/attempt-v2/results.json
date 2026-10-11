@@ -1,0 +1,117 @@
+{
+  "at": "2026-10-11T11:17:32.428Z",
+  "sourceHead": "a4e31ecabf60534caae50959b759ee387fbb6977",
+  "inputs": [
+    {
+      "file": "src/modules/elevationParentTile.ts",
+      "sha256": "21b46d0acb1ae4eedd0929c9477635937bf35657bf99a774b28c3db297ca638a"
+    },
+    {
+      "file": "src/workers/terrainNormals.ts",
+      "sha256": "31d55d3527a64e498452eec26f9d55cdde8150c0676c68c098444d9bc20ca99f"
+    },
+    {
+      "file": "src/modules/analysis.ts",
+      "sha256": "9729b7a4b920f02a60fe5277dabbec1be8d69216bccf9a16820064b40017c811"
+    },
+    {
+      "file": "src/modules/geo.ts",
+      "sha256": "fc5eab516d7e85edca1b31e80fa6c1ce1f655453b481e5b520ec60dc450d8e5d"
+    },
+    {
+      "file": "src/modules/vegetation.ts",
+      "sha256": "eb78eb269232c3530056e08c29ad076a99e37f9087e8cce4de897fada2d0f016"
+    },
+    {
+      "file": "src/modules/routeTerrain.ts",
+      "sha256": "8e4964a4955778a852f25956fa60d3a6bfc25eaa42610fbd94e7bbfd71018498"
+    },
+    {
+      "file": "src/modules/terrain/Tile.ts",
+      "sha256": "2157dea3757cfeccb3fc02e7847bcbf820efa48bba6fd3cb7909a197f46671e6"
+    }
+  ],
+  "metrics": {
+    "texels": 8289,
+    "cpuQueries": 134244,
+    "vegetationQueries": 134244,
+    "routeGrids": 45,
+    "routeGridEntries": 737280,
+    "normalMaps": 252,
+    "haloSamples": 12600,
+    "descriptors": 423,
+    "maxAltitudeError": 0,
+    "dimensions": [
+      256,
+      512,
+      1024
+    ],
+    "lifecycleChecks": [
+      "one parent buffer for sixteen children; release last owner; stale child blocked",
+      "coalesced load and independent waiter cancellation",
+      "last waiter abort, reserved bytes released, ABA late reply rejected",
+      "cache/active/request owner separation; idempotent release",
+      "cache-only eviction; local reload restores exact source without resident child copies",
+      "resident invalidation and pending reset; generation boundary rejects late reply",
+      "all canonical source identity dimensions separated",
+      "hard byte admission including pending reservations; same source reused",
+      "decode error, wrong size, detached input, subsequent retry",
+      "private exact-size source snapshot, immutable to caller mutation/detachment",
+      "pre-abort and cancellation before loader dispatch",
+      "invalid inputs do not acquire leaked ownership",
+      "five pure CPU lifetime cycles; logical buffers zero, no GC/PSS claim"
+    ],
+    "ownershipExample": {
+      "held": {
+        "residentBytes": 1048576,
+        "reservedBytes": 0,
+        "uniqueBuffers": 1,
+        "sources": 1,
+        "pending": 0,
+        "waiters": 0,
+        "owners": {
+          "active": 16,
+          "cache": 0,
+          "request": 0
+        },
+        "bufferIds": [
+          1
+        ],
+        "peakAdmittedBytes": 1048576,
+        "loads": 1,
+        "budget": 1048576
+      },
+      "afterLastOwner": {
+        "residentBytes": 0,
+        "reservedBytes": 0,
+        "uniqueBuffers": 0,
+        "sources": 0,
+        "pending": 0,
+        "waiters": 0,
+        "owners": {
+          "active": 0,
+          "cache": 0,
+          "request": 0
+        },
+        "bufferIds": [],
+        "peakAdmittedBytes": 1048576,
+        "loads": 1,
+        "budget": 1048576
+      },
+      "hypotheticalSixteenChildRastersBytes": 16777216,
+      "storeOwnedCpuDifferenceBytes": 15728640,
+      "exclusions": "Loader input, reference arrays, descriptor/Map overhead, temporary per-query arrays, route grids, GPU/bitmap/normal allocations and process memory are not included."
+    }
+  },
+  "scope": "Isolated CPU store, actual extracted consumer functions with forced hint tile; no application/worker/GPU integration, real pack, PSS or navigation timings.",
+  "checks": {
+    "cpuValuesExact": true,
+    "vegetationValuesExact": true,
+    "routeGridsExact": true,
+    "rasterBytesExact": true,
+    "halosAndNormalsExact": true,
+    "sourceByteBudgetHeld": true,
+    "lifecycleGuardsPassed": true
+  },
+  "decision": "CPU_PROTOTYPE_QUALIFIED_FOR_ISOLATED_FIXTURES_NO_PROMOTION"
+}

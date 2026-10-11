@@ -1,0 +1,12 @@
+{
+  "at": "2026-10-11T11:17:32.453Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null,
+  "command": [
+    "node",
+    "--test",
+    "--test-concurrency=1",
+    "prototype.test.mjs"
+  ]
+}
