@@ -1,0 +1,150 @@
+{
+  "at": "2026-10-11T09:04:54.391496+00:00",
+  "checks": {
+    "correctPackageVersionAndName": true,
+    "matchingSignerAndAlignment": true,
+    "sameSingleCanonicalPack": true,
+    "allBuiltWebFilesExact": true,
+    "sameNativeCodeAsExistingReference": true,
+    "sameWorkersAsExistingReference": true,
+    "bothCompactApisIncluded": true,
+    "realCachePreserved": true,
+    "onlyContinuityDeltaBetweenVariants": true,
+    "allRegressionTestsPassed": true,
+    "nativeBuildLintTenTestsEachPassed": true,
+    "packagingTestsPassed": true
+  },
+  "variants": [
+    {
+      "variant": "reference",
+      "file": "reference/suntrail-phase-reference-diagnostic.apk",
+      "sha256": "fb553018774465e715407879ac892ad2989abfb961a566a121599ad7a8ff2b44",
+      "bytes": 633913804,
+      "compactApi": true,
+      "compactBundle": "assets/public/assets/tileLoader-DVm_pHUh.js",
+      "bridgeBundle": "assets/public/assets/sun-DD233X1s.js",
+      "webFilesVerified": 66,
+      "sourceDelta": [
+        "src/modules/tileDiagnostics.ts"
+      ],
+      "testsPassed": 2026,
+      "nativeTests": [
+        {
+          "file": "TEST-com.getcapacitor.myapp.ExampleUnitTest.xml",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "file": "TEST-com.suntrail.threejs.GpxImportPluginContractTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "file": "TEST-com.suntrail.threejs.guidance.GuidanceEngineParityTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "file": "TEST-com.suntrail.threejs.RecordingPluginContractTest.xml",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "certificateSha256": "b9468e8b024c7e16376e751db787a4bc78924064296efa9633af389cdeb3e914",
+      "nativeCodeHashes": {
+        "classes.dex": "071e8b915662c1a8402cb0eaaf9c6cd54eab6762a879c158368c3f21b6161125",
+        "classes10.dex": "bb79e2756139bca8aa6a1b0161fb4f4426d8d4d0dbba8e4c3285b0ae60b6f9c1",
+        "classes11.dex": "6b1d9b2187300be78cf94f27d07259fb152f416f1869f797f1055bf18a8a5704",
+        "classes12.dex": "61d05974a0d7adb63a60552deae416d39578532fcf3ec1b8df50d71cf0c00999",
+        "classes13.dex": "13cf2b239c08c4e71d5db82541c227c2111eef8c5719229e00216e6acc928bd9",
+        "classes14.dex": "94b342036b58feae23583f081a81c278417a075ecbe86a0980027a3495eac624",
+        "classes15.dex": "f731b1ad61647e41ca0ddd728f5bc84dae16ba03ee9e7262afcdeeb96a7269b4",
+        "classes16.dex": "97757c7e8e9312973e5fcd755654a9661a9f968d3b20c0df116fcd78477419a7",
+        "classes2.dex": "be9a1dfc4d698c7b65c407c0b581e0fa95988d49b1daca76e3542074a9d3faf7",
+        "classes3.dex": "b3431347399a1423d159e8ec11fe7444d3f4361e3ca4414c2076cf4aeee1bcb1",
+        "classes4.dex": "2de3c0114e6e6f0358c6ae276af91e277da775180e7e56d781a1379388aa80a6",
+        "classes5.dex": "44e51ec4a52650a356f3ec6a191e7cb03dbebbf953005cd4c81fd060230cbb21",
+        "classes6.dex": "ef0e49554eeee0bd79afb61acb70bc8a50a0432e4b3339f703b17d553b0165a4",
+        "classes7.dex": "daaea66fa7cab9ff75f8c421c87be785287be421ab76fb334cf232f017377653",
+        "classes8.dex": "16d0a0d355ed56cdf57263a57c539cee4399159e710d515053db800e2fab27ac",
+        "classes9.dex": "898ab8678dcb50517f6919d123fd66581d03bd5fab7367ca76cd95bb39611e81"
+      },
+      "workers": {
+        "assets/tileWorker-Cioqh2Cf.js": "a5cfdb9e129cd45c9c5d60261f518df3a4e19f75729f71c53e9949af978065da"
+      }
+    },
+    {
+      "variant": "candidate",
+      "file": "candidate/suntrail-phase-candidate-diagnostic.apk",
+      "sha256": "a5b342849c57172947610918fb110d634fe9f3956466406478edce77875c09fa",
+      "bytes": 633913804,
+      "compactApi": true,
+      "compactBundle": "assets/public/assets/tileLoader-DVm_pHUh.js",
+      "bridgeBundle": "assets/public/assets/sun-D4cfTnU9.js",
+      "webFilesVerified": 66,
+      "sourceDelta": [
+        "src/modules/terrain.ts",
+        "src/modules/tileDiagnostics.ts"
+      ],
+      "testsPassed": 2045,
+      "nativeTests": [
+        {
+          "file": "TEST-com.getcapacitor.myapp.ExampleUnitTest.xml",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "file": "TEST-com.suntrail.threejs.GpxImportPluginContractTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "file": "TEST-com.suntrail.threejs.guidance.GuidanceEngineParityTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "file": "TEST-com.suntrail.threejs.RecordingPluginContractTest.xml",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "certificateSha256": "b9468e8b024c7e16376e751db787a4bc78924064296efa9633af389cdeb3e914",
+      "nativeCodeHashes": {
+        "classes.dex": "071e8b915662c1a8402cb0eaaf9c6cd54eab6762a879c158368c3f21b6161125",
+        "classes10.dex": "bb79e2756139bca8aa6a1b0161fb4f4426d8d4d0dbba8e4c3285b0ae60b6f9c1",
+        "classes11.dex": "6b1d9b2187300be78cf94f27d07259fb152f416f1869f797f1055bf18a8a5704",
+        "classes12.dex": "61d05974a0d7adb63a60552deae416d39578532fcf3ec1b8df50d71cf0c00999",
+        "classes13.dex": "13cf2b239c08c4e71d5db82541c227c2111eef8c5719229e00216e6acc928bd9",
+        "classes14.dex": "94b342036b58feae23583f081a81c278417a075ecbe86a0980027a3495eac624",
+        "classes15.dex": "f731b1ad61647e41ca0ddd728f5bc84dae16ba03ee9e7262afcdeeb96a7269b4",
+        "classes16.dex": "97757c7e8e9312973e5fcd755654a9661a9f968d3b20c0df116fcd78477419a7",
+        "classes2.dex": "be9a1dfc4d698c7b65c407c0b581e0fa95988d49b1daca76e3542074a9d3faf7",
+        "classes3.dex": "b3431347399a1423d159e8ec11fe7444d3f4361e3ca4414c2076cf4aeee1bcb1",
+        "classes4.dex": "2de3c0114e6e6f0358c6ae276af91e277da775180e7e56d781a1379388aa80a6",
+        "classes5.dex": "44e51ec4a52650a356f3ec6a191e7cb03dbebbf953005cd4c81fd060230cbb21",
+        "classes6.dex": "ef0e49554eeee0bd79afb61acb70bc8a50a0432e4b3339f703b17d553b0165a4",
+        "classes7.dex": "daaea66fa7cab9ff75f8c421c87be785287be421ab76fb334cf232f017377653",
+        "classes8.dex": "16d0a0d355ed56cdf57263a57c539cee4399159e710d515053db800e2fab27ac",
+        "classes9.dex": "898ab8678dcb50517f6919d123fd66581d03bd5fab7367ca76cd95bb39611e81"
+      },
+      "workers": {
+        "assets/tileWorker-Cioqh2Cf.js": "a5cfdb9e129cd45c9c5d60261f518df3a4e19f75729f71c53e9949af978065da"
+      }
+    }
+  ],
+  "pairedSourceDelta": [
+    "src/modules/terrain.ts"
+  ],
+  "deviceAccess": false,
+  "installed": false,
+  "devicePerformanceQualified": false
+}

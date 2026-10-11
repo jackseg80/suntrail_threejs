@@ -1,0 +1,17 @@
+{
+  "variant": "reference",
+  "reportSHA256": "a5acef20013e20517508c7c143f2b32e313529c2b0456586ad448a6dad2904e7",
+  "passed": 2026,
+  "failed": 0,
+  "firstAttempt": {
+    "reportSHA256": "b3485416e059a49c75d8dcd0fcf3bf721dff17a9ea5f4c33586534ee30da0411",
+    "passed": 2013,
+    "failed": 13,
+    "failedFiles": [
+      "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-phase-summary-android-prepared-2026-10-11/reference/source/src/modules/packCatalog.test.ts",
+      "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-phase-summary-android-prepared-2026-10-11/reference/source/src/modules/packManager.integration.test.ts",
+      "D:/Python/suntrail_threejs/outputs/progressive-terrain/loading-phase-summary-android-prepared-2026-10-11/reference/source/src/modules/tileLoader.blocking.test.ts"
+    ],
+    "reason": "Diagnostic build variables incorrectly supplied to normal regression tests; fixed by separating stage environments."
+  }
+}

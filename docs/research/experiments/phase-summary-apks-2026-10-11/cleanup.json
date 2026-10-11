@@ -1,0 +1,29 @@
+{
+  "at": "2026-10-11T09:05:13.936Z",
+  "removed": [
+    {
+      "file": "reference/candidate-unsigned.apk",
+      "bytes": 633850051,
+      "sha256": "6997b7a55736455bdf3dbfc862bb7b2d9135f1881e6b448b8ed5e9cd1a0b52c5"
+    },
+    {
+      "file": "reference/candidate-aligned.apk",
+      "bytes": 633850508,
+      "sha256": "4a7ccb5c45adbaea434cf3200c5390a8118093ada96c70101433a0113d9ebeb2"
+    },
+    {
+      "file": "candidate/candidate-unsigned.apk",
+      "bytes": 633850256,
+      "sha256": "cba28870b6fcda95447d5370eba85c3a3e5f00223b08e44dd8fba1434b6adf55"
+    },
+    {
+      "file": "candidate/candidate-aligned.apk",
+      "bytes": 633850716,
+      "sha256": "e1c4798f682e54fe8560266359e9b6ce015b9a8805d5924508ab45986b325ebc"
+    }
+  ],
+  "recoveredBytes": 2535401531,
+  "finalAPKsPreserved": true,
+  "canonicalPackPreserved": true,
+  "userFilesOrCachesRemoved": false
+}
