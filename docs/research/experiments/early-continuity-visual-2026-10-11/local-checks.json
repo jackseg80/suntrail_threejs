@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-11T10:50:54.476Z",
+  "checks": [
+    {
+      "name": "ESLint new local scripts",
+      "chunk_id": "08fac0",
+      "wall_time_seconds": 4.3205148,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "name": "Prettier scoped scripts and report",
+      "chunk_id": "2675cc",
+      "wall_time_seconds": 3.55085,
+      "exit_code": 0,
+      "original_token_count": 17,
+      "output": "Checking formatting...\nAll matched files use Prettier code style!\n"
+    }
+  ],
+  "sourceProductTestsReused": true,
+  "globalProductCheckPassed": false
+}

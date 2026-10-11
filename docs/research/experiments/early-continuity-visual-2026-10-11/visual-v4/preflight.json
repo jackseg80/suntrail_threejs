@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-11T10:44:22.495Z",
+  "inputs": {
+    "checkedInputs": 361,
+    "candidateTerrainSHA256": "e54318ee74504f2129d78743836b555b7e98917fc1aeb921ae32ffe72fa6cecc",
+    "priorProductTests": 2034,
+    "priorRealWebGLChecks": 17
+  },
+  "dependencies": [
+    {
+      "file": "fixture.html",
+      "sha256": "8facfdef36c2c184929a04c5956da5386eb7d3d60bb1951554e67751cb59588c"
+    },
+    {
+      "file": "fixture.mjs",
+      "sha256": "bad02ca4ee21e191f3a64cfacc3ea20374e9416428a97b1cff6576df7d964e9d"
+    },
+    {
+      "file": "run.mjs",
+      "sha256": "1c71e4b85bf586b63484a5cb8022f78dc31703187eaa6897a44bf53241c69fdf"
+    },
+    {
+      "file": "prepare.mjs",
+      "sha256": "e1e44ad7afce47731285e7ea43aa53fbaa3f645049e55066fa9e96d7f051b2aa"
+    }
+  ]
+}
