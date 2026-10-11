@@ -1,0 +1,17 @@
+{
+  "cycles": [
+    {
+      "cycle": 0,
+      "exactOnOpen": false,
+      "exactWrite": true,
+      "exactBeforeStop": true
+    },
+    {
+      "cycle": 1,
+      "exactOnOpen": true,
+      "exactWrite": true,
+      "exactBeforeStop": true
+    }
+  ],
+  "survivesRestart": true
+}

@@ -1,0 +1,10 @@
+{
+  "combinedPssKiB": 536364,
+  "mainPssKiB": 400798,
+  "rendererPssKiB": 135566,
+  "rendererPids": [
+    "17515"
+  ],
+  "thermal": 0,
+  "batteryDeciC": 232
+}

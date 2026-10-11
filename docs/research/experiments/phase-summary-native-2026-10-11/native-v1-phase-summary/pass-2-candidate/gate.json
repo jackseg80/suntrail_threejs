@@ -1,0 +1,29 @@
+{
+  "status": "guard-failed",
+  "installedAtMs": 294,
+  "timeOrigin": 1791709882755.4,
+  "configuredAtMs": 678,
+  "checks": 22,
+  "maxCheckCostMs": 19.100000001490116,
+  "before": null,
+  "command": null,
+  "error": "Gate cost exceeded",
+  "phaseSummaryReads": 0,
+  "layoutChecks": 0,
+  "coarseRejections": 10,
+  "detailedThrottled": 0,
+  "detailedCadenceMs": 100,
+  "stageCosts": {
+    "readiness": {
+      "count": 22,
+      "totalMs": 3.399999998509884,
+      "maxMs": 0.6000000014901161
+    },
+    "tile-prefilter": {
+      "count": 12,
+      "totalMs": 25.200000010430813,
+      "maxMs": 19
+    }
+  },
+  "lastStageOfSlowestCheck": "tile-prefilter"
+}
