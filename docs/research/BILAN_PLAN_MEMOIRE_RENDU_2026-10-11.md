@@ -45,6 +45,12 @@ La relecture de trace utilise des ancres synthétiques ; alignement et coût A53
 restent à qualifier. Voir
 [fenêtres et horloges](NORMALES_FENETRES_HORLOGES_PREPARATION_2026-10-12.md).
 
+Les deux APK portant ces contrôles sont construits et signés : 546 contenus
+natifs et 67 fichiers web par variante vérifiés, workers/Three inchangés, démarrage
+minifié et bridges locaux validés. Aucun APK installé ; automate du prochain
+pilote, coûts/horloges A53 et PSS restent ouverts. Voir
+[APK préparés](NORMALES_APK_CONTROLES_PREPARES_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
