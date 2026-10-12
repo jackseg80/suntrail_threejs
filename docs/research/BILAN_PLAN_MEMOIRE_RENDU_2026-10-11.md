@@ -33,6 +33,12 @@ est valide. Il refuse les anciennes données pour une comparaison de RAM ;
 empreintes des ressources inactives et admission A53 restent à faire. Voir
 [préparation du contrôle résident](NORMALES_RESIDENCE_PREPARATION_2026-10-12.md).
 
+Les empreintes des rasters résidents et des hauteurs CPU sont maintenant validées
+en local : 18 cas du helper et 11 contrôles navigateur par variante, sans changement
+de cache/LRU ni réhydratation inactive. Pixels et partage des ressources sont
+comparés, mais coût A53, fenêtres/horloges et PSS restent ouverts. Voir
+[préparation du contenu résident](NORMALES_CONTENU_RESIDENT_PREPARATION_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
