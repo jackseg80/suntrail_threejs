@@ -1,0 +1,554 @@
+{
+  "at": "2026-10-12T11:47:32.275Z",
+  "files": [
+    {
+      "file": "NATIVE_HANDOFF.md",
+      "bytes": 2862,
+      "sha256": "4330385951416e4dc03d3c2c9754ddb5bd8380facd9d21825a51f6bd1936dd52",
+      "rawSHA256": "4330385951416e4dc03d3c2c9754ddb5bd8380facd9d21825a51f6bd1936dd52"
+    },
+    {
+      "file": "backup-data.mjs",
+      "bytes": 738,
+      "sha256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9",
+      "rawSHA256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9"
+    },
+    {
+      "file": "commit-native.mjs",
+      "bytes": 3875,
+      "sha256": "29837f28ec03dda6c1a1ef55e2783b6b12d22095fda4e2c26d71320321e09268",
+      "rawSHA256": "29837f28ec03dda6c1a1ef55e2783b6b12d22095fda4e2c26d71320321e09268"
+    },
+    {
+      "file": "coverage.mjs",
+      "bytes": 7269,
+      "sha256": "bf0acb948c53f306ea880f1da006409fd9e09f5cf375eacdf009a29f46b5266b",
+      "rawSHA256": "bf0acb948c53f306ea880f1da006409fd9e09f5cf375eacdf009a29f46b5266b"
+    },
+    {
+      "file": "data-backup.json.gz",
+      "bytes": 177,
+      "sha256": "622c61c485a715d7383fc2d4c1fa400da691634d8f8780c2808d0c28083c044e",
+      "rawSHA256": "567f980ac5f8d44b82cb56be31cf083fd8ddc3206cb5916b8b236d446bb60fde"
+    },
+    {
+      "file": "device.mjs",
+      "bytes": 8854,
+      "sha256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e",
+      "rawSHA256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e"
+    },
+    {
+      "file": "enter-3d.mjs",
+      "bytes": 1863,
+      "sha256": "f2d1e720e7ae99062ed70d9c3b113ce772c111e070cbce258505399d3c381cef",
+      "rawSHA256": "f2d1e720e7ae99062ed70d9c3b113ce772c111e070cbce258505399d3c381cef"
+    },
+    {
+      "file": "enter-3d.test.mjs",
+      "bytes": 2435,
+      "sha256": "40e4e817b32f22946c0a88ed0805709447e8ef69234c6905657091ec04b6d2e9",
+      "rawSHA256": "40e4e817b32f22946c0a88ed0805709447e8ef69234c6905657091ec04b6d2e9"
+    },
+    {
+      "file": "eslint.config.mjs",
+      "bytes": 309,
+      "sha256": "d120807bf5141cb7c6655c8a752580c09e410d80c3b2cdd8f097b3444afa6602",
+      "rawSHA256": "d120807bf5141cb7c6655c8a752580c09e410d80c3b2cdd8f097b3444afa6602"
+    },
+    {
+      "file": "finish-native.mjs",
+      "bytes": 9255,
+      "sha256": "443d9d6b575b61db0b98f3707b5863441e1690623dbf13ef1949d2a864ecb701",
+      "rawSHA256": "443d9d6b575b61db0b98f3707b5863441e1690623dbf13ef1949d2a864ecb701"
+    },
+    {
+      "file": "fixed-view-submission.mjs",
+      "bytes": 6610,
+      "sha256": "954ac63cfb8c84946693917b804fd1548223354ac05a5593253c8b79e8c3af30",
+      "rawSHA256": "954ac63cfb8c84946693917b804fd1548223354ac05a5593253c8b79e8c3af30"
+    },
+    {
+      "file": "fixed-view-submission.test.mjs",
+      "bytes": 5931,
+      "sha256": "8e73437d6677d416246e67e7ed94160b31fc269ee3afa637fc139f524cd631f5",
+      "rawSHA256": "8e73437d6677d416246e67e7ed94160b31fc269ee3afa637fc139f524cd631f5"
+    },
+    {
+      "file": "native-admission.json.gz",
+      "bytes": 349,
+      "sha256": "14f4c838d07414e476b01114c5de7d3a1eb3076f9fdef67cc6f37791cedee541",
+      "rawSHA256": "eeabc9160b232cd3c780c814bbc1ab1901b5d740531133dbe0d2bfd0f4552fde"
+    },
+    {
+      "file": "native-pilot.mjs",
+      "bytes": 10518,
+      "sha256": "279a6be57ce2ab9cb0c59e6df17eb7e96ad02b35ff8c065b455a8e9eceded3af",
+      "rawSHA256": "279a6be57ce2ab9cb0c59e6df17eb7e96ad02b35ff8c065b455a8e9eceded3af"
+    },
+    {
+      "file": "native-reference-install.json.gz",
+      "bytes": 359,
+      "sha256": "2373a66d6203706abc7c4f20223e92eca01dcd016564f5ba6e6584079b9e194c",
+      "rawSHA256": "ff046a1a4e964715aa052628785e71bf5d1fb64af29c344a8b75107e2e1a6f6c"
+    },
+    {
+      "file": "native-sources-before-format/backup-data.mjs.gz",
+      "bytes": 418,
+      "sha256": "17a8180f12b6ac69dcc89f3c7e164aa1d280e31ec7956265f8daf6ecd6d9b1bb",
+      "rawSHA256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9"
+    },
+    {
+      "file": "native-sources-before-format/commit-native.mjs.gz",
+      "bytes": 1373,
+      "sha256": "226e6e4d7e082a66e30faa2722faa5a4e48f50664400ce7ccef3e2d112df6206",
+      "rawSHA256": "4c25863f6709bb04ffb461ae1788d1f508db33a34fed41e05f4aa10e34e265e2"
+    },
+    {
+      "file": "native-sources-before-format/coverage.mjs.gz",
+      "bytes": 2150,
+      "sha256": "be38d2db2f82bcedea4abfbbe83ff8ea831304b2cb5b7a46aaa07dfbd7406d75",
+      "rawSHA256": "bf0acb948c53f306ea880f1da006409fd9e09f5cf375eacdf009a29f46b5266b"
+    },
+    {
+      "file": "native-sources-before-format/device.mjs.gz",
+      "bytes": 2852,
+      "sha256": "191eed5a870b0e35a43f728c9963be45504ddfc64628fe635fb992fb66e24157",
+      "rawSHA256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e"
+    },
+    {
+      "file": "native-sources-before-format/enter-3d.mjs.gz",
+      "bytes": 579,
+      "sha256": "531995dac504ac5ecf4d3a33287a5338140d26fafba087a882b520089058e1ca",
+      "rawSHA256": "b2121b93f6e0c1da538275f977188ff3bd9d2bd14193f108634b4186f79f99c5"
+    },
+    {
+      "file": "native-sources-before-format/enter-3d.test.mjs.gz",
+      "bytes": 806,
+      "sha256": "4edaaf123328cbcec56ebb9fd030570c43a65ccc50115bc80d8f5e16cfca0bed",
+      "rawSHA256": "b6a2daf4701b47f5c0333da0c2df33af2bdc97395728d805f6c84a3cad117832"
+    },
+    {
+      "file": "native-sources-before-format/eslint.config.mjs.gz",
+      "bytes": 200,
+      "sha256": "8f7ca38d08700c3e83200698bc86df8b721ef764ffeb9cc7a5dc617c0417a754",
+      "rawSHA256": "d120807bf5141cb7c6655c8a752580c09e410d80c3b2cdd8f097b3444afa6602"
+    },
+    {
+      "file": "native-sources-before-format/finish-native.mjs.gz",
+      "bytes": 2459,
+      "sha256": "0ffc0ebf9991d62077ba9160fea3f0395945949f5a3af91dfbbadccca1c3cff5",
+      "rawSHA256": "34118b840b568c466e51bb0f6016e015e9f4e40c8c2c709266ce0c5ddee11294"
+    },
+    {
+      "file": "native-sources-before-format/fixed-view-submission.mjs.gz",
+      "bytes": 1726,
+      "sha256": "68e60ae42cc37175ea7567a25d35c30be849212a1433aa8d1359be28f0716c12",
+      "rawSHA256": "e372eb15332fe3faaaed270f3c3e27d312b8a487ac388e762847e7ec8d4f5840"
+    },
+    {
+      "file": "native-sources-before-format/fixed-view-submission.test.mjs.gz",
+      "bytes": 1708,
+      "sha256": "2e74acb88b2861edebd7aa6c27fe5707215b5a3c8fba6c5d0155f45053c4c6bc",
+      "rawSHA256": "cef26134a534b2a752fc281ab294f51fe4e98a83589d2d869fc76f61f51c5b61"
+    },
+    {
+      "file": "native-sources-before-format/native-pilot.mjs.gz",
+      "bytes": 3113,
+      "sha256": "ca901c296ea863ced8107dcab2108519706c386876918017dff12580c322e295",
+      "rawSHA256": "279a6be57ce2ab9cb0c59e6df17eb7e96ad02b35ff8c065b455a8e9eceded3af"
+    },
+    {
+      "file": "native-sources-before-format/native-v2/backup-data.mjs.gz",
+      "bytes": 418,
+      "sha256": "17a8180f12b6ac69dcc89f3c7e164aa1d280e31ec7956265f8daf6ecd6d9b1bb",
+      "rawSHA256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9"
+    },
+    {
+      "file": "native-sources-before-format/native-v2/device.mjs.gz",
+      "bytes": 2852,
+      "sha256": "191eed5a870b0e35a43f728c9963be45504ddfc64628fe635fb992fb66e24157",
+      "rawSHA256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e"
+    },
+    {
+      "file": "native-sources-before-format/native-v2/native-pilot.mjs.gz",
+      "bytes": 3119,
+      "sha256": "6e52d30cdc2508e2f5174d07612114103d615cf7cde37d3bc9b0ec0f6cb46083",
+      "rawSHA256": "a7440503d3f7583acd637c47a3fe09636b7b96585f800e280d88d9ac1878f98d"
+    },
+    {
+      "file": "native-sources-before-format/native-v2/preflight.mjs.gz",
+      "bytes": 1375,
+      "sha256": "a33c4232a86350ba1dcb0bc995474386fd02c3f67f6f978b542dee939ea4c808",
+      "rawSHA256": "0718620c233122425872f95da40f9e8fe48646eb55f055ccb4bac6cc889b03f9"
+    },
+    {
+      "file": "native-sources-before-format/native-v2/restore.mjs.gz",
+      "bytes": 1168,
+      "sha256": "744d49505fcfdb2bb641d8a59fb82de4e353f587ef2cd5636d7786e728b0a897",
+      "rawSHA256": "4c63af166ddf1770d4b0a094ae1f9ce59c419933556c6df14b65118e3cf943fd"
+    },
+    {
+      "file": "native-sources-before-format/native-v3/backup-data.mjs.gz",
+      "bytes": 418,
+      "sha256": "17a8180f12b6ac69dcc89f3c7e164aa1d280e31ec7956265f8daf6ecd6d9b1bb",
+      "rawSHA256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9"
+    },
+    {
+      "file": "native-sources-before-format/native-v3/device.mjs.gz",
+      "bytes": 2852,
+      "sha256": "191eed5a870b0e35a43f728c9963be45504ddfc64628fe635fb992fb66e24157",
+      "rawSHA256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e"
+    },
+    {
+      "file": "native-sources-before-format/native-v3/native-pilot.mjs.gz",
+      "bytes": 3211,
+      "sha256": "3526d33d75859c43805fdd22c4e01adf35cbb36c2fa867340829449ac3162efa",
+      "rawSHA256": "a6165abb4348ac15010d7451b8891f48e535aa32d62de2d33257b80d6716747f"
+    },
+    {
+      "file": "native-sources-before-format/native-v3/preflight.mjs.gz",
+      "bytes": 1375,
+      "sha256": "a33c4232a86350ba1dcb0bc995474386fd02c3f67f6f978b542dee939ea4c808",
+      "rawSHA256": "0718620c233122425872f95da40f9e8fe48646eb55f055ccb4bac6cc889b03f9"
+    },
+    {
+      "file": "native-sources-before-format/native-v3/restore.mjs.gz",
+      "bytes": 1168,
+      "sha256": "744d49505fcfdb2bb641d8a59fb82de4e353f587ef2cd5636d7786e728b0a897",
+      "rawSHA256": "4c63af166ddf1770d4b0a094ae1f9ce59c419933556c6df14b65118e3cf943fd"
+    },
+    {
+      "file": "native-sources-before-format/preflight.mjs.gz",
+      "bytes": 1372,
+      "sha256": "bf07c50947303f39f01e7bcbc5df93d0b16446f4dc698470b40614c849af09b6",
+      "rawSHA256": "10b405a19b098c83a7a529569fa80106e17d2810d8dba7f18f68a4f9699d3230"
+    },
+    {
+      "file": "native-sources-before-format/prepare-native-v2.mjs.gz",
+      "bytes": 780,
+      "sha256": "bc140e37e1ed21cd34cbf29909fd3ee28e5fdfd125dc114098e593dc6d5793a0",
+      "rawSHA256": "78d0b97a0aa7483449cfdd8cebb7192be5f14f1219fe3fa3e990f513c4795042"
+    },
+    {
+      "file": "native-sources-before-format/prepare-native-v3.mjs.gz",
+      "bytes": 762,
+      "sha256": "14fe9162ce58e7707e63e6f1bd220f35bfaa1f8d8f80409e5b895ad3f1c01c2c",
+      "rawSHA256": "69ffa7ae1a7bd352aa3fd82955e722cf7bb6dda5f17caa1966b48b82f1345cd6"
+    },
+    {
+      "file": "native-sources-before-format/restore.mjs.gz",
+      "bytes": 1166,
+      "sha256": "c6ac8146b42d81b00b1defdd18d76d532a03816ed8c45c2a96b72db1b91da3c0",
+      "rawSHA256": "0f07437daa7d1f533be4353a8385db45d72117f59c0dc0586b03c1d6c42004b6"
+    },
+    {
+      "file": "native-sources-before-format/submission-guard.test.mjs.gz",
+      "bytes": 985,
+      "sha256": "7886f24944eb6f881d5125fc5d0663a8d26677ad733c2b68da066576f31b63c0",
+      "rawSHA256": "2411e1f51edcb284e0937c251fa32f4b45b012490bb33eb404b74f1c7f312f75"
+    },
+    {
+      "file": "native-v2/backup-data.mjs",
+      "bytes": 738,
+      "sha256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9",
+      "rawSHA256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9"
+    },
+    {
+      "file": "native-v2/data-backup.json.gz",
+      "bytes": 177,
+      "sha256": "622c61c485a715d7383fc2d4c1fa400da691634d8f8780c2808d0c28083c044e",
+      "rawSHA256": "567f980ac5f8d44b82cb56be31cf083fd8ddc3206cb5916b8b236d446bb60fde"
+    },
+    {
+      "file": "native-v2/device.mjs",
+      "bytes": 8854,
+      "sha256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e",
+      "rawSHA256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e"
+    },
+    {
+      "file": "native-v2/native-admission.json.gz",
+      "bytes": 407,
+      "sha256": "320916d5c5bbc677c24e3abd902c2ffd3ca40c50c5ffe59bb6cf6421e5a6316a",
+      "rawSHA256": "013793d96815426d09be05aa887d30ae1f56e86af01586f5571ace3cc1d54f5a"
+    },
+    {
+      "file": "native-v2/native-pilot.mjs",
+      "bytes": 10409,
+      "sha256": "8cf2c20fb46747e7e43dad54615f2044995bde068cd0b89c319973ff6a3cb1c0",
+      "rawSHA256": "8cf2c20fb46747e7e43dad54615f2044995bde068cd0b89c319973ff6a3cb1c0"
+    },
+    {
+      "file": "native-v2/native-reference-after.json.gz",
+      "bytes": 856,
+      "sha256": "278245712f1e6cb3aeae229e0503102219a049ad081940cd7b487c7e88b71573",
+      "rawSHA256": "7c654aa85feacfe3802d92a00e885b6325285446c3193d8b18c2d76b95da3f0e"
+    },
+    {
+      "file": "native-v2/native-reference-before.json.gz",
+      "bytes": 893,
+      "sha256": "975978a377b020662a8401a191d34585cf727f8b9f517ebde5ef3d4ebedd35f5",
+      "rawSHA256": "288d472ce94414d5b8622b8c6d0219a9cb44aa89d196cdaac2428214d43e933a"
+    },
+    {
+      "file": "native-v2/native-reference-final-3d-guard.json.gz",
+      "bytes": 120,
+      "sha256": "75501a9ba6d225ebe5a76d0486ae4114ca5063843ad940e49d2f524f33e1aede",
+      "rawSHA256": "7dd8a8e95dfb2c67b7dc339a43ca2c66044133084356f7f0ecd6c290b21647b4"
+    },
+    {
+      "file": "native-v2/native-reference-initial-3d-guard.json.gz",
+      "bytes": 97,
+      "sha256": "4f5c2763c0303fbfee969a9e649eddc6e1c739fd2dc995c193faf1471825b46b",
+      "rawSHA256": "d0322da1d7da3814700e04a3c139963ec37be35aa9986f427a934faf00548b4c"
+    },
+    {
+      "file": "native-v2/native-reference-install.json.gz",
+      "bytes": 358,
+      "sha256": "4ef7311a6b963dc68c42eb17e7e3db652ffed792ca12d984b87a27f2b7fe3a0b",
+      "rawSHA256": "36a4d442102f31da042c1d8f7d62bb0f863d6e5fdd0081165ad24cb1acef6a20"
+    },
+    {
+      "file": "native-v2/native-reference-pin.json.gz",
+      "bytes": 282,
+      "sha256": "f00ec072a361a7db775d11181d7aa4bb79a3921cba5164fd4d1a7a24b174424e",
+      "rawSHA256": "78b6cfe8af2744ee791656e821b67629e0ee31e0c3b9abefa25ddfd1e3ba5c57"
+    },
+    {
+      "file": "native-v2/preflight.json.gz",
+      "bytes": 12696,
+      "sha256": "f1905496c0630dc9f4e1ec690ecf7f83f77a0964b287d4d3ec0a646c28b77163",
+      "rawSHA256": "416f02fa81509d04fe387d93b9c6bcc1530cb213bc6479f77f38d6c9502a7f07"
+    },
+    {
+      "file": "native-v2/preflight.mjs",
+      "bytes": 3379,
+      "sha256": "0718620c233122425872f95da40f9e8fe48646eb55f055ccb4bac6cc889b03f9",
+      "rawSHA256": "0718620c233122425872f95da40f9e8fe48646eb55f055ccb4bac6cc889b03f9"
+    },
+    {
+      "file": "native-v2/restoration-checks.json.gz",
+      "bytes": 11364,
+      "sha256": "704dff1dda624a08ba277f30016a057b31a6ea1b7315676a1ef700b45d85a7f9",
+      "rawSHA256": "067d8abbeafcc8f17354605f77ab0894b1ed5ac077f697d3060c140e589e4b22"
+    },
+    {
+      "file": "native-v2/restoration.json.gz",
+      "bytes": 582,
+      "sha256": "671165c93894ff208112ad6f26972a5e22f37a626ac80d087e021312461f9086",
+      "rawSHA256": "a11357a0f134e5f88f001c42b3d5e1bc5965b3628db77ce5bbf889bd8b206c5e"
+    },
+    {
+      "file": "native-v2/restore.mjs",
+      "bytes": 3118,
+      "sha256": "4c63af166ddf1770d4b0a094ae1f9ce59c419933556c6df14b65118e3cf943fd",
+      "rawSHA256": "4c63af166ddf1770d4b0a094ae1f9ce59c419933556c6df14b65118e3cf943fd"
+    },
+    {
+      "file": "native-v3/backup-data.mjs",
+      "bytes": 738,
+      "sha256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9",
+      "rawSHA256": "1440d20ec027eebe4adecf96a7269d1dc39e7938a981a2397194a934f69f69a9"
+    },
+    {
+      "file": "native-v3/data-backup.json.gz",
+      "bytes": 177,
+      "sha256": "622c61c485a715d7383fc2d4c1fa400da691634d8f8780c2808d0c28083c044e",
+      "rawSHA256": "567f980ac5f8d44b82cb56be31cf083fd8ddc3206cb5916b8b236d446bb60fde"
+    },
+    {
+      "file": "native-v3/device.mjs",
+      "bytes": 8854,
+      "sha256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e",
+      "rawSHA256": "79b1aa9cfc521e9dfa4523b9534eae15ea30be3094345d00b4368fe2d55efb4e"
+    },
+    {
+      "file": "native-v3/native-admission.json.gz",
+      "bytes": 8559,
+      "sha256": "ba86f0b256bea71200cec227e5aee70bb8bf64183a2bd79e2154a09494bbbb87",
+      "rawSHA256": "ac80f8e2ee5bf75ff58c5a3cae774e9582bed090e9daddb49e4ee090da81873b"
+    },
+    {
+      "file": "native-v3/native-candidate-after.json.gz",
+      "bytes": 1095,
+      "sha256": "d141ef00de2fcc3c27d835c4ab325a86f0f7bfaee009a1f7cc3a82f5f2c8cc8f",
+      "rawSHA256": "3caf5a261f994ceb2a6d757cdfa31f415b043b13067e2778e3ca744cea3e159a"
+    },
+    {
+      "file": "native-v3/native-candidate-before.json.gz",
+      "bytes": 1165,
+      "sha256": "41409614287ff020ac7dc382fdbac17a869e3069da70ac12ae34b9ac21464ac0",
+      "rawSHA256": "36e1d327e55fedea050477909be0f9d980a6f21f4fa0a0a40b601a4606b52c90"
+    },
+    {
+      "file": "native-v3/native-candidate-final-3d-guard.json.gz",
+      "bytes": 121,
+      "sha256": "a88b175a4423c591559212be62ec46844c201182417d958161e64ae9249f553d",
+      "rawSHA256": "2f8036058d6197f97a3dd0125090d68476c5843bae95fcd361aab31bcdfc703d"
+    },
+    {
+      "file": "native-v3/native-candidate-initial-3d-guard.json.gz",
+      "bytes": 97,
+      "sha256": "4f5c2763c0303fbfee969a9e649eddc6e1c739fd2dc995c193faf1471825b46b",
+      "rawSHA256": "d0322da1d7da3814700e04a3c139963ec37be35aa9986f427a934faf00548b4c"
+    },
+    {
+      "file": "native-v3/native-candidate-install.json.gz",
+      "bytes": 361,
+      "sha256": "a98e52ef51b2646992b8ed83f0e71cdf9bc0095e08e7021c06e278e6ca086e13",
+      "rawSHA256": "74e4adb6babb72e05241ee086f52c7bad099e341d6ef094ef1051b2b48f61dfb"
+    },
+    {
+      "file": "native-v3/native-candidate-physical.json.gz",
+      "bytes": 2874,
+      "sha256": "e8ae464dca7da97e87053b805d662532adc3d878ead1fc9fa9e3028339a0c918",
+      "rawSHA256": "16845e99d35e41ae94e4c3c399c3446b9befdd5d1588bbdc0264caca8221bcab"
+    },
+    {
+      "file": "native-v3/native-candidate-pin.json.gz",
+      "bytes": 322,
+      "sha256": "e96b0a917d84fdd65292b274258a24ab77bbffed38b13f2db4d91b85575ced96",
+      "rawSHA256": "d0392e6e20b1722a5a096a3c1d42337bfa299c5df9ddec9ec6e1130172e19b40"
+    },
+    {
+      "file": "native-v3/native-pilot.mjs",
+      "bytes": 11037,
+      "sha256": "ff7a7db1af2f7e0184d5e0f74a040017f066b8e0c58f1f077b221e0c289ab134",
+      "rawSHA256": "ff7a7db1af2f7e0184d5e0f74a040017f066b8e0c58f1f077b221e0c289ab134"
+    },
+    {
+      "file": "native-v3/native-reference-after.json.gz",
+      "bytes": 1087,
+      "sha256": "9e2c4844afb5a514ef9214428c7f7e1d52e6269a1f7889c42485764c8a6b4834",
+      "rawSHA256": "16744e7f5c9d0088dd90e057ace9f5627ef18bacb8048b3e96305af15590369a"
+    },
+    {
+      "file": "native-v3/native-reference-before.json.gz",
+      "bytes": 1148,
+      "sha256": "0cb2b61f5400b7bbeb17f0ca224cb4ee5bae9bff54ffd6d606790f03e78f4cf6",
+      "rawSHA256": "009b29990df9fe2fd93e3b547aa01d6c343aa7cca6057f4ae387a172c8d98ef6"
+    },
+    {
+      "file": "native-v3/native-reference-final-3d-guard.json.gz",
+      "bytes": 123,
+      "sha256": "146fd0ae967ca0e17715a6910d146d6aff5d59efe1c5395577d9250ff9171d19",
+      "rawSHA256": "fb80871dca53e6eda81582e582ea8c8e3125952b462a89fb59fe9c42860c8b02"
+    },
+    {
+      "file": "native-v3/native-reference-initial-3d-guard.json.gz",
+      "bytes": 97,
+      "sha256": "4f5c2763c0303fbfee969a9e649eddc6e1c739fd2dc995c193faf1471825b46b",
+      "rawSHA256": "d0322da1d7da3814700e04a3c139963ec37be35aa9986f427a934faf00548b4c"
+    },
+    {
+      "file": "native-v3/native-reference-install.json.gz",
+      "bytes": 355,
+      "sha256": "607695c6fe194f2c0fd464c43e16c9fc81a702c1163dbb84d1574a7b680eac4b",
+      "rawSHA256": "b93f67d3b0ce75716c750bea168318abae4c9a3d2fca3ae9fe335963a11798c1"
+    },
+    {
+      "file": "native-v3/native-reference-physical.json.gz",
+      "bytes": 2874,
+      "sha256": "e8ae464dca7da97e87053b805d662532adc3d878ead1fc9fa9e3028339a0c918",
+      "rawSHA256": "16845e99d35e41ae94e4c3c399c3446b9befdd5d1588bbdc0264caca8221bcab"
+    },
+    {
+      "file": "native-v3/native-reference-pin.json.gz",
+      "bytes": 322,
+      "sha256": "e96b0a917d84fdd65292b274258a24ab77bbffed38b13f2db4d91b85575ced96",
+      "rawSHA256": "d0392e6e20b1722a5a096a3c1d42337bfa299c5df9ddec9ec6e1130172e19b40"
+    },
+    {
+      "file": "native-v3/preflight.json.gz",
+      "bytes": 12692,
+      "sha256": "3b72070c36e2cef143c62fb171761ed7cf8ff5399004019be9ab5489be313f0b",
+      "rawSHA256": "667f0730c747cb495545fda379ed11e4332c9a75aa8efd5528f18af717196eba"
+    },
+    {
+      "file": "native-v3/preflight.mjs",
+      "bytes": 3379,
+      "sha256": "0718620c233122425872f95da40f9e8fe48646eb55f055ccb4bac6cc889b03f9",
+      "rawSHA256": "0718620c233122425872f95da40f9e8fe48646eb55f055ccb4bac6cc889b03f9"
+    },
+    {
+      "file": "native-v3/restoration-checks.json.gz",
+      "bytes": 11364,
+      "sha256": "061362da74f35c4c92c63303190e1c3dd67889e197af75403703ce1850cc6031",
+      "rawSHA256": "bef2d2171c1f042f73d0777f91cc53eeea5361742157fb91553cb20b5436d1fd"
+    },
+    {
+      "file": "native-v3/restoration.json.gz",
+      "bytes": 581,
+      "sha256": "5ca6dabb14c009aedd07700e33c193b4cc588e6383609687e61e667b3f4739b7",
+      "rawSHA256": "936fe1535fd3faefb80686b8efb28392aba8f1c786096a967ca4a9f67b305b31"
+    },
+    {
+      "file": "native-v3/restore.mjs",
+      "bytes": 3118,
+      "sha256": "4c63af166ddf1770d4b0a094ae1f9ce59c419933556c6df14b65118e3cf943fd",
+      "rawSHA256": "4c63af166ddf1770d4b0a094ae1f9ce59c419933556c6df14b65118e3cf943fd"
+    },
+    {
+      "file": "preflight.json.gz",
+      "bytes": 12692,
+      "sha256": "2664d41f34eadd0a7fe89ca8cbb48fb3def17c57dff69713a7d161ac86011306",
+      "rawSHA256": "0ee5b65ee122b1d4f7e31ff3abf08480476eba5cf8c92b5af803e69e9a46db7f"
+    },
+    {
+      "file": "preflight.mjs",
+      "bytes": 3367,
+      "sha256": "10b405a19b098c83a7a529569fa80106e17d2810d8dba7f18f68a4f9699d3230",
+      "rawSHA256": "10b405a19b098c83a7a529569fa80106e17d2810d8dba7f18f68a4f9699d3230"
+    },
+    {
+      "file": "prepare-native-v2.mjs",
+      "bytes": 1983,
+      "sha256": "c6d040fab61839d9a195eda8bae5e0358901ac4395940e33daf0610dc3a4dd34",
+      "rawSHA256": "c6d040fab61839d9a195eda8bae5e0358901ac4395940e33daf0610dc3a4dd34"
+    },
+    {
+      "file": "prepare-native-v3.mjs",
+      "bytes": 2184,
+      "sha256": "743fc2c435e51582ecc72d48a117157aaf0197c5068d586f0e4290091586e14a",
+      "rawSHA256": "743fc2c435e51582ecc72d48a117157aaf0197c5068d586f0e4290091586e14a"
+    },
+    {
+      "file": "preservation-after-commit.json.gz",
+      "bytes": 9308,
+      "sha256": "e4121e79645cb321ff88aaf91dd1585ac801ea25e53f99683e1a6f7be66a8df4",
+      "rawSHA256": "48465155fc29b69c97bbb78f1805baa668864cfcfe9dffcc2796327047b61015"
+    },
+    {
+      "file": "qualification-native.json.gz",
+      "bytes": 1340,
+      "sha256": "15241d6b6d2433b4560611ae706a17fdace420746498dda315eae7a13efa7c66",
+      "rawSHA256": "aefd3ca8053e4868331b70e267359b5f2c04df7e32971cb232957bd98d4ab9ce"
+    },
+    {
+      "file": "restoration-checks.json.gz",
+      "bytes": 11366,
+      "sha256": "c30b7b3da462eb93182a5650433134f2b1cc30377fa7bbdbf3ccc8e149ce610e",
+      "rawSHA256": "f193056b984bbf34fe55cab8df78a73930785ff5a65f032a0584a3a457d147b4"
+    },
+    {
+      "file": "restoration.json.gz",
+      "bytes": 581,
+      "sha256": "e4475fb04653946b991cb50eee42e81f725c48fb0292fc7090293776185b4c45",
+      "rawSHA256": "f00590b6108aa4e9d55aa32f0fe1d1e4bfd1d7d4d89d37b1f1dc0e035c567e65"
+    },
+    {
+      "file": "restore.mjs",
+      "bytes": 3115,
+      "sha256": "0f07437daa7d1f533be4353a8385db45d72117f59c0dc0586b03c1d6c42004b6",
+      "rawSHA256": "0f07437daa7d1f533be4353a8385db45d72117f59c0dc0586b03c1d6c42004b6"
+    },
+    {
+      "file": "submission-guard.test.mjs",
+      "bytes": 3496,
+      "sha256": "e8973a37fa9ba05b630cbe5f38187e233a02adf401af333bfa66484a5c026fce",
+      "rawSHA256": "e8973a37fa9ba05b630cbe5f38187e233a02adf401af333bfa66484a5c026fce"
+    }
+  ],
+  "binariesExcluded": true,
+  "privateFilesExcluded": true,
+  "priorLocalArchive": "normal-measurement-local-2026-10-12"
+}

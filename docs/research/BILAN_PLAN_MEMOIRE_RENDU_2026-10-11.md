@@ -18,8 +18,14 @@ globale n'est déduite de cette paire. Voir
 La préparation locale suivante valide le cadrage imposé, le masque de couverture
 du viewport et le comptage des présentations. Le masque rejette une vue à 11,3 %
 malgré un nombre identique de tuiles ; la paire fonctionnelle précédente est
-refusée pour la performance. Un pilote court de la méthode est préparé, non
-exécuté. Voir [préparation des mesures](NORMALES_PREPARATION_MESURES_2026-10-12.md).
+refusée pour la performance. Cette préparation locale a été validée avant le
+pilote appareil décrit ci-dessous. Voir [préparation des mesures](NORMALES_PREPARATION_MESURES_2026-10-12.md).
+
+Le pilote suivant est désormais passé sur A53 : les deux versions soumettent le
+même cadrage, les mêmes 60 rasters physiques finaux, avec 100 % de couverture
+avant/après. Un écart de préchargement inactif (cache 105 contre 84→104) empêche
+encore une comparaison de RAM. Présentation Android, horloges, PSS et répétitions
+restent ouverts. Voir [admission de la méthode](NORMALES_METHODE_MESURE_A53_2026-10-12.md).
 
 ## Résultats utilisables et limites
 
