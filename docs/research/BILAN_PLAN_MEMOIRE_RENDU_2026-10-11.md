@@ -7,6 +7,14 @@ ou d’autonomie n’est qualifié.** Ce bilan rapproche les preuves existantes 
 [plan du 1er octobre](../plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md).
 Il ne modifie ni ce plan non suivi, ni ROADMAP.md, ni les variantes expérimentales.
 
+Mise à jour du 12 octobre : après autorisation distincte, le nouveau Diagnostic
+RG/gardes passe l'admission fonctionnelle A53. Les shaders visibles utilisent les
+normales compactes, gestes et restauration passent ; zéro erreur de suppression
+observée contre au moins 128 pour la référence. L'entrant et toutes ses petites
+données sont restaurés exactement. Les poses 3D diffèrent : aucune performance
+globale n'est déduite de cette paire. Voir
+[admission A53](NORMALES_RG_GARDES_ADMISSION_A53_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
@@ -34,7 +42,7 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 | 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                             | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
 | 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                     | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
 | 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                     | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
-| 7 — Formats et durée de vie              | Gardes incorporées au nouveau Diagnostic ; renderer/worker minifiés : 71 contrôles supplémentaires exacts, fermeture sans erreur | Préparation locale terminée, référence réutilisée. Instruction active : rester en local ; couverture, mémoire, fluidité et coût de mesure natifs restent à qualifier       |
+| 7 — Formats et durée de vie              | Admission fonctionnelle A53 passée : normales RG liées aux shaders visibles, gestes et restauration ; zéro erreur de suppression observée contre au moins 128 en référence | Candidat isolé admissible aux mesures contrôlées ; couverture, PSS, fluidité présentée et rétention natives restent à qualifier ; aucune intégration |
 | 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                               | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
 
 Ce tableau décrit l’avancement des expériences, pas un pourcentage de livraison.
