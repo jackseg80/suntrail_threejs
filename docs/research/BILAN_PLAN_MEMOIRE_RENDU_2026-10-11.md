@@ -72,6 +72,13 @@ fixes ; les erreurs conservent désormais leur durée/phase mesurée. Aucun nouv
 APK ni essai A53. Raccordement au nouveau pilote et APK restent à préparer. Voir
 [attente locale](NORMALES_ATTENTE_QUIESCENCE_LOCAL_2026-10-12.md).
 
+Le nouveau pilote est raccordé et les deux APK d'attente sont signés/vérifiés :
+35 tests Node et cinq Python, démarrage minifié des deux apps, 546 contenus natifs
+et 67 fichiers web exacts, worker/Three inchangés. Aucun accès A53 supplémentaire,
+installation ou gain natif. Le prochain pilote nécessite son autorisation
+distincte ; le précédent reste consommé. Voir
+[APK et pilote prêts](NORMALES_APK_ATTENTE_PREPARES_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
