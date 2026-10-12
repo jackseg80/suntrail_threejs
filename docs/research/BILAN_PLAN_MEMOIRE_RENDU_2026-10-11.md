@@ -86,6 +86,14 @@ sauvegardés restaurés, production/Progressive et Git exacts. Méthode non admi
 paire consommée ; prochaine analyse locale du manifeste, sans gain natif. Voir
 [pilote d'attente A53](NORMALES_ATTENTE_PILOTE_A53_2026-10-12.md).
 
+Le prototype local suivant réduit les temporaires du manifeste : sorties exactes
+sur 500 populations, 13 tests Node et cinq contrôles des vrais modules par
+variante, TypeScript vert. Les chronométrages Node/Chromium sont mixtes ou à la
+résolution de mesure : pas de gain régulier établi, prototype non retenu pour
+nouveaux APK. Suite locale : définir une capture complète avec canonisation sur
+PC, sans relancer les paires closes. Voir
+[prototype du manifeste](NORMALES_MANIFESTE_ALLOCATIONS_LOCAL_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
