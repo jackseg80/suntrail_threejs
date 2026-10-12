@@ -15,6 +15,12 @@ données sont restaurés exactement. Les poses 3D diffèrent : aucune performanc
 globale n'est déduite de cette paire. Voir
 [admission A53](NORMALES_RG_GARDES_ADMISSION_A53_2026-10-12.md).
 
+La préparation locale suivante valide le cadrage imposé, le masque de couverture
+du viewport et le comptage des présentations. Le masque rejette une vue à 11,3 %
+malgré un nombre identique de tuiles ; la paire fonctionnelle précédente est
+refusée pour la performance. Un pilote court de la méthode est préparé, non
+exécuté. Voir [préparation des mesures](NORMALES_PREPARATION_MESURES_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
