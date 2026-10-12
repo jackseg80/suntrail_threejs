@@ -39,6 +39,12 @@ de cache/LRU ni réhydratation inactive. Pixels et partage des ressources sont
 comparés, mais coût A53, fenêtres/horloges et PSS restent ouverts. Voir
 [préparation du contenu résident](NORMALES_CONTENU_RESIDENT_PREPARATION_2026-10-12.md).
 
+Les fenêtres et conversions d'horloge sont préparées : 13 tests Node et 20 tests
+Python passent, avec une fourchette de présentations qui conserve les marges.
+La relecture de trace utilise des ancres synthétiques ; alignement et coût A53
+restent à qualifier. Voir
+[fenêtres et horloges](NORMALES_FENETRES_HORLOGES_PREPARATION_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
