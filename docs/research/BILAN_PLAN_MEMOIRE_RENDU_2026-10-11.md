@@ -65,6 +65,13 @@ APK entrant et fichiers sauvegardés restaurés exactement, production/Progressi
 préservés. La suite revient à l'observateur local, sans relance de cette paire ni
 gain natif revendiqué. Voir [résultat du pilote](NORMALES_PILOTE_CONTROLES_A53_2026-10-12.md).
 
+La suite locale prépare une lecture légère des travaux privés avant les
+manifestes complets : 25 tests Node, quatre contrôles des vrais modules par
+variante et TypeScript passent. Le plafond 5ms et le délai global 60s restent
+fixes ; les erreurs conservent désormais leur durée/phase mesurée. Aucun nouvel
+APK ni essai A53. Raccordement au nouveau pilote et APK restent à préparer. Voir
+[attente locale](NORMALES_ATTENTE_QUIESCENCE_LOCAL_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
