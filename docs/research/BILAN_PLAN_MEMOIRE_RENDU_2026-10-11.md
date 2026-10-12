@@ -51,6 +51,13 @@ minifié et bridges locaux validés. Aucun APK installé ; automate du prochain
 pilote, coûts/horloges A53 et PSS restent ouverts. Voir
 [APK préparés](NORMALES_APK_CONTROLES_PREPARES_2026-10-12.md).
 
+L'automate de ce pilote est maintenant préparé : 33 tests Node et 5 tests Python
+vérifient les arrêts, sauvegardes, hooks, traces et restauration après erreur.
+Il compare les caches/contenus avant la fenêtre du candidat et conserve les
+échecs sans relance automatique. Aucun nouvel accès A53 ni gain de performance ;
+installation distinctement autorisée et admission native restent à faire. Voir
+[pilote préparé](NORMALES_PILOTE_CONTROLES_PREPARATION_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
