@@ -58,6 +58,13 @@ Il compare les caches/contenus avant la fenêtre du candidat et conserve les
 installation distinctement autorisée et admission native restent à faire. Voir
 [pilote préparé](NORMALES_PILOTE_CONTROLES_PREPARATION_2026-10-12.md).
 
+Le pilote autorisé est ensuite arrêté sur A53 : résidence 2D admise (65 entrées,
+45 actives, snapshot maximal 3,2ms), mais garde de coût résident échoué pendant
+la préparation 3D de la référence. Aucun candidat installé ni fenêtre mesurée.
+APK entrant et fichiers sauvegardés restaurés exactement, production/Progressive
+préservés. La suite revient à l'observateur local, sans relance de cette paire ni
+gain natif revendiqué. Voir [résultat du pilote](NORMALES_PILOTE_CONTROLES_A53_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
