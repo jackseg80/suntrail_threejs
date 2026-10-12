@@ -27,6 +27,12 @@ avant/après. Un écart de préchargement inactif (cache 105 contre 84→104) em
 encore une comparaison de RAM. Présentation Android, horloges, PSS et répétitions
 restent ouverts. Voir [admission de la méthode](NORMALES_METHODE_MESURE_A53_2026-10-12.md).
 
+Le contrôle local suivant décrit désormais les identités/LRU du cache et les
+files privées de terrain/workers : 32 tests passent par assemblage et TypeScript
+est valide. Il refuse les anciennes données pour une comparaison de RAM ;
+empreintes des ressources inactives et admission A53 restent à faire. Voir
+[préparation du contrôle résident](NORMALES_RESIDENCE_PREPARATION_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
