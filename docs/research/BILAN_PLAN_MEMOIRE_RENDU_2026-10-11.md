@@ -79,6 +79,13 @@ installation ou gain natif. Le prochain pilote nécessite son autorisation
 distincte ; le précédent reste consommé. Voir
 [APK et pilote prêts](NORMALES_APK_ATTENTE_PREPARES_2026-10-12.md).
 
+Le pilote d'attente est ensuite exécuté et arrêté sur A53 en2D : lecture légère
+sous budget (maximum1,8ms), premier manifeste complet5,9ms >5ms, dont cache3,5ms
+et actives1ms. Aucun candidat installé ni fenêtre mesurée. Entrant et fichiers
+sauvegardés restaurés, production/Progressive et Git exacts. Méthode non admise,
+paire consommée ; prochaine analyse locale du manifeste, sans gain natif. Voir
+[pilote d'attente A53](NORMALES_ATTENTE_PILOTE_A53_2026-10-12.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
