@@ -161,6 +161,13 @@ collecte 60 s et contenu 30 s restent bornés, sans plafond relevé. Aucun accè
 A53 ni gain natif ; prochain pilote soumis à une autorisation distincte pour
 ces APK. Voir [préparation compacte](NORMALES_APK_TEMOINS_COMPACTS_PREPARES_2026-10-13.md).
 
+Le pilote compact autorisé est clos : première capture complète 2D rejetée à
+6,2 ms contre 5 ms, dont 5,2 ms dans le manifeste cache. Aucun contenu compact,
+3D, candidat ou fenêtre atteint ; aucune évaluation native des témoins compacts.
+L'entrant et les fichiers sauvegardés sont restaurés, six contrôles vrais.
+La suite revient au coût interne de la capture cache en local, sans hausse du
+seuil ni relance de cette campagne. Voir [arrêt A53](NORMALES_TEMOINS_COMPACTS_PILOTE_A53_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
