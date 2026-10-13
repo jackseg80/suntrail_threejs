@@ -184,6 +184,14 @@ téléphone dans ce lot. Le lancement reste désactivé jusqu'à qualification d
 APK de référence propre à ce contrôle, puis autorisation distincte. Voir
 [diagnostic préparé](NORMALES_CACHE_DIAGNOSTIC_PILOTE_LOCAL_2026-10-13.md).
 
+L'APK unique de référence est maintenant signé/vérifié et lié au lanceur :
+546 contenus natifs/68 web exacts, workers/Three inchangés, erreur à compteurs
+vérifiée dans l'application minifiée avec horloge synthétique restaurée. Les
+48 tests du lanceur inchangé sont réutilisés après SHA ; aucun téléphone ou
+gain natif. Un seul APK, D libre 9,00 Gio, installation non autorisée dans ce
+lot ; suite : diagnostic 2D ciblé après accord distinct. Voir
+[APK de référence prêt](NORMALES_CACHE_APK_REFERENCE_PREPARE_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
