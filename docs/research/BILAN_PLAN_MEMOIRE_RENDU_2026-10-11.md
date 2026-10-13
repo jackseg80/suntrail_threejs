@@ -153,6 +153,14 @@ Trois cas SHA, 23 module/contenu et 39 Chromium par variante passent, corpus et
 sources épinglés. Aucun téléphone/APK ; coût A53 et lanceur complet restent à
 préparer. Voir [témoins compacts](NORMALES_TEMOINS_COMPACTS_LOCAL_2026-10-13.md).
 
+Les deux APK et le nouveau pilote à témoins compacts sont maintenant préparés
+localement : signatures, 546 contenus natifs/68 fichiers web par APK, licence,
+démarrage minifié, 46 tests Node et cinq Python contrôlés. L'admission côté PC
+refuse les anciennes empreintes ; sources de hachage épinglées. Capture 5 ms,
+collecte 60 s et contenu 30 s restent bornés, sans plafond relevé. Aucun accès
+A53 ni gain natif ; prochain pilote soumis à une autorisation distincte pour
+ces APK. Voir [préparation compacte](NORMALES_APK_TEMOINS_COMPACTS_PREPARES_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
