@@ -137,6 +137,14 @@ preuves 3D enregistrées avant empreinte. Aucun téléphone ni installation ; no
 essai distinct après autorisation, sans relancer la paire précédente. Voir
 [APK avec lecteur canvas](NORMALES_APK_CANVAS_PREPARES_2026-10-13.md).
 
+Le pilote canvas autorisé passe ensuite les captures complètes A53 : référence
+2D 65/45, maximum 4,1ms ; 3D 120/55, maximum 2,2ms ; couverture réelle 100 %.
+Il s'arrête sur la limite de 4Mio de témoins de pixels mutables. Preuves 3D
+conservées, aucun candidat installé ni fenêtre mesurée ; entrant restauré,
+six contrôles exacts. Méthode globale non admise, seuil conservé. Suite locale :
+vérification des images sans retenir tous leurs pixels simultanément. Voir
+[résultat du pilote canvas](NORMALES_CANVAS_PILOTE_A53_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
