@@ -254,6 +254,15 @@ Suite locale : contrat de transport brut compact/versionné conservant toutes
 les métadonnées et la reconstruction canonique exacte. Voir
 [étude du contrôle complet](NORMALES_CAPTURE_SPECIALISEE_LOCAL_2026-10-13.md).
 
+Le transport dense est étudié : 13 tests, 1 000 populations et neuf captures
+natives sauvegardées reconstruits exactement, messages−29 %2D/−41 %3D.
+Mais le banc final est plus lent dans les six modèles observés : premierappel
++10…19 %, répétés+12…66 %. Piste non sélectionnéeAPK, pas raccordement aux vrais
+modules ou au lecteur d'empreinte v2 inchangé ; aucun A53 ou gain produit.
+Suite locale : auditer le contrat de mesure et la position des contrôles par
+rapport aux fenêtres, sans relever les budgets ni reclasser les échecs passés.
+Voir [étude du transport dense](NORMALES_TRANSPORT_DENSE_LOCAL_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
