@@ -225,6 +225,15 @@ correction au parcours référence/candidat et vérification des liaisons APK,
 avant un essai distinctement autorisé. Voir
 [correction caméra locale](NORMALES_CONTROLE_CAMERA_CORRECTION_LOCALE_2026-10-13.md).
 
+La comparaison avec le validateur corrigé est maintenant préparée : 64 tests
+Node, cinq Python réutilisés après SHA, deux APK compacts existants exacts,
+contrôle de caméra avant/après chaque fenêtre de 30 s et six vérifications de
+restauration exigées. Aucun accès téléphone ou nouveau binaire ; liaison native
+techniquement prête, installation non autorisée. Deux mêmes observateurs
+embarqués, sans mélanger le complément de compteurs du diagnostic référence.
+Ce pilote reste une admission de méthode, sans conclusion FPS/PSS ou promotion.
+Voir [comparaison préparée](NORMALES_COMPARAISON_CAMERA_PREPARATION_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
