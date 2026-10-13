@@ -113,6 +113,15 @@ prochaine étape après autorisation distincte : le nouveau pilote, sans relance
 les anciennes paires. Voir
 [APK de capture préparés](NORMALES_APK_CAPTURE_PC_PREPARES_2026-10-13.md).
 
+Le pilote autorisé franchit ensuite la garde de capture complète sur A53 :
+référence 2D stable (65 entrées/45 actives, maximum 4ms), puis trois captures 3D
+stables (120/57, maximum 1,8ms). Il s'arrête à l'empreinte sur un type d'image
+non supporté. Aucun candidat installé ni fenêtre mesurée ; entrant et fichiers
+sauvegardés restaurés, six contrôles exacts. Méthode globale non admise,
+sans gain produit revendiqué. Suite locale : étendre le lecteur d'images et
+conserver les contrôles 3D avant l'empreinte. Voir
+[résultat A53 de la capture brute](NORMALES_CAPTURE_PILOTE_A53_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
