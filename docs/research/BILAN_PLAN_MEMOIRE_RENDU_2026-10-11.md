@@ -207,6 +207,15 @@ natif inchangé, APK existant relu/raccordé, aucune construction ou téléphone
 Budgets inchangés, pas de candidat/trace/fenêtre ; essai appareil non autorisé
 dans ce lot. Voir [référence 3D prête](NORMALES_REFERENCE_3D_CONTENU_PREPARATION_2026-10-13.md).
 
+Le contrôle de référence 3D est ensuite exécuté : couverture 100 %, résidence
+120/57 actives sous 5 ms, empreinte complète en 4,35 s et 43 canvas relus avec
+1 376 octets de témoins. Le validateur final compare deux formes de caméra
+incompatibles : résultat original non admis, malgré position/cible/origine et
+dernière soumission concordantes. Restauration à six contrôles réussie à
+19:22:37 Suisse. Suite locale : corriger ce validateur et sa fixture puis relire
+les données sauvegardées, sans relance native. Aucun candidat/FPS/PSS ni gain
+produit démontré. Voir [contrôle 3D A53](NORMALES_REFERENCE_3D_CONTENU_A53_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
