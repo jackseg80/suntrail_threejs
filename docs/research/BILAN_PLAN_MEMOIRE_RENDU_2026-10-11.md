@@ -176,6 +176,14 @@ Node, six vrais modules par variante et TypeScript passent ; seuil 5 ms,
 collecte 60 s et contenu compact inchangés. Cause A53 encore inconnue,
 aucun téléphone/APK dans ce lot. Voir [analyse du cache](NORMALES_CACHE_CAPTURE_DIAGNOSTIC_LOCAL_2026-10-13.md).
 
+Le lanceur ciblé de la référence seule en 2D est préparé : 48 tests passent,
+nouvelle erreur du snapshot conservée par le vrai adaptateur avec I/O simulées,
+ancien A53 non reclassé, arrêts et six vérifications de restauration exigés.
+Collecte 60 s/capture 5 ms inchangées ; aucun candidat/3D/trace/fenêtre, APK ou
+téléphone dans ce lot. Le lancement reste désactivé jusqu'à qualification d'un
+APK de référence propre à ce contrôle, puis autorisation distincte. Voir
+[diagnostic préparé](NORMALES_CACHE_DIAGNOSTIC_PILOTE_LOCAL_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
