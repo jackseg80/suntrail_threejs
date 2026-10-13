@@ -200,6 +200,13 @@ d'erreur non sollicités ici. Aucun candidat/3D/contenu/trace/PSS. Suite locale 
 contrôle de référence 3D et contenu compact avec APK actuel réutilisé. Voir
 [diagnostic A53](NORMALES_CACHE_DIAGNOSTIC_REFERENCE_A53_2026-10-13.md).
 
+Le parcours référence 2D→3D/contenu compact est maintenant préparé en local :
+52 tests, couverture/cadrage/résidence/contenu entier et compteurs exigés,
+preuves 3D conservées avant empreinte, restauration à six contrôles. Adaptateur
+natif inchangé, APK existant relu/raccordé, aucune construction ou téléphone.
+Budgets inchangés, pas de candidat/trace/fenêtre ; essai appareil non autorisé
+dans ce lot. Voir [référence 3D prête](NORMALES_REFERENCE_3D_CONTENU_PREPARATION_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
