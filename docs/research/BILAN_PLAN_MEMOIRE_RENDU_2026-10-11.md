@@ -168,6 +168,14 @@ L'entrant et les fichiers sauvegardés sont restaurés, six contrôles vrais.
 La suite revient au coût interne de la capture cache en local, sans hausse du
 seuil ni relance de cette campagne. Voir [arrêt A53](NORMALES_TEMOINS_COMPACTS_PILOTE_A53_2026-10-13.md).
 
+L'analyse locale du contrôle cache écarte une réduction des recherches Map pour
+un nouvel APK : 100 cas minifiés conservent les métadonnées, mais aucun gain
+régulier sur la première capture. Un complément de message d'arrêt fournit
+les tailles du cache/actives/fading en O(1), uniquement après refus. 19 tests
+Node, six vrais modules par variante et TypeScript passent ; seuil 5 ms,
+collecte 60 s et contenu compact inchangés. Cause A53 encore inconnue,
+aucun téléphone/APK dans ce lot. Voir [analyse du cache](NORMALES_CACHE_CAPTURE_DIAGNOSTIC_LOCAL_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
