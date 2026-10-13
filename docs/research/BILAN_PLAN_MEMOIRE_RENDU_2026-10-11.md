@@ -243,6 +243,17 @@ appareil : prochaine action locale sur la stratégie et le coût du contrôle
 complet, sans seuil relevé ou passage favorable recherché. Three.js conservé,
 RG/gardes isolé. Voir [arrêt du pilote](NORMALES_COMPARAISON_CAMERA_PILOTE_A53_2026-10-13.md).
 
+L'étude locale suivante teste une capture spécialisée et une visite protégée
+du vrai BoundedCache : 11 tests Node, sept vrais modules par variante et
+TypeScript passent, sorties complètes conservées. Le banc final donne un
+premier appel médian plus court dans les six modèles A53 reconstruits, mais
+les appels répétés régressent jusqu'à9,4 % et la borne512HTML de11,5 % à froid.
+Aucune piste sélectionnéeAPK, aucune marge native5ms ou gain produit acquis.
+Les arrêts6,2/cache5,2ms et5,6/cache3,1ms sont relus, sans accèsphone/retry.
+Suite locale : contrat de transport brut compact/versionné conservant toutes
+les métadonnées et la reconstruction canonique exacte. Voir
+[étude du contrôle complet](NORMALES_CAPTURE_SPECIALISEE_LOCAL_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
