@@ -216,6 +216,15 @@ dernière soumission concordantes. Restauration à six contrôles réussie à
 les données sauvegardées, sans relance native. Aucun candidat/FPS/PSS ni gain
 produit démontré. Voir [contrôle 3D A53](NORMALES_REFERENCE_3D_CONTENU_A53_2026-10-13.md).
 
+Le validateur caméra est corrigé en local : champs correspondants demandés/
+observés et dernière soumission entière comparés, fixture avec vraie caméra
+Three.js. 62 tests passent ; les données réelles A53 sauvegardées passent la
+relecture corrigée, sans changer l'échec natif original. Aucun nouvel accès
+téléphone/APK ou gain mémoire/fluidité. Suite locale : raccordement de cette
+correction au parcours référence/candidat et vérification des liaisons APK,
+avant un essai distinctement autorisé. Voir
+[correction caméra locale](NORMALES_CONTROLE_CAMERA_CORRECTION_LOCALE_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
