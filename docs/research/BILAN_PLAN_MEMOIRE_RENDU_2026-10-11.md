@@ -192,6 +192,14 @@ gain natif. Un seul APK, D libre 9,00 Gio, installation non autorisée dans ce
 lot ; suite : diagnostic 2D ciblé après accord distinct. Voir
 [APK de référence prêt](NORMALES_CACHE_APK_REFERENCE_PREPARE_2026-10-13.md).
 
+Le diagnostic autorisé de la référence 2D est maintenant terminé/restauré :
+cache stable 65/45 actives, trois captures 5,0/1,5/1,0 ms, collecte 11757 ms,
+six contrôles de restauration vrais. Première capture exactement au plafond,
+aucun gain natif ou cause du précédent dépassement déduit ; nouveaux compteurs
+d'erreur non sollicités ici. Aucun candidat/3D/contenu/trace/PSS. Suite locale :
+contrôle de référence 3D et contenu compact avec APK actuel réutilisé. Voir
+[diagnostic A53](NORMALES_CACHE_DIAGNOSTIC_REFERENCE_A53_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
