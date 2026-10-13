@@ -122,6 +122,14 @@ sans gain produit revendiqué. Suite locale : étendre le lecteur d'images et
 conserver les contrôles 3D avant l'empreinte. Voir
 [résultat A53 de la capture brute](NORMALES_CAPTURE_PILOTE_A53_2026-10-13.md).
 
+Le lecteur est ensuite corrigé en local pour ImageBitmap, canvas HTML et
+OffscreenCanvas : témoins mutables bornés à 4Mio et relecture finale synchrone,
+classes de propriétaires comparées entre variantes. Résidence/couverture 3D
+sont conservées avant l'empreinte. 44 tests Node, 23 module/contenu et 35 contrôles
+Chromium par variante passent, sans téléphone ni nouvel APK. Le type exact du
+dernier arrêt A53 reste inconnu ; nouveaux APK et pilote restent à préparer.
+Voir [lecteur canvas validé](NORMALES_CANVAS_CONTENU_LOCAL_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
