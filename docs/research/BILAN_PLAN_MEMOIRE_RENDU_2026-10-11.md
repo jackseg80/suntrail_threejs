@@ -145,6 +145,14 @@ six contrôles exacts. Méthode globale non admise, seuil conservé. Suite local
 vérification des images sans retenir tous leurs pixels simultanément. Voir
 [résultat du pilote canvas](NORMALES_CANVAS_PILOTE_A53_2026-10-13.md).
 
+Le prototype local suivant conserve un SHA-256 de 32 octets par canvas et
+effectue une relecture finale synchrone, avec les mêmes critères et limites.
+120 canvas synthétiques terminent en 470,5ms sur PC, témoins 3 840 octets ; le
+petit cas complet est plus lent (59 contre 49,9ms), sans gain d'affichage déduit.
+Trois cas SHA, 23 module/contenu et 39 Chromium par variante passent, corpus et
+sources épinglés. Aucun téléphone/APK ; coût A53 et lanceur complet restent à
+préparer. Voir [témoins compacts](NORMALES_TEMOINS_COMPACTS_LOCAL_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
