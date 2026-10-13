@@ -104,6 +104,15 @@ de transfert qualifié. Suite : raccorder le nouveau lanceur, puis préparer ses
 APK ; aucune relance des paires closes. Voir
 [capture et tri sur PC](NORMALES_CAPTURE_PC_LOCAL_2026-10-13.md).
 
+Le lanceur est ensuite raccordé et les deux nouveaux APK Diagnostic de capture
+brute sont signés/vérifiés : 41 tests Node, cinq Python, démarrage minifié,
+conversion hôte et 546 contenus natifs/67 fichiers web exacts par variante.
+Capture, transfert observé et tri restent séparés ; le coût natif du transfert
+et l'admission A53 restent ouverts. Aucun accès téléphone ou installation ;
+prochaine étape après autorisation distincte : le nouveau pilote, sans relancer
+les anciennes paires. Voir
+[APK de capture préparés](NORMALES_APK_CAPTURE_PC_PREPARES_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
