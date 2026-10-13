@@ -130,6 +130,13 @@ Chromium par variante passent, sans téléphone ni nouvel APK. Le type exact du
 dernier arrêt A53 reste inconnu ; nouveaux APK et pilote restent à préparer.
 Voir [lecteur canvas validé](NORMALES_CANVAS_CONTENU_LOCAL_2026-10-13.md).
 
+Les deux APK avec ce lecteur et le nouveau lanceur complet sont ensuite signés
+et vérifiés : 44 tests Node, cinq Python, démarrage minifié et 546 contenus natifs/
+67 fichiers web exacts par variante. Types et garde des témoins sont conservés,
+preuves 3D enregistrées avant empreinte. Aucun téléphone ni installation ; nouvel
+essai distinct après autorisation, sans relancer la paire précédente. Voir
+[APK avec lecteur canvas](NORMALES_APK_CANVAS_PREPARES_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
