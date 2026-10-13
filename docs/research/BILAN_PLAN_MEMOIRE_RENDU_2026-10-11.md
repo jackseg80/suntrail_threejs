@@ -234,6 +234,15 @@ embarqués, sans mélanger le complément de compteurs du diagnostic référence
 Ce pilote reste une admission de méthode, sans conclusion FPS/PSS ou promotion.
 Voir [comparaison préparée](NORMALES_COMPARAISON_CAMERA_PREPARATION_2026-10-13.md).
 
+Le pilote de paire caméra est exécuté puis arrêté au premier manifeste complet
+2D de la référence : 5,6 ms >5 ms, dont cache3,1 ms. Seize lectures légères
+passent, mais aucune capture complète n'est admise ; cachecomplet inconnu.
+Aucun candidat/3D/contrôlecaméra/trace/fenêtre/FPS/PSS. Restauration à six
+contrôles réussie à19:47:29 Suisse. Campagne consommée, pas de nouveau test
+appareil : prochaine action locale sur la stratégie et le coût du contrôle
+complet, sans seuil relevé ou passage favorable recherché. Three.js conservé,
+RG/gardes isolé. Voir [arrêt du pilote](NORMALES_COMPARAISON_CAMERA_PILOTE_A53_2026-10-13.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
