@@ -1,0 +1,163 @@
+{
+  "at": "2026-10-15T21:57:50.701Z",
+  "checks": {
+    "auditedSourcesAndHistoricalEvidencePinned": true,
+    "contentSourcesMatchPriorQualification": true,
+    "sixFingerprintCallCensuses": true,
+    "composed100CallbacksRestored": true,
+    "native440ExplicitlyInferredNotMeasured": true,
+    "budgetsAndFailuresKept": true,
+    "syntaxAndLintAndFormat": true,
+    "fiveWorkspacesPreserved": true,
+    "productSourcesUnchanged": true,
+    "noDeviceOrAPKOrCampaign": true
+  },
+  "sources": [
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/pilot.mjs",
+      "sha256": "1939a1e94ad356821bce144849f323a4adf302898bc800c0efaf6c41c7db823d"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/native.mjs",
+      "sha256": "18174f705f845e7553690785ecb0ea55f822e71943241fbbf839f10b4ba81037"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/capture-readers.mjs",
+      "sha256": "d47c0ffccf2e775adce1e8a863a4ecfabbdbfa38cb4650eae19741e73f70039f"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/content-gate.mjs",
+      "sha256": "e78a658a08c1d90b6e7e246c117daf3e0a322b68a58d3b7fcad18a55c8d87753"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/fixture.mjs",
+      "sha256": "602b4bb0dcd6086aebd8882d84046ed1a0afe9ab7e493045afee239b3a688ebe"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/trace-capture.mjs",
+      "sha256": "e705519bfac3cb8e9be59ef14a2a9f4343afde05c0abf471a1e99dadeb89d68e"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/analyze.py",
+      "sha256": "e267a314000a94069bbf3d8d5240118f15472ba661e79c4edb877853f786abf4"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-capture-local-2026-10-13/snapshot.mjs",
+      "sha256": "7bccb8e1443f455554f86f0a0bf7b2ebf4be874aca9a2a13be41051b1a442ea1"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-capture-local-2026-10-13/capture.mjs",
+      "sha256": "22489eb73273705036b8a5600d598569911061d0d9fdd25ef5812f1e066a844b"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-capture-local-2026-10-13/collector.mjs",
+      "sha256": "ae7b035ad6c8448bcda6f8dceaf1214ae5dc0184e4ac45876f237f35b7f8de51"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-readiness-local-2026-10-12/collector.mjs",
+      "sha256": "ef8886e0e848e17d35d30754c97e2b595da5d4e2b4682cfadd966862e5c5285a"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-readiness-local-2026-10-12/runtime.mjs",
+      "sha256": "3e5f2b0c8ed329e300174f7955648eeb2a118224ae47ff270d6bec1f492a6583"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/content.mjs",
+      "sha256": "13be71e2be8748af227eb1bfb8794cfa92f4057e3b65e35d79cbd0197d917765"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/reader.mjs",
+      "sha256": "972223241a2056f7a5fa8420273365725ad5bf89167f12213eee4bb836fc7469"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/sync-sha.mjs",
+      "sha256": "223f94b2fcd4d94319b34d961820cb2fbe95f9fabb8a146e76a99f17848e97b4"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-local-2026-10-12/coverage.mjs",
+      "sha256": "bf0acb948c53f306ea880f1da006409fd9e09f5cf375eacdf009a29f46b5266b"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-local-2026-10-12/fixed-view-submission.mjs",
+      "sha256": "954ac63cfb8c84946693917b804fd1548223354ac05a5593253c8b79e8c3af30"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/window-runtime.mjs",
+      "sha256": "53b8f9a6ab25aeea6675323faf10bb7e581fb26c85674d41140df7763248921c"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/collector.mjs",
+      "sha256": "d3620c678608e55292b29eab68abc77fc732d12c32c637be3c4ec6c24ef6f0e5"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/frame_window.py",
+      "sha256": "9bc2844e315fcae65f55c65771d44f82019de375f0a6d290c290223a0141269f"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/alignment.py",
+      "sha256": "544009d6612d1ffc75d9165b5254c8e709682582720eafa74a48fac9ce92d663"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-3d-content-local-2026-10-13/pilot/run-1/reference-prepared.json",
+      "sha256": "7a74faac88e9498bee3ea8fedec30313c2dbc586204d6e71e1f3404cf5db1b44"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/run-1/pilot-result.json",
+      "sha256": "db30f1d5688a0ee02ee8348e88836e07f3bd9db6cef3f310e5bd422bd1dfcf32"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-3d-content-local-2026-10-13/pilot/run-1/pilot-result.json",
+      "sha256": "a8a23226d9f29cace43f26a217ba8ff7cf153fcebe48ae7b79849da7845093f6"
+    },
+    {
+      "file": "docs/plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md",
+      "sha256": "0f082a5f39aa83845c69a3a549fbde1404e3e7f7f94cbc694fbc5a301d94ebcc"
+    },
+    {
+      "file": "docs/research/NORMALES_RESIDENCE_PREPARATION_2026-10-12.md",
+      "sha256": "62565057e978034f1b4ac17adb6b5376d9fe5c7e47b235b2ebe22f4f1bc7d182"
+    },
+    {
+      "file": "docs/research/NORMALES_PREPARATION_MESURES_2026-10-12.md",
+      "sha256": "85e38a534581eeb5e18031ff94ea15ee7191ff1f96004d02d6d2921e2b925b81"
+    },
+    {
+      "file": "docs/research/NORMALES_CONTENU_RESIDENT_PREPARATION_2026-10-12.md",
+      "sha256": "cfaf4662447828a49df156b1f36b8936b9cc36b4e8a25b723658848fe8a2f9c6"
+    },
+    {
+      "file": "docs/research/NORMALES_FENETRES_HORLOGES_PREPARATION_2026-10-12.md",
+      "sha256": "6adaccbc1abc03195cd9c7a94bb686785fae64cd1d408750f74e12c4d92019f8"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-audit-local-2026-10-15/prepare.mjs",
+      "sha256": "0ea0958c5913ba9b8752e905c2489bf6b9388d36809e78d1a7440c1a66e1a9f9"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-audit-local-2026-10-15/audit.mjs",
+      "sha256": "4c3e27c4e1175b7233b50631fd7a2c0a44fb9751b2ee6259595b3b1639c2b9ce"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-audit-local-2026-10-15/finish.mjs",
+      "sha256": "7490b7deed09c89f36cd78fe2812e371fc5cd0e044fd53812b8062bb43ce4783"
+    }
+  ],
+  "priorPins": [
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/content.mjs",
+      "sha256": "13be71e2be8748af227eb1bfb8794cfa92f4057e3b65e35d79cbd0197d917765"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/reader.mjs",
+      "sha256": "972223241a2056f7a5fa8420273365725ad5bf89167f12213eee4bb836fc7469"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/sync-sha.mjs",
+      "sha256": "223f94b2fcd4d94319b34d961820cb2fbe95f9fabb8a146e76a99f17848e97b4"
+    }
+  ],
+  "nativeExecutionReady": false,
+  "performanceQualified": false,
+  "memoryComparisonAdmitted": false,
+  "push": false
+}

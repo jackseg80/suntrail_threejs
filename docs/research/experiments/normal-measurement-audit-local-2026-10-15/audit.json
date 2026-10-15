@@ -1,0 +1,687 @@
+{
+  "at": "2026-10-15T21:55:07.150Z",
+  "sourceRevision": "59265b34c615c072991df188b6b5e1e206bc6083",
+  "sources": [
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/pilot.mjs",
+      "sha256": "1939a1e94ad356821bce144849f323a4adf302898bc800c0efaf6c41c7db823d"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/native.mjs",
+      "sha256": "18174f705f845e7553690785ecb0ea55f822e71943241fbbf839f10b4ba81037"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/capture-readers.mjs",
+      "sha256": "d47c0ffccf2e775adce1e8a863a4ecfabbdbfa38cb4650eae19741e73f70039f"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/content-gate.mjs",
+      "sha256": "e78a658a08c1d90b6e7e246c117daf3e0a322b68a58d3b7fcad18a55c8d87753"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/fixture.mjs",
+      "sha256": "602b4bb0dcd6086aebd8882d84046ed1a0afe9ab7e493045afee239b3a688ebe"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/trace-capture.mjs",
+      "sha256": "e705519bfac3cb8e9be59ef14a2a9f4343afde05c0abf471a1e99dadeb89d68e"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/analyze.py",
+      "sha256": "e267a314000a94069bbf3d8d5240118f15472ba661e79c4edb877853f786abf4"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-capture-local-2026-10-13/snapshot.mjs",
+      "sha256": "7bccb8e1443f455554f86f0a0bf7b2ebf4be874aca9a2a13be41051b1a442ea1"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-capture-local-2026-10-13/capture.mjs",
+      "sha256": "22489eb73273705036b8a5600d598569911061d0d9fdd25ef5812f1e066a844b"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-capture-local-2026-10-13/collector.mjs",
+      "sha256": "ae7b035ad6c8448bcda6f8dceaf1214ae5dc0184e4ac45876f237f35b7f8de51"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-readiness-local-2026-10-12/collector.mjs",
+      "sha256": "ef8886e0e848e17d35d30754c97e2b595da5d4e2b4682cfadd966862e5c5285a"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-readiness-local-2026-10-12/runtime.mjs",
+      "sha256": "3e5f2b0c8ed329e300174f7955648eeb2a118224ae47ff270d6bec1f492a6583"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/content.mjs",
+      "sha256": "13be71e2be8748af227eb1bfb8794cfa92f4057e3b65e35d79cbd0197d917765"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/reader.mjs",
+      "sha256": "972223241a2056f7a5fa8420273365725ad5bf89167f12213eee4bb836fc7469"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-compact-witness-local-2026-10-13/sync-sha.mjs",
+      "sha256": "223f94b2fcd4d94319b34d961820cb2fbe95f9fabb8a146e76a99f17848e97b4"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-local-2026-10-12/coverage.mjs",
+      "sha256": "bf0acb948c53f306ea880f1da006409fd9e09f5cf375eacdf009a29f46b5266b"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-local-2026-10-12/fixed-view-submission.mjs",
+      "sha256": "954ac63cfb8c84946693917b804fd1548223354ac05a5593253c8b79e8c3af30"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/window-runtime.mjs",
+      "sha256": "53b8f9a6ab25aeea6675323faf10bb7e581fb26c85674d41140df7763248921c"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/collector.mjs",
+      "sha256": "d3620c678608e55292b29eab68abc77fc732d12c32c637be3c4ec6c24ef6f0e5"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/frame_window.py",
+      "sha256": "9bc2844e315fcae65f55c65771d44f82019de375f0a6d290c290223a0141269f"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-window-local-2026-10-12/alignment.py",
+      "sha256": "544009d6612d1ffc75d9165b5254c8e709682582720eafa74a48fac9ce92d663"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "outputs/progressive-terrain/normal-reference-3d-content-local-2026-10-13/pilot/run-1/reference-prepared.json",
+      "sha256": "7a74faac88e9498bee3ea8fedec30313c2dbc586204d6e71e1f3404cf5db1b44"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-camera-pair-local-2026-10-13/pilot/run-1/pilot-result.json",
+      "sha256": "db30f1d5688a0ee02ee8348e88836e07f3bd9db6cef3f310e5bd422bd1dfcf32"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-3d-content-local-2026-10-13/pilot/run-1/pilot-result.json",
+      "sha256": "a8a23226d9f29cace43f26a217ba8ff7cf153fcebe48ae7b79849da7845093f6"
+    }
+  ],
+  "documents": [
+    {
+      "file": "docs/plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md",
+      "sha256": "0f082a5f39aa83845c69a3a549fbde1404e3e7f7f94cbc694fbc5a301d94ebcc"
+    },
+    {
+      "file": "docs/research/NORMALES_RESIDENCE_PREPARATION_2026-10-12.md",
+      "sha256": "62565057e978034f1b4ac17adb6b5376d9fe5c7e47b235b2ebe22f4f1bc7d182"
+    },
+    {
+      "file": "docs/research/NORMALES_PREPARATION_MESURES_2026-10-12.md",
+      "sha256": "85e38a534581eeb5e18031ff94ea15ee7191ff1f96004d02d6d2921e2b925b81"
+    },
+    {
+      "file": "docs/research/NORMALES_CONTENU_RESIDENT_PREPARATION_2026-10-12.md",
+      "sha256": "cfaf4662447828a49df156b1f36b8936b9cc36b4e8a25b723658848fe8a2f9c6"
+    },
+    {
+      "file": "docs/research/NORMALES_FENETRES_HORLOGES_PREPARATION_2026-10-12.md",
+      "sha256": "6adaccbc1abc03195cd9c7a94bb686785fae64cd1d408750f74e12c4d92019f8"
+    }
+  ],
+  "excerpts": [
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/pilot.mjs",
+      "firstLine": 40,
+      "lastLine": 59,
+      "lines": [
+        "            phase = variant + ':3d-controls';",
+        "            const prepared = await io.prepare3D(variant);",
+        "            requireComplete3D(prepared, variant);",
+        "            // Reject a mismatched candidate before its measurement window.",
+        "            if (results.length)",
+        "                await io.matchPrepared(results[0].prepared, prepared);",
+        "            phase = variant + ':trace';",
+        "            await io.startTrace(variant);",
+        "            phase = variant + ':window';",
+        "            const window = await io.measure(30000);",
+        "            phase = variant + ':post-controls';",
+        "            const after = await io.verifyAfter(prepared);",
+        "            requireComplete3D(",
+        "                { ...after, pose: prepared.pose, settle: prepared.settle },",
+        "                variant",
+        "            );",
+        "            phase = variant + ':trace-analysis';",
+        "            const trace = await io.finishTrace(window);",
+        "            results.push({ variant, twoD, prepared, window, after, trace });",
+        "            phase = variant + ':detach';"
+      ]
+    },
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/native.mjs",
+      "firstLine": 344,
+      "lastLine": 347,
+      "lines": [
+        "            const content = await readFingerprint(),",
+        "                samples = await boundarySamples();",
+        "            requireResidence(stable.samples, samples);",
+        "            const result = {"
+      ]
+    },
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/native.mjs",
+      "firstLine": 413,
+      "lastLine": 473,
+      "lines": [
+        "        async measure(durationMs) {",
+        "            assert.equal(durationMs, 30000);",
+        "            const sample = await clockIO.readBrowser(),",
+        "                bootId = boot().bootId;",
+        "            const anchors = await collectAnchors({",
+        "                io: clockIO,",
+        "                phase: 'before',",
+        "                ...clock,",
+        "                epoch: sample.epoch,",
+        "                bootId,",
+        "            });",
+        "            for (const a of anchors)",
+        "                assert(",
+        "                    BigInt(a.hostEndNs) - BigInt(a.hostStartNs) <= 250000000n,",
+        "                    'Slow anchor before measurement'",
+        "                );",
+        "            await wait(20);",
+        "            const begin = await readWindowMarker({",
+        "                io: clockIO,",
+        "                action: 'begin',",
+        "            });",
+        "            await wait(durationMs);",
+        "            const end = await readWindowMarker({ io: clockIO, action: 'end' });",
+        "            const window = assembleWindow(begin, end, { ...clock, bootId });",
+        "            assert(",
+        "                window.completed &&",
+        "                    window.faults === 0 &&",
+        "                    window.submissionCount > 0",
+        "            );",
+        "            assert(",
+        "                window.endMs - window.startMs >= 30000 &&",
+        "                    window.endMs - window.startMs <= 35000",
+        "            );",
+        "            await wait(20);",
+        "            anchors.push(",
+        "                ...(await collectAnchors({",
+        "                    io: clockIO,",
+        "                    phase: 'after',",
+        "                    ...clock,",
+        "                    epoch: sample.epoch,",
+        "                    bootId,",
+        "                }))",
+        "            );",
+        "            const result = {",
+        "                anchors,",
+        "                window,",
+        "                policy,",
+        "                actualBrowserMarkers: true,",
+        "                forcedRaf: false,",
+        "                presentedFramesCounted: false,",
+        "            };",
+        "            record(variant + '-window', result);",
+        "            assertPage();",
+        "            return result;",
+        "        },",
+        "        async verifyAfter(before) {",
+        "            const samples = await boundarySamples();",
+        "            requireResidence(before.samples, samples);",
+        "            const cover = await coverage();",
+        "            assert(",
+        "                cover.admitted && cover.ratio >= 0.95 && cover.elapsedMs <= 1500"
+      ]
+    },
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/native.mjs",
+      "firstLine": 468,
+      "lastLine": 484,
+      "lines": [
+        "        async verifyAfter(before) {",
+        "            const samples = await boundarySamples();",
+        "            requireResidence(before.samples, samples);",
+        "            const cover = await coverage();",
+        "            assert(",
+        "                cover.admitted && cover.ratio >= 0.95 && cover.elapsedMs <= 1500",
+        "            );",
+        "            const content = await fingerprint(),",
+        "                postSamples = await boundarySamples();",
+        "            requireResidence(samples, postSamples);",
+        "            const result = {",
+        "                samples: postSamples,",
+        "                fingerprint: content,",
+        "                coverage: cover,",
+        "                scene: await sceneSnapshot(),",
+        "            };",
+        "            requireContent(before, result);"
+      ]
+    },
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/capture-readers.mjs",
+      "firstLine": 26,
+      "lastLine": 38,
+      "lines": [
+        "            receipt.raw = await evaluate(fn);",
+        "            const arrived = now();",
+        "            const text = JSON.stringify(receipt.raw),",
+        "                sized = now();",
+        "            receipt.remoteRoundTripHostMs = arrived - before;",
+        "            receipt.jsonSizeHostMs = sized - arrived;",
+        "            if (typeof text !== 'string') throw Error('Missing raw transport');",
+        "            receipt.transportBytes = Buffer.byteLength(text);",
+        "            if (receipt.transportBytes > 4 * 1024 * 1024)",
+        "                throw Error('Raw transport 4MiB bound exceeded');",
+        "            result = decode ? decode(receipt.raw) : receipt.raw;",
+        "            const ended = now();",
+        "            receipt.hostDecodeMs = decode ? ended - sized : null;"
+      ]
+    },
+    {
+      "file": "normal-capture-local-2026-10-13/snapshot.mjs",
+      "firstLine": 75,
+      "lastLine": 82,
+      "lines": [
+        "        result.observerMs = previous - started;",
+        "        if (result.observerMs > 5)",
+        "            throw diagnosticError('RESIDENCE_BUDGET', 'total', {",
+        "                elapsedMs: result.observerMs,",
+        "                phases,",
+        "                budgetMs: 5,",
+        "            });",
+        "        return result;"
+      ]
+    },
+    {
+      "file": "normal-compact-witness-local-2026-10-13/content.mjs",
+      "firstLine": 135,
+      "lastLine": 174,
+      "lines": [
+        "    function unchanged() {",
+        "        deadline();",
+        "        const s = snapshot();",
+        "        quiet(s);",
+        "        if (shape(s) !== shape(before))",
+        "            throw new Error('Residence changed during content preparation');",
+        "        const live = collect();",
+        "        if (",
+        "            live.length !== rows.length ||",
+        "            live.some(",
+        "                (r, i) =>",
+        "                    r.key !== rows[i].key ||",
+        "                    r.data !== rows[i].data ||",
+        "                    ['elev', 'color', 'overlay', 'pixelData'].some(",
+        "                        (k) => r[k] !== rows[i][k]",
+        "                    ) ||",
+        "                    ['elev', 'color', 'overlay'].some((k) => {",
+        "                        const a = r.bindings[k],",
+        "                            b = rows[i].bindings[k];",
+        "                        return (",
+        "                            !!a !== !!b ||",
+        "                            (a &&",
+        "                                Object.keys(a).some(",
+        "                                    (field) => a[field] !== b[field]",
+        "                                ))",
+        "                        );",
+        "                    })",
+        "            )",
+        "        )",
+        "            throw new Error(",
+        "                'Resident owner replaced during content preparation'",
+        "            );",
+        "    }",
+        "    async function bytesHash(view, extraScratch = 0) {",
+        "        if (",
+        "            !ArrayBuffer.isView(view) ||",
+        "            view.byteLength === 0 ||",
+        "            view.byteLength > CONTENT_LIMITS.resourceBytes",
+        "        )",
+        "            throw new Error('Content resource byte bound exceeded');"
+      ]
+    },
+    {
+      "file": "normal-compact-witness-local-2026-10-13/content.mjs",
+      "firstLine": 192,
+      "lastLine": 200,
+      "lines": [
+        "        const sha256 = await digest(copy);",
+        "        if (!/^[a-f0-9]{64}$/.test(sha256))",
+        "            throw new Error('Invalid content digest');",
+        "        if (bytes.length !== copy.length || bytes.some((b, i) => b !== copy[i]))",
+        "            throw new Error('Resident bytes mutated during digest');",
+        "        resources++;",
+        "        unchanged();",
+        "        return { bytes: copy.byteLength, sha256 };",
+        "    }"
+      ]
+    },
+    {
+      "file": "normal-compact-witness-local-2026-10-13/content.mjs",
+      "firstLine": 279,
+      "lastLine": 336,
+      "lines": [
+        "    function recheckMutableImages() {",
+        "        const passStarted = now();",
+        "        for (const [image, initial] of mutableImages) {",
+        "            unchanged();",
+        "            if (",
+        "                image.width !== initial.width ||",
+        "                image.height !== initial.height",
+        "            )",
+        "                throw Error('Resident canvas dimensions changed');",
+        "            const pixels = reader.read(image);",
+        "            if (pixels.byteLength !== initial.bytes)",
+        "                throw Error('Invalid decoded raster byte count');",
+        "            peakLiveScratchBytes = Math.max(",
+        "                peakLiveScratchBytes,",
+        "                mutableWitnessBytes + 2 * pixels.byteLength + 1024",
+        "            );",
+        "            const startedVerification = now();",
+        "            totalBytes += pixels.byteLength;",
+        "            if (totalBytes > byteBudget)",
+        "                throw Error(",
+        "                    'Content cumulative byte bound exceeded during mutable verification'",
+        "                );",
+        "            const checked = syncSHA256(pixels),",
+        "                endedVerification = now();",
+        "            if (",
+        "                !Number.isFinite(startedVerification) ||",
+        "                !Number.isFinite(endedVerification) ||",
+        "                endedVerification < startedVerification",
+        "            )",
+        "                throw Error('Invalid mutable verification clock');",
+        "            mutableSyncHashMs += endedVerification - startedVerification;",
+        "            mutableVerificationBytes += pixels.byteLength;",
+        "            deadline();",
+        "            mutableChecks++;",
+        "            if (checked.some((v, i) => v !== initial.digest[i]))",
+        "                throw Error(",
+        "                    'Resident canvas pixels changed during content preparation'",
+        "                );",
+        "        }",
+        "        const passEnded = now();",
+        "        if (",
+        "            !Number.isFinite(passStarted) ||",
+        "            !Number.isFinite(passEnded) ||",
+        "            passEnded < passStarted",
+        "        )",
+        "            throw Error('Invalid mutable final pass clock');",
+        "        mutableVerificationMs = passEnded - passStarted;",
+        "        deadline();",
+        "    }",
+        "    try {",
+        "        before = snapshot();",
+        "        quiet(before);",
+        "        rows.push(...collect());",
+        "        if (rows.length === 0) throw new Error('No resident content');",
+        "        const result = [];",
+        "        for (const row of rows) {",
+        "            unchanged();",
+        "            result.push({"
+      ]
+    },
+    {
+      "file": "normal-compact-witness-local-2026-10-13/content.mjs",
+      "firstLine": 352,
+      "lastLine": 358,
+      "lines": [
+        "        recheckMutableImages();",
+        "        unchanged();",
+        "        const after = snapshot(),",
+        "            ended = now();",
+        "        deadline();",
+        "        return {",
+        "            schema: 1,"
+      ]
+    },
+    {
+      "file": "normal-compact-witness-local-2026-10-13/content.mjs",
+      "firstLine": 381,
+      "lastLine": 389,
+      "lines": [
+        "    } finally {",
+        "        reader.close();",
+        "        rows.length = 0;",
+        "        images.clear();",
+        "        mutableImages.clear();",
+        "",
+        "        buffers.clear();",
+        "    }",
+        "}"
+      ]
+    },
+    {
+      "file": "normal-compact-witness-local-2026-10-13/reader.mjs",
+      "firstLine": 55,
+      "lastLine": 60,
+      "lines": [
+        "        close() {",
+        "            if (canvas) canvas.width = canvas.height = 1;",
+        "            context = null;",
+        "            canvas = null;",
+        "        },",
+        "    };"
+      ]
+    },
+    {
+      "file": "normal-measurement-local-2026-10-12/fixed-view-submission.mjs",
+      "firstLine": 107,
+      "lastLine": 126,
+      "lines": [
+        "    const wrapper = function (...args) {",
+        "        try {",
+        "            if (args[0] !== scene || args[1] !== camera)",
+        "                throw Error('Unexpected rendered scene/camera');",
+        "            apply();",
+        "            sawScene = false;",
+        "            const result = original.apply(this, args);",
+        "            if (!sawScene || !assertPose())",
+        "                throw Error('Pose changed within actual submission');",
+        "            submissions++;",
+        "            lastSubmitted = requested;",
+        "            return result;",
+        "        } catch (e) {",
+        "            rejected++;",
+        "            throw e;",
+        "        }",
+        "    };",
+        "    const stop = () => {",
+        "        if (renderer.render !== wrapper || scene.onBeforeRender !== sceneHook)",
+        "            throw Error('Render observer replaced');"
+      ]
+    },
+    {
+      "file": "normal-window-local-2026-10-12/window-runtime.mjs",
+      "firstLine": 54,
+      "lastLine": 74,
+      "lines": [
+        "            ctx.hook = function (r, s, c, g, m, group) {",
+        "                try {",
+        "                    original.call(this, r, s, c, g, m, group);",
+        "                    if (active !== ctx) return;",
+        "                    if (r !== renderer || s !== scene || c !== camera)",
+        "                        throw new Error('Measurement render owner drift');",
+        "                    const t = stamp();",
+        "                    if (ctx.submissions >= 1000000)",
+        "                        throw new Error('Submission counter bound exceeded');",
+        "                    ctx.firstSubmissionMs ??= t;",
+        "                    ctx.lastSubmissionMs = t;",
+        "                    ctx.submissions++;",
+        "                } catch (e) {",
+        "                    ctx.faults++;",
+        "                    throw e;",
+        "                }",
+        "            };",
+        "            Object.defineProperty(scene, 'onBeforeRender', {",
+        "                value: ctx.hook,",
+        "                writable: true,",
+        "                configurable: true,"
+      ]
+    },
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/trace-capture.mjs",
+      "firstLine": 17,
+      "lastLine": 21,
+      "lines": [
+        "    const config =",
+        "        'buffers { size_kb: 8192 fill_policy: DISCARD }\\nduration_ms: ' +",
+        "        durationMs +",
+        "        '\\ndata_sources { config { name: \"android.surfaceflinger.frametimeline\" } }\\ndata_sources { config { name: \"linux.process_stats\" process_stats_config { scan_all_processes_on_start: true } } }\\n';",
+        "    let stdout = '',"
+      ]
+    },
+    {
+      "file": "normal-camera-pair-local-2026-10-13/pilot/analyze.py",
+      "firstLine": 57,
+      "lastLine": 60,
+      "lines": [
+        "    result = dict(alignment=alignment, traceClock=proof, policy=request['policy'],",
+        "                  nativeAlignmentQualified=False, performanceQualified=False, memoryComparisonAdmitted=False)",
+        "    with target.open('x', encoding='utf-8') as out: json.dump(result,out,indent=2); out.write('\\n')",
+        "    print(json.dumps(result))"
+      ]
+    }
+  ],
+  "censusCases": [
+    {
+      "entries": 1,
+      "mutable": false,
+      "hashedResources": 2,
+      "mutableChecks": 0,
+      "snapshots": 6,
+      "enumerations": 5,
+      "predictedSnapshots": 6,
+      "readerReads": 0,
+      "readerCloses": 1,
+      "fixtureOnly": true,
+      "timingQualified": false
+    },
+    {
+      "entries": 1,
+      "mutable": true,
+      "hashedResources": 2,
+      "mutableChecks": 1,
+      "snapshots": 7,
+      "enumerations": 6,
+      "predictedSnapshots": 7,
+      "readerReads": 2,
+      "readerCloses": 1,
+      "fixtureOnly": true,
+      "timingQualified": false
+    },
+    {
+      "entries": 3,
+      "mutable": false,
+      "hashedResources": 6,
+      "mutableChecks": 0,
+      "snapshots": 12,
+      "enumerations": 11,
+      "predictedSnapshots": 12,
+      "readerReads": 0,
+      "readerCloses": 1,
+      "fixtureOnly": true,
+      "timingQualified": false
+    },
+    {
+      "entries": 3,
+      "mutable": true,
+      "hashedResources": 6,
+      "mutableChecks": 3,
+      "snapshots": 15,
+      "enumerations": 14,
+      "predictedSnapshots": 15,
+      "readerReads": 6,
+      "readerCloses": 1,
+      "fixtureOnly": true,
+      "timingQualified": false
+    },
+    {
+      "entries": 8,
+      "mutable": false,
+      "hashedResources": 16,
+      "mutableChecks": 0,
+      "snapshots": 27,
+      "enumerations": 26,
+      "predictedSnapshots": 27,
+      "readerReads": 0,
+      "readerCloses": 1,
+      "fixtureOnly": true,
+      "timingQualified": false
+    },
+    {
+      "entries": 8,
+      "mutable": true,
+      "hashedResources": 16,
+      "mutableChecks": 8,
+      "snapshots": 35,
+      "enumerations": 34,
+      "predictedSnapshots": 35,
+      "readerReads": 16,
+      "readerCloses": 1,
+      "fixtureOnly": true,
+      "timingQualified": false
+    }
+  ],
+  "hookAudit": {
+    "submissions": 100,
+    "vectorArrayCalls": 900,
+    "distinctPoseRecords": 100,
+    "clockReads": 102,
+    "demandForced": true,
+    "stopped": {
+      "renderRestored": true,
+      "cameraRestored": true,
+      "demandRestored": true
+    },
+    "callbacksSimulated": true,
+    "nativeCostQualified": false,
+    "heapBytesMeasured": false
+  },
+  "savedReference": {
+    "collectionSucceededButCampaignRejected": true,
+    "fingerprintElapsedMs": 4347.0999999940395,
+    "coverageElapsedMs": 53.1000000089407,
+    "hashedBytes": 197145792,
+    "hashedResources": 274,
+    "entries": 120,
+    "mutableCanvasRechecks": 43,
+    "mutableVerificationMs": 165.79999999701977,
+    "mutableSyncHashMs": 98.39999997615814,
+    "mutableWitnessBytes": 1376,
+    "logicalScratchBytes": 3147104,
+    "inferredInternalFullSnapshots": 440,
+    "inferenceBasis": "N + hashedResources + mutableCanvasRechecks + 3; complete unmodified algorithm, verified on six counted fixtures; not a recorded native call counter",
+    "nativeInternalSnapshotDurationsRecorded": false,
+    "nativePSSMeasured": false
+  },
+  "budgetsUnchanged": {
+    "synchronousSnapshotMs": 5,
+    "residenceDeadlineMs": 60000,
+    "coverageMs": 1500,
+    "content": {
+      "entries": 160,
+      "resourceBytes": 4194304,
+      "totalBytes": 402653184,
+      "durationMs": 30000
+    },
+    "transportHostBytes": 4194304
+  },
+  "conclusions": {
+    "preparationAndWindowsDistinct": true,
+    "fiveMsBoundsOnlySynchronousSnapshot": true,
+    "contentUsesManyFullSnapshots": true,
+    "scratchCounterIsNotPSS": true,
+    "noMemorySettlingGateInNativeDriver": true,
+    "cameraAndClockHooksRemainDuringWindow": true,
+    "traceIncludesPostControlsButWindowEndsBefore": true,
+    "analyzerCurrentlyClockOnly": true,
+    "noPSSCollectorInThisPilot": true,
+    "allNativeFailuresRemainFailures": true
+  },
+  "phoneAccess": false,
+  "newAPK": false,
+  "campaignRelaunched": false,
+  "runtimeChanged": false,
+  "thresholdsChanged": false,
+  "nativeExecutionReady": false,
+  "nativeMethodAdmitted": false,
+  "performanceQualified": false,
+  "memoryComparisonAdmitted": false
+}

@@ -263,6 +263,17 @@ Suite locale : auditer le contrat de mesure et la position des contrôles par
 rapport aux fenêtres, sans relever les budgets ni reclasser les échecs passés.
 Voir [étude du transport dense](NORMALES_TRANSPORT_DENSE_LOCAL_2026-10-13.md).
 
+L'audit du 15 octobre confirme que la méthode native reste non admise au-delà
+du seul plafond 5 ms : l'empreinte complète implique de nombreuses relectures
+(440 déduites pour la préparation sauvegardée), aucun contrôle de retour mémoire
+n'est raccordé, et les gardes caméra/horloge restent actifs pendant la fenêtre.
+Six cas comptés et 100 callbacks composés sont vérifiés en local, sans mesure
+de coût A53. Le pilote d'admission n'intègre encore ni collecte PSS attribuée
+ni comptage des présentations dans son analyse. Budgets et échecs conservés,
+aucun nouvel APK ou accès appareil ; prochaine action : banc local ciblé des
+hooks, pas une nouvelle variante de capture. Voir
+[audit de la méthode](NORMALES_AUDIT_METHODE_MESURE_2026-10-15.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
