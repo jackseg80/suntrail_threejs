@@ -304,6 +304,15 @@ Cette correction de profil est close ; reste à décider d'un protocole cohéren
 d'admission des mesures, sans nouvelle capture/APK à l'aveugle. Voir
 [préparation des réglages](NORMALES_PREPARATION_REGLAGES_LOCALE_2026-10-16.md).
 
+Le protocole d'admission v1 est ensuite fixé : référence technique, calibration
+de la méthode, puis seulement comparaison d'un candidat. Le plafond de 5 ms et tous
+les refus passés restent intacts. Des critères distincts encadrent les effets
+des gardes/trace/préparation et la stabilité PSS ; ils ne sont pas déjà qualifiés.
+Aucun nouvel APK ou essai A53 justifié à ce stade. Prochaine action locale :
+raccorder les présentations attribuées dans un nouvel analyseur hors ligne,
+sans relancer l'analyseur natif consommé. Voir
+[protocole d'admission](NORMALES_PROTOCOLE_ADMISSION_MESURES_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
