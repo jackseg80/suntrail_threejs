@@ -283,6 +283,16 @@ raccordement expérimental local seulement, sans APK ni gain produit/A53.
 Le plafond5ms, la préparation/neutralité mémoire, PSS et présentation natives
 restent ouverts. Voir [coût local des gardes](NORMALES_COUT_HOOKS_RENDU_LOCAL_2026-10-16.md).
 
+Le garde allégé est ensuite raccordé aux vrais assemblages : TypeScript complet
+à zéro diagnostic, trois tests d'intégration par variante, démarrage minifié et
+passages UI2D→3D→2D passent. Trois cycles par variante restaurent caméra/matrices,
+demande et hooks, sans erreur GL observée. Aucun pack ou terrain final qualifié,
+APK, A53 ou nouveau gain mesuré. Le banc révèle aussi que le profil se prépare
+dans l'objet JSON `suntrail_settings`, et non par clés individuelles : l'ancien
+conducteur devra être réaudité avant réemploi. Campagnes et preuves anciennes
+inchangées ; prochaine action locale : préparation/vérification des réglages.
+Voir [raccordement du garde](NORMALES_RACCORDEMENT_GARDE_LOCAL_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
