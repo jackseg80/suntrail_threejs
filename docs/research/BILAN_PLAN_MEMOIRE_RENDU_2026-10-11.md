@@ -321,6 +321,14 @@ ne qualifie pas les horloges physiques, la perturbation du montage ou le PSS ;
 aucune comparaison A53 ni promotion n'en découle. Voir
 [analyse des présentations](NORMALES_ANALYSE_PRESENTATIONS_LOCALE_2026-10-16.md).
 
+La préparation des lecteurs d'horloges et PSS est ensuite validée localement :
+huit ancres raccordables à l'alignement, parsing PSS strict et plateau borné à
+60 secondes avec identités stables, contrôle de chaque processus et de la somme.
+Seize tests passent ; quatre textes archivés sont relus sans modifier leurs
+résultats historiques. Les lecteurs réels, leur coût et l'attribution indépendante
+restent à qualifier ; aucun nouveau résultat A53. Voir
+[préparation horloges/PSS](NORMALES_PREPARATION_HORLOGES_PSS_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
