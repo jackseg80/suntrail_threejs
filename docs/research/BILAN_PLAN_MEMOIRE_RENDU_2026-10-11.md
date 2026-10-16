@@ -337,6 +337,14 @@ Les délais de persistance et l'arrêt des descendants ne sont pas qualifiés ;
 attribution indépendante et coût natif restent ouverts. Voir
 [adaptateur en lecture seule](NORMALES_ADAPTATEUR_LECTURE_SEULE_LOCAL_2026-10-16.md).
 
+Le lecteur navigateur est ensuite préparé : cible/contexte/epoch vérifiés,
+lecture à budget de 250 ms, protocole limité, messages et erreurs conservés.
+Douze tests passent ; un vrai Chromium local valide la fonction d'horloge originale,
+huit ancres sur une seule horloge hôte et le refus après rechargement avec même
+epoch. BOOTTIME synthétique, aucune mesure A53 ou borne physique acquise.
+Reste l'assemblage du futur conducteur et sa calibration. Voir
+[lecteur d'horloge navigateur](NORMALES_LECTEUR_HORLOGE_NAVIGATEUR_LOCAL_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
