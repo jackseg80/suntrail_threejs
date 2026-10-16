@@ -329,6 +329,14 @@ résultats historiques. Les lecteurs réels, leur coût et l'attribution indépe
 restent à qualifier ; aucun nouveau résultat A53. Voir
 [préparation horloges/PSS](NORMALES_PREPARATION_HORLOGES_PSS_2026-10-16.md).
 
+L'adaptateur Android en lecture seule et sa conservation sont ensuite préparés :
+commandes fixes, délais/sorties plafonnés, preuves brutes et arrêt du client,
+vérifications PID/UID/début de vie/liaisons WebView et série PSS raccordée.
+Seize tests locaux passent, sans exécution du SDK ADB ni accès au téléphone.
+Les délais de persistance et l'arrêt des descendants ne sont pas qualifiés ;
+attribution indépendante et coût natif restent ouverts. Voir
+[adaptateur en lecture seule](NORMALES_ADAPTATEUR_LECTURE_SEULE_LOCAL_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
