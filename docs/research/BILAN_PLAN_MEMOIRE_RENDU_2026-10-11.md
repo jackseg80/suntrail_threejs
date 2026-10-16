@@ -473,6 +473,13 @@ de l’étape 8 restent conditionnels : pas de duplication ordinaire qualifiée.
 Ne pas reconstruire les APK, relancer les campagnes fermées ou combiner M pour
 contourner les résultats. Aucun A53 nécessaire pour cette suite locale.
 
+Le conducteur local de référence est assemblé : 12 tests ciblés et cinq replays
+synthétiques vérifient les parcours fluidité/PSS séparés, les arrêts et la
+restauration conditionnelle. Le cas à 5,6 ms reste refusé avant toute mesure.
+Aucune entrée native ni conclusion téléphone ; raccordement réel, coût et
+horloges restent ouverts. Voir
+[conducteur local](NORMALES_CONDUCTEUR_LOCAL_2026-10-16.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
