@@ -313,6 +313,14 @@ raccorder les présentations attribuées dans un nouvel analyseur hors ligne,
 sans relancer l'analyseur natif consommé. Voir
 [protocole d'admission](NORMALES_PROTOCOLE_ADMISSION_MESURES_2026-10-16.md).
 
+Le comptage est ensuite raccordé dans un nouvel analyseur hors ligne : enveloppes
+d'horloge, attribution Diagnostic, liens SurfaceFlinger, déduplication et refus
+explicites. Seize tests locaux passent ; cinq requêtes sont compatibles avec le
+lecteur réel sur une trace archivée, sans fenêtre native réanalysée. Ce résultat
+ne qualifie pas les horloges physiques, la perturbation du montage ou le PSS ;
+aucune comparaison A53 ni promotion n'en découle. Voir
+[analyse des présentations](NORMALES_ANALYSE_PRESENTATIONS_LOCALE_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
