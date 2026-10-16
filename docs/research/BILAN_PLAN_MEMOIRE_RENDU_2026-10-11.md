@@ -293,6 +293,17 @@ conducteur devra être réaudité avant réemploi. Campagnes et preuves ancienne
 inchangées ; prochaine action locale : préparation/vérification des réglages.
 Voir [raccordement du garde](NORMALES_RACCORDEMENT_GARDE_LOCAL_2026-10-16.md).
 
+La préparation des réglages est ensuite qualifiée localement : format/version et
+preset extraits des sources, 30 champs effectifs contrôlés, 16 tests Node et deux
+tests du vrai chargeur passent. Six contextes des Web compilés existants restaurent
+la chaîne d'origine, y compris après refus volontaire ; pas de script persistant
+ou modification du statut Pro. Le preset Équilibré réapplique ses couches standard,
+ce qui interdit de supposer qu'un JSON contradictoire les désactive. Les anciens
+lanceurs et campagnes restent inchangés ; aucune qualification Android/PSS/FPS.
+Cette correction de profil est close ; reste à décider d'un protocole cohérent
+d'admission des mesures, sans nouvelle capture/APK à l'aveugle. Voir
+[préparation des réglages](NORMALES_PREPARATION_REGLAGES_LOCALE_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
