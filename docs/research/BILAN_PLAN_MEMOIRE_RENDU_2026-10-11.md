@@ -274,6 +274,15 @@ aucun nouvel APK ou accès appareil ; prochaine action : banc local ciblé des
 hooks, pas une nouvelle variante de capture. Voir
 [audit de la méthode](NORMALES_AUDIT_METHODE_MESURE_2026-10-15.md).
 
+Le 16 octobre, le banc ciblé des gardes est clos : 29 tests et 60 contextes
+Chromium, poses et pixels exacts. La réutilisation des seuls tableaux privés
+de vérification réduit le coût médian composé caméra/horloge d'environ11 %
+en callbacks et15 % en soumission WebGL synthétique SwiftShader ; une paire
+de callbacks régresse de48 % et reste conservée. Candidat retenu pour un
+raccordement expérimental local seulement, sans APK ni gain produit/A53.
+Le plafond5ms, la préparation/neutralité mémoire, PSS et présentation natives
+restent ouverts. Voir [coût local des gardes](NORMALES_COUT_HOOKS_RENDU_LOCAL_2026-10-16.md).
+
 ## Résultats utilisables et limites
 
 | Changement                    | Résultat acquis                                                                                                                                                                              | Décision actuelle                                                                                               |
