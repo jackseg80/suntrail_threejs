@@ -516,6 +516,12 @@ flux borné, trace d'un autre client préservée et récupération après accus�
 masqué. Vingt et un tests passent. Le bridge du banc est synthétique ; le raccordement
 Android et les coûts CPU réels restent ouverts. Voir [cycle de trace local](NORMALES_CYCLE_TRACE_LOCAL_2026-10-17.md).
 
+Le raccordement à identité exacte est validé localement avec dix-sept tests et un
+navigateur réel synthétique. Sur A53, l'essai unique s'arrête à la garde de 64
+messages pendant l'activation du canal, avant lecture du bridge ou des réglages.
+Le processus reste actif et la connexion temporaire est retirée. Le refus est
+conservé ; aucun coût natif ni gain nouveau. Voir [identité Diagnostic](NORMALES_IDENTITE_DIAGNOSTIC_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
