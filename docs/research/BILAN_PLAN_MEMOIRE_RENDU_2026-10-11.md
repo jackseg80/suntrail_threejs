@@ -546,6 +546,15 @@ trois contextes et retrouve les chaînes d'origine. Les installations sont simul
 permissions, auteurs et transfert de données Android restent à raccorder avant
 installation native. Aucun A53 ni gain mesuré. Voir [retour d'état local](NORMALES_RETOUR_ETAT_LOCAL_2026-10-17.md).
 
+Le catalogue Android et le transfert d'archives sont ensuite préparés localement :
+trois racines complètes, réception privée bornée et deux inventaires identiques
+requis. Vingt-quatre tests passent avec des sous-processus locaux et des données
+synthétiques, notamment contre modifications, omissions, liens et dépassements.
+Aucun exécuteur Android, installation ou restauration native n'est activé. L'accès
+réel aux racines, le format tar, les permissions/SELinux et les auteurs restent
+à vérifier sur l'A53 avant le retour Android et la mesure. Aucun gain acquis.
+Voir [adaptateur Android local](NORMALES_ADAPTATEUR_ETAT_ANDROID_LOCAL_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
