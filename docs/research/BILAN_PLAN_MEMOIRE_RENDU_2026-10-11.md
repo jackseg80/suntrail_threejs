@@ -511,6 +511,11 @@ identité exacte, connexion retirée et même processus après trente secondes. 
 ni trace : les horloges CPU et les gains restent inconnus. Les entrées natives sont closes
 après leur passage ; voir [compatibilité WebView](NORMALES_COMPATIBILITE_WEBVIEW_A53_2026-10-17.md).
 
+Le cycle de trace est maintenant vérifié sur un navigateur local possédé : appel unique,
+flux borné, trace d'un autre client préservée et récupération après accusé de démarrage
+masqué. Vingt et un tests passent. Le bridge du banc est synthétique ; le raccordement
+Android et les coûts CPU réels restent ouverts. Voir [cycle de trace local](NORMALES_CYCLE_TRACE_LOCAL_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
