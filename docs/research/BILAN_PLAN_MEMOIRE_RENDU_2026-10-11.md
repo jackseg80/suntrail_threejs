@@ -530,6 +530,14 @@ identifié comme l'entrant restauré et ne contient pas les marqueurs de la réf
 instrumentée actuelle dans ses JavaScript publics. Préparer cette vraie référence
 avant mesure ; aucun gain natif acquis. Voir [raccordement sans notifications](NORMALES_RACCORDEMENT_SANS_NOTIFICATIONS_2026-10-17.md).
 
+Un unique APK de référence instrumentée est ensuite préparé localement : 546
+charges natives conservées, 68 fichiers Web et pack v6 exacts, signature/alignement
+et lecture indépendante vérifiés. Le smoke confirme le bridge uniquement en mode
+test et le refus simulé à 7 ms face à 5 ms. L'APK de retour et le certificat commun
+sont vérifiés ; le conducteur natif avec sauvegarde/profil/restauration reste à
+raccorder avant installation et mesure. Aucun accès téléphone ni gain de performance.
+Voir [APK de référence préparé](NORMALES_REFERENCE_APK_PREPAREE_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
