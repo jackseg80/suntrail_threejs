@@ -538,6 +538,14 @@ sont vérifiés ; le conducteur natif avec sauvegarde/profil/restauration reste 
 raccorder avant installation et mesure. Aucun accès téléphone ni gain de performance.
 Voir [APK de référence préparé](NORMALES_REFERENCE_APK_PREPAREE_2026-10-17.md).
 
+Le retour d'état est ensuite raccordé sur fixtures locales : sauvegarde scellée,
+copie vérifiée et refus d'écrasement en cas de conflit ou travail encore actif.
+Vingt-sept tests et dix sous-processus couvrent notamment une interruption entre
+mouvements puis une reprise. Le Web du nouvel APK vérifie trente réglages dans
+trois contextes et retrouve les chaînes d'origine. Les installations sont simulées ;
+permissions, auteurs et transfert de données Android restent à raccorder avant
+installation native. Aucun A53 ni gain mesuré. Voir [retour d'état local](NORMALES_RETOUR_ETAT_LOCAL_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
