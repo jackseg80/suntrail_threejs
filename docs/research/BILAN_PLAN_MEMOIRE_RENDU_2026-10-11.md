@@ -486,6 +486,12 @@ Chromium montrent des régressions sur les six cas principaux malgré un JSON
 plus petit. Aucun raccordement, APK ou essai A53 justifié par cette variante.
 Voir [résultat négatif](NORMALES_CACHE_APLATI_LOCAL_2026-10-17.md).
 
+Le lecteur effectivement compilé est maintenant identifié et les compteurs
+d’échec sont raccordés aux deux assemblages Web, sans changer le manifeste
+par défaut ni accélérer sa capture. Trois tests Node, neuf tests de modules
+par variante, typage complet et deux Web minifiés passent. Les coûts natifs
+restent ouverts. Voir [référence raccordée](NORMALES_REFERENCE_CAPTURE_RACCORDEE_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
