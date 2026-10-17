@@ -480,6 +480,12 @@ Aucune entrée native ni conclusion téléphone ; raccordement réel, coût et
 horloges restent ouverts. Voir
 [conducteur local](NORMALES_CONDUCTEUR_LOCAL_2026-10-16.md).
 
+Le transport cache aplati est écarté après qualification locale du 17 octobre :
+neuf tests passent et les sorties restent exactes, mais les 120 contextes
+Chromium montrent des régressions sur les six cas principaux malgré un JSON
+plus petit. Aucun raccordement, APK ou essai A53 justifié par cette variante.
+Voir [résultat négatif](NORMALES_CACHE_APLATI_LOCAL_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
