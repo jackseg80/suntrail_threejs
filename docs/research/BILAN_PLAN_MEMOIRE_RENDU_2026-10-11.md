@@ -498,6 +498,12 @@ passent ; la trace historique vérifiée ne contient pas de données scheduler.
 Elle ne permet donc pas d’expliquer le refus à 5,6 ms. Aucun nouvel essai A53 ;
 voir [limites et préparation](NORMALES_CPU_TEMPS_ECOULE_LOCAL_2026-10-17.md).
 
+Un appel réel de la référence Web minifiée est désormais repéré dans une trace
+navigateur locale, avec PID/TID et deux horloges concordant avec Perfetto.
+Seize tests passent ; le bracket inclut les marques et ne donne pas le CPU
+exact du snapshot. Disponibilité WebView/coût natif ouverts ; aucun A53 ni APK.
+Voir [faisabilité du repérage](NORMALES_APPEL_TRACE_NAVIGATEUR_LOCAL_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque

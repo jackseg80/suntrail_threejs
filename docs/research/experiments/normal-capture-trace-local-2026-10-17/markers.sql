@@ -1,0 +1,1 @@
+SELECT s.name,s.ts,s.thread_ts,t.tid,p.pid FROM slice s LEFT JOIN thread_track tt ON s.track_id=tt.id LEFT JOIN thread t USING(utid) LEFT JOIN process p USING(upid) WHERE s.name IN ('suntrail-capture-local-reference-301ba0471f97-start','suntrail-capture-local-reference-301ba0471f97-end') ORDER BY s.ts LIMIT 3
