@@ -1,0 +1,1 @@
+SELECT p.pid,p.uid,count(DISTINCT t.utid) AS thread_count,count(s.id) AS sched_rows FROM thread t JOIN process p USING(upid) LEFT JOIN sched s USING(utid) WHERE p.name='com.suntrail.threejs.diagnostic' GROUP BY p.upid ORDER BY p.upid LIMIT 3

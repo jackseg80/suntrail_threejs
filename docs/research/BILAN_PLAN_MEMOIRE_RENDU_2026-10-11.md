@@ -492,6 +492,12 @@ par défaut ni accélérer sa capture. Trois tests Node, neuf tests de modules
 par variante, typage complet et deux Web minifiés passent. Les coûts natifs
 restent ouverts. Voir [référence raccordée](NORMALES_REFERENCE_CAPTURE_RACCORDEE_2026-10-17.md).
 
+La préparation CPU/temps écoulé distingue désormais les intersections sur les
+données fournies d’une attribution réelle au processeur. Neuf tests Python
+passent ; la trace historique vérifiée ne contient pas de données scheduler.
+Elle ne permet donc pas d’expliquer le refus à 5,6 ms. Aucun nouvel essai A53 ;
+voir [limites et préparation](NORMALES_CPU_TEMPS_ECOULE_LOCAL_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
