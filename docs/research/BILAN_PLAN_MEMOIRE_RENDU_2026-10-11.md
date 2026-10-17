@@ -522,6 +522,14 @@ messages pendant l'activation du canal, avant lecture du bridge ou des réglages
 Le processus reste actif et la connexion temporaire est retirée. Le refus est
 conservé ; aucun coût natif ni gain nouveau. Voir [identité Diagnostic](NORMALES_IDENTITE_DIAGNOSTIC_2026-10-17.md).
 
+Un raccordement distinct sans abonnement aux notifications réussit ensuite sur
+l'A53 : dix messages, deux empreintes de réglages stables, objet libéré et connexion
+retirée. Quinze tests locaux et un banc à 128 messages valident les gardes sans
+augmenter le plafond de 64. La page n'expose pas le bridge ; l'APK installé est
+identifié comme l'entrant restauré et ne contient pas les marqueurs de la référence
+instrumentée actuelle dans ses JavaScript publics. Préparer cette vraie référence
+avant mesure ; aucun gain natif acquis. Voir [raccordement sans notifications](NORMALES_RACCORDEMENT_SANS_NOTIFICATIONS_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
