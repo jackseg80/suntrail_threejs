@@ -504,6 +504,13 @@ Seize tests passent ; le bracket inclut les marques et ne donne pas le CPU
 exact du snapshot. Disponibilité WebView/coût natif ouverts ; aucun A53 ni APK.
 Voir [faisabilité du repérage](NORMALES_APPEL_TRACE_NAVIGATEUR_LOCAL_2026-10-17.md).
 
+Le contrôle de compatibilité A53 a révélé un crash natif pendant la demande du schéma
+DevTools. La cause exacte reste ouverte ; cette route est exclue du nouveau contrôle.
+Deux lectures minimales réussissent sur la WebView 155 du Diagnostic existant, avec
+identité exacte, connexion retirée et même processus après trente secondes. Aucun snapshot
+ni trace : les horloges CPU et les gains restent inconnus. Les entrées natives sont closes
+après leur passage ; voir [compatibilité WebView](NORMALES_COMPATIBILITE_WEBVIEW_A53_2026-10-17.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
