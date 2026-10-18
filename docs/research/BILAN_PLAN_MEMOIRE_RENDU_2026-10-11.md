@@ -783,6 +783,16 @@ nécessite son accord distinct ; aucune réservation Android créée ou ancienne
 campagne rejouée. Création/extraction native et restauration réelle restent
 à qualifier. Voir [pilote préparé](NORMALES_PILOTE_ARCHIVES_WIRE_PREPARE_2026-10-18.md).
 
+L’essai synthétique autorisé de ce pilote a ensuite été exécuté une seule fois
+sur l’A53 : onze opérations et trois archives natives exactes réussissent,
+puis l’extraction A dans `stage` échoue à l’étape 12 après 4,185 s. Arrêt sans
+réessai, étapes suivantes ou contrôle final ; aucun retour initial réalisé.
+Les dossiers synthétiques et 53 preuves natives sont conservés. Le code précis
+et stderr d’échec manquent : la cause exacte n’est pas attribuée. Suite locale :
+conserver ces diagnostics avant toute nouvelle question native. Restauration
+réelle, garde globale et performances restent non qualifiées. Voir
+[essai A53 arrêté](NORMALES_PILOTE_ARCHIVES_WIRE_A53_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
