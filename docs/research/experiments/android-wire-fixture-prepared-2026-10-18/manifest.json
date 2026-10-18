@@ -1,0 +1,2712 @@
+{
+  "files": [
+    {
+      "file": "HANDOFF.md.gz",
+      "bytes": 1603,
+      "sha256": "a59d00eb09c0194dd36e45c67bd20cbe3cd1c3a480d94bf49d3a44d4e0db1b0e",
+      "rawSHA256": "d377146b83c5e2ce1f75a76ccee28d34ae890fe30a4a0c45b452315d8380e576"
+    },
+    {
+      "file": "archive-assembly-refusal.json.gz",
+      "bytes": 356,
+      "sha256": "1648d710ca1d00bfb9d41ee6a204846ae675edfdab842376d9d2c80bb1322730",
+      "rawSHA256": "a6fe89c53f00d6cda46b0b897630eeace8a9184510359d100dbc05ccd543685d"
+    },
+    {
+      "file": "archive_contract.py.gz",
+      "bytes": 1540,
+      "sha256": "67e5eecda5edbb6b3ac94aa457950ea06d5aaa751c1c9a8ca1b0ea3d655759ee",
+      "rawSHA256": "2f0bc6b427b44a44c0fd79d037433bcc96d1b7c9787d3a906498b836e7b45717"
+    },
+    {
+      "file": "binary_probe.py.gz",
+      "bytes": 1603,
+      "sha256": "75bbb20ce2234d63c3bd40505c217ddb03af08ddc8866a98e1ff5475f31b3788",
+      "rawSHA256": "a1e618598c9731decfafea0b424288956a05910de13e69d48e7749908e0b0871"
+    },
+    {
+      "file": "control.py.gz",
+      "bytes": 1352,
+      "sha256": "2f6702e6ed847d845927488face5956d1b815bc06ed4ed10db9a76b9dcfd2827",
+      "rawSHA256": "dab7e6eaf2dd096e6e9a0d8066b1ed02b8dddd398a4034a9c2047aee297c9944"
+    },
+    {
+      "file": "controller_adapter.py.gz",
+      "bytes": 3897,
+      "sha256": "2ca018395b783b493e15f5a929205d3a832f3c78bccc72341ba61f2449628205",
+      "rawSHA256": "44a31e2edc4da10ddf4209280cdac2c7cc04cb380629605001125309813d51bd"
+    },
+    {
+      "file": "copy_sources.py.gz",
+      "bytes": 917,
+      "sha256": "c5d89c00fd7770f6f636b7fb75325b251609400cfdb784d650482caaed0d8afc",
+      "rawSHA256": "af58738ad9a24c1c287e37403511cf09f4c7320b079bcdaebb9c04db10ed628b"
+    },
+    {
+      "file": "diagnostics.py.gz",
+      "bytes": 711,
+      "sha256": "f5c94a33de0dc55cad243f7db093e10ca08c52753d4958e20fa97917ee5affe2",
+      "rawSHA256": "f00f08bf60695f6b44b98cd5da2b3c083dc029c57a84585d5235418602f2b673"
+    },
+    {
+      "file": "duplex.py.gz",
+      "bytes": 3416,
+      "sha256": "f4449a11573091d68ca8db3911a81ddc132445fdc56bdd52cdc4678160547529",
+      "rawSHA256": "9dab0269620525b6be99ea5be3d89ee52c94d5f6504bdeae851dba4c2bb10099"
+    },
+    {
+      "file": "duplex_probe.py.gz",
+      "bytes": 1684,
+      "sha256": "fc553da6246a5901092e86ddf7cb61bd39f58eae29ad8d7697f360b786c60d93",
+      "rawSHA256": "66349efe60c08bdc552b910940755435ed4b56541b1b66415c6acbccf78ec2e1"
+    },
+    {
+      "file": "factory.py.gz",
+      "bytes": 620,
+      "sha256": "274f626e10c669a2811b8d4180df567b4feba64064fdb5a86f92063e87bcb8ef",
+      "rawSHA256": "4cef7d26590e844e6a97eaad73ab1207e6f5558b1a441251d96df3d058bbe395"
+    },
+    {
+      "file": "finish-quality-repaired.json.gz",
+      "bytes": 262,
+      "sha256": "302d9bb095ddec483feae698c1cbadcd4eb405a831c59d96a5f311d64890c37f",
+      "rawSHA256": "2732bdeaeda1cf94f8d7c16ae1dba903dce2e513f04a614f7b96c55d36903a0a"
+    },
+    {
+      "file": "finish-quality.json.gz",
+      "bytes": 302,
+      "sha256": "0d589abe52e96426d1165fc357ab097f3b4c94850a8a802980b2f8ed421bcedb",
+      "rawSHA256": "69a7da070956dde7c3d3ea70e661a0b42ba414d8a627fecf47dbb513280114d2"
+    },
+    {
+      "file": "finish.mjs.gz",
+      "bytes": 4628,
+      "sha256": "e6ca2e4cf51f2e01df36534db6f3f37d113b322f986742a2bb198d5d7fced924",
+      "rawSHA256": "14052a5ffb93c0235c93f67e75cf6163c11d5c833764b5fa37252c40b0030c94"
+    },
+    {
+      "file": "finish.mjs.before-archive-repair.txt.gz",
+      "bytes": 4554,
+      "sha256": "0846817c063e1028efef0b5c2c4d29437dfd9a4c339166ecc93576a21c1f6691",
+      "rawSHA256": "d1aafe35f530ef458e54c89bc4278a688a78e559dd0a8544e541ffa768a25387"
+    },
+    {
+      "file": "finish.mjs.before-format-repaired.txt.gz",
+      "bytes": 4621,
+      "sha256": "f7d75bc6281d0dd5c94ce33c89e03319ee7c8ad9b95c12e2e145d33b488993bf",
+      "rawSHA256": "e3ca5af040c3e9d0ff57ce320733e033799741e880d4debb9771056e4946a02a"
+    },
+    {
+      "file": "finish.mjs.before-format.txt.gz",
+      "bytes": 4472,
+      "sha256": "05bbc01893537ef96a4d911d2780675abb41017913022336ec66b768cf2f6501",
+      "rawSHA256": "d470020aea6f078229ec2afa865ab945c3e8f3aa65e06a310b23d8182fcea5de"
+    },
+    {
+      "file": "fixture_wire.py.gz",
+      "bytes": 3380,
+      "sha256": "800cd5eb00dceaf731abb96624e8a0838be79bbce11dceb6f42c8d520c7ee860",
+      "rawSHA256": "48c5fdef3dc86d28f4d28e05da41e545b2d3cc6c226d2fabcc5ea98014188391"
+    },
+    {
+      "file": "format-repaired.mjs.gz",
+      "bytes": 1174,
+      "sha256": "4d7611ea0be0c7fe70c348909ebd18430e0058c92ab1cfc9bf21cabdb19a361d",
+      "rawSHA256": "f62757758e9739ee57d0aba880bebbfd84cd86ceed282452d8cf68f2de037389"
+    },
+    {
+      "file": "format-repaired.mjs.before-format-repaired.txt.gz",
+      "bytes": 1174,
+      "sha256": "4d7611ea0be0c7fe70c348909ebd18430e0058c92ab1cfc9bf21cabdb19a361d",
+      "rawSHA256": "f62757758e9739ee57d0aba880bebbfd84cd86ceed282452d8cf68f2de037389"
+    },
+    {
+      "file": "format.mjs.gz",
+      "bytes": 1173,
+      "sha256": "1e69ab3cba04ccc0da858409575d38bff34c95ff9b0e5ab1c7769e80b6dbda8f",
+      "rawSHA256": "222742c18ebdc9826537ec6ece30cdfa61c7bd731cf1fcc4773d3b192a2a0f95"
+    },
+    {
+      "file": "format.mjs.before-format.txt.gz",
+      "bytes": 1060,
+      "sha256": "ecdde24e98b2f81f8196d06ace89484542176f4459b006ba635104caf84688d0",
+      "rawSHA256": "65c00a2d3bca9a3c8153a697620df12a0b60371f37b7867120501f1249b6be90"
+    },
+    {
+      "file": "local-process-proof-final.json.gz",
+      "bytes": 468,
+      "sha256": "62eb58271dc09251af64a4d588e92ed50b77ba6745ccd068f0f4923756f6b2b7",
+      "rawSHA256": "eb9ab12ba0ff160c625963abd43e31d1acc063fb6c2edc480be19c27c1039d5d"
+    },
+    {
+      "file": "local-process-proof-qualified.json.gz",
+      "bytes": 467,
+      "sha256": "14fce0378fb927fa4cd8d37084cc13850576bb0d3f869ec04d73bc4cef18b480",
+      "rawSHA256": "e2c028c5899a2615265b5ca37d5bc9f36a1b76465899199c2e02f6d5e58a432f"
+    },
+    {
+      "file": "local-process-proof-repaired.json.gz",
+      "bytes": 468,
+      "sha256": "2bfddc51e6db450a0fa68fdf16fa5c9afddcf171c4bb2c130815991477fcdf6b",
+      "rawSHA256": "183b908bc436216f6d40fd5b08c5e75cb2655c95ac714cb5870610de28d98dd7"
+    },
+    {
+      "file": "membership.py.gz",
+      "bytes": 1275,
+      "sha256": "f4275b5186a124f41e27fd00124b6886c8a0c5bac42c11a51a1df72b86d39c73",
+      "rawSHA256": "19f9d1a480f10c96265aa4153b846d787087b767871e659fd0373be62c7c3565"
+    },
+    {
+      "file": "native-plan.json.gz",
+      "bytes": 1564,
+      "sha256": "6d6b5e32da0b8687a71cd44058cc0bfb281eb9c72f313ad9f0e209f441270380",
+      "rawSHA256": "ab3c2c973e21360bc443a701f573d40a126fae2221209d3d5a7433f1264a5ee6"
+    },
+    {
+      "file": "native_adapter.initial.txt.gz",
+      "bytes": 3892,
+      "sha256": "dccc3e52749b698f9f0a3c6ef72f4deaa64702db095a22bd49366f08afa56afd",
+      "rawSHA256": "f7f2daa746e112928c0a3e1e45134ebcaafbf866fad8eba279fed6bdc2fd0d05"
+    },
+    {
+      "file": "native_adapter.py.gz",
+      "bytes": 4111,
+      "sha256": "8ae1d35db0e378d5e71a6d423eb9a20bcd530e5950b6baf71a64efed8c19fc3c",
+      "rawSHA256": "7ae1cd3ba2dec9c7f1dcdf715fe6793a0f606cd0e1c4d07aacfb3802bd5b252b"
+    },
+    {
+      "file": "native_pilot.initial.txt.gz",
+      "bytes": 4480,
+      "sha256": "28c3efcba2f8d8c15472029d41be7327c942687746042b44f446014883d55b2e",
+      "rawSHA256": "a6fab7d257ff67b50b33aad6f5d14b8ca877ad164c8a34a78b28f2d23676d36b"
+    },
+    {
+      "file": "native_pilot.py.gz",
+      "bytes": 4520,
+      "sha256": "632119901890e82c79ca2bafe364659b18c99b90b999b48aa651158141b221c6",
+      "rawSHA256": "0005da8b348da27c87b14d8858510569722b456f66031a953c280dec6875474a"
+    },
+    {
+      "file": "ownership.py.gz",
+      "bytes": 2399,
+      "sha256": "1e3c1a1c87f3ff75db68661a3d8033f510f4bfe30992d931bdca0731c89d0ef7",
+      "rawSHA256": "ac099a61e555a3b4fb327f48fb2c68e93431bf2107bc44272ab737a074b48910"
+    },
+    {
+      "file": "prepare_evidence.py.gz",
+      "bytes": 1903,
+      "sha256": "00eb811a9fbbcc7399c6efc6ca759ae0619d0a28468a691f3e9e7c678e62c671",
+      "rawSHA256": "ff5e81a6839d31c531ecaa0f96c50a3efa31cf3da328703325b6d3f88ebe79a6"
+    },
+    {
+      "file": "prepare_finish.py.gz",
+      "bytes": 2977,
+      "sha256": "2e119857b0b8a28bed85d5c8f1bec4c1383ce9c35780e0dd6f76c96fecab7dd0",
+      "rawSHA256": "3b0d2b46c647d2f33643d5fa911a9ad06995d14b9dd61000c63646bc1602451d"
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "bytes": 9309,
+      "sha256": "a3c94b877c8318e7d6065aefdceb0af804d6463df6b241ae36493845f04bc727",
+      "rawSHA256": "59dfcb01b05672b2d6841a41cad8cd7eeb7c90fcb6fe3343ce65cb16d4a5b798"
+    },
+    {
+      "file": "probe.py.gz",
+      "bytes": 1742,
+      "sha256": "d49872fe57999c743365ececc0a2c51080fa607225d053f03538b5189b1a31db",
+      "rawSHA256": "a54b2d04a667cdbcb51d39fbad6ac2ed2164284ac06fdd830f462a4f073df3dd"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/archive-admission-1.json.gz",
+      "bytes": 162,
+      "sha256": "04773b51c5475174ddf1f2541abbdbc297b096301d9966e1dbc4eeb1b267d47e",
+      "rawSHA256": "3956440b7b610c89c752162bd00ddcca41d86cb67b4cd5e74fc6952dbd6deb66"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/capture-1.tar.gz",
+      "bytes": 31,
+      "sha256": "18f1b88ce5f5a663988aae8b5e35332c4bc67b060c8d3bea009d118b9ca99554",
+      "rawSHA256": "7cdb0e0a51587c2c4bba6442176b49d44f5ebc239cee6e7ee5c22b757c35b534"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/result.json.gz",
+      "bytes": 312,
+      "sha256": "81f538f804b0cb30203647023d23e788d5a7542ac05080bfbf4891fd3824dbc1",
+      "rawSHA256": "5e3418d0d28ab4f04849daa9583ac2333ea62d4d11eb0024e9e86f0b60ad01d2"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/transport-01.json.gz",
+      "bytes": 454,
+      "sha256": "d857f9536540ece0e3ba8dd5e1f5f5d433139d697a21fd16ee88a9c1946fc9a1",
+      "rawSHA256": "2cc3737a3712c3326f6cff1431e7b785b94087f8422dae78c81f33208e357323"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/transport-02.json.gz",
+      "bytes": 454,
+      "sha256": "891b400cc5e898c1338d9f5750b9dc8d6a10dcc089a9e1277a625c09723566a8",
+      "rawSHA256": "9d44c2feb84d2349d711235a553a8496c4179ab5e7d431efd168a8cafbc2a00f"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/transport-03.json.gz",
+      "bytes": 493,
+      "sha256": "dc82aa924f275d81f9b4c254238d1466b95dd4e78896292da57ba10acc4d7015",
+      "rawSHA256": "e9edec06eca38b2f58f1493c45fc4e85a26c65c9fb21ced2c13a9f7bf406492c"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/fixture-run/transport-04.json.gz",
+      "bytes": 451,
+      "sha256": "06307ecd2b62d0aac8b6c17d3a761fe689de8e9c0822f8c3436aefc157f0346d",
+      "rawSHA256": "1d913ea41cb23e7e5bba5be320a42906b08112195b082eb7bc7b0997efa087a4"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/preflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "55bec99e029ebd675dd570f51200e10d1950198d6dd2a87612083216757887e6",
+      "rawSHA256": "d166dcbf41e77d04dc85933a68b112104c6427a2dc7d8bf3f33bff43edd51f2b"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/reservation.json.gz",
+      "bytes": 258,
+      "sha256": "dd32001b61966ae0724a92f85411ee104becc67a70875936e6941a33b8b5e767",
+      "rawSHA256": "361fe48f4c6cf242a905d632a7f831b1ff10d4fab5b56e93ff706ea19419b2af"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/native-read/result.json.gz",
+      "bytes": 447,
+      "sha256": "5ab7455374408cd2b89e5c168f98b7f672f1e8b3602b50ce818d1815a445810c",
+      "rawSHA256": "8e0194634ae0b23ca912a5ee7139c8f20777926f417fc7f02642ac2481561556"
+    },
+    {
+      "file": "qualified-pilot/bad-archive/test-evidence.json.gz",
+      "bytes": 307,
+      "sha256": "2a0542f3419c8b2e2910f8c9f75941c1a447f64ddef2b3b34e7fe7ba244bb340",
+      "rawSHA256": "567087117aff185fa06681c7a1e8ea0213f5915b7121d8a2288b2b609fba8ff0"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/archive-admission-1.json.gz",
+      "bytes": 227,
+      "sha256": "54a31c6d8bd58b470db41b636f013a36592eaa6f80454c8575d21d75be72e5a0",
+      "rawSHA256": "95d7f66fa824a8c5c25a8db6f10d22ed5d6b145def0454378cf4b9e73ca9da30"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/archive-admission-3.json.gz",
+      "bytes": 228,
+      "sha256": "c970d5354a2aac8cdcced6f9881399fdd9818728e4548c1410978dade7f9326e",
+      "rawSHA256": "9bb5e4a743ef5da13c33a674527ef97b80fdbf865a8ed55b751f6b8a9a94d10d"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/archive-admission-4.json.gz",
+      "bytes": 228,
+      "sha256": "30177ee3bd80e0a6bad665f118c5c1a453096d89fa2c64a2228e33f5fcf2ad66",
+      "rawSHA256": "d928926ad865adddee770064a4f9eebf351b3a6f9a136e5445cf0f544edeb2b7"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/archive-admission-5.json.gz",
+      "bytes": 228,
+      "sha256": "31c21593d04acb661afe15b2cb8ed7efcf619e0d4695571693fd1da083ba32c2",
+      "rawSHA256": "3a2e9863792f4a403b93b0a468c5ea33bbb5d8b7a18d5910db7df44de2c8abb4"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/capture-1.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/capture-3.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/capture-4.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/capture-5.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/completed-external.json.gz",
+      "bytes": 178,
+      "sha256": "78a96c52d696458126bd8a3e9b17db15a1a6d3b1162862b0c0438086f0de8964",
+      "rawSHA256": "9d01067c75ded202f6a0451ef6ef4ade0a3b11efcc44ecc1f16c5d8b0a324977"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/external-baseline.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/guard-postflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-08.json.gz",
+      "bytes": 163,
+      "sha256": "25916e70287ee2fb3c1d8dda180e456de882d6b3c896932d8e1d752f7f8d63bc",
+      "rawSHA256": "142262748b4e89d64a908c22141380ab01a0332d081ade955a6ed69b932797d7"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-09.json.gz",
+      "bytes": 163,
+      "sha256": "88d40e7813697092acd53ded8297081606e109981d19e336f36445ced71e45e5",
+      "rawSHA256": "c1a66b41df1cbcf8e21c1d56d1b5f83675c5b19e36e5a6d0a15b1dc6a2520260"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-10.json.gz",
+      "bytes": 161,
+      "sha256": "eb2d279c153c84bfeb0fde81152187c5e799e33a87b9e3fa5630fdd50512eb1a",
+      "rawSHA256": "bfb3c45db5855af757450a28c30a833dc9d6d32a3707247c81adbbebe0b4a371"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-11.json.gz",
+      "bytes": 164,
+      "sha256": "a9a173f287b30894cd96251d341ab4fb424135863628585216db3ba09cee4195",
+      "rawSHA256": "d5fb066276be02a6a0a7dc0f6056f387c845519235535e31e76fb5baf64ed02a"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-12.json.gz",
+      "bytes": 166,
+      "sha256": "9e0726dea99725edb18a0b35584d4db5f00438b65a0d5f2e9511f137763d1e48",
+      "rawSHA256": "ae05488fa2fa962191ab414140501d634762da34785557c8e1fab445020c8dd2"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-13.json.gz",
+      "bytes": 162,
+      "sha256": "c7a5c02a56028442dd1ab1e3dbbbe83aaf15b75111b2877b84a0e6a3b375d9d0",
+      "rawSHA256": "c0216d14c850f133a3530136f7e8770fdbafcf07ff5c1885d40edacc0c6b4d74"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-14.json.gz",
+      "bytes": 165,
+      "sha256": "3c69ceb74b15cf862eb09eaf51dbebc390159190623f5efd504e5f6f84fcfe2c",
+      "rawSHA256": "b7c17fc1ae8380a040b3a04258039e237e8e7ed3f53985d1895681232a08708d"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-15.json.gz",
+      "bytes": 165,
+      "sha256": "e44f27242cae775dd0e72a1ca53c68e97b26b02b577b2cf28b5bb9c02d2d6e25",
+      "rawSHA256": "6b95a29cce5d4678db26ce688b8b6c7366af15e504e446020a2a6b60743c472d"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/receipt-16.json.gz",
+      "bytes": 163,
+      "sha256": "a0c8f86b651971dacbb7292890993357fd344384f81e17fc5ac0ce473182a74b",
+      "rawSHA256": "e0a9fe4c3fa4f39074e91204ebf9fbccacb0de8752e2ec293a1a6e1b8ffad3ab"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/result.json.gz",
+      "bytes": 342,
+      "sha256": "f844c47217a9f3ae837b9168fa0ad985eac9b04179e4cf1904c8a0e74c542a7c",
+      "rawSHA256": "c05926a5b2120a2d14f38e16e0d4e403b20cc16d7b6765808fd39bad8cc308f6"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-01.json.gz",
+      "bytes": 454,
+      "sha256": "1cb7aa74228d3f2f716f403aa0c49a789bb87f900548adc2d547d0b233e344ea",
+      "rawSHA256": "564cc510becd11c65aaaa5c3a0ebfc08881d60023f20830128b4d268fd76061a"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-02.json.gz",
+      "bytes": 455,
+      "sha256": "8d9eeff7db01fff498543a5152d86188111863468866aeba0371a58d20813484",
+      "rawSHA256": "8e6914142aee296aed5dd230a1efd44555112957eaa47d86e5f9f786373f94be"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-03.json.gz",
+      "bytes": 492,
+      "sha256": "141da62291de8b882d21124df634ea83460461f3fc4b046c36218619a0e61a49",
+      "rawSHA256": "5e08842bcc08666190b162da8e8e433ef324a70870b3a6f10c3a947e2f423e8d"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-04.json.gz",
+      "bytes": 458,
+      "sha256": "eb2aedebdde7ac0db1a8f1e30a38d157b6da07cfd261abe85fe5976a11c695d5",
+      "rawSHA256": "ce0125ce0bd2c4a6833d0829bfe126ae2a2bc04fb8f9fc2142461dd740dd7d98"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-05.json.gz",
+      "bytes": 455,
+      "sha256": "590041f1c39e9132c22c56544c457da78a731b587752eb228a6f1d6ba04fc26d",
+      "rawSHA256": "0a80b1a05b23f2abe0875b23b9addf4a0889bcbb2f51970da544d16e4f6fd0cd"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-06.json.gz",
+      "bytes": 495,
+      "sha256": "735956fa2a79d4b597e279dccc81bd3eedd4dc9f6bc785d974fb345e350b16df",
+      "rawSHA256": "4f87c629825d0797263219369d6d1e9149918bc5bd06ffba7340a298807d5734"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-07.json.gz",
+      "bytes": 458,
+      "sha256": "d2499c9c96208aeba9e0af493262e28b74af16226a08ae649d14271702b6c5e5",
+      "rawSHA256": "553970258eab2e6bdbe84b9580acfc62ed016be288579ed4d5ef5ab8c85c9946"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-08.json.gz",
+      "bytes": 453,
+      "sha256": "35565f7e75c88b28d9b26c4f6a11f12bfc25fea1674710b1a4f55d4c81046a05",
+      "rawSHA256": "2c6dfb0228a8d0a602e88162d6d393c593849ecc75ff852d2f363763fd06d71c"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-09.json.gz",
+      "bytes": 454,
+      "sha256": "7bfdd091f43b521e19df19cd9f521ef3989ba796e3adedae125034bcc4b60f03",
+      "rawSHA256": "e1944ff977980006d07879709dc7cdadb438586ef5ba0bf7b9f7cbd8f4a16af6"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-10.json.gz",
+      "bytes": 458,
+      "sha256": "9a3ddc8357737b114e16bd3873dfb9a301b9f25858a1cc5791ddc9e797e95341",
+      "rawSHA256": "559b2d9f13893f24e839482deaeac3d1fe4b91a8f00dec5a6d95b103a772095b"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-11.json.gz",
+      "bytes": 456,
+      "sha256": "79ae3d6ef28fbcd3240ba75bbf60c07fdb625da5c8a0a412db6e6976c4343522",
+      "rawSHA256": "1ad3f17e09a22ba19a754a6e08c4b9a1004bd9a3166baf9560eae51d140b2a26"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-12.json.gz",
+      "bytes": 495,
+      "sha256": "5d40157350452cd75c7bdd0b325f93ac68931a7d45beb304d9759ef44c39f7b9",
+      "rawSHA256": "f2ccb5ff90d4c1be07135bdf232cde93f46a59af9d72f2d26cc16fe25fc9c244"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-13.json.gz",
+      "bytes": 459,
+      "sha256": "026995887d59c5fa027343952a5e5329b58a9764b3e0716a6bdece961251ac53",
+      "rawSHA256": "7b407470bc58f0a77d4e2833129c0b85d2b859f9cd65aab38f3326f15e1bfcd9"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-14.json.gz",
+      "bytes": 455,
+      "sha256": "96bf569dc7f9f5ca41725d25440961e0c7eaecbe91592be76e29b215e3dfbf2f",
+      "rawSHA256": "4384aa66e53fd9b42bf1c627e6aa30aa5ec71e3ac981edf6afaef60a21855867"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-15.json.gz",
+      "bytes": 455,
+      "sha256": "b5d8e5eecdf343ff917e5aeb5e6b17e8351606dc3c0178bf2885070b3e15ce9b",
+      "rawSHA256": "1c5815af31517d854fdf146b52762104bed8b894da54ae894b61203cf19131c6"
+    },
+    {
+      "file": "qualified-pilot/complete/fixture-run/transport-16.json.gz",
+      "bytes": 457,
+      "sha256": "d00b49953ae452f35096d511654eb7517c16118be76ade64b5533c4ecdd23596",
+      "rawSHA256": "7de7a0914186e980b2ce32059f5017798b4fd92979e2d42494bdabcd8ba457a2"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/postflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/postflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/postflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/postflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/postflight-supervised-command.json.gz",
+      "bytes": 547,
+      "sha256": "ca93cde96a4df93e98ae50be26b7f2ac4795f8439b0f20fedd74dbac246533fc",
+      "rawSHA256": "d06cc48848d9825ebe58fb341a52d4ea9656e631f9c1510e5ec2aa804a49b70e"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/postflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/preflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "63bd266279e07d4270e7f64263e2c51b7aa7c35d1b63eb278d6f674ef721f7e0",
+      "rawSHA256": "0836fec107726f6e7e441fdd0585ddd25cdd330296c2294f8e5b9249e9fe8039"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/reservation.json.gz",
+      "bytes": 258,
+      "sha256": "014460917144ecfc6ebbab633156d751592f59504cc9c13e48f4148879024533",
+      "rawSHA256": "4d5d2590fed812026b306e28f56163815f286c81ccf37e5a698b6a74b5f8b5bd"
+    },
+    {
+      "file": "qualified-pilot/complete/native-read/result.json.gz",
+      "bytes": 582,
+      "sha256": "37ab2a48dbf23ca88798ae05a1d20bc493d69fa91d413277b7456a744ac79ee9",
+      "rawSHA256": "cb5f189d79201dbc52ff7c6de0fec19c5547717d850353c48cab8dc5dc6a7c7c"
+    },
+    {
+      "file": "qualified-pilot/complete/test-evidence.json.gz",
+      "bytes": 210,
+      "sha256": "e0c9a4cc75f0dfa31f23e2e2ad5bb68090034328c63b8234889a3e19b372889c",
+      "rawSHA256": "a2bc89ea6f36532b8d380dd34c76b7427b05151ed3885b50afa03c8614f1c3d0"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/archive-admission-1.json.gz",
+      "bytes": 227,
+      "sha256": "54a31c6d8bd58b470db41b636f013a36592eaa6f80454c8575d21d75be72e5a0",
+      "rawSHA256": "95d7f66fa824a8c5c25a8db6f10d22ed5d6b145def0454378cf4b9e73ca9da30"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/capture-1.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/external-baseline.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/receipt-08.json.gz",
+      "bytes": 507,
+      "sha256": "27fef22572690c3abfab4d28468d36d6a840f8709bc8e9e7fc1c69c4e31e5559",
+      "rawSHA256": "dc320c3c335be926307301818d70866deef74eb2401899802f2fc189faca2c63"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/result.json.gz",
+      "bytes": 616,
+      "sha256": "d33579516974f318e444e14f5b963c6c5ecfb5b9940df9af06392e8ee96accec",
+      "rawSHA256": "e72fff4660a80c0566e63c7195bd6611032ec6d2ba13c0472b9a4bc1eeb11bc5"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-01.json.gz",
+      "bytes": 455,
+      "sha256": "bc97533bcfa094639147156da1cc74a644fdc4b49eb2009e896bee7e38b446b7",
+      "rawSHA256": "7a65abf031c60a7a5c9ef36cada3e7cd25c5400d65ae4296c41d6b5f8d06bea0"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-02.json.gz",
+      "bytes": 455,
+      "sha256": "84f30b03ce9ea1e2c294f411e9c198002cdd1c51d98ae65044227be1bb4468fe",
+      "rawSHA256": "dd8ff0262d1dca76b2aee0550c34ffbbd9251434df99ab41e41e9d4f0198d7e6"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-03.json.gz",
+      "bytes": 492,
+      "sha256": "90f4968f7f6b7f8cb3eb79405a9ba53d28f5d75c125d09972eececb01ce9d4c1",
+      "rawSHA256": "9129be26d8dd18f09672c2556e77a3682b39442b7cbaa3a554b0629978727fcc"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-04.json.gz",
+      "bytes": 457,
+      "sha256": "a8c16cd2e4a5cb76fd4a42d91808618cea065710191fb98c3e8a8fdb0f8e01d6",
+      "rawSHA256": "d5d1d7aa669ca90fea0e06baa6fbfbd8568b94ae9a75fb6010061e3d972b9d6e"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-05.json.gz",
+      "bytes": 455,
+      "sha256": "9f5bfd53549d3b8c0dfd1e80aeb18ff6d9760ac065b21e8a75ccb5dba449f4f0",
+      "rawSHA256": "282fdb4d1dbd66543573aa7433ddc4b326cafc94b83305d88d27f2ee21e5f49b"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-06.json.gz",
+      "bytes": 496,
+      "sha256": "8e5dc0e9eef54b3c5003ff7614bf1734b641f04e6f4a1948574d8726387a90df",
+      "rawSHA256": "86652505f76a6ae34ae824be5b46dfc555b45f0a095e895b75a9a9096cc8da1d"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-07.json.gz",
+      "bytes": 458,
+      "sha256": "7befc3a3b04646b16fe3f75add99a4db5802298b9378a8aaefdd1fbd03900082",
+      "rawSHA256": "00fa1355c485d2f5bdde1cbf409079562250d965c74aab926071e565660c30ab"
+    },
+    {
+      "file": "qualified-pilot/dual-error/fixture-run/transport-08.json.gz",
+      "bytes": 298,
+      "sha256": "134c9e434da9abfb1820619e5ac38bc73c813c987e0d8e4bfc4bae4b4320cbf6",
+      "rawSHA256": "422fe6e5199fec826ce9cd4b8350c149aae6a6a8c1855a28b41abfae812511cd"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/preflight-supervised-command.json.gz",
+      "bytes": 547,
+      "sha256": "c203b25eb7f3a25b50f8c5b8df9bb39e89d60f1fd56419122dfd2e237a6e2ebf",
+      "rawSHA256": "3043513306e6fedd139b1ec97b5ee639a5c18e1ea1685dbcb4161f2a180a5fb5"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/dual-error/native-read/reservation.json.gz",
+      "bytes": 258,
+      "sha256": "cdcb7c4481a82cab0b6985d30915e25bf7c913a9cfc3c8eb8a829c9754a3b6e7",
+      "rawSHA256": "a9ac9a2dec7c8fbe5f3bf8e6cf0ae7ff1c5f9e799fbf2f77ac5ec811d84bd34a"
+    },
+    {
+      "file": "qualified-pilot/dual-error/test-evidence.json.gz",
+      "bytes": 702,
+      "sha256": "d64663e0dfbb17313670e48b5f7256effead5d0d783ae99112198aaaa3217a2b",
+      "rawSHA256": "3934347d4151beb31cb01fb35a3cd090653bb15690e7014a61e9cf4db7be1c97"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/archive-admission-1.json.gz",
+      "bytes": 224,
+      "sha256": "4f981179d4f96d30b6858a5c4a29a27e187d0fcd8aee87d7097288f0dc78a84f",
+      "rawSHA256": "5aee13c8dc1da15bb2f91b2663cec87773e346271b09debc755d4009bd39ffc1"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/archive-admission-3.json.gz",
+      "bytes": 228,
+      "sha256": "c970d5354a2aac8cdcced6f9881399fdd9818728e4548c1410978dade7f9326e",
+      "rawSHA256": "9bb5e4a743ef5da13c33a674527ef97b80fdbf865a8ed55b751f6b8a9a94d10d"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/archive-admission-4.json.gz",
+      "bytes": 225,
+      "sha256": "860e4b42b5a4bb60beb70d4b40591b4d61aad05ce518802924ef83027c8baa91",
+      "rawSHA256": "24cdad39ccf46b583c1bcd8ffbf6357ac4d31f83902e0cfa5e6bc7e6c38a8798"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/archive-admission-5.json.gz",
+      "bytes": 225,
+      "sha256": "5e5df8eab108f829109cd6e1191ca2eb984baaf4d33ab0175f22e2daa9051be3",
+      "rawSHA256": "d0fad30ec5a5c7d93e1671de81cee94ddee48eb9fb75078dc0c47027d748ba47"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/capture-1.tar.gz",
+      "bytes": 526,
+      "sha256": "493556e26adb2869e096c73bc0c28b2746ba4b917198bcd623aa889567fa5be5",
+      "rawSHA256": "7cca1f7553f61997b5cd0f1a6d9d6f64100f349d84a7e4166e8a9d200f34fe2a"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/capture-3.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/capture-4.tar.gz",
+      "bytes": 526,
+      "sha256": "493556e26adb2869e096c73bc0c28b2746ba4b917198bcd623aa889567fa5be5",
+      "rawSHA256": "7cca1f7553f61997b5cd0f1a6d9d6f64100f349d84a7e4166e8a9d200f34fe2a"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/capture-5.tar.gz",
+      "bytes": 526,
+      "sha256": "493556e26adb2869e096c73bc0c28b2746ba4b917198bcd623aa889567fa5be5",
+      "rawSHA256": "7cca1f7553f61997b5cd0f1a6d9d6f64100f349d84a7e4166e8a9d200f34fe2a"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/completed-external.json.gz",
+      "bytes": 178,
+      "sha256": "78a96c52d696458126bd8a3e9b17db15a1a6d3b1162862b0c0438086f0de8964",
+      "rawSHA256": "9d01067c75ded202f6a0451ef6ef4ade0a3b11efcc44ecc1f16c5d8b0a324977"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/external-baseline.tar.gz",
+      "bytes": 526,
+      "sha256": "493556e26adb2869e096c73bc0c28b2746ba4b917198bcd623aa889567fa5be5",
+      "rawSHA256": "7cca1f7553f61997b5cd0f1a6d9d6f64100f349d84a7e4166e8a9d200f34fe2a"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/guard-postflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-08.json.gz",
+      "bytes": 163,
+      "sha256": "25916e70287ee2fb3c1d8dda180e456de882d6b3c896932d8e1d752f7f8d63bc",
+      "rawSHA256": "142262748b4e89d64a908c22141380ab01a0332d081ade955a6ed69b932797d7"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-09.json.gz",
+      "bytes": 163,
+      "sha256": "88d40e7813697092acd53ded8297081606e109981d19e336f36445ced71e45e5",
+      "rawSHA256": "c1a66b41df1cbcf8e21c1d56d1b5f83675c5b19e36e5a6d0a15b1dc6a2520260"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-10.json.gz",
+      "bytes": 161,
+      "sha256": "eb2d279c153c84bfeb0fde81152187c5e799e33a87b9e3fa5630fdd50512eb1a",
+      "rawSHA256": "bfb3c45db5855af757450a28c30a833dc9d6d32a3707247c81adbbebe0b4a371"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-11.json.gz",
+      "bytes": 164,
+      "sha256": "a9a173f287b30894cd96251d341ab4fb424135863628585216db3ba09cee4195",
+      "rawSHA256": "d5fb066276be02a6a0a7dc0f6056f387c845519235535e31e76fb5baf64ed02a"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-12.json.gz",
+      "bytes": 166,
+      "sha256": "9e0726dea99725edb18a0b35584d4db5f00438b65a0d5f2e9511f137763d1e48",
+      "rawSHA256": "ae05488fa2fa962191ab414140501d634762da34785557c8e1fab445020c8dd2"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-13.json.gz",
+      "bytes": 162,
+      "sha256": "c7a5c02a56028442dd1ab1e3dbbbe83aaf15b75111b2877b84a0e6a3b375d9d0",
+      "rawSHA256": "c0216d14c850f133a3530136f7e8770fdbafcf07ff5c1885d40edacc0c6b4d74"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-14.json.gz",
+      "bytes": 165,
+      "sha256": "3c69ceb74b15cf862eb09eaf51dbebc390159190623f5efd504e5f6f84fcfe2c",
+      "rawSHA256": "b7c17fc1ae8380a040b3a04258039e237e8e7ed3f53985d1895681232a08708d"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-15.json.gz",
+      "bytes": 165,
+      "sha256": "e44f27242cae775dd0e72a1ca53c68e97b26b02b577b2cf28b5bb9c02d2d6e25",
+      "rawSHA256": "6b95a29cce5d4678db26ce688b8b6c7366af15e504e446020a2a6b60743c472d"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/receipt-16.json.gz",
+      "bytes": 163,
+      "sha256": "a0c8f86b651971dacbb7292890993357fd344384f81e17fc5ac0ce473182a74b",
+      "rawSHA256": "e0a9fe4c3fa4f39074e91204ebf9fbccacb0de8752e2ec293a1a6e1b8ffad3ab"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/result.json.gz",
+      "bytes": 342,
+      "sha256": "f844c47217a9f3ae837b9168fa0ad985eac9b04179e4cf1904c8a0e74c542a7c",
+      "rawSHA256": "c05926a5b2120a2d14f38e16e0d4e403b20cc16d7b6765808fd39bad8cc308f6"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-01.json.gz",
+      "bytes": 455,
+      "sha256": "c057aaa33c273cbc2ce15d0b632704eb02f52459d12512b7b14a2d2063be613f",
+      "rawSHA256": "22870aad9900c39d3a905475cf5816ebe062c9d0ec2742aa0216f4373ec9a3ae"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-02.json.gz",
+      "bytes": 455,
+      "sha256": "f165b9165472df5628fd498684f2ed0066c5007172c09b84c3b8e1343545a574",
+      "rawSHA256": "e53eed5cb36ff98e54d67ca0eaed48e385baf886b5b35decd970fdd4c016e658"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-03.json.gz",
+      "bytes": 494,
+      "sha256": "0715bd3f3398cc759fd33fb9df534476b355582561a253bec152d8bd4a5d5b21",
+      "rawSHA256": "4da5955fbcfa5a3feede8b3d72f8f87a38adf49ad8a1ff8f5aefba3120158634"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-04.json.gz",
+      "bytes": 455,
+      "sha256": "eb03117247bd5b579b99c3450a23f3ffdc9abb75d996f02d163a7b29f6146f0b",
+      "rawSHA256": "3aced972c304cb1d236a8a6857c7fd64141763c6ea1fc01a82e4378a9eb1ed44"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-05.json.gz",
+      "bytes": 455,
+      "sha256": "89557c48b1c4ee8e3dcfbfc7d018a4687ccc02be9869bf1da6f6907e010ce538",
+      "rawSHA256": "df7eeac8369384f793dee17c6264f0c6ace77871a883c55ab440b142a9ff5070"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-06.json.gz",
+      "bytes": 495,
+      "sha256": "0bdb276fce31de4dbcb498bf4a6927084a4e1f836dc5f6ba74cd3b31962678c5",
+      "rawSHA256": "f7f6996a39d002a2a55d8d0192d0b53a11c792a387f3bfee82792087d84a2b43"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-07.json.gz",
+      "bytes": 458,
+      "sha256": "0c5d3701ff85c0bc89b38f52f91b146c8bc8f9d787bc55aa3f94c16279ef0d2a",
+      "rawSHA256": "455c0d334693ca8efa7192c1f55f522438fa0f83c8a984e7d54b7d746b3ab7b1"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-08.json.gz",
+      "bytes": 454,
+      "sha256": "cab04cfc57efdc4358a1a7a779666288ecdaf9f80fc04dba8f3046800895e8fa",
+      "rawSHA256": "a856f48aab3f61833c742fe45820e83e081a231998b841932e95f94fc8769586"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-09.json.gz",
+      "bytes": 454,
+      "sha256": "b9c3ebad0219f68bbab65c0b4cbb7ec5f92dafc6d71d48dceaeeb81c294c701e",
+      "rawSHA256": "bf25dda83e203c61ce63cd409040852d03fe91ee23ac4af198e3d360e4b8d314"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-10.json.gz",
+      "bytes": 458,
+      "sha256": "f33fde9a4a24e1ae2d465606f7a5e3902459902fd92823424ff9c3eb6eaa775a",
+      "rawSHA256": "c92213c3c9be71e410f8323c56bb09edde08fbf980792f79dcf6d22c84fb50c5"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-11.json.gz",
+      "bytes": 457,
+      "sha256": "ece8e38934de0b6dbeae63af12d76b1fe0190b44e7bece7bf83b964dd4583d96",
+      "rawSHA256": "80af8dfd645104b24007397c854b64f89583d859912ee9ba971b3127760ad2e1"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-12.json.gz",
+      "bytes": 493,
+      "sha256": "f585d55ba6381b30ce7c10603a4062e009574e68f5661b2bfc3016a3ec9103c8",
+      "rawSHA256": "b57220ffe5cd80b1054f3ac4c04212a1f7a3f17c4b6dcf9d58b8e2e9050dee56"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-13.json.gz",
+      "bytes": 456,
+      "sha256": "d3a52c5d86f62ff98206518d0861ab31f8e8b08dea42d093cef9b127b6200245",
+      "rawSHA256": "8f52029655e8fd7cb86f38d11ca299e19bf2a8a024dc6b0f57b624658058d159"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-14.json.gz",
+      "bytes": 455,
+      "sha256": "0e98c15c5721a086b334dbb68abc3dc48c1b8493677066eebd561479b03f316e",
+      "rawSHA256": "3a1318e5322c85dd612a338041f6b695ad61ac7e2862a6050d11569764c5149a"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-15.json.gz",
+      "bytes": 455,
+      "sha256": "26247f76bea3886a66a5c31a8c37687a963924fac0d694cb75c5858ad8a9f711",
+      "rawSHA256": "94a526c2d54035734152d9a69bd8aa5ca057ac4c4c9058559fd7f6074ca635d9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/fixture-run/transport-16.json.gz",
+      "bytes": 456,
+      "sha256": "26913fa7e227557b450695fd7c676332f4eb1e5fed2a2024d360997394acaff2",
+      "rawSHA256": "27e6960e25d069962f034f36dc8845b258196c30c78fd30db88150ca5b2e7ff7"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/postflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/postflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/postflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/postflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/postflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "8153a8df211fbbae2f6bab81c4f38b7c32ef0a5d9e55121dedc63125da7282c7",
+      "rawSHA256": "8b845762d174ed8f34589577d661fcdaebc8df0ce27ec8509c8dafcc3ca11d46"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/postflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/preflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "727debcc7f0c81d4b562c0c3d64149b78f84369d4f660887a80f7ac5e26d5bd1",
+      "rawSHA256": "267d0947e7e18a718c434630fe32b7e4d670c0d80f26f904913b03e086059513"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/reservation.json.gz",
+      "bytes": 256,
+      "sha256": "1026589c5c183ee2295e0cdd12db127c88b0d6b848ed5ef7823d4ec697cd8ded",
+      "rawSHA256": "f7084073aa09cbd862b4dfbbf31b26b7829332b7f12329e88c075a5948071a22"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/native-read/result.json.gz",
+      "bytes": 582,
+      "sha256": "37ab2a48dbf23ca88798ae05a1d20bc493d69fa91d413277b7456a744ac79ee9",
+      "rawSHA256": "cb5f189d79201dbc52ff7c6de0fec19c5547717d850353c48cab8dc5dc6a7c7c"
+    },
+    {
+      "file": "qualified-pilot/exact-baseline/test-evidence.json.gz",
+      "bytes": 213,
+      "sha256": "8763bca15e6a5ff1b7cf87bd37e4382a53a4a66e9491ba9abc2551e59c929a99",
+      "rawSHA256": "7b2bc3e6681dddbab3ea54f2e56145110cc14caaf5668e6ef43667eb74727f77"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/archive-admission-1.json.gz",
+      "bytes": 227,
+      "sha256": "54a31c6d8bd58b470db41b636f013a36592eaa6f80454c8575d21d75be72e5a0",
+      "rawSHA256": "95d7f66fa824a8c5c25a8db6f10d22ed5d6b145def0454378cf4b9e73ca9da30"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/archive-admission-3.json.gz",
+      "bytes": 228,
+      "sha256": "c970d5354a2aac8cdcced6f9881399fdd9818728e4548c1410978dade7f9326e",
+      "rawSHA256": "9bb5e4a743ef5da13c33a674527ef97b80fdbf865a8ed55b751f6b8a9a94d10d"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/archive-admission-4.json.gz",
+      "bytes": 228,
+      "sha256": "30177ee3bd80e0a6bad665f118c5c1a453096d89fa2c64a2228e33f5fcf2ad66",
+      "rawSHA256": "d928926ad865adddee770064a4f9eebf351b3a6f9a136e5445cf0f544edeb2b7"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/archive-admission-5.json.gz",
+      "bytes": 228,
+      "sha256": "31c21593d04acb661afe15b2cb8ed7efcf619e0d4695571693fd1da083ba32c2",
+      "rawSHA256": "3a2e9863792f4a403b93b0a468c5ea33bbb5d8b7a18d5910db7df44de2c8abb4"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/capture-1.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/capture-3.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/capture-4.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/capture-5.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/completed-external.json.gz",
+      "bytes": 178,
+      "sha256": "78a96c52d696458126bd8a3e9b17db15a1a6d3b1162862b0c0438086f0de8964",
+      "rawSHA256": "9d01067c75ded202f6a0451ef6ef4ade0a3b11efcc44ecc1f16c5d8b0a324977"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/external-baseline.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/guard-postflight.json.gz",
+      "bytes": 350,
+      "sha256": "a6ff3ac2f744cd81c9bf3fe0a293bb92606eb58efee6d21e1792d73c8fd226c2",
+      "rawSHA256": "9b0daa00cd0d48e95392b6528d0e268c071162aa7bf06ebe585187d27777fd3f"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-08.json.gz",
+      "bytes": 163,
+      "sha256": "25916e70287ee2fb3c1d8dda180e456de882d6b3c896932d8e1d752f7f8d63bc",
+      "rawSHA256": "142262748b4e89d64a908c22141380ab01a0332d081ade955a6ed69b932797d7"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-09.json.gz",
+      "bytes": 163,
+      "sha256": "88d40e7813697092acd53ded8297081606e109981d19e336f36445ced71e45e5",
+      "rawSHA256": "c1a66b41df1cbcf8e21c1d56d1b5f83675c5b19e36e5a6d0a15b1dc6a2520260"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-10.json.gz",
+      "bytes": 161,
+      "sha256": "eb2d279c153c84bfeb0fde81152187c5e799e33a87b9e3fa5630fdd50512eb1a",
+      "rawSHA256": "bfb3c45db5855af757450a28c30a833dc9d6d32a3707247c81adbbebe0b4a371"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-11.json.gz",
+      "bytes": 164,
+      "sha256": "a9a173f287b30894cd96251d341ab4fb424135863628585216db3ba09cee4195",
+      "rawSHA256": "d5fb066276be02a6a0a7dc0f6056f387c845519235535e31e76fb5baf64ed02a"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-12.json.gz",
+      "bytes": 166,
+      "sha256": "9e0726dea99725edb18a0b35584d4db5f00438b65a0d5f2e9511f137763d1e48",
+      "rawSHA256": "ae05488fa2fa962191ab414140501d634762da34785557c8e1fab445020c8dd2"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-13.json.gz",
+      "bytes": 162,
+      "sha256": "c7a5c02a56028442dd1ab1e3dbbbe83aaf15b75111b2877b84a0e6a3b375d9d0",
+      "rawSHA256": "c0216d14c850f133a3530136f7e8770fdbafcf07ff5c1885d40edacc0c6b4d74"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-14.json.gz",
+      "bytes": 165,
+      "sha256": "3c69ceb74b15cf862eb09eaf51dbebc390159190623f5efd504e5f6f84fcfe2c",
+      "rawSHA256": "b7c17fc1ae8380a040b3a04258039e237e8e7ed3f53985d1895681232a08708d"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-15.json.gz",
+      "bytes": 165,
+      "sha256": "e44f27242cae775dd0e72a1ca53c68e97b26b02b577b2cf28b5bb9c02d2d6e25",
+      "rawSHA256": "6b95a29cce5d4678db26ce688b8b6c7366af15e504e446020a2a6b60743c472d"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/receipt-16.json.gz",
+      "bytes": 163,
+      "sha256": "a0c8f86b651971dacbb7292890993357fd344384f81e17fc5ac0ce473182a74b",
+      "rawSHA256": "e0a9fe4c3fa4f39074e91204ebf9fbccacb0de8752e2ec293a1a6e1b8ffad3ab"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/result.json.gz",
+      "bytes": 402,
+      "sha256": "c00898bff46eac1f9ac88b25be7a1ce92e366769fd2f08bcb15898fb9753bb96",
+      "rawSHA256": "1470e9f171718a089b9c5de2367728cf3927f18699f19fe5e72907dff7ec5503"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-01.json.gz",
+      "bytes": 454,
+      "sha256": "0b1268de9b88c5438bece2d89fa0412f589f53092f880d446a13f47645f0d19e",
+      "rawSHA256": "80bc4f1a3b3808bd30d8e0fd0920bb72a7ef8ed6d3385b1c083f6540d19d3036"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-02.json.gz",
+      "bytes": 455,
+      "sha256": "3516a397f62644fc8ecd72a5d53edbb0cab0e2427d03e68720d678f604405a9d",
+      "rawSHA256": "bb03bd6a1ee5f912e0c13388c6983d9247b5fca6f4748edb298e3110b8f9f12c"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-03.json.gz",
+      "bytes": 491,
+      "sha256": "6032844ecbfda99b7bd9be1774715c65ef74fb9afcbec0e8f7576f785e4bcff9",
+      "rawSHA256": "0d098a57beaaaae9f08341bc198618c35b3db9861c8e718f34e24c1e712590c5"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-04.json.gz",
+      "bytes": 458,
+      "sha256": "c9c224a0d2b2a26e3419146214e5b3b14a540bbed0664efdbaac4ca240b807d0",
+      "rawSHA256": "69a01ff4c91aa626e3f90e1fc3794f01130ebcd0f8e6bc906b3a3eb6b35cb636"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-05.json.gz",
+      "bytes": 456,
+      "sha256": "c0ffbe3244ad0b7b7773e3f3615ca178d0d38e8f2ebc91101301cc59b7de0a5a",
+      "rawSHA256": "2831a4f161209aa9cd71e4fe36c29659b8c7c70f0c9ced1bba05e369e4bca0cd"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-06.json.gz",
+      "bytes": 496,
+      "sha256": "65f2e2dc6348f1eeebf23cacda50b1b96c0efe8b8b2f5a613c1bd65686e5b8b1",
+      "rawSHA256": "0efc0127f45fd326a650c3c5bb8699ea39ffafdb8f9be88133da783d1dcb1382"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-07.json.gz",
+      "bytes": 458,
+      "sha256": "5cd7288dd819119768dbc959b43ce3ce3ce100fb699eeaf9b878fde458893903",
+      "rawSHA256": "f6e69185623e9ab0c1611becc1ed5065cbe67bbf23f23d07df222c3adbd66e29"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-08.json.gz",
+      "bytes": 454,
+      "sha256": "121d42ea2fd416a205f72020d742b72df0704bd8d071bb6ae8f09ee6b3effcbe",
+      "rawSHA256": "3bde1b06614f9339caaec8a63009415e7297c40d12c8cc8c756bc5516cba8a13"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-09.json.gz",
+      "bytes": 453,
+      "sha256": "aecdd9e141f143330a9ebf7e17c207cf09e851ff643dde90df8beec44a8d7728",
+      "rawSHA256": "249170a473bcc68ec0c0c8b90b67e84ff19d289e01f6ea7aa53870730924feda"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-10.json.gz",
+      "bytes": 457,
+      "sha256": "81323c80fec768b9d63aab466ddce19bc2b0883821660dc0d3fd7df096d2992b",
+      "rawSHA256": "a34079d46eb341648e2c1ae6b60e0b47c17fa417225102459156a1fdd9ea571d"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-11.json.gz",
+      "bytes": 457,
+      "sha256": "5186329f06121b6a150961deda7f222e8a5adf11f796f2576934382eb03e020f",
+      "rawSHA256": "e798d54fc83633192ac672ded1cd2213bef4a2edca2b150833e6c4723c2e04de"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-12.json.gz",
+      "bytes": 496,
+      "sha256": "543922fe016880f3ddd66fc54b151cc3da62a3173fb9ae2124ce387d49ec189f",
+      "rawSHA256": "cce28b7ad8269d0659807827896e7ce400dff354e6e043d13b79ee315b873c07"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-13.json.gz",
+      "bytes": 459,
+      "sha256": "a115b8662e991639dc68a29a812b2ca92bd1585b6d9b48d997ca5e61556cb545",
+      "rawSHA256": "ae9ce8d2b5602e6988db8e66141601556f126e0d1ad4904ff767d8fa8e506d83"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-14.json.gz",
+      "bytes": 454,
+      "sha256": "38cfdd18f2ccb9a51fba994928ab1548e8f3119b3bb2fcdde966c7dc34f43a59",
+      "rawSHA256": "55400b7dbc3751b6750d88ab6d688ba07107d7cb119ec6f7108321b3b76cc930"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-15.json.gz",
+      "bytes": 455,
+      "sha256": "e57f6d453f33e2836fdcaaede860345f1eeed717b79270eec8bac5ee4c0c9bf3",
+      "rawSHA256": "133a47d2c03a2b039df9c19bda7b83aed83b17393a4bce37eb63cd645a4089df"
+    },
+    {
+      "file": "qualified-pilot/final-direct/fixture-run/transport-16.json.gz",
+      "bytes": 459,
+      "sha256": "b16fdbf5a9a12280d07968c7c32218ec231e31eb832abc5c2ef504cf47aca3db",
+      "rawSHA256": "9c3a36c94e7e5f4a1de14b23092d47917b12c2420800d4229b72698f030f57e7"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/preflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "08b781d7a749d0f7d3d49761407f5c79903a4ddb40f14cffd106c5ca77083f90",
+      "rawSHA256": "ce19cd7e6e62fe4be0cdfbbea35467a45759d2f527e63adc4091c54c3395c593"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/reservation.json.gz",
+      "bytes": 257,
+      "sha256": "86e57a9be55b395917d7f7c214e1131c7a178d624bfa561ce2fe8d6bd383e63e",
+      "rawSHA256": "a27b289a3922bd8483a9a704bd551b911c2a70c7075a142685f4b401627c50ba"
+    },
+    {
+      "file": "qualified-pilot/final-direct/native-read/result.json.gz",
+      "bytes": 392,
+      "sha256": "90368679dc32f662abc360b316cdbf6261be2c709ee57cfcf5e6f0c55deae78b",
+      "rawSHA256": "f9387a999e4d32c62ce0866de390bab1bd9bd7cc7e0383d74cd7aeaa1928961d"
+    },
+    {
+      "file": "qualified-pilot/final-direct/test-evidence.json.gz",
+      "bytes": 250,
+      "sha256": "0b94139310cbd5972d3ee0b7ee9cfc7a1773dfca49ed8784a4a486aa63de1761",
+      "rawSHA256": "5152ae59a9088472edc8939313d3c4a62f645a63008d9543b5af67e008e5e136"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/archive-admission-1.json.gz",
+      "bytes": 227,
+      "sha256": "54a31c6d8bd58b470db41b636f013a36592eaa6f80454c8575d21d75be72e5a0",
+      "rawSHA256": "95d7f66fa824a8c5c25a8db6f10d22ed5d6b145def0454378cf4b9e73ca9da30"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/archive-admission-3.json.gz",
+      "bytes": 228,
+      "sha256": "c970d5354a2aac8cdcced6f9881399fdd9818728e4548c1410978dade7f9326e",
+      "rawSHA256": "9bb5e4a743ef5da13c33a674527ef97b80fdbf865a8ed55b751f6b8a9a94d10d"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/archive-admission-4.json.gz",
+      "bytes": 228,
+      "sha256": "30177ee3bd80e0a6bad665f118c5c1a453096d89fa2c64a2228e33f5fcf2ad66",
+      "rawSHA256": "d928926ad865adddee770064a4f9eebf351b3a6f9a136e5445cf0f544edeb2b7"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/archive-admission-5.json.gz",
+      "bytes": 228,
+      "sha256": "31c21593d04acb661afe15b2cb8ed7efcf619e0d4695571693fd1da083ba32c2",
+      "rawSHA256": "3a2e9863792f4a403b93b0a468c5ea33bbb5d8b7a18d5910db7df44de2c8abb4"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/capture-1.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/capture-3.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/capture-4.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/capture-5.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/completed-external.json.gz",
+      "bytes": 178,
+      "sha256": "78a96c52d696458126bd8a3e9b17db15a1a6d3b1162862b0c0438086f0de8964",
+      "rawSHA256": "9d01067c75ded202f6a0451ef6ef4ade0a3b11efcc44ecc1f16c5d8b0a324977"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/external-baseline.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/guard-postflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-08.json.gz",
+      "bytes": 163,
+      "sha256": "25916e70287ee2fb3c1d8dda180e456de882d6b3c896932d8e1d752f7f8d63bc",
+      "rawSHA256": "142262748b4e89d64a908c22141380ab01a0332d081ade955a6ed69b932797d7"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-09.json.gz",
+      "bytes": 163,
+      "sha256": "88d40e7813697092acd53ded8297081606e109981d19e336f36445ced71e45e5",
+      "rawSHA256": "c1a66b41df1cbcf8e21c1d56d1b5f83675c5b19e36e5a6d0a15b1dc6a2520260"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-10.json.gz",
+      "bytes": 161,
+      "sha256": "eb2d279c153c84bfeb0fde81152187c5e799e33a87b9e3fa5630fdd50512eb1a",
+      "rawSHA256": "bfb3c45db5855af757450a28c30a833dc9d6d32a3707247c81adbbebe0b4a371"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-11.json.gz",
+      "bytes": 164,
+      "sha256": "a9a173f287b30894cd96251d341ab4fb424135863628585216db3ba09cee4195",
+      "rawSHA256": "d5fb066276be02a6a0a7dc0f6056f387c845519235535e31e76fb5baf64ed02a"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-12.json.gz",
+      "bytes": 166,
+      "sha256": "9e0726dea99725edb18a0b35584d4db5f00438b65a0d5f2e9511f137763d1e48",
+      "rawSHA256": "ae05488fa2fa962191ab414140501d634762da34785557c8e1fab445020c8dd2"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-13.json.gz",
+      "bytes": 162,
+      "sha256": "c7a5c02a56028442dd1ab1e3dbbbe83aaf15b75111b2877b84a0e6a3b375d9d0",
+      "rawSHA256": "c0216d14c850f133a3530136f7e8770fdbafcf07ff5c1885d40edacc0c6b4d74"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-14.json.gz",
+      "bytes": 165,
+      "sha256": "3c69ceb74b15cf862eb09eaf51dbebc390159190623f5efd504e5f6f84fcfe2c",
+      "rawSHA256": "b7c17fc1ae8380a040b3a04258039e237e8e7ed3f53985d1895681232a08708d"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-15.json.gz",
+      "bytes": 165,
+      "sha256": "e44f27242cae775dd0e72a1ca53c68e97b26b02b577b2cf28b5bb9c02d2d6e25",
+      "rawSHA256": "6b95a29cce5d4678db26ce688b8b6c7366af15e504e446020a2a6b60743c472d"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/receipt-16.json.gz",
+      "bytes": 163,
+      "sha256": "a0c8f86b651971dacbb7292890993357fd344384f81e17fc5ac0ce473182a74b",
+      "rawSHA256": "e0a9fe4c3fa4f39074e91204ebf9fbccacb0de8752e2ec293a1a6e1b8ffad3ab"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/result.json.gz",
+      "bytes": 342,
+      "sha256": "f844c47217a9f3ae837b9168fa0ad985eac9b04179e4cf1904c8a0e74c542a7c",
+      "rawSHA256": "c05926a5b2120a2d14f38e16e0d4e403b20cc16d7b6765808fd39bad8cc308f6"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-01.json.gz",
+      "bytes": 455,
+      "sha256": "cfe3e3920d78ef4f1619058f0a7108d6b040ef9bd13c7053835ddd761264a834",
+      "rawSHA256": "eb672615002666b4dd0b9defb28a96e25d88f8d2a3aa376bbf916bc080f4aecf"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-02.json.gz",
+      "bytes": 456,
+      "sha256": "77290a086466fb1b60f8551ad07c405a92e5647f85ea1ba3c06ecda50f407e41",
+      "rawSHA256": "924e9466eb772c4199ca504b5e44cc3d845238f346f4ba68466faf5be962a160"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-03.json.gz",
+      "bytes": 494,
+      "sha256": "0a918355ec2aa02e65cb59f56e3af3475c6cd70aee345079f833de9aa9511eb8",
+      "rawSHA256": "a6070129be0322b7b511da6ed71e9313e2f0a3b4a1440ad6c983fd1d301cf0f1"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-04.json.gz",
+      "bytes": 460,
+      "sha256": "f77aa8b87ec59f1b8097fccb679cd0cd2cf9ccf6f67d67e8727320aa411dddb5",
+      "rawSHA256": "073c84781e82ad6e13d0bb4fdb80fbccf68990896b3c64812a2304d0e56cd25c"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-05.json.gz",
+      "bytes": 456,
+      "sha256": "678969ae6a04dffc3a51021d9dc4219d297e1596dba0ba55406cc479da0cbae5",
+      "rawSHA256": "cd8df38e97c4940fe8f01cf8b01815d7efa4d12b6a125587fd2cd6d9f9dfdc01"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-06.json.gz",
+      "bytes": 495,
+      "sha256": "507a83574c1d6edbfbbb69b91af482af800806cb268be0b41f99b300e309a2b8",
+      "rawSHA256": "f98da7d4a2a780246ea30f28fc130ca64a0e1e4a6ad0810775f6b8d39a8b9428"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-07.json.gz",
+      "bytes": 458,
+      "sha256": "2db4d21bac4ed1614d75fd89fbf33ef8698b6e6f0b11a966246a6447eb5d5101",
+      "rawSHA256": "1f9181420057fd8618f4a3e57993b9cda8ff286abe51e7df0c0c699ef73a1c43"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-08.json.gz",
+      "bytes": 455,
+      "sha256": "afc33f56510d791fe8cd328407d15b06c62a0404e19f991827443c1c36c85a38",
+      "rawSHA256": "fca5ffb4c0047504d792726df401ec585acc73d8aff7d255b73c180400363ac7"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-09.json.gz",
+      "bytes": 454,
+      "sha256": "df5bfffbdd0c671a49e668bc5f51f53c479c9225f5f46c34180fc5b407ee8f1a",
+      "rawSHA256": "c775057dceb4e0c2ee8d3e409bc41c70a7a8ce213f8f67748bce640313dcefb5"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-10.json.gz",
+      "bytes": 459,
+      "sha256": "9cfd2f0a955d9519cc74fe425bb27e4b81aa47171469fbfbc7650cf802ff5dd0",
+      "rawSHA256": "dc14c4564480d8bbd30dce2b16560e569c17710b8ce943cf0fb97d433c8fdc5f"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-11.json.gz",
+      "bytes": 455,
+      "sha256": "509351d24837e237830238441fc77e1e8241358dbe70e8d2c9b0c8a891684cf8",
+      "rawSHA256": "16ee11a792db624bd7bad75d5608dffbc8635d7e24cea6c80faf9ac4e062010b"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-12.json.gz",
+      "bytes": 495,
+      "sha256": "b907716e7cf1c3e3943f6f867879a53b8a98d5eab94cf9150bcbb8d097507956",
+      "rawSHA256": "850f463a0b6b277028de10329e3bdfeb63438d273ceb7ee90c4b1a13f668bc96"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-13.json.gz",
+      "bytes": 458,
+      "sha256": "e52a177f3a8a5226603f5c96968e7c69d7c9bead13a852cb353674d11f5ba07b",
+      "rawSHA256": "89c0896bb26f81408cbec17b391233d8e501afb10c08dcd34ac4b346ca37889a"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-14.json.gz",
+      "bytes": 455,
+      "sha256": "7769887221e6882292043b59c7fbc8349a6973b086238eef8af7e5f1ac614c54",
+      "rawSHA256": "f90a29b53673efd7cf020d506700c68f9953f568205fdd8e24515134fde7d7cd"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-15.json.gz",
+      "bytes": 456,
+      "sha256": "e1d88c18d2e887528af508b94386b2ccaa72026d4ec657d77292a4b27cc7cbab",
+      "rawSHA256": "715d9703d7254ddf4b1394a65431008b8cb238685dc0b5f0c318be4310d41d2d"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/fixture-run/transport-16.json.gz",
+      "bytes": 458,
+      "sha256": "14b334078109d3ca8cd7b658d05876bac87f9501c5fc35f315684c47abfdc333",
+      "rawSHA256": "7db331b083e833c83413fdfc93f2351226e2add871e7b2a29192340dc8fc2562"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/postflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/postflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/postflight-summary.json.gz",
+      "bytes": 399,
+      "sha256": "9eb53b9c1117d77aafd0efda49d5e210c5c54c434928e44ea44f70ae35bacf76",
+      "rawSHA256": "aad704af5497a05d2e4ca23b39016159128d7e772a63f2546cc0026d69b7b786"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/postflight-supervised-command.json.gz",
+      "bytes": 547,
+      "sha256": "b1fe3a0eaba946573f25920e3f8e299f26c6c4479e4391a669d5b67fc5951eb9",
+      "rawSHA256": "b4fc40b8193eff7df2c008d557b46e54f2c173c9499321d81da3f1f6f7fdf848"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/postflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/preflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "185e4ed52abd43be75a97abc4d01401837783610470318d0c443c68ab4184a0f",
+      "rawSHA256": "0c14f957d4d99b5ca01e3a5c33623a9ad1cd22cdcc8af9498cf6f5abe6890975"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/reservation.json.gz",
+      "bytes": 257,
+      "sha256": "4df620f295a43b939a88c63040f5124765d57be671c3fadb6cc3d88bab72cf7c",
+      "rawSHA256": "2a002edb4c8cb8a03ab844529491b7f78a64821e464ced4c51b4bf3e48d66f93"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/native-read/result.json.gz",
+      "bytes": 390,
+      "sha256": "12dae3a67fd4fd910d7437914a211f364a42e3f668f3d9900f1ee9b3298fff32",
+      "rawSHA256": "c3ece6a6ba8a9794240f6dfa8dace7f642ea93c9530bb343f067b3700607f6c9"
+    },
+    {
+      "file": "qualified-pilot/post-boot-change/test-evidence.json.gz",
+      "bytes": 254,
+      "sha256": "1a106dc7a435ae186600e5a3ccd6e225fcfcfaf0135f164a96fa5a4eea978c01",
+      "rawSHA256": "5db34385e11a934e9881d88a9ebf9b4f3a0ab17db8ab15597d374b1b80e4da63"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/archive-admission-1.json.gz",
+      "bytes": 227,
+      "sha256": "54a31c6d8bd58b470db41b636f013a36592eaa6f80454c8575d21d75be72e5a0",
+      "rawSHA256": "95d7f66fa824a8c5c25a8db6f10d22ed5d6b145def0454378cf4b9e73ca9da30"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/archive-admission-3.json.gz",
+      "bytes": 228,
+      "sha256": "c970d5354a2aac8cdcced6f9881399fdd9818728e4548c1410978dade7f9326e",
+      "rawSHA256": "9bb5e4a743ef5da13c33a674527ef97b80fdbf865a8ed55b751f6b8a9a94d10d"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/archive-admission-4.json.gz",
+      "bytes": 228,
+      "sha256": "30177ee3bd80e0a6bad665f118c5c1a453096d89fa2c64a2228e33f5fcf2ad66",
+      "rawSHA256": "d928926ad865adddee770064a4f9eebf351b3a6f9a136e5445cf0f544edeb2b7"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/archive-admission-5.json.gz",
+      "bytes": 228,
+      "sha256": "31c21593d04acb661afe15b2cb8ed7efcf619e0d4695571693fd1da083ba32c2",
+      "rawSHA256": "3a2e9863792f4a403b93b0a468c5ea33bbb5d8b7a18d5910db7df44de2c8abb4"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/capture-1.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/capture-3.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/capture-4.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/capture-5.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/completed-external.json.gz",
+      "bytes": 178,
+      "sha256": "78a96c52d696458126bd8a3e9b17db15a1a6d3b1162862b0c0438086f0de8964",
+      "rawSHA256": "9d01067c75ded202f6a0451ef6ef4ade0a3b11efcc44ecc1f16c5d8b0a324977"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/external-baseline.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/guard-postflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-08.json.gz",
+      "bytes": 163,
+      "sha256": "25916e70287ee2fb3c1d8dda180e456de882d6b3c896932d8e1d752f7f8d63bc",
+      "rawSHA256": "142262748b4e89d64a908c22141380ab01a0332d081ade955a6ed69b932797d7"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-09.json.gz",
+      "bytes": 163,
+      "sha256": "88d40e7813697092acd53ded8297081606e109981d19e336f36445ced71e45e5",
+      "rawSHA256": "c1a66b41df1cbcf8e21c1d56d1b5f83675c5b19e36e5a6d0a15b1dc6a2520260"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-10.json.gz",
+      "bytes": 161,
+      "sha256": "eb2d279c153c84bfeb0fde81152187c5e799e33a87b9e3fa5630fdd50512eb1a",
+      "rawSHA256": "bfb3c45db5855af757450a28c30a833dc9d6d32a3707247c81adbbebe0b4a371"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-11.json.gz",
+      "bytes": 164,
+      "sha256": "a9a173f287b30894cd96251d341ab4fb424135863628585216db3ba09cee4195",
+      "rawSHA256": "d5fb066276be02a6a0a7dc0f6056f387c845519235535e31e76fb5baf64ed02a"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-12.json.gz",
+      "bytes": 166,
+      "sha256": "9e0726dea99725edb18a0b35584d4db5f00438b65a0d5f2e9511f137763d1e48",
+      "rawSHA256": "ae05488fa2fa962191ab414140501d634762da34785557c8e1fab445020c8dd2"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-13.json.gz",
+      "bytes": 162,
+      "sha256": "c7a5c02a56028442dd1ab1e3dbbbe83aaf15b75111b2877b84a0e6a3b375d9d0",
+      "rawSHA256": "c0216d14c850f133a3530136f7e8770fdbafcf07ff5c1885d40edacc0c6b4d74"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-14.json.gz",
+      "bytes": 165,
+      "sha256": "3c69ceb74b15cf862eb09eaf51dbebc390159190623f5efd504e5f6f84fcfe2c",
+      "rawSHA256": "b7c17fc1ae8380a040b3a04258039e237e8e7ed3f53985d1895681232a08708d"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-15.json.gz",
+      "bytes": 165,
+      "sha256": "e44f27242cae775dd0e72a1ca53c68e97b26b02b577b2cf28b5bb9c02d2d6e25",
+      "rawSHA256": "6b95a29cce5d4678db26ce688b8b6c7366af15e504e446020a2a6b60743c472d"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/receipt-16.json.gz",
+      "bytes": 163,
+      "sha256": "a0c8f86b651971dacbb7292890993357fd344384f81e17fc5ac0ce473182a74b",
+      "rawSHA256": "e0a9fe4c3fa4f39074e91204ebf9fbccacb0de8752e2ec293a1a6e1b8ffad3ab"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/result.json.gz",
+      "bytes": 342,
+      "sha256": "f844c47217a9f3ae837b9168fa0ad985eac9b04179e4cf1904c8a0e74c542a7c",
+      "rawSHA256": "c05926a5b2120a2d14f38e16e0d4e403b20cc16d7b6765808fd39bad8cc308f6"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-01.json.gz",
+      "bytes": 455,
+      "sha256": "81553c90965c037687d2571ff59719e084bc0435544d82a12f96dcf48ef79819",
+      "rawSHA256": "d0ade1e9e7368f55a2588da3a8830a314c2728ca7c2957ee25fb443c71b7ce7b"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-02.json.gz",
+      "bytes": 454,
+      "sha256": "44188b5a85092b9c10e974764161b7687fc8101c598439312f9a1314ea1d39ac",
+      "rawSHA256": "56040b435e6ecab7f6735cce5528410a82c36069f9bd7055b658dbb9d7342dd5"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-03.json.gz",
+      "bytes": 492,
+      "sha256": "1fef5820e92ef3bf41b1ca430c821425a64d175006cfffe70ae7349f6c9b80e3",
+      "rawSHA256": "89de91d430b61673dabc6dd2e85eb0cbd47d867639c8ecec0b726b9b5ecaeee9"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-04.json.gz",
+      "bytes": 457,
+      "sha256": "6f64c7405e3e6a15c09af7fb1b0e277bf6db45dfb9ba7448cd585f547adef769",
+      "rawSHA256": "16d10f049cad32a1240f67d6b8cdbe53d28759c7d86fe9dc24e1fe506744860e"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-05.json.gz",
+      "bytes": 455,
+      "sha256": "98b018496ba5c6acce5b563002369e86fdce7bd72eb6063d02a85ff75bd0087e",
+      "rawSHA256": "40f2513e95351bda241b12eb920e274b898e41531dfa7d0254c8168e384f933d"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-06.json.gz",
+      "bytes": 494,
+      "sha256": "72c988b7a162caa6cbbeb82887c8f4de71205c0165c985a41e2554d360c2f862",
+      "rawSHA256": "bd9ebec6d231df71423eaa65b8ef954e3ec81b418a7101f69ababb9373ac3450"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-07.json.gz",
+      "bytes": 459,
+      "sha256": "d64c6e3b429e2f01200cb4c32619629f6363f616cdba1d4677a21fd80049524d",
+      "rawSHA256": "16b8f6796284267cc354ad834cf2c03001a71ccec1111fa893cd392b64873ca4"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-08.json.gz",
+      "bytes": 455,
+      "sha256": "e47e0ea5112b0e7adeedf2cb4e28551714e0030878ec1c57c3134672a1228cf6",
+      "rawSHA256": "02885fb32ad2aaeaa302ceb4b88fe551bda97f9d51c085589c89bf1d7749887b"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-09.json.gz",
+      "bytes": 455,
+      "sha256": "b38256190e186bbfd10ebdc5d85ba4d578e6f6111114f29ee60fac3cc32e127a",
+      "rawSHA256": "8f84fdefcb9711760fa16a16ad1154a74fdbe3cfe6acbef09a9d257e51a8cf7f"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-10.json.gz",
+      "bytes": 458,
+      "sha256": "de49d346ee4867062c9c025ef83b16052b5c6642988543e9de0b30501150fa2a",
+      "rawSHA256": "899b15d3a41d7d26302ba7e33e698786e7b4ced461b873067e13439a29c714a7"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-11.json.gz",
+      "bytes": 456,
+      "sha256": "903cac69bc71fb3353ad8a1bf9060bff7defabb84629d492ff65333319555726",
+      "rawSHA256": "3dfafc42a4f265588211646aa61018e2801684c003e9c7f13120ab4b6be74077"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-12.json.gz",
+      "bytes": 495,
+      "sha256": "c36735af0e38c799120c34755038ea1353e4491d0fc8c6422f16396a31ab4692",
+      "rawSHA256": "d52e7975708b4107f72036d9381af98ab3636154cdeda50188ba7c1a9b1314a4"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-13.json.gz",
+      "bytes": 458,
+      "sha256": "9da7835348048be16293102ccda7b7f43090d313498b9002349ea61c7db6b819",
+      "rawSHA256": "ee61f4c186417684cb2d9877f0f3bf87fa5508b1fdeba9df28b496f4f93b1fc3"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-14.json.gz",
+      "bytes": 455,
+      "sha256": "1c9d9280e0af1ab25f511426e08feeac162e8c8edf181498f5a9a038f4da5fbb",
+      "rawSHA256": "4d299b0b2bcf8b13840a3806f9f60c5b21f7fa4c5f4a2acfd789fdb77be01489"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-15.json.gz",
+      "bytes": 455,
+      "sha256": "367d0ea85bc6f2e72fcaa4eb6a48051e20bbb774eb8625b3f6ac4fc348ca5b85",
+      "rawSHA256": "eb776f647d46d902e989f2565750aadb0716e456a974a6088fc6cff18235623f"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/fixture-run/transport-16.json.gz",
+      "bytes": 459,
+      "sha256": "a2f054621db2b1c63cc9eda1d8d5817f427098d60724f60d6a0a12ff5103f7dc",
+      "rawSHA256": "be984db0baf92000290597b141782378ba2dcde52c1619ec70bcf811f10ced5f"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/postflight-before-summary.json.gz",
+      "bytes": 345,
+      "sha256": "2d7c914587cb4182c6af40d2623c0379af5193b259a547dd38d892e9044388f4",
+      "rawSHA256": "e9d3827ba0915524c98e62ee3d3ab6288e5405be5de4d203013c9f0fbca26a86"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/postflight-cycle-membership.json.gz",
+      "bytes": 343,
+      "sha256": "1199e16fbb5844de310c619f337d2a943cde68fdc949ce1c31a9ed8ca2fd2b22",
+      "rawSHA256": "8a9a265995df61079a32a050c8fdb51ef33cbd006bf0bba9533a6cd1f32372ff"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/postflight-membership-comparison.json.gz",
+      "bytes": 344,
+      "sha256": "75c5e9937be328543c1be98be326e0675b7469696a30f33401979bbbe947defe",
+      "rawSHA256": "b83f040538fed39d6343f954dde131096c91c5246af42ecf9791734e7370cc94"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/postflight-summary.json.gz",
+      "bytes": 403,
+      "sha256": "7cd963a3a2bf08911cdaf14a9daaeeb9a25f929c76dbe9438be0767b23a79dbb",
+      "rawSHA256": "6114efbd388b153dc05e2b6ca4a2508efcc20f42642cbc045ecb9c7f379c5936"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/postflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "9439e5ae2eaa9b0a6987949446065fafef1431b7d9c241f7b3681a1cfb8e593b",
+      "rawSHA256": "7be93e2567c833f8be5c6e3384b38ab55e1dcacf96195744a96aace59b77692c"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/postflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/preflight-supervised-command.json.gz",
+      "bytes": 546,
+      "sha256": "2a9c730906aef8c31979f3be91fcbffbffd6b8b2d3e2a5e05f738f435dced265",
+      "rawSHA256": "8f76b2c3184e6c0c950396c5120587c1876f725cef53c9a317f45e4f61f70f0e"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/reservation.json.gz",
+      "bytes": 258,
+      "sha256": "106264fb050a7167f3d8166d36a28d45015f78bc1d8dcae364c44cbf5f7cc703",
+      "rawSHA256": "a8fd4c18423ddaf5f29b4aa1ce7e578617adcda07a2e7926d0c80e43ec0de8ef"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/native-read/result.json.gz",
+      "bytes": 387,
+      "sha256": "3fc70f78f6fc14a30206c0a2c9b56783eea54ec24943c486d092e923ef73074f",
+      "rawSHA256": "6d8cc7703669cb9f653b6ecc614dee4a87697e662f0173450132b74fa4a30fba"
+    },
+    {
+      "file": "qualified-pilot/post-membership-drift/test-evidence.json.gz",
+      "bytes": 251,
+      "sha256": "0eb63f132c31c36dfd978a454a09fc05981fa5c280841a0449097fde8e06233f",
+      "rawSHA256": "53bf6558db8b38557f773082268e8af0ac8e06a75566b12ced5bd2579f83507a"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/archive-admission-1.json.gz",
+      "bytes": 227,
+      "sha256": "54a31c6d8bd58b470db41b636f013a36592eaa6f80454c8575d21d75be72e5a0",
+      "rawSHA256": "95d7f66fa824a8c5c25a8db6f10d22ed5d6b145def0454378cf4b9e73ca9da30"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/archive-admission-2.json.gz",
+      "bytes": 227,
+      "sha256": "365b4630c327c0624f5409b55c7738b60601227b7ad1755bcff59ac4d8ee22fe",
+      "rawSHA256": "667ac7f25cd9e81930c5ffdf4baefd639782327efa421ed46b12b54607abba1e"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/capture-1.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/capture-2.tar.gz",
+      "bytes": 527,
+      "sha256": "55fdc502b09aade412144091dde8822a0a67be3ea23545008232bce78efec0f3",
+      "rawSHA256": "fb20c55b5c68303c68bfdb9fe9300669ddd558752966f1ea6b2a23c57f2774a2"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/external-baseline.tar.gz",
+      "bytes": 527,
+      "sha256": "2b6364c255d177ac30236a782c5f97762625f3081bca149a55623dfd533d7f8a",
+      "rawSHA256": "53c8b86cbb306051800c3d12a944d842d50f8315493bda28fb51d1e64f198a30"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/guard-preflight.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-01.json.gz",
+      "bytes": 163,
+      "sha256": "ff122219aded71094d814a50e4a1099da1cbf32866057db664d051064d093246",
+      "rawSHA256": "83169a326a53403e2edec35fc0904dbfac4fc34c917ae0118867859a94a77319"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-02.json.gz",
+      "bytes": 164,
+      "sha256": "0dd5ae012457399c987746e6739e7a69f44f4cb436541b034ffabc486ee7fbc4",
+      "rawSHA256": "773d998f5ff858abf4a6d6be782201fec55ebad97f71ba4623c548e1950e606d"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-03.json.gz",
+      "bytes": 163,
+      "sha256": "e9ac32f1c7952fcbe54f5e7cf726340a440a955bd01d387445db52a0ffca2237",
+      "rawSHA256": "2ce9940204c669ab3941e701bea9775e2b673ef95d58cad0b9bc79ee576ef9b5"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-04.json.gz",
+      "bytes": 161,
+      "sha256": "e7562470ea87f86f896c255af0173b88459eca70cdaee4409e27b7a3d439dee5",
+      "rawSHA256": "6bdd13f0ae369b764d6b00148da226d0427c4c2d639f689ebb4254485aaca1b9"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-05.json.gz",
+      "bytes": 164,
+      "sha256": "c36c35125b70c04fd33936555207d280aef9b5272932792d53d3b66ac5dd680e",
+      "rawSHA256": "c2c5aa09ea90e700f0516a2cb2950b98bbf0c61083f14c0a05ccf83dd41f975c"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-06.json.gz",
+      "bytes": 164,
+      "sha256": "c8d80a19f09db7ef4bfa9109d9f49e10337cbe9d69e108bee66cbf0a83af443e",
+      "rawSHA256": "04085727448317fa94a93690339adc73a3617682d1516805204f5baa227134b3"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-07.json.gz",
+      "bytes": 161,
+      "sha256": "af89dca360695c8c90b8efbf9d4dc9bb62a0b2da9aa643c2a446e318e1a3f762",
+      "rawSHA256": "e83ed877fdeae5c0afa7d25273e02ddb3acbf50f8f35dcf00b0941d17821d077"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/receipt-08.json.gz",
+      "bytes": 504,
+      "sha256": "6d10d6c3c0fe340eeaf8299ac02637f4113a626b2af5e092f1f822d68d73e468",
+      "rawSHA256": "23d098508a5d224ddfcd705d7d561ce1d4730dccb5c160deb292ba76a3aeb72b"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/result.json.gz",
+      "bytes": 612,
+      "sha256": "05cce7a4ec082400b5994f11231e0ebda38b72488eb84d189561438a1c01ab7b",
+      "rawSHA256": "03c85b52f8cb8106ee24f2586548ec1615f846b80d9995acb802facd1fc670dd"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-01.json.gz",
+      "bytes": 456,
+      "sha256": "b7e24d7e564bdf4f1695d0e8c246910890d163284a08372a56c7d243ac8b4a93",
+      "rawSHA256": "d04c3900b6f15fa1be2d7ea6bd40607b53c5697ebef5310884f0260898f1c455"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-02.json.gz",
+      "bytes": 455,
+      "sha256": "109366e1fd76e64bb17439d90c274cb18b7a60e7b2d4fd00bbc080865678088a",
+      "rawSHA256": "d226d2f2aece917126beb2be4bffd36b98c54b9ef241191ef08c0dffe1c4c0eb"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-03.json.gz",
+      "bytes": 492,
+      "sha256": "e4719ab13fc17dcdb0b67aef9a7963db628f9f33b62b148c600a57b3c4069bc3",
+      "rawSHA256": "459b622d2b8f58147e294f4e7c861488d21f349ec2ca784d990bb91c89ef917f"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-04.json.gz",
+      "bytes": 459,
+      "sha256": "9fb46158d48e7e4990a08c31e5872fa3f0990c4b78eb26101a1b3bb74f352e38",
+      "rawSHA256": "fd2f6d0269b6f9f883e7a95542c0780f6c0ef2f3240569b9e9470a29ee202766"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-05.json.gz",
+      "bytes": 454,
+      "sha256": "e2773c02adff4ec343c82ee7ab00abeff0e066cdf234586a4c76dee00e2078ab",
+      "rawSHA256": "40155f74c385875018d38a820fc439e5415a2d7583dd0ba2cf7db201c19787b9"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-06.json.gz",
+      "bytes": 494,
+      "sha256": "349403136fa32a1b73130f28a98eaffacefccdf7be5bed1585b9e26a1d776809",
+      "rawSHA256": "7a00367955f1185cf4b4cb7fdbbafa80a7d0b2c2c7b0aed097a3a7422680cae5"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-07.json.gz",
+      "bytes": 458,
+      "sha256": "c68e18d61765be3321f6adaa83ef16409cf92a3d60cd2df3380af897c74c63de",
+      "rawSHA256": "48c36403fea7eed477bbac476a0a08f42b1fbbd23acbe345ea21c871a2cdb5e4"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/fixture-run/transport-08.json.gz",
+      "bytes": 295,
+      "sha256": "c3292a94756571fb5938c0878d32fa34b56308bd7de298cc19368475294e5c4b",
+      "rawSHA256": "19f6a33f41291299595aded61075e2d4b9d9b3825a50425770cfe4fe80235298"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/preflight-before-summary.json.gz",
+      "bytes": 231,
+      "sha256": "d6decd62b7f955f605fabe8411c517d54d456a032d642a1af103c5e1f59e0fa3",
+      "rawSHA256": "c255bd7b2796d3a903351ba20feb7b6b91c4ce5ad1438ea373939cf694602a36"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/preflight-cycle-membership.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/preflight-membership-comparison.json.gz",
+      "bytes": 226,
+      "sha256": "1bbea5bb91e0fd43d083c9e63071818f4abdb89e0552a252aba6a6db82e0f1f6",
+      "rawSHA256": "ee76a6e2da9e37021d6e0743dbbb0ff43be42b366b90fe58b2ade388fbb276a9"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/preflight-summary.json.gz",
+      "bytes": 400,
+      "sha256": "89aabb0202b1bae7caa62df2061b59fa7838ef632014a50fe35c6605e2e411a0",
+      "rawSHA256": "11059a7e8dabbcfe3fd50e9105dfdb1985a9f12992ae9e18ba9514c317687c5e"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/preflight-supervised-command.json.gz",
+      "bytes": 545,
+      "sha256": "f4473de5ace112ffc32d0a0fb45b667b576874be42eac8798e0cf04888ab88dc",
+      "rawSHA256": "1783c3fe92393ae0cc7643243dbd1838b3d90c0b965184fa483b2d1c4faeb6f2"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/preflight-uid-read.json.gz",
+      "bytes": 198,
+      "sha256": "5b88b2cfe93522cbaee8eeeafa1eff383d251610db0414154e9eaa930e406c06",
+      "rawSHA256": "b5cad576847765bfc7081e2ed3f3225c49c25905d2703e45a24510534af471d6"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/reservation.json.gz",
+      "bytes": 256,
+      "sha256": "2386e2f62d6bbe58e98243b3da7cc3c9c2564e5a4775f99c301dbf831fda00b4",
+      "rawSHA256": "af736ac282e2441a47bf20af317d692758e7e39df167cddf2de7607cf3b6c638"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/native-read/result.json.gz",
+      "bytes": 730,
+      "sha256": "1fefd415c513fb2e238e3d97bbea91708b684aa1c00cd195e275d8199957cd39",
+      "rawSHA256": "36f128da6facb1fad7a41715e82edd89aeb502183094f8020027b709851244e5"
+    },
+    {
+      "file": "qualified-pilot/remote-failure/test-evidence.json.gz",
+      "bytes": 640,
+      "sha256": "d1cb4b518f3a40238ff0026dab075bcd788e5e9b2ba3860aecb9d1feed2ec138",
+      "rawSHA256": "1ee7678f42a5f33b8b8d7c47865a5d498e98461a22cb2a7d47321a9898797f51"
+    },
+    {
+      "file": "quality.json.gz",
+      "bytes": 13426,
+      "sha256": "7bb6ec2d3956c11345d4631359425ee090df35fd8689918163bc1ee91b66612a",
+      "rawSHA256": "6018c89e20b0c44e0e76bb701a8d181e475c42f99f16acce67ca44e46501c2e4"
+    },
+    {
+      "file": "reader.py.gz",
+      "bytes": 2434,
+      "sha256": "43bf5d10928c1992683a9fc6f860b8ba600d0674c5e248e05be5798b39cbdd69",
+      "rawSHA256": "a8ef3314b909c90cadb627ce29e0a77ab7094b0abc11542d4050b6f11fe65c72"
+    },
+    {
+      "file": "repair_archive.py.gz",
+      "bytes": 1052,
+      "sha256": "6a79f7b57df2b7f658c8bc0269ca11940dc920b8a20b5096987ecd3fb62e30a2",
+      "rawSHA256": "1a8bffc2fad3ff2e152b6af301d0752e80760a97175a876743bdfe19ac447da0"
+    },
+    {
+      "file": "review.json.gz",
+      "bytes": 18889,
+      "sha256": "71f1401bd84274f13a0b071433fd7f3cb5fb6eed411f514f3c2b14da4e964f1f",
+      "rawSHA256": "a0d62020124771f65c5506ce99e7a2c7e01af8dbbe9fa8c235633e2215c74561"
+    },
+    {
+      "file": "run_tests-final.py.gz",
+      "bytes": 1208,
+      "sha256": "e35b18707c7431f3ba1e1a954042aadef3b305d0ec89ef7a43678cce628eb88b",
+      "rawSHA256": "fb2f63d283ec6354032a25b043391dc60f0296aaa1c820e0d03c042283c49c17"
+    },
+    {
+      "file": "run_tests-qualified.py.gz",
+      "bytes": 1208,
+      "sha256": "c6644ce2d8ec7e97c3397520c2d9c0e15c39db32a6baf0fb80a20701abaa3f87",
+      "rawSHA256": "1e1687e0cd8b74a20574511d8ac5c6364cab033d056d5cd708f9ed41fdda1f09"
+    },
+    {
+      "file": "run_tests-repaired.py.gz",
+      "bytes": 1210,
+      "sha256": "184f5f33afe69886d617f035592351be586a8f49fc3f9024973cd2bad5a7a238",
+      "rawSHA256": "990f9cbe7c76efb3bff49ab623950f8ec87e971a082b7fa635c8cbabf61e5bf4"
+    },
+    {
+      "file": "scenarios.json.gz",
+      "bytes": 2937,
+      "sha256": "bd501c1998c22b8da219d9c603eeb6cfb52d3068806d61cd209d828b9d592f88",
+      "rawSHA256": "80c0c2433bd9469e44cc6350143f5f56583f9afec94ee029f9468542013a667c"
+    },
+    {
+      "file": "snapshot.mjs.gz",
+      "bytes": 256,
+      "sha256": "c9e5ce50e76b63fb9140d3f8671cfdf2a7eaf6ac0e41cb9a3f4346d73606613d",
+      "rawSHA256": "dbd8cf8a16530e081f5b30adabdadf67d08cf4931cbd799cb4ff7889dd2c2a28"
+    },
+    {
+      "file": "snapshot.mjs.before-format.txt.gz",
+      "bytes": 248,
+      "sha256": "818723369ef67acb227442bb609ca86ce7fcdf49a98e2066e99494242fb75fdc",
+      "rawSHA256": "eaeed70e51c0666fbbc39ae553fc02fe8c48ca5fd4b502a9d43206cf14027ecd"
+    },
+    {
+      "file": "supervision.py.gz",
+      "bytes": 2837,
+      "sha256": "8f4b4f2b65c646120a0a5d60ba138a0143386b6b014ad462f7f122cf7101dbba",
+      "rawSHA256": "458582cc5a707ec924984eaaaa62d4d459b02d82906a059ea49d983feea9c002"
+    },
+    {
+      "file": "test_control.py.gz",
+      "bytes": 3434,
+      "sha256": "e6841b645bcc06d88cf2304476a3595de0902e69366eeaf6190dc6d90675ebb0",
+      "rawSHA256": "72a1bb873048ae8c762cd8432f394a9f49c7ac4523ab8416e4fb8b15fb53eb49"
+    },
+    {
+      "file": "test_controller_adapter.py.gz",
+      "bytes": 4708,
+      "sha256": "faaec2b6f913cdff65bd24038bd78b3fc56d30d042f60500bcb5e5bce34d4df3",
+      "rawSHA256": "9cd0df7f0ede1304f94fc44cb3f10ceddaf8b952d097e04b53f7ec27fa13cf5e"
+    },
+    {
+      "file": "test_duplex.py.gz",
+      "bytes": 5459,
+      "sha256": "2be6e92c4fdf57936188081ebad0fc712b88762bdc89ce0ecf84a00d69a7dcba",
+      "rawSHA256": "5559342c22ff079699a8300b715de3b06c534a2c73abd8b911d1a0efde7e9b2a"
+    },
+    {
+      "file": "test_fixture_transport.py.gz",
+      "bytes": 2485,
+      "sha256": "fd113a33d1629d222a33e267ef9c893c5b006decb3a0c369064d377ac69833e3",
+      "rawSHA256": "4b2aa7ec242cc248248c99c63f8c44ef7e01b74d2ffa22c41fea68908fb318fc"
+    },
+    {
+      "file": "test_native_pilot.py.gz",
+      "bytes": 4542,
+      "sha256": "835e026687a4fafad156728ae3f715f6ed66d77e71a22f771d70c6bd8c8de03f",
+      "rawSHA256": "7bf8caea4ada8a9692613b85b3a4b5ef09c650abfc17bf852c73ea5a729731da"
+    },
+    {
+      "file": "test_text_control.py.gz",
+      "bytes": 1996,
+      "sha256": "f6b13282e38027a2513305448345815d09273e7abfd836f9ad8f750435d86d22",
+      "rawSHA256": "a0f47058ee13afe538c7d2dc4f34d56baffcbb06b471dcc3975bc8102d4aaa81"
+    },
+    {
+      "file": "test_transport.py.gz",
+      "bytes": 4159,
+      "sha256": "56d2114511caf8a0535d9844e933384308e0e8c9507d23b81ae30f3bc09b4f94",
+      "rawSHA256": "899beeb20be29ed41b7d510c7cd7351ddaf0dababab0748310af296ba2a9395b"
+    },
+    {
+      "file": "test_wire.py.gz",
+      "bytes": 4360,
+      "sha256": "50c383bf9794870c8dd7fd0a9f4e8cc716c2dba3cc991a6517e6d433ffa3eedf",
+      "rawSHA256": "c13bf971ee0f09fa1e965634c17d4e2b4a56e1dd94c02940e85ca1bc636df859"
+    },
+    {
+      "file": "tests-final.log.gz",
+      "bytes": 3928,
+      "sha256": "ac4c857fe267e77e09d361eb78677f9a71f3a89dcff6ebbe07ca6d895fa9bb44",
+      "rawSHA256": "298273f62e9befaaa15a6c929a0f0cee3a83c93f0678e20312cdd29d9f4a8337"
+    },
+    {
+      "file": "tests-initial.log.gz",
+      "bytes": 4492,
+      "sha256": "2c92165b8fee8137657f820aa41f47e99f43b3162fac4a9e5c19ca110180271d",
+      "rawSHA256": "2b3c69f55cbc081e6972cae0af3993c46848d6cd87456c2ff87774dd7cdafbd6"
+    },
+    {
+      "file": "tests-repaired.log.gz",
+      "bytes": 3836,
+      "sha256": "890cb7584de8fed6dcca917eaa458c6e065214481cf45eb85b0a0fa92126cd3b",
+      "rawSHA256": "72638a896b35b5cfb171991759b1dd96dfe2b27ca30bb750b0d11ce2d6ff0be2"
+    },
+    {
+      "file": "transport.py.gz",
+      "bytes": 4347,
+      "sha256": "f6ef1cbd72fa69657de303e92f48c363e771fd689a039339c1be081d17ddb376",
+      "rawSHA256": "2d17a9f059880729c97be4e66bb4a563cd3fe4f1e0447160535b0e1d747044eb"
+    },
+    {
+      "file": "wire.py.gz",
+      "bytes": 3058,
+      "sha256": "53b0ce998a306a6daf0b0ab0290efc5a77b33ee2af4fa9e9cacc4d997a4ab8c4",
+      "rawSHA256": "0a61b4389be0fae9c57334bcde317f7d3982e15a407e0dace936d38c53a699b0"
+    }
+  ],
+  "allPayloadsGzipToPreserveExactBytes": true,
+  "noAPKPackExecutablePrivateBackupOrUserValues": true
+}

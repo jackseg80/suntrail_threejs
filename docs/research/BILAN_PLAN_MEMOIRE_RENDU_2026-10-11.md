@@ -773,6 +773,16 @@ le pilote Android distinct ; création/extraction native, restauration réelle
 et performances restent ouvertes. Voir
 [contrôleur raccordé](NORMALES_CONTROLEUR_ARCHIVES_WIRE_LOCAL_2026-10-18.md).
 
+Le pilote Android distinct de création/extraction est maintenant préparé :
+146 tests locaux passent, dix-huit sources et trois dépendances épinglées,
+seize opérations/cinq archives, contrôles avant et après bornés à 24 lectures.
+Les archives brutes précèdent l’analyse ; erreurs et refus finaux interdisent
+la réussite globale, même si le retour synthétique est constaté. Aucun accès
+au téléphone dans cette préparation. Le nouvel essai d’écriture synthétique
+nécessite son accord distinct ; aucune réservation Android créée ou ancienne
+campagne rejouée. Création/extraction native et restauration réelle restent
+à qualifier. Voir [pilote préparé](NORMALES_PILOTE_ARCHIVES_WIRE_PREPARE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
