@@ -632,6 +632,14 @@ expliqué, mais le retour externe reste à qualifier avec un profil précisémen
 justifié. Aucun gain de performance ni restauration réelle acquis.
 Voir [collecte et refus externe expliqués](NORMALES_ARCHIVE_EXTERNE_REFUS_EXPLIQUE_2026-10-18.md).
 
+Un profil exact est ensuite préparé uniquement pour les onze entrées synthétiques
+externes observées, avec capture de chaque flux avant inventaire. Le parseur
+général reste inchangé ; toute différence de métadonnées ou de contenu est
+refusée. Trente tests locaux passent, dont 17 contrôles de processus réutilisés.
+Le nouvel essai externe à dossier neuf attend son accord ; CE/DE sont exclus,
+aucun accès téléphone dans ce lot. Le retour externe et les performances restent
+non qualifiés. Voir [profil externe synthétique préparé](NORMALES_PROFIL_EXTERNE_SYNTHETIQUE_PREPARE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
