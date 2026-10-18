@@ -657,6 +657,14 @@ Le déverrouillage est demandé pour une observation distincte en lecture seule.
 L'état historique du PID 15443 reste inconnu ; aucune admission ou qualification
 de performance nouvelle. Voir [lecteur et arrêt sur verrouillage](NORMALES_ETAT_PROCESSUS_LECTURE_SEULE_2026-10-18.md).
 
+Après confirmation du déverrouillage, une observation distincte avec les six
+sources identiques réussit : dix lectures, deux listes, aucun candidat direct
+Diagnostic observé. Aucun `stat`/`status` nécessaire, aucun changement téléphone.
+La lecture courante est close ; l'origine et l'état historiques de `[tar]`
+restent inconnus. Les propriétaires isolés ne sont pas qualifiés par ce lecteur,
+la garde reste inchangée et l'ancien essai reste refusé. Voir
+[observation A53 déverrouillé](NORMALES_ETAT_PROCESSUS_A53_DEVERROUILLE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
