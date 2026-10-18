@@ -599,6 +599,13 @@ pour les versions testées, l'espace externe reste ouvert. Aucun gain de fluidit
 ou retour de données utilisateur acquis ; pas de réessai automatique.
 Voir [retour DE A53 partiel](NORMALES_RETOUR_DE_A53_PARTIEL_2026-10-18.md).
 
+L'audit local précise ensuite que le précontrôle externe contenait un candidat
+`[tar]` sous l'UID Diagnostic. Son origine et son état restent inconnus ; le PID
+qui a changé ne peut pas être identifié dans les preuves retenues. Le refus reste
+justifié, sans assouplissement ni nouveau test A53. Le diagnostic générique peut
+être précisé ultérieurement sans changer l'admission. Aucun gain de performance.
+Voir [audit du blocage des processus](NORMALES_AUDIT_BLOCAGE_PROCESSUS_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque

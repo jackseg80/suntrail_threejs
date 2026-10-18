@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "file": "HANDOFF.md.gz",
+      "bytes": 619,
+      "sha256": "59991723f53205eec7733e66d8a0c7d25ea9e29037a6d5ec2ba785a2b2e88b6e",
+      "rawSHA256": "65fc5588c382457783fc850a403a88b05c6878a3ed5e9d09a69d1d5a381d0608"
+    },
+    {
+      "file": "assessment.json.gz",
+      "bytes": 1774,
+      "sha256": "41ac12f5289d77351c5d42e2546bf591cf0778d26feb09884dfe739b5a624530",
+      "rawSHA256": "798f2c28f7a766934e7b39fce35cb659f490cd7582a0f0d655592980c4730ae6"
+    },
+    {
+      "file": "audit.py.gz",
+      "bytes": 1714,
+      "sha256": "034f9c5a24fbe009d1649f66cf8a8c15d8843d047003dbd6b38f64296c6255f7",
+      "rawSHA256": "cd13a1837d9dd826dd8ba48e7ffd65cd910c52d242ada67dcd825173ddb48aa2"
+    },
+    {
+      "file": "finish-before-format.txt.gz",
+      "bytes": 3432,
+      "sha256": "2d16eacee0b1f858f27f50bc9852a722748cace42e64a65ec605af5bf373296a",
+      "rawSHA256": "1822fda9743d0687bb2cd8d896ca0e62ef155672df1a7713dee5ba63d09ec68a"
+    },
+    {
+      "file": "finish-quality.json.gz",
+      "bytes": 153,
+      "sha256": "ee80456c7c8c4b894e0c8b91b2f3a7b634357cbe9b3f8e654934b5b4f4e0fc5a",
+      "rawSHA256": "60059b79fbaebfb3c3a9cad332f46e87dee466c2561ec338064c69e7b92dcf2d"
+    },
+    {
+      "file": "finish.mjs.gz",
+      "bytes": 3474,
+      "sha256": "2c34fe69d22e1943580611c9ab21d63b1e42fb4d3fb1e52ab72f97f8f413bc7f",
+      "rawSHA256": "a4f7688d779414422a0a181342b843a9089e09b6594c12ff55cc39dc927a52e1"
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "bytes": 9310,
+      "sha256": "4fc686a045f67943e2f0fce0633539531f73e52e5bc980d7f0d23b9f25bb9274",
+      "rawSHA256": "3914ba5f2bb4fe3d300edcbf9a093fa546b5ed96b3e1bb303c4dd2728b6915f7"
+    },
+    {
+      "file": "reservation.json.gz",
+      "bytes": 148,
+      "sha256": "f106fd48c89da1f201f94bc30c74b12684c56ea0f636eac2efceed0195034be8",
+      "rawSHA256": "c094b38c027e3de4660b50c0050c8cbae8bf1d4fbc0f5e160e938e60a5fcacc3"
+    },
+    {
+      "file": "review.json.gz",
+      "bytes": 91978,
+      "sha256": "129f4b67fe1ad588a23b18224f168256fb63a524a4d1fdcba994220200c39c49",
+      "rawSHA256": "eb4a595e1cbf301e23199679af808e60006ea12ccd5429ed565800bb300dadde"
+    },
+    {
+      "file": "syntax.json.gz",
+      "bytes": 105,
+      "sha256": "5323e0f25143df54032c330cd742aa7bd231e6c496d8e79e3337d5d6dd9bf16c",
+      "rawSHA256": "d1dfeaea87e5e05c0e6d959d40d0e2739839aadfe95cb316f0cbb89a451ce748"
+    }
+  ],
+  "noAPKPackExecutablePrivateBackupOrUserValues": true
+}
