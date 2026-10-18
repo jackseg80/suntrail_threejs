@@ -614,6 +614,14 @@ le nouvel essai externe est préparé et attend son accord distinct. CE/DE ne se
 pas rejoués. Aucun accès téléphone ou gain de performance dans ce lot.
 Voir [garde détaillée et essai externe préparé](NORMALES_GARDE_PROCESSUS_DETAILLEE_PREPAREE_2026-10-18.md).
 
+L'essai externe est explicitement autorisé puis lancé une seule fois. La garde
+des processus passe et ses nouvelles synthèses sont conservées. Après trois
+mutations, l'archive initiale est refusée au contrôle SELinux ; aucune restauration
+ou reçu externe. Le flux brut refusé manque, donc l'entrée/étiquette exacte reste
+inconnue. Cinq tests locaux vérifient l'arrêt et ses limites. Pas de réessai ni
+d'assouplissement : CE/DE synthétiques acquis, externe toujours non qualifié.
+Voir [essai externe refusé au contrôle SELinux](NORMALES_ESSAI_EXTERNE_SELINUX_REFUSE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
