@@ -590,6 +590,15 @@ Aucun accès téléphone dans ce lot. Le nouvel essai de deux minutes attend son
 accord propre ; aucun retour de données réelles ni gain de performance acquis.
 Voir [reprise DE/externe préparée](NORMALES_REPRISE_DE_EXTERNE_PREPAREE_2026-10-18.md).
 
+L'essai DE/externe est ensuite explicitement autorisé et lancé une seule fois.
+Le retour synthétique DE réussit : archives original/stage/final identiques et
+reçu durable conservé dans le résultat global échoué. Le contrôle suivant refuse
+une appartenance des processus modifiée, avant toute écriture externe. Six tests
+locaux vérifient les preuves ; CE n'est pas rejoué. CE et DE sont donc vérifiés
+pour les versions testées, l'espace externe reste ouvert. Aucun gain de fluidité
+ou retour de données utilisateur acquis ; pas de réessai automatique.
+Voir [retour DE A53 partiel](NORMALES_RETOUR_DE_A53_PARTIEL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
