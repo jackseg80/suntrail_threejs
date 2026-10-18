@@ -753,6 +753,16 @@ A53 par `cat` est prêt, non exécuté. Création/extraction Android, restaurati
 réelle et performances restent non qualifiées. Voir
 [entrée et archives locales](NORMALES_ENTREE_BINAIRE_ARCHIVES_LOCAL_2026-10-18.md).
 
+L'aller-retour connu passe ensuite sur l'A53 : 21 515 octets envoyés,
+21 521 reçus avec UID, TAR 20 Ko et onze entrées exactes ; six paquets d'entrée,
+envoi terminé, accusé LF et sortie distante zéro, aucun travail en attente.
+Onze métadonnées et un échange en environ 1,8 s, aucun candidat Diagnostic
+direct, trois isolés stables et non attribués. Dix-sept preuves natives
+conservées ; aucun fichier utilisateur lu/modifié ni extraction. Suite locale :
+raccordement au contrôleur d'archives et qualification distincte de création/
+extraction ; restauration réelle et performances restent ouvertes. Voir
+[aller-retour A53](NORMALES_ALLER_RETOUR_ARCHIVE_A53_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
