@@ -649,6 +649,14 @@ acquis sur leurs petits fichiers synthétiques et versions testées ; l'essai gl
 le verrouillage des auteurs, le retour des données réelles et les performances
 restent non qualifiés. Voir [retour externe et garde finale](NORMALES_RETOUR_EXTERNE_VERIFIE_GARDE_FINALE_REFUSEE_2026-10-18.md).
 
+Le lecteur descriptif de l'état des processus est ensuite validé par 16 tests
+locaux, sans modifier les gardes ni relancer l'essai. L'unique lecture A53
+s'arrête sur téléphone verrouillé après modèle et politique de verrouillage :
+aucune liste de processus ni état lu, nombre de candidats indisponible.
+Le déverrouillage est demandé pour une observation distincte en lecture seule.
+L'état historique du PID 15443 reste inconnu ; aucune admission ou qualification
+de performance nouvelle. Voir [lecteur et arrêt sur verrouillage](NORMALES_ETAT_PROCESSUS_LECTURE_SEULE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
