@@ -665,6 +665,16 @@ restent inconnus. Les propriétaires isolés ne sont pas qualifiés par ce lecte
 la garde reste inchangée et l'ancien essai reste refusé. Voir
 [observation A53 déverrouillé](NORMALES_ETAT_PROCESSUS_A53_DEVERROUILLE_2026-10-18.md).
 
+L'analyse suivante identifie que le code zéro du client `exec-in`/`exec-out`
+ne suffit pas à qualifier le retour de la commande Android. Un prototype pur
+prépare une supervision `shell_v2` avec accusé de fin, séparation des sorties,
+ordre et journal avant suite ; les seize commandes internes restent identiques.
+Seize tests passent en local, dont quatre dans un shell réel avec commandes
+Android simulées. Aucun transport natif livré ni garde changée ; ancien `[tar]`
+toujours inexpliqué. L'audit des preuves de capture ne fournit pas de cause du
+5,6 ms ; plafond 5 ms, campagne close et variante aplatie rejetée conservés.
+Voir [supervision locale et limites](NORMALES_SUPERVISION_COMMANDES_LOCALE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
