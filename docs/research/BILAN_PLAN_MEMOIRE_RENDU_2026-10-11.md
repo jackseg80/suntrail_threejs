@@ -564,6 +564,16 @@ installation ou retour Android n'est effectué. Attribution des auteurs et essai
 de retour sur fichiers synthétiques précèdent toujours la mesure.
 Voir [compatibilité réelle A53](NORMALES_COMPATIBILITE_DONNEES_A53_2026-10-18.md).
 
+Le rattachement des trois processus isolés désigne ensuite des applications
+étrangères au Diagnostic. Une erreur d'enchaînement est conservée : la lecture
+native a été lancée malgré un test local de doublons échoué ; aucune mutation
+n'en résulte. Le parseur est corrigé et les métadonnées rejouées localement, sans
+nouvelle tentative native. Dix-huit tests passent. Le test concret de retour
+de petits fichiers synthétiques dans les trois espaces est prêt, avec création
+exclusive et quarantaines conservées ; son écriture sur A53 attend l'accord du
+propriétaire. Aucun retour de données utilisateur ou gain de performance acquis.
+Voir [auteurs et test de retour préparé](NORMALES_AUTEURS_ANDROID_ET_TEST_RETOUR_PREPARE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
