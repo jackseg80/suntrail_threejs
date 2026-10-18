@@ -744,6 +744,15 @@ lu/modifié ni réessai. Suite locale : entrée binaire et contrats d'archives ;
 sauvegarde/restauration réelle et performances restent non qualifiées. Voir
 [séquence binaire A53](NORMALES_TRANSPORT_BINAIRE_A53_2026-10-18.md).
 
+La suite locale valide l'entrée binaire et un contrat d'archive : 101 tests
+passent, réseau/ADB/extraction interdits. Envoi/réception simultanés malgré des
+tampons limités, 21 515 octets exacts dont un TAR synthétique de 20 Ko ; onze
+entrées et leurs contenus/métadonnées sont vérifiés sans extraction. Onze
+sources antérieures intactes, trois ajoutées, parseur conservé. Un aller-retour
+A53 par `cat` est prêt, non exécuté. Création/extraction Android, restauration
+réelle et performances restent non qualifiées. Voir
+[entrée et archives locales](NORMALES_ENTREE_BINAIRE_ARCHIVES_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
