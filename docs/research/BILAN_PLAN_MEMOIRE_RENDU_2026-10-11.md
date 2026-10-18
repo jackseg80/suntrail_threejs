@@ -685,6 +685,14 @@ verrouillage global et retour réel restent ouverts. Suite : préparer un contr�
 Android en lecture seule avant tout nouvel essai de fichiers. Voir
 [transport supervisé local](NORMALES_TRANSPORT_SUPERVISE_LOCAL_2026-10-18.md).
 
+Un pilote Android distinct en lecture seule est désormais préparé et validé
+par 45 tests locaux, avec ADB réel interdit par le harnais. Neuf sources et le
+SDK sont épinglés ; une unique lecture supervisée `id -u`, encadrée par onze
+lectures de métadonnées au maximum, est prévue sous 45 secondes. Transport et
+gardes conservés, aucune commande de fichier ou d'installation. Le pilote n'est
+pas encore exécuté sur l'A53 ; aucun nouveau résultat Android ou de performance.
+Voir [pilote supervisé en lecture seule](NORMALES_PILOTE_SUPERVISE_LECTURE_SEULE_PREPARE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
