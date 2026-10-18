@@ -727,6 +727,14 @@ Suite locale : qualification distincte du transport binaire ; restauration
 réelle et performances toujours non qualifiées. Voir
 [contrôle texte A53](NORMALES_CONTROLE_TEXTE_A53_2026-10-18.md).
 
+Un chemin binaire direct est ensuite préparé en local : 80 tests passent, ADB
+et connexions réseau interdits. Le pilote n'autorise qu'un UID et 1 035 octets
+littéraux émis en mémoire ; aucune archive ni donnée utilisateur. Les neuf
+sources antérieures sont identiques, les plafonds et gardes restent stricts.
+Un contrôle A53 distinct est prêt, sans réservation native ni exécution dans
+ce lot. Archives, restauration réelle et performances restent non qualifiées.
+Voir [transport binaire local](NORMALES_TRANSPORT_BINAIRE_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
