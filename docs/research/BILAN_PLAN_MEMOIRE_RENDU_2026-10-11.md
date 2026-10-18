@@ -606,6 +606,14 @@ justifié, sans assouplissement ni nouveau test A53. Le diagnostic générique p
 être précisé ultérieurement sans changer l'admission. Aucun gain de performance.
 Voir [audit du blocage des processus](NORMALES_AUDIT_BLOCAGE_PROCESSUS_LOCAL_2026-10-18.md).
 
+Le diagnostic détaillé est ensuite raccordé dans un conducteur distinct limité
+à l'externe : refus direct de l'identité Diagnostic, synthèses avant/après à noms
+hachés, PID modifiés explicités et erreurs de journalisation conservées. Aucun
+critère n'est assoupli ni lecture native ajoutée. Dix-huit tests locaux passent ;
+le nouvel essai externe est préparé et attend son accord distinct. CE/DE ne seront
+pas rejoués. Aucun accès téléphone ou gain de performance dans ce lot.
+Voir [garde détaillée et essai externe préparé](NORMALES_GARDE_PROCESSUS_DETAILLEE_PREPAREE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
