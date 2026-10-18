@@ -801,6 +801,16 @@ concurrentes restent bloquantes. Aucun accès téléphone ou nouvel essai natif 
 la cause de l’ancien refus demeure inconnue. Le diagnostic natif ciblé reste
 à préparer. Voir [journal d’erreur local](NORMALES_JOURNAL_ERREURS_WIRE_LOCAL_2026-10-18.md).
 
+Le diagnostic natif ciblé est désormais préparé en lecture seule : aide tar,
+puis liste du seul TAR synthétique capturé, sans extraction, chemin de sortie
+ou création de dossier Android. 206 tests locaux passent ; vingt-trois sources,
+trois dépendances et l’entrée exacte sont épinglées. Les sorties sont conservées
+avant analyse et les erreurs gardent code/stderr. Enveloppe d’une minute,
+contrôles complets avant/après, aucun accès A53 dans cette préparation.
+Ce contrôle distinguera options/lecture de la restitution des métadonnées,
+qui restera non qualifiée même si la lecture réussit. Voir
+[diagnostic de lecture préparé](NORMALES_DIAGNOSTIC_TAR_LECTURE_PREPARE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
