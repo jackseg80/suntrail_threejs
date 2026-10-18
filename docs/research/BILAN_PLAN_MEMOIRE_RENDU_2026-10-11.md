@@ -793,6 +793,14 @@ conserver ces diagnostics avant toute nouvelle question native. Restauration
 réelle, garde globale et performances restent non qualifiées. Voir
 [essai A53 arrêté](NORMALES_PILOTE_ARCHIVES_WIRE_A53_2026-10-18.md).
 
+Le journal d’erreur est ensuite enrichi dans un codec distinct, en local :
+187 tests passent, dont le refus simulé à l’étape 12 après trois captures.
+Code distant observé, stderr exact borné et préfixes tronqués sont conservés
+sans modifier l’admission des commandes. Les gardes, échéances et erreurs
+concurrentes restent bloquantes. Aucun accès téléphone ou nouvel essai natif ;
+la cause de l’ancien refus demeure inconnue. Le diagnostic natif ciblé reste
+à préparer. Voir [journal d’erreur local](NORMALES_JOURNAL_ERREURS_WIRE_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
