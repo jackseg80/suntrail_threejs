@@ -701,6 +701,15 @@ Les candidats restent inconnus ; la réservation est consommée et conservée.
 Reprise seulement après confirmation du branchement, dans une nouvelle réservation
 à sources identiques et nonce neuf. Voir [arrêt A53 absent](NORMALES_PILOTE_SUPERVISE_A53_ABSENT_2026-10-18.md).
 
+Après confirmation du branchement, une réservation distincte à neuf sources
+identiques réalise neuf lectures de métadonnées et la commande UID supervisée.
+Les sorties se terminent/code hôte zéro, mais UID et accusé ont des fins CRLF,
+confirmées par tailles et SHA, face au contrat LF strict. Le pilote reste refusé,
+aucune liste après ni normalisation/réessai. Suite locale : contrat de texte
+limité et preuve distincte de conservation binaire avant tout transport d'archives.
+Aucun gain moteur ou restauration réelle acquis. Voir
+[retour CRLF sur l'A53](NORMALES_PILOTE_SUPERVISE_RETOUR_CRLF_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
