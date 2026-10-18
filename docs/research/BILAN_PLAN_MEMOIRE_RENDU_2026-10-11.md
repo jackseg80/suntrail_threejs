@@ -718,6 +718,15 @@ est préparé dans un lot neuf ; transport binaire natif, restauration réelle e
 performances restent non qualifiés. Voir
 [contrôle texte local](NORMALES_CONTROLE_TEXTE_LF_CRLF_LOCAL_2026-10-18.md).
 
+Le contrôle corrigé passe ensuite sur l'A53 : onze lectures de métadonnées et
+une lecture UID supervisée en environ 1,8 s, UID et accusé CRLF exacts, code zéro
+et fins de transport observées. Aucun candidat Diagnostic direct ; quatre
+candidats isolés identiques avant/après, sans attribution de propriétaire.
+Dix-sept fichiers natifs conservés, sans écriture téléphone ni réessai.
+Suite locale : qualification distincte du transport binaire ; restauration
+réelle et performances toujours non qualifiées. Voir
+[contrôle texte A53](NORMALES_CONTROLE_TEXTE_A53_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
