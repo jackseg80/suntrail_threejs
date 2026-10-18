@@ -622,6 +622,16 @@ inconnue. Cinq tests locaux vérifient l'arrêt et ses limites. Pas de réessai 
 d'assouplissement : CE/DE synthétiques acquis, externe toujours non qualifié.
 Voir [essai externe refusé au contrôle SELinux](NORMALES_ESSAI_EXTERNE_SELINUX_REFUSE_2026-10-18.md).
 
+Une collecte bornée avant validation permet ensuite une inspection en lecture
+seule du dossier conservé, sans nouveau test de retour. L'archive récupérée est
+identique à celle refusée : quatre contenus synthétiques exacts ; les étiquettes
+portent des catégories absentes du profil attendu. Les groupes et modes des
+entrées diffèrent aussi du profil uniforme supposé à partir de la racine.
+Quatorze tests passent ; le parseur strict n'est pas assoupli. Le refus est donc
+expliqué, mais le retour externe reste à qualifier avec un profil précisément
+justifié. Aucun gain de performance ni restauration réelle acquis.
+Voir [collecte et refus externe expliqués](NORMALES_ARCHIVE_EXTERNE_REFUS_EXPLIQUE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
