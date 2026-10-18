@@ -763,6 +763,16 @@ raccordement au contrôleur d'archives et qualification distincte de création/
 extraction ; restauration réelle et performances restent ouvertes. Voir
 [aller-retour A53](NORMALES_ALLER_RETOUR_ARCHIVE_A53_2026-10-18.md).
 
+Le transfert est ensuite raccordé localement au contrôleur synthétique inchangé :
+122 tests passent, dont le cycle de seize échanges et cinq captures durables.
+Capture brute et admission précèdent l'étape suivante ; le retour réutilise les
+octets capturés, même avec une sérialisation différente. Erreurs et gardes
+finales refusent la suite tout en conservant les reçus valides. Dix-neuf
+scénarios simulés, aucun réseau/téléphone/extraction. Suite locale : préparer
+le pilote Android distinct ; création/extraction native, restauration réelle
+et performances restent ouvertes. Voir
+[contrôleur raccordé](NORMALES_CONTROLEUR_ARCHIVES_WIRE_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
