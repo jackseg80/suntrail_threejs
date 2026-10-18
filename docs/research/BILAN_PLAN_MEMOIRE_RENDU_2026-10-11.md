@@ -675,6 +675,16 @@ toujours inexpliqué. L'audit des preuves de capture ne fournit pas de cause du
 5,6 ms ; plafond 5 ms, campagne close et variante aplatie rejetée conservés.
 Voir [supervision locale et limites](NORMALES_SUPERVISION_COMMANDES_LOCALE_2026-10-18.md).
 
+Le raccordement local au transport borné est ensuite validé par 31 tests,
+avec ADB interdit par le harnais. Flux, délais, interruptions, concurrence
+jusqu'au reçu et journal tardif sont contrôlés. Six scénarios réutilisent le
+contrôleur, le parseur synthétique et la garde inchangés : retour A virtuel,
+captures avant analyse et refus final conservant le reçu sans succès global.
+Aucun lanceur natif ni accès téléphone ; shell Android, annulation distante,
+verrouillage global et retour réel restent ouverts. Suite : préparer un contrôle
+Android en lecture seule avant tout nouvel essai de fichiers. Voir
+[transport supervisé local](NORMALES_TRANSPORT_SUPERVISE_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
