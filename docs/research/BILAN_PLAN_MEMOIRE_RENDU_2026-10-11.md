@@ -735,6 +735,15 @@ Un contrôle A53 distinct est prêt, sans réservation native ni exécution dans
 ce lot. Archives, restauration réelle et performances restent non qualifiées.
 Voir [transport binaire local](NORMALES_TRANSPORT_BINAIRE_LOCAL_2026-10-18.md).
 
+Le contrôle binaire distinct passe ensuite sur l'A53 : 1 041 octets exacts
+(UID et 1 035 octets synthétiques), accusé LF de 110 octets, quatre paquets,
+sortie distante zéro et EOF observé. Onze lectures de métadonnées, environ
+2,0 s au total ; aucun candidat Diagnostic direct, trois isolés stables et
+non attribués. Dix-sept fichiers natifs conservés, sans fichier utilisateur
+lu/modifié ni réessai. Suite locale : entrée binaire et contrats d'archives ;
+sauvegarde/restauration réelle et performances restent non qualifiées. Voir
+[séquence binaire A53](NORMALES_TRANSPORT_BINAIRE_A53_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
