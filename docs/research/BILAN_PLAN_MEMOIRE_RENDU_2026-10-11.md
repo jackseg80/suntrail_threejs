@@ -710,6 +710,14 @@ limité et preuve distincte de conservation binaire avant tout transport d'archi
 Aucun gain moteur ou restauration réelle acquis. Voir
 [retour CRLF sur l'A53](NORMALES_PILOTE_SUPERVISE_RETOUR_CRLF_2026-10-18.md).
 
+La correction locale du contrat texte passe 55 tests : l'UID fixe et son accusé
+doivent être tous deux LF ou tous deux CRLF, sans réécriture des octets. Les
+archives gardent leur contrat strict ; les sources et l'échec A53 antérieurs
+restent intacts. Aucun accès téléphone. Le contrôle en lecture seule corrigé
+est préparé dans un lot neuf ; transport binaire natif, restauration réelle et
+performances restent non qualifiés. Voir
+[contrôle texte local](NORMALES_CONTROLE_TEXTE_LF_CRLF_LOCAL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
