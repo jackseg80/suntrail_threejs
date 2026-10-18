@@ -693,6 +693,14 @@ gardes conservés, aucune commande de fichier ou d'installation. Le pilote n'est
 pas encore exécuté sur l'A53 ; aucun nouveau résultat Android ou de performance.
 Voir [pilote supervisé en lecture seule](NORMALES_PILOTE_SUPERVISE_LECTURE_SEULE_PREPARE_2026-10-18.md).
 
+Le pilote préparé est ensuite lancé une fois depuis `c882dffd`, mais s'arrête
+dès la lecture du modèle : ADB ne trouve pas l'A53. Un événement, aucun résultat
+de lecture téléphone, aucun UID supervisé ou processus lu, aucun réessai.
+L'absence du téléphone est identifiée par taille et SHA exacts du message ADB.
+Les candidats restent inconnus ; la réservation est consommée et conservée.
+Reprise seulement après confirmation du branchement, dans une nouvelle réservation
+à sources identiques et nonce neuf. Voir [arrêt A53 absent](NORMALES_PILOTE_SUPERVISE_A53_ABSENT_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
