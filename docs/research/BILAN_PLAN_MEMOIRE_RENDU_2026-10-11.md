@@ -640,6 +640,15 @@ Le nouvel essai externe à dossier neuf attend son accord ; CE/DE sont exclus,
 aucun accès téléphone dans ce lot. Le retour externe et les performances restent
 non qualifiés. Voir [profil externe synthétique préparé](NORMALES_PROFIL_EXTERNE_SYNTHETIQUE_PREPARE_2026-10-18.md).
 
+L'essai corrigé est ensuite autorisé et exécuté une fois : le retour synthétique
+externe réussit, cinq captures sont conservées et les archives A initiale/stage/
+finale sont identiques. Le reçu de retour reste dans le résultat échoué : la garde
+finale refuse un candidat `[tar]` sous l'UID Diagnostic, d'origine et d'état inconnus.
+Cinq tests locaux vérifient les preuves, sans réessai. CE/DE/externe sont ainsi
+acquis sur leurs petits fichiers synthétiques et versions testées ; l'essai global,
+le verrouillage des auteurs, le retour des données réelles et les performances
+restent non qualifiés. Voir [retour externe et garde finale](NORMALES_RETOUR_EXTERNE_VERIFIE_GARDE_FINALE_REFUSEE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
