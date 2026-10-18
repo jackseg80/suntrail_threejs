@@ -574,6 +574,15 @@ exclusive et quarantaines conservées ; son écriture sur A53 attend l'accord du
 propriétaire. Aucun retour de données utilisateur ou gain de performance acquis.
 Voir [auteurs et test de retour préparé](NORMALES_AUTEURS_ANDROID_ET_TEST_RETOUR_PREPARE_2026-10-18.md).
 
+Le test synthétique est ensuite explicitement autorisé et réussit pour l'espace
+privé CE : original, stage restauré et état final A sont identiques octet pour
+octet, avec quatre fichiers et leurs métadonnées exactes. Il s'arrête avant toute
+écriture DE/externe sur une entrée de processus disparue. L'échec global reste
+conservé ; aucun rejeu natif n'est effectué. Six tests locaux vérifient l'analyse
+séparée de ce succès partiel. La reprise des deux autres espaces et le retour
+utilisateur complet restent ouverts ; aucun gain de performance acquis.
+Voir [retour synthétique A53 partiel](NORMALES_RETOUR_SYNTHETIQUE_A53_PARTIEL_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
