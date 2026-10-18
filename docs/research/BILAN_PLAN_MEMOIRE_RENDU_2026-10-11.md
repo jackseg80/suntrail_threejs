@@ -555,6 +555,15 @@ réel aux racines, le format tar, les permissions/SELinux et les auteurs restent
 à vérifier sur l'A53 avant le retour Android et la mesure. Aucun gain acquis.
 Voir [adaptateur Android local](NORMALES_ADAPTATEUR_ETAT_ANDROID_LOCAL_2026-10-17.md).
 
+Le contrôle A53 en lecture seule confirme ensuite les trois racines, mais révèle
+le format Toybox/PAX SELinux réellement utilisé et le groupe/mode distincts du
+stockage externe. Un lecteur local distinct conserve ces métadonnées ; dix-huit
+tests passent, dont les trois vrais en-têtes de dossiers sans fichier utilisateur.
+Trois processus isolés restent non attribués ; aucun arrêt, backup complet,
+installation ou retour Android n'est effectué. Attribution des auteurs et essai
+de retour sur fichiers synthétiques précèdent toujours la mesure.
+Voir [compatibilité réelle A53](NORMALES_COMPATIBILITE_DONNEES_A53_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
