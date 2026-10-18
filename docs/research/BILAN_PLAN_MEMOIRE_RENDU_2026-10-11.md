@@ -583,6 +583,13 @@ séparée de ce succès partiel. La reprise des deux autres espaces et le retour
 utilisateur complet restent ouverts ; aucun gain de performance acquis.
 Voir [retour synthétique A53 partiel](NORMALES_RETOUR_SYNTHETIQUE_A53_PARTIEL_2026-10-18.md).
 
+Une préparation locale distincte cible ensuite uniquement DE/externe, avec un
+nouveau jeton et sans rejeu CE. Treize tests passent : refus détaillé mais toujours
+strict sur processus disparu, reçus durables par espace et arrêt à toute erreur.
+Aucun accès téléphone dans ce lot. Le nouvel essai de deux minutes attend son
+accord propre ; aucun retour de données réelles ni gain de performance acquis.
+Voir [reprise DE/externe préparée](NORMALES_REPRISE_DE_EXTERNE_PREPAREE_2026-10-18.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
