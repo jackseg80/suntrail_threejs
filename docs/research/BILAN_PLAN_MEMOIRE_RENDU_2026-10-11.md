@@ -830,6 +830,16 @@ opérations dans une minute sont préparées, aucune n’est exécutée sur A53.
 Cet essai d’écriture requiert son accord distinct. Voir
 [isolation du label préparée](NORMALES_ISOLATION_LABELS_PREPAREE_2026-10-19.md).
 
+L’essai ciblé ensuite autorisé est consommé en 3,448 s : le témoin sans label
+PAX est extrait puis admis, toutes métadonnées de référence comprises. Le cas
+avec label de fichier échoue à l’étape 6, code 1 : `setfscreatecon … Permission denied`.
+Arrêt immédiat, aucun réessai ni contrôle final, fichiers conservés ; état du
+second dossier/processus après erreur non observé. Cette méthode stricte
+d’application des labels est refusée dans ce contexte externe Diagnostic.
+La cause historique à onze entrées reste non prouvée. Revoir localement le
+contrat et la méthode avant toute restauration réelle ou comparaison qui en
+dépend. Voir [refus natif isolé](NORMALES_ISOLATION_LABELS_A53_2026-10-19.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
