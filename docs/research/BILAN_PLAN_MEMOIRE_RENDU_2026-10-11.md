@@ -811,6 +811,15 @@ Ce contrôle distinguera options/lecture de la restitution des métadonnées,
 qui restera non qualifiée même si la lecture réussit. Voir
 [diagnostic de lecture préparé](NORMALES_DIAGNOSTIC_TAR_LECTURE_PREPARE_2026-10-18.md).
 
+Le 19 octobre, ce contrôle de lecture a réussi une seule fois sur l’A53 en
+4,047 s : aide Toybox 0.8.12-android, options annoncées, liste exacte des onze
+entrées du TAR avec la combinaison prévue, contrôles complets avant/après.
+22 lectures de métadonnées et quatre connexions ; 41 preuves conservées.
+Aucune création/extraction de fichier téléphone ou reprise de l’ancien essai.
+Les options et la lecture de ce TAR sont observées compatibles en mode liste ;
+le chemin d’extraction et ses métadonnées restent à isoler. Voir
+[lecture A53 réussie](NORMALES_DIAGNOSTIC_TAR_LECTURE_A53_2026-10-19.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
