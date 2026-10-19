@@ -840,6 +840,14 @@ La cause historique à onze entrées reste non prouvée. Revoir localement le
 contrat et la méthode avant toute restauration réelle ou comparaison qui en
 dépend. Voir [refus natif isolé](NORMALES_ISOLATION_LABELS_A53_2026-10-19.md).
 
+La revue du contrat conserve ces critères et n’admet pas l’héritage des labels
+comme retour général. Une piste de conservation des arbres originaux est cadrée
+pour un modèle local : identité/montage, primitive sans copie ni écrasement,
+auteurs exclus, états intermédiaires et reprise. Elle ne constitue pas encore
+un retour Android ; retenir les originaux ne remplace pas une sauvegarde
+indépendante restorable. Aucun nouveau test téléphone, APK ou gain acquis.
+Voir [contrat de retour revu](NORMALES_CONTRAT_RETOUR_REVU_2026-10-19.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
