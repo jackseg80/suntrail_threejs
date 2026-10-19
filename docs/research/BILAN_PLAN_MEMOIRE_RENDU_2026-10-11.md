@@ -848,6 +848,15 @@ un retour Android ; retenir les originaux ne remplace pas une sauvegarde
 indépendante restorable. Aucun nouveau test téléphone, APK ou gain acquis.
 Voir [contrat de retour revu](NORMALES_CONTRAT_RETOUR_REVU_2026-10-19.md).
 
+Le modèle abstrait des originaux passe ensuite 19 tests et 36 coupures : 24
+reprises exactes sans mouvement dupliqué, 12 intentions ambiguës retenues sans
+réessai. Copies déguisées et dérives sont refusées. Une perte d’original confirme
+que les déplacements seuls ne fournissent pas un retour indépendant : piste
+non admise comme solution autonome, aucun pilote A53 à préparer sur cette base.
+Suite locale : cadrer un environnement d’essai distinct sans données existantes
+à restaurer, avec identité/jeu reproductible/coût disque à vérifier. Aucun APK,
+effacement ou installation décidé. Voir [modèle et décision](NORMALES_ORIGINAUX_MODELE_LOCAL_2026-10-19.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
