@@ -820,6 +820,16 @@ Les options et la lecture de ce TAR sont observées compatibles en mode liste ;
 le chemin d’extraction et ses métadonnées restent à isoler. Voir
 [lecture A53 réussie](NORMALES_DIAGNOSTIC_TAR_LECTURE_A53_2026-10-19.md).
 
+L’analyse locale suivante confirme l’égalité de contenu et métadonnées entre
+le TAR initial et la capture native ; la cause de l’extraction n’est pas prouvée.
+Une question distincte est préparée : un petit fichier témoin puis le même
+fichier avec un label PAX ajouté, mêmes options --selinux/restrict/numeric-owner,
+dans deux destinations neuves. Témoin capturé et admis avant second cas,
+arrêt au premier refus avec code/message. 225 tests locaux passent ; sept
+opérations dans une minute sont préparées, aucune n’est exécutée sur A53.
+Cet essai d’écriture requiert son accord distinct. Voir
+[isolation du label préparée](NORMALES_ISOLATION_LABELS_PREPAREE_2026-10-19.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
