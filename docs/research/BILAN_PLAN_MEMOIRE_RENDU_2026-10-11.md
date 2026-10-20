@@ -994,6 +994,19 @@ d'allocation sans assouplir les contrôles d'image ou le budget de capture.
 L'évaluation Android complète reste ouverte. Voir le
 [premier essai Banc A53](NORMALES_PREMIER_BANC_A53_2026-10-20.md).
 
+### 20 octobre — correction locale du contrôle d'éclairage
+
+Une copie du pilote éclaire explicitement sa sonde et vérifie le sampler DFG,
+son allocation GPU et sa réutilisation par les quatre tuiles. Le compte strict
+reste une texture après libération de la sonde. Six cycles référence/candidat
+gardent exactement les images admises, vingt gardes de phase et six gardes de
+ressources refusent les cas invalides, sans travail lourd dans les fenêtres.
+Les 2015 tests produit, TypeScript et lint passent ; le contrôle global conserve
+ses sept échecs de formatage préexistants. Aucun APK ou accès A53 dans ce lot.
+La cause précise de l'écart natif reste hypothétique et le nouveau contrôle
+n'est pas encore qualifié sur A53. Suite locale : préparer et vérifier les APK
+actualisés. Voir le [contrôle d'éclairage](NORMALES_CONTROLE_ECLAIRAGE_BANC_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
