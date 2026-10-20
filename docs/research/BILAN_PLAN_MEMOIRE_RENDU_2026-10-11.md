@@ -1019,6 +1019,18 @@ du contrôle corrigé reste ouverte. Suite : accord de mise à jour de la réfé
 Banc seule, puis contrôle initial du rendu sans réinitialisation. Voir les
 [APK du banc éclairé](NORMALES_APK_ECLAIRAGE_BANC_LOCAL_2026-10-20.md).
 
+### 20 octobre — référence éclairée : terrain confirmé sur A53
+
+Une mise à jour du seul Banc, autorisée explicitement, charge les quatre tuiles.
+La sonde d'éclairage est active et allouée ; le framebuffer et une capture Android
+inspectée confirment le terrain. Une capture WebView initialement uniforme est
+conservée comme preuve insuffisante. Aucun candidat, reset, suppression de cache
+ou échantillon de performance. Identités des quatre autres SunTrail inchangées.
+Deux caches propres au Banc sont apparus, dont quatre images couleur de fixtures ;
+le pilote exigeant une origine vide, la reprise doit être traitée en local sans
+effacement avant comparaison. Aucun nouveau démarrage provoqué. La vitesse et
+la qualification complète restent ouvertes. Voir le [rendu A53](NORMALES_BANC_ECLAIRE_A53_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
