@@ -923,6 +923,19 @@ avec élévations parentes et la paire équivalente, toujours en local. Aucun AP
 ou accès téléphone. Rapport : NORMALES_BANC_WEB_LOCAL_2026-10-20.md ; archive
 experiments/isolated-bench-web-local-2026-10-20/manifest.json.
 
+Le 20 octobre, la paire Web référence RGBA/candidat RG8 connu passe 14 cas
+sur des extraits exacts du pack Suisse v6, sans copie du pack. Quatre couleurs
+256 et leur parent d'élévation 512 au z12 totalisent 184350 octets ; le vrai
+worker rééchantillonne vers z14. Hauteurs, composantes RG des normales et
+pixels rendus sont strictement égaux sur quatre démarrages neufs. Neuf overlays
+(huit différences d'exécution) sont bornés et le typage canonique passe.
+Ce scénario local fixe/séquentiel n'est pas une mesure de performance native :
+hashes/readbacks lourds, cycles de vie, ombres, froid/chaud, lecture native du
+pack et WebView restent à qualifier. La suite sépare admission et mesure puis
+vérifie création/libération/reprise ; aucun APK ou téléphone. Rapport :
+NORMALES_BANC_PAIRE_REELLE_LOCAL_2026-10-20.md ; archive
+experiments/isolated-bench-pair-local-2026-10-20/manifest.json.
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
