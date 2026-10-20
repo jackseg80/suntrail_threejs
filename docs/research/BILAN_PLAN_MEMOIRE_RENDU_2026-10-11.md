@@ -911,6 +911,18 @@ Les API natives, callbacks Android et mesures de performance restent non
 qualifiés à l'exécution. Rapport : `NORMALES_BANC_NAVIGATION_LOCAL_2026-10-20.md` ;
 archive `experiments/isolated-bench-navigation-local-2026-10-20/manifest.json`.
 
+Le 20 octobre, une entrée Web dédiée rend quatre vraies tuiles synthétiques
+sans importer les comptes, achats ou gestionnaire de packs. Tile, worker et
+shaders restent réels ; seule la lecture des données est remplacée. Les sept
+cas Chromium locaux passent et deux démarrages finaux séquentiels donnent des
+pixels/captures strictement identiques. Le négatif initial en parallèle reste
+conservé, sans tolérance ajoutée. TypeScript et contrôles du banc passent.
+Ce lot ne qualifie ni le pack Suisse, ni la paire A/candidat, ni la WebView
+Android, ni les performances. La suite est de préparer les extraits réels v6
+avec élévations parentes et la paire équivalente, toujours en local. Aucun APK
+ou accès téléphone. Rapport : NORMALES_BANC_WEB_LOCAL_2026-10-20.md ; archive
+experiments/isolated-bench-web-local-2026-10-20/manifest.json.
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
