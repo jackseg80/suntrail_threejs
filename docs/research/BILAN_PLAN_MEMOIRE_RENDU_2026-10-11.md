@@ -936,6 +936,16 @@ vérifie création/libération/reprise ; aucun APK ou téléphone. Rapport :
 NORMALES_BANC_PAIRE_REELLE_LOCAL_2026-10-20.md ; archive
 experiments/isolated-bench-pair-local-2026-10-20/manifest.json.
 
+Le 20 octobre, les cycles du banc local séparent préparation, capture et fenêtre
+de rendu : six cycles et vingt refus attendus sont contrôlés. Les quatre scènes
+neuves/après éviction sont identiques à la référence ; les deux reprises cache
+diffèrent chacune de 37 pixels, de façon identique dans les deux variantes, et
+sont refusées avant toute fenêtre. Les textures du cache et les géométries se
+libèrent ; une table DFG interne d'éclairage 16x16 reste stable. La suite locale
+vise la cause de cet écart de reprise ; aucune performance Android n'est admise.
+Les 2015 tests passent, mais le contrôle de format global signale sept fichiers
+produit préexistants inchangés. Voir [cycles et fenêtres](NORMALES_BANC_CYCLES_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
