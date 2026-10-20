@@ -898,6 +898,19 @@ initialisations/données Web reproductibles avant un futur banc installable.
 Rapport : `NORMALES_BANC_COMPILATION_LOCAL_2026-10-20.md` ; archive
 `experiments/isolated-bench-compile-local-2026-10-20/manifest.json`.
 
+Le 20 octobre, un verrou natif propre au banc est préparé et compilé : 137
+contrôles Java sur API simulées passent, puis vraie compilation Android et
+liaison des ressources hors ligne en 21,808 secondes. Navigations locales,
+racine de fichiers fixe, Intent launcher seulement et refus des fenêtres/
+sélecteurs sont couverts ; DisableDeploy=true est vérifié dans le XML compilé.
+Le manifeste reste identique et aucun APK/téléphone n'est utilisé. L'audit du
+démarrage produit recense 22 sites conditionnels à exclure ou remplacer :
+mode=test ne suffit pas à un banc isolé. Une entrée Web dédiée avec état
+synthétique déterministe et chargement local réel reste la prochaine étape.
+Les API natives, callbacks Android et mesures de performance restent non
+qualifiés à l'exécution. Rapport : `NORMALES_BANC_NAVIGATION_LOCAL_2026-10-20.md` ;
+archive `experiments/isolated-bench-navigation-local-2026-10-20/manifest.json`.
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
