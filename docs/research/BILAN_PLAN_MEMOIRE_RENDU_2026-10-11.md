@@ -866,6 +866,15 @@ de comparaison restent inchangés, plafond 5 ms compris. Audit ZIP/disque sans
 build, copie ou téléphone ; les pics Gradle et la place A53 restent inconnus.
 Voir [cadrage du banc séparé](NORMALES_BANC_ISOLE_CADRAGE_2026-10-20.md).
 
+Les configurations du petit projet de banc sont ensuite générées : identité
+distincte, activité de rendu et quatre plugins, manifeste launcher seul,
+retraits de permissions et exclusions de transfert, sorties séparées/verrouillées.
+15 tests statiques et parsing non exécutant de trois scripts Gradle passent.
+La construction reste fermée ; aucun Gradle/APK/téléphone. Fusion native,
+navigation/effets externes, compatibilité Web et données reproductibles restent
+à qualifier. Inventorier caches et sources natives avant la première évaluation.
+Voir [configurations locales](NORMALES_BANC_CONFIG_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
