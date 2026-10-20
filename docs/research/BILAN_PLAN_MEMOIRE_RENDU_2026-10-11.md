@@ -963,6 +963,15 @@ plugin n'y est observé. Aucune fusion Gradle ni WebView réelle n'est exécuté
 isolation native et performance restent ouvertes. La suite locale est la fusion
 revue des assets/ressources, sans APK. Voir [assets du banc](NORMALES_ASSETS_BANC_LOCAL_2026-10-20.md).
 
+Le 20 octobre, la fusion Android réelle des assets et ressources réussit dans
+deux nouvelles capsules hors ligne : 88 tâches chacune, sans tâche ou sortie
+hors périmètre. Les 22 assets attendus sont exacts, et les 406 entrées compilées
+ainsi que le manifeste correspondent à la coque précédente ; DisableDeploy et
+l'origine locale sont vérifiés. Aucun APK/AAB/DEX ni téléphone. Les preuves Web
+précédentes restent valides, puisque leurs octets sont inchangés. La suite locale
+prépare la construction debug du banc ; runtime Android et performance restent
+ouverts. Voir [fusion Android](NORMALES_ASSETS_FUSION_ANDROID_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
