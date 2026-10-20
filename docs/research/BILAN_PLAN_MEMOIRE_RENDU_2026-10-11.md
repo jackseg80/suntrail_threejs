@@ -981,6 +981,19 @@ avec la référence seulement, après lecture de l'A53 et accord distinct pour c
 nouvelle application. Fonctionnement WebView et performances restent ouverts.
 Voir [APK du banc](NORMALES_APK_BANC_LOCAL_2026-10-20.md).
 
+### 20 octobre — premier Banc natif sur A53 : installation réussie, contrôle refusé
+
+La référence SunTrail Banc a été installée et lancée une fois avec accord explicite.
+Android/WebGL2 sont confirmés, mais la préparation s'arrête avant tout terrain :
+la sonde d'éclairage déclare zéro texture contre une attendue localement. Aucun
+échantillon de performance, candidat ou réinitialisation. Les identités des quatre
+autres installations sont inchangées ; leurs données n'ont pas été ciblées et
+n'ont pas fait l'objet d'une preuve d'intégrité octet par octet. Les redirections
+de lecture ont été retirées. Prochaine étape locale : réparer cette hypothèse
+d'allocation sans assouplir les contrôles d'image ou le budget de capture.
+L'évaluation Android complète reste ouverte. Voir le
+[premier essai Banc A53](NORMALES_PREMIER_BANC_A53_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
