@@ -972,6 +972,15 @@ précédentes restent valides, puisque leurs octets sont inchangés. La suite lo
 prépare la construction debug du banc ; runtime Android et performance restent
 ouverts. Voir [fusion Android](NORMALES_ASSETS_FUSION_ANDROID_LOCAL_2026-10-20.md).
 
+Le 20 octobre, les deux APK debug du banc sont construits et vérifiés : environ
+8,1 Mo chacun, même identité distincte et clé locale dédiée, signatures et
+alignements valides. Les 22 assets et 406 ressources restent exacts ; leurs dix
+DEX sont identiques et ne contiennent pas les services produit REC/guidage/GPX.
+Aucun téléphone ou installation. La suite utile est un premier contrôle Android
+avec la référence seulement, après lecture de l'A53 et accord distinct pour cette
+nouvelle application. Fonctionnement WebView et performances restent ouverts.
+Voir [APK du banc](NORMALES_APK_BANC_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
