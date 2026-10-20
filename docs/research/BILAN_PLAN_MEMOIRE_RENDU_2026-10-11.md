@@ -946,6 +946,15 @@ vise la cause de cet écart de reprise ; aucune performance Android n'est admise
 Les 2015 tests passent, mais le contrôle de format global signale sept fichiers
 produit préexistants inchangés. Voir [cycles et fenêtres](NORMALES_BANC_CYCLES_LOCAL_2026-10-20.md).
 
+Le 20 octobre, la cause locale des 37 pixels est établie : le tri des meshes
+opaques par matériau inverse leur ordre après réemploi LIFO du pool. Soixante
+rendus contrôlés échangent puis restaurent exactement les deux images sans
+changer les ressources. Un pilote séparé impose le même ordre de tuiles aux
+deux variantes : six cycles et vingt refus passent, avec égalité stricte des
+images à neuf, en cache et après éviction. Le produit reste inchangé et aucune
+performance Android n'est déduite. La suite est la préparation locale des assets
+dans la coque distincte. Voir [ordre de rendu du banc](NORMALES_ORDRE_RENDU_BANC_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
