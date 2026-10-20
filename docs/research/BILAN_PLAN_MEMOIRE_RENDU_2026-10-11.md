@@ -875,6 +875,18 @@ navigation/effets externes, compatibilité Web et données reproductibles resten
 à qualifier. Inventorier caches et sources natives avant la première évaluation.
 Voir [configurations locales](NORMALES_BANC_CONFIG_LOCAL_2026-10-20.md).
 
+Le 20 octobre, la fusion réelle hors ligne du manifeste du banc réussit dès le
+premier essai en 22,309 secondes. Le résultat conserve l'identité distincte,
+l'unique activité de lancement et deux permissions seulement ; le fournisseur
+AndroidX non exporté et le récepteur ProfileInstaller protégé par DUMP sont
+explicitement recensés. Les 154 empreintes de sources/ressources et les 13
+configurations sont vérifiées, avec sorties et cache de projet dédiés. Aucun
+APK, compilation Java ou accès au téléphone ; aucune conclusion supplémentaire
+sur la performance. Restent la compilation de la coque, les politiques Web et
+les états synthétiques reproductibles avant un essai A53. Rapport :
+`NORMALES_BANC_MANIFESTE_LOCAL_2026-10-20.md` ; archive
+`experiments/isolated-bench-manifest-local-2026-10-20/manifest.json`.
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
