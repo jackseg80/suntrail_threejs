@@ -1007,6 +1007,18 @@ La cause précise de l'écart natif reste hypothétique et le nouveau contrôle
 n'est pas encore qualifié sur A53. Suite locale : préparer et vérifier les APK
 actualisés. Voir le [contrôle d'éclairage](NORMALES_CONTROLE_ECLAIRAGE_BANC_LOCAL_2026-10-20.md).
 
+### 20 octobre — deux APK du banc éclairé prêts
+
+Référence et candidat recompilés hors ligne avec les assets validés, sans accès
+au téléphone. Signature dédiée réutilisée, DEX identiques aux anciens APK,
+21 assets et 406 ressources exacts, alignement et configuration vérifiés. Le lot
+ajoute environ82Mio, sans copie du pack dans Git. L'ancien lecteur de contenu a
+été corrigé pour inclure le fichier Capacitor déjà épinglé, sans changer les APK.
+Les six cycles Web et 2015 tests produit restent valides ; la qualification A53
+du contrôle corrigé reste ouverte. Suite : accord de mise à jour de la référence
+Banc seule, puis contrôle initial du rendu sans réinitialisation. Voir les
+[APK du banc éclairé](NORMALES_APK_ECLAIRAGE_BANC_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
