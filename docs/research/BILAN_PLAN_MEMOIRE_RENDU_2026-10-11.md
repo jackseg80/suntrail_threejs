@@ -955,6 +955,14 @@ images à neuf, en cache et après éviction. Le produit reste inchangé et aucu
 performance Android n'est déduite. La suite est la préparation locale des assets
 dans la coque distincte. Voir [ordre de rendu du banc](NORMALES_ORDRE_RENDU_BANC_LOCAL_2026-10-20.md).
 
+Le 20 octobre, les assets du pilote corrigé sont préparés sans modification dans
+deux projets locaux de même identité benchmark. Quatorze cas négatifs et 154
+vérifications du vrai filtre Java passent. Douze cycles Chromium, dont un modèle
+du cœur de pont Android, gardent des images strictement identiques ; aucun message
+plugin n'y est observé. Aucune fusion Gradle ni WebView réelle n'est exécutée :
+isolation native et performance restent ouvertes. La suite locale est la fusion
+revue des assets/ressources, sans APK. Voir [assets du banc](NORMALES_ASSETS_BANC_LOCAL_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
