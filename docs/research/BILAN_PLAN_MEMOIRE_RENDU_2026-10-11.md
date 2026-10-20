@@ -887,6 +887,17 @@ les états synthétiques reproductibles avant un essai A53. Rapport :
 `NORMALES_BANC_MANIFESTE_LOCAL_2026-10-20.md` ; archive
 `experiments/isolated-bench-manifest-local-2026-10-20/manifest.json`.
 
+Le 20 octobre, la coque native du banc compile hors ligne : activité et modules
+Java/Kotlin en 25,062 secondes, puis liaison des ressources séparée en 19,799
+secondes. La classe réelle et l'archive de ressources sont inspectées et
+épinglées ; le manifeste XML reste identique au lot précédent. Deux omissions
+des gardes préalables de tâches de navigation sont corrigées avec refus
+conservés. Aucun APK, accès téléphone ou nouveau résultat de performance.
+Restent les politiques WebView/Intent, les voies de sauvegarde/transfert et les
+initialisations/données Web reproductibles avant un futur banc installable.
+Rapport : `NORMALES_BANC_COMPILATION_LOCAL_2026-10-20.md` ; archive
+`experiments/isolated-bench-compile-local-2026-10-20/manifest.json`.
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
