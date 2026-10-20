@@ -857,6 +857,15 @@ Suite locale : cadrer un environnement d’essai distinct sans données existant
 à restaurer, avec identité/jeu reproductible/coût disque à vérifier. Aucun APK,
 effacement ou installation décidé. Voir [modèle et décision](NORMALES_ORIGINAUX_MODELE_LOCAL_2026-10-19.md).
 
+Le 20 octobre, le banc distinct est cadré localement : nom proposé SunTrail Banc,
+identifiant `com.suntrail.threejs.benchmark`, une seule application supplémentaire
+au plus, deux variantes avec données neuves reproductibles. Une nouvelle identité
+native et des exclusions OAuth/imports/cloud/transfert restent à préparer et
+vérifier ; les APK Diagnostic existants ne conviennent pas. Pack v6 et critères
+de comparaison restent inchangés, plafond 5 ms compris. Audit ZIP/disque sans
+build, copie ou téléphone ; les pics Gradle et la place A53 restent inconnus.
+Voir [cadrage du banc séparé](NORMALES_BANC_ISOLE_CADRAGE_2026-10-20.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
