@@ -1112,6 +1112,20 @@ Ce résultat concerne le contrôle de mesure et ne classe pas les moteurs.
 Suite locale : revoir le contrôle d'image avant un nouvel essai natif. Voir le
 [refus de capture A53](NORMALES_CAPTURE_DIFFEREE_A53_REFUS_2026-10-21.md).
 
+## 21 octobre — attente GPU avant capture, préparation locale
+
+Une variante ajoute une attente différée de fin des commandes graphiques
+avant les requêtes d'état et le transfert de pixels, puis conserve l'attente
+avant copie. Même image complète, pixels exacts et budget actif cumulé de
+5 ms, sans dessin supplémentaire. C'est une hypothèse d'allègement du contrôle,
+pas une cause prouvée du refus A53 à 29,8 ms.
+
+17 tests et cinq scénarios Chromium/CDP passent ; les trois captures du succès
+restent sous le plafond local. ADB simulé, aucun nouveau téléphone/APK ou
+changement produit. Seul l'observateur de capture diffère. La méthode native,
+la fluidité du candidat et la mémoire totale restent ouvertes. Voir la
+[préparation avec attente préalable](NORMALES_ATTENTE_AVANT_CAPTURE_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
