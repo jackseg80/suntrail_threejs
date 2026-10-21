@@ -1242,6 +1242,21 @@ ne classe pas le candidat. Suite locale : mode navigateur explicite du conducteu
 puis trace détenue et contrôles. Horloges physiques, calibration et PSS restent
 ouverts. Voir les [adaptateurs vérifiés](NORMALES_ADAPTATEURS_NAVIGATEUR_60S_LOCAL_2026-10-21.md).
 
+## 21 octobre — conducteur Web raccordé et vérifié réellement
+
+Le nouveau contrat owned-browser-session60-v1 relie les adaptateurs sans identité
+Android inventée : ouverture, deux images hors fenêtre, quatre ancres navigateur,
+une fenêtre de 60 s, lecture finale du contexte et fermeture détenue. 14 tests
+passent et un essai réel Chromium/SwiftShader confirme 3 601 soumissions, callback
+final +2,8 ms, deux images exactes et zéro erreur de page/fermeture ou appel extérieur.
+Budget commun 90 s dont réserve 2 s ; horloge hôte unique, relevés complets 1,4–2,8 ms.
+
+Aucun A53, APK ou code produit. L'ancien conducteur simulé reste intact. Aucune
+trace, ancre BOOTTIME, présentation indépendante, PSS ou calibration native acquis.
+Suite utile : trace détenue dans le navigateur, avec origine et transfert bornés,
+sans la confondre avec FrameTimeline Android. Aucun gain candidat déduit. Voir
+[le conducteur Web intégré](NORMALES_CONDUCTEUR_NAVIGATEUR_INTEGRE_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
