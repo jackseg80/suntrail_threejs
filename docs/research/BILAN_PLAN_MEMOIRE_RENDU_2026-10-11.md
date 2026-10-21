@@ -1073,6 +1073,20 @@ Android, puis proposer un pilote de méthode sur la référence déjà installé
 avant toute comparaison de performance. Voir la
 [préparation de mesure](NORMALES_PREPARATION_MESURE_FLUIDITE_2026-10-21.md).
 
+## 21 octobre — collecteur Android raccordé et vérifié en local
+
+Le raccordement hôte partage un délai de 60 secondes entre identité appareil/APK,
+connexion, pilote, transfert et fermeture de sa seule redirection. Il réutilise
+le contrôle exact des caches et la capture différée, sans nouvel APK. Vingt tests
+et cinq scénarios avec vrai CDP/WebGL passent en local ; les opérations ADB sont
+simulées. Les refus arrêtent avant toute nouvelle fenêtre et conservent l'état
+étranger testé. Aucun accès au téléphone ou changement produit dans ce lot.
+
+La suite est un pilote de méthode sur la seule référence déjà installée, sans
+installation, avant la comparaison alternée du candidat. Coût natif de capture,
+coût de l'observateur sur le rendu Android, fluidité et mémoire totale restent
+ouverts. Voir le [collecteur préparé](NORMALES_COLLECTEUR_ANDROID_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
