@@ -1193,6 +1193,23 @@ qualification indépendante de chaque instrumentation ; les anciens analyseurs
 ne deviennent pas compatibles automatiquement. Voir la
 [préparation 60 secondes](NORMALES_HORLOGES_60S_BANC_LOCAL_2026-10-21.md).
 
+## 21 octobre — analyse hors ligne des traces Banc/60 s raccordée
+
+Le nouvel analyseur exige le contrat bench-trace60-v1, l'identité Banc et les
+helpers 60 s fixés par empreinte. Il vérifie ancres, pertes, couverture de trace,
+horloges appariées, instance de processus et liens compositor avant comptage.
+21 tests passent, avec oracle indépendant sur 81 fenêtres, adaptateur fichiers,
+refus exclusifs, entrées modifiées et arrêt au premier délai dépassé.
+
+Cinq requêtes passent dans le vrai lecteur sur une ancienne trace Diagnostic :
+zéro processus/frame Banc, sans renommage ni mesure historique recalculée.
+L'exemple entièrement synthétique conserve deux à trois présentations admissibles,
+distinctes des soumissions. Aucun accès téléphone, APK ou changement produit.
+Horloges physiques, attribution native, calibration, PSS et gain candidat restent
+inconnus. Suite locale : conducteur de collecte Banc avec ancres et durée de trace
+compatibles 60 s, avant admission et calibration indépendante. Voir
+[l'analyseur et ses limites](NORMALES_ANALYSE_TRACE_60S_BANC_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
