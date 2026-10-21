@@ -1176,6 +1176,23 @@ ou le gain candidat. Suite locale : préparer indicateurs indépendants et borne
 d'horloge avant la calibration alternée ; aucun autre essai téléphone lancé.
 Voir le [pilote A53 et ses limites](NORMALES_PROTOCOLE_VISUEL_SEPARE_A53_2026-10-21.md).
 
+## 21 octobre — alignement 60 secondes et comptage Banc préparés localement
+
+Deux incompatibilités identifiées : l'alignement antérieur est limité à 35 s,
+et le comptage de présentations à Diagnostic/MainActivity. De nouveaux helpers
+séparés acceptent au plus 60 s nominales et uniquement Benchmark/BenchActivity ;
+anciens fichiers, budgets d'ancres et plafond d'incertitude conservés. Aucun
+ancien refus n'est réanalysé. 28 tests passent, dont un oracle de 105 horloges
+synthétiques et neuf fenêtres pour les bornes de comptage/débit. Un exemple
+entièrement synthétique raccorde huit ancres et 3 600 frames.
+
+Aucun accès téléphone, APK ou changement produit. Les bornes physiques restent
+des hypothèses : aucun indicateur natif, calibration, PSS ou gain candidat admis.
+La suite locale est un adaptateur de trace hors ligne Banc/60 s, puis la
+qualification indépendante de chaque instrumentation ; les anciens analyseurs
+ne deviennent pas compatibles automatiquement. Voir la
+[préparation 60 secondes](NORMALES_HORLOGES_60S_BANC_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
