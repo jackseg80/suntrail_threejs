@@ -1158,6 +1158,24 @@ un nouvel accord acceptant ce changement explicite, et ne qualifierait pas les
 étapes globales A/B/C. Voir la
 [proposition et ses limites](NORMALES_PROTOCOLE_VISUEL_SEPARE_LOCAL_2026-10-21.md).
 
+## 21 octobre — pilote visuel séparé validé sur A53
+
+Après acceptation explicite du nouveau contrat, la référence seule passe en
+5,47 s : trois images exactes hors dessins, coûts complets 18,4 / 12,3 / 12,4 ms,
+instantanés d'état au maximum à 2,8 ms pour 5 ms admises. Trois lectures sur
+1 105,1 ms conservent les mêmes signatures ; les fenêtres de 60 puis 120 dessins
+n'ajoutent aucune opération lourde ni chargement. Caches admis identiques avant
+et après, méthodes restaurées, identité APK/PID inchangée et redirection retirée.
+
+Une tentative, aucun nouvel APK, réglage ou changement produit. Les listes
+partagées sérialisées dans les instantanés ne sont pas des copies historiques ;
+les signatures figées et les gardes d'entrée sont vérifiées séparément.
+Les anciens refus restent intacts. Ce succès technique ne qualifie ni la
+neutralité de la préparation, ni les présentations écran, le PSS, la calibration
+ou le gain candidat. Suite locale : préparer indicateurs indépendants et bornes
+d'horloge avant la calibration alternée ; aucun autre essai téléphone lancé.
+Voir le [pilote A53 et ses limites](NORMALES_PROTOCOLE_VISUEL_SEPARE_A53_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
