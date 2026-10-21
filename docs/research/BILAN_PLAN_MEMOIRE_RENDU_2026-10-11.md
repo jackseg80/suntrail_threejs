@@ -1142,6 +1142,22 @@ stabilisation/calibration et garde de métadonnées à 5 ms conservée. Aucun no
 ou essai Android admis ici. Voir le
 [résultat et la revue des limites](NORMALES_ATTENTE_AVANT_CAPTURE_A53_2026-10-21.md).
 
+## 21 octobre — prototype de contrat visuel séparé
+
+Nouveau contrat préparé en local : image complète hors chronométrage, coûts
+publiés et délai propre de 10 s ; le plafond actif de 5 ms de l'image ne s'y
+applique pas. Les anciens refus restent intacts et le budget d'instantané
+d'état à 5 ms est conservé. Trois lectures sur au moins une seconde vérifient
+les mêmes ressources entre contrôle visuel et fenêtre de dessins.
+
+16 tests et six scénarios Chromium/CDP passent, dont une image volontairement
+ralentie ; ADB simulé, aucun nouveau téléphone/APK ou changement produit.
+Le plateau observé ne qualifie ni la neutralité de la préparation, ni le PSS,
+les horloges ou la calibration indépendante. Le pilote technique éventuel exige
+un nouvel accord acceptant ce changement explicite, et ne qualifierait pas les
+étapes globales A/B/C. Voir la
+[proposition et ses limites](NORMALES_PROTOCOLE_VISUEL_SEPARE_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
