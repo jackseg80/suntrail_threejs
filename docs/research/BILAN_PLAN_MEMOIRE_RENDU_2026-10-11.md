@@ -1031,6 +1031,19 @@ le pilote exigeant une origine vide, la reprise doit être traitée en local san
 effacement avant comparaison. Aucun nouveau démarrage provoqué. La vitesse et
 la qualification complète restent ouvertes. Voir le [rendu A53](NORMALES_BANC_ECLAIRE_A53_2026-10-20.md).
 
+### 21 octobre — reprises du Banc validées en local, APK prêts
+
+L'admission reconnaît désormais uniquement les quatre couleurs de fixtures et
+leurs métadonnées exactes, sans suppression de cache. Une origine vide permet
+le rendu mais interdit les fenêtres comparatives. Quatre reprises sur la même
+origine, référence/référence/candidat/référence, gardent empreinte et images
+identiques ;19 origines invalides sont refusées sans altération. Six cycles,
+46 gardes et2015 tests passent, avec les sept échecs de formatage préexistants.
+Deux APK signés et vérifiés sont prêts, code natif identique, sans téléphone
+utilisé. Suite : lecture des caches A53 avant mutation, puis contrôle fonctionnel
+référence/candidat/référence après accord distinct. Reprise native et vitesse
+restent non qualifiées. Voir la [reprise du banc](NORMALES_REPRISE_BANC_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque

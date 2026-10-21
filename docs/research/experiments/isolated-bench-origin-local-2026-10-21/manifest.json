@@ -1,0 +1,1014 @@
+{
+  "files": [
+    {
+      "file": "HANDOFF.md.gz",
+      "bytes": 2168,
+      "sha256": "d65b2cfdaaae8bd2f93f0a1239d3713bb77c6b1337f21944c6d228a62a23fbbb",
+      "rawSHA256": "2842a2647c3aff6fd92d1287056ea7a1e91c1b47eb6dead1e2e25e7bc675e418"
+    },
+    {
+      "file": "analyze.mjs.gz",
+      "bytes": 2670,
+      "sha256": "fbca141e1bf474cd814760215784ccd8ac8131df70f84c18fa866a61af1bef7a",
+      "rawSHA256": "dfa9cf26ce65c551601cb6170789ee042b1ad5e546e1c39d7a09b0fbc31efa4e"
+    },
+    {
+      "file": "analyze_apk.py.gz",
+      "bytes": 4529,
+      "sha256": "a1c063bc055830d442e65d8c5eaa87e944f8e11dba3ad9b7a645e4d1837cad13",
+      "rawSHA256": "6884a337208b5e3823727df4fee54a423e8c2aad44c7fda79c4cc79c49b8a1a9"
+    },
+    {
+      "file": "apk-quality.json.gz",
+      "bytes": 15657,
+      "sha256": "3b292656cba052fc1b865d7fb69d9ba7e6f74e902432cdde749fb3025d4e6701",
+      "rawSHA256": "0ac11beba146f3caf2f2a2cc4e77ad9c8f0e6db132ab5e1f84d19008b34d1831"
+    },
+    {
+      "file": "app.html.gz",
+      "bytes": 519,
+      "sha256": "ff408754e59397b3d91bc9eb60e503de707fbed9a5b7449c653e55c12fce08b8",
+      "rawSHA256": "b808037a7cba7461e24c828712490574fc8c660212f364814c7636b295cd4e84"
+    },
+    {
+      "file": "browser-tests-fixed.json.gz",
+      "bytes": 7508,
+      "sha256": "d812e2b061e384d0eb6c6f157c87e94d1d0bfc69e8cada5120f5b73fb6f360a7",
+      "rawSHA256": "bb36ddf4ed737cd825fcb18dfae34cc44777f6c40a6ae95db1dee2ab1e0066fc"
+    },
+    {
+      "file": "build-controls.log.gz",
+      "bytes": 290,
+      "sha256": "9976ae71e61be84dc00e99d16d1ca5367cdf258d1409e546e536a287add52ab2",
+      "rawSHA256": "979cb7bd7e082b2dad1f3cdf377730c83737194fa168994e716a2bfd9d26480a"
+    },
+    {
+      "file": "build-controls.mjs.gz",
+      "bytes": 341,
+      "sha256": "dce8411d6a0424edc7e2ef3e3f51cd58be8d67deefcd9e18b921a43e10d3b47e",
+      "rawSHA256": "dd01e5eb1f3eb2cdcf2c78a3debf29e4d6cbdcc63081dfa2ef6f1ef2ba23c710"
+    },
+    {
+      "file": "build-fixed.log.gz",
+      "bytes": 1004,
+      "sha256": "86905c1abd23f090eee6064305647ff4061387a4ceb3a304a6f09415257b48ed",
+      "rawSHA256": "f4c2c80ce60aec695f76bd33a98bfa892e785e47fd76924e055635e9b70f0c94"
+    },
+    {
+      "file": "build-fixed.mjs.gz",
+      "bytes": 2035,
+      "sha256": "19bf7e97c314c602ddb7705dea2b181935216e5f5185a7a8ba247e423e2096c7",
+      "rawSHA256": "86dba5ecdfffa6afc7d10b1a696ba08039e7ede7d9dee072b3bc16d6cddf05bf"
+    },
+    {
+      "file": "bundle-candidate-fixed.json.gz",
+      "bytes": 6248,
+      "sha256": "9d8f55aba5ec976ce404094a72014229bcaafe313aa7238e9697bd9b84845ee0",
+      "rawSHA256": "1c27e5145577fed617dfcdedbb5363c44703a832f3e0e88a20c972e94c0fd6a1"
+    },
+    {
+      "file": "bundle-reference-fixed.json.gz",
+      "bytes": 5811,
+      "sha256": "f1a7e4dc4e3c0231f6f970f48c6ab47b23c4b1484acdf196c601c9ab9e64c27d",
+      "rawSHA256": "7da0124824558efbad715bf6ebe89e6380c0400db198847b67e53215c5e78634"
+    },
+    {
+      "file": "candidate-tsconfig.json.gz",
+      "bytes": 451,
+      "sha256": "2ba5a13c94db6004a0f3216261d690583ddd07c0bfdcc490147cefd00d10ca71",
+      "rawSHA256": "3d62a6c08f00f116da729583628dc7ae494ddc42fd167335f2392a72e824d4ef"
+    },
+    {
+      "file": "candidate/alignment.txt.gz",
+      "bytes": 5725,
+      "sha256": "2ced8a476d5672e65406afaea820ad4b2e94ece6741298125c296f1fe3665aad",
+      "rawSHA256": "9e7c239ec870da260d19d5aabae50b54d49133ae2820c2fe767b35df2465115d"
+    },
+    {
+      "file": "candidate/apk-content.json.gz",
+      "bytes": 19439,
+      "sha256": "74fc95c0d9e3eaa4737c6b71bb5c2b394571128d01dd20ae7f210a4d394cb213",
+      "rawSHA256": "0553c230f665490676051c23239930fbda6545a496b97dee0e705f134d2ad462"
+    },
+    {
+      "file": "candidate/badging.txt.gz",
+      "bytes": 1019,
+      "sha256": "34a193dc647309b46582eec7f6e9a107eb837604a695f7bc6913ad3f546a31c8",
+      "rawSHA256": "2eeea31982bfc3e0cb0e7f1505709598b4ac5d4348f84f395ebfa3e89f802702"
+    },
+    {
+      "file": "candidate/build-gate.json.gz",
+      "bytes": 166,
+      "sha256": "71b5f3cdfba28dddf298ab4e6990fd6775ac80163cf49179d9df84456380dee2",
+      "rawSHA256": "f22a7f6ac0650be9722b57607cdfb50e0ee2a6712a2b8951e8cfa7007b2c0586"
+    },
+    {
+      "file": "candidate/compiled-cordova-config.txt.gz",
+      "bytes": 189,
+      "sha256": "b5afe010b2541cf4dbf825c3fd7b51500e2509a7f89565e2eae1da8a5158dbaa",
+      "rawSHA256": "1eb4312ad32d5c02f15c217be9834984b6a359512139aed4b15a8d684a8181a0"
+    },
+    {
+      "file": "candidate/dex-summary.json.gz",
+      "bytes": 750,
+      "sha256": "418ec42b9805b90262ef515a876cf68538167671a954f57282efee7d4745a5c0",
+      "rawSHA256": "fa11cd6559a7078613ad7e43b85e3895cb2aafa598edb1a5d4f24c36cb09f3ea"
+    },
+    {
+      "file": "candidate/execution-observe.gradle.gz",
+      "bytes": 877,
+      "sha256": "8b87c4f3fdff04a98a33ceb46901c38a2d72aac718668b1b148327beae87c831",
+      "rawSHA256": "1a9492be0019ec1103316963176a75e3a8625e8f7973e27e485a05baabca6c72"
+    },
+    {
+      "file": "candidate/execution/attempt.json.gz",
+      "bytes": 1020,
+      "sha256": "f9ae828b5878228494b087f9b2ac3fa2c0c1ac24868da8ec4a3ce2bf32db4687",
+      "rawSHA256": "0eb2769b03be6cd8424db101e89df8cfd82c5f383f1963c1b448ab98cf4e1d5d"
+    },
+    {
+      "file": "candidate/execution/execution.json.gz",
+      "bytes": 300,
+      "sha256": "2f754c468e3a6120991c79921c4b555cbe65d8929a5eb3d9578d934389332cfd",
+      "rawSHA256": "ae4012084f2791b89c49863e4f21f104d6a3d479243a44e3bc0774c2034aa578"
+    },
+    {
+      "file": "candidate/execution/gradle.log.gz",
+      "bytes": 2622,
+      "sha256": "5cfd83edb5e94093938f3de94afe809db1fafde34d766d365160c7f2ae43c91a",
+      "rawSHA256": "408e1aa3fe4d0fcec99b0dea83d75352b7ecc3b377047c0a6f5a834a844cb35e"
+    },
+    {
+      "file": "candidate/execution/task-graph.json.gz",
+      "bytes": 3913,
+      "sha256": "00388e9a98477165ac6df4f0374e14a838dbd0f65b0acc6023db47eda13fedc3",
+      "rawSHA256": "2460fa699adb22c45277fa3031a7b9bf7fb763f343a58f47a489566e54aff8c4"
+    },
+    {
+      "file": "candidate/preflight-observe.gradle.gz",
+      "bytes": 881,
+      "sha256": "607be29a74dca6c8ffba3324396c5ff3a49c7c41ac1a210cf11c6c6d63bf0306",
+      "rawSHA256": "3a4295b545f38f4a5f6bc943a196d977749785b19c0f70ef44c6a1749d8807ef"
+    },
+    {
+      "file": "candidate/preflight/attempt.json.gz",
+      "bytes": 1027,
+      "sha256": "82b0f8b5ea4ecc9fd22c614384c5c12610a9d2db6d065fe3e2a810e963dc84e7",
+      "rawSHA256": "39b67e687ab5b16dcc7959ece78cc1dfb466c5771bad27830de8efe2cec09c9f"
+    },
+    {
+      "file": "candidate/preflight/execution.json.gz",
+      "bytes": 302,
+      "sha256": "076084666ba3a382e38456a8a4cf8bfa99f17c39cfbf8767dcb9af63dea50da3",
+      "rawSHA256": "ae671e1ebb72c5ff5ee6eab5a8d4c792dc2244851b6be85a43d90ac8258d7d57"
+    },
+    {
+      "file": "candidate/preflight/gradle.log.gz",
+      "bytes": 1897,
+      "sha256": "6a7cafbee4008b5b52a34916d20b10fe63439934d4715bda337d94d26032cb94",
+      "rawSHA256": "4cb31b4aa11e2db1bc4a6efcb18bfd51009349ecb3e03c4a0f7559ca19366ed2"
+    },
+    {
+      "file": "candidate/preflight/task-graph.json.gz",
+      "bytes": 3914,
+      "sha256": "dd2fdd33786cfa65d800ad103e64e2f40ae2c3012f517cad171ff83599bd1a74",
+      "rawSHA256": "487d8456d11140de8c5c3a596109a37db5a44e1087fa47467f602cf191d50048"
+    },
+    {
+      "file": "candidate/project/app/build.gradle.gz",
+      "bytes": 728,
+      "sha256": "fd03b5fc79a4cceb86673311f772491c8084a58b466860750319ffc85dc5e651",
+      "rawSHA256": "309cd2cd4c27ae257348912d0807a94db932b774f14ae9d68df537b584c85a0e"
+    },
+    {
+      "file": "candidate/project/app/src/debug/res/values/strings.xml.gz",
+      "bytes": 136,
+      "sha256": "56891cf5d8d2605337e58c7bb5f9c17b06e61d1e5b0a009b1c0dfad8b0d4cd81",
+      "rawSHA256": "42ed96eb49bc03e7415ba24aa63a782baf0c117a0785e029ffc26c00b88dd38e"
+    },
+    {
+      "file": "candidate/project/app/src/debug/res/xml/bench_backup_rules.xml.gz",
+      "bytes": 166,
+      "sha256": "89f2e23bb53d23b43d3325c0a66119d5069b45e8645653f8df63cf8de9c6ef25",
+      "rawSHA256": "8fa2edde135d5a79762cc85c96873f8e828bdb8f26cc72c6ea2a42ea494ae10a"
+    },
+    {
+      "file": "candidate/project/app/src/debug/res/xml/bench_data_extraction_rules.xml.gz",
+      "bytes": 203,
+      "sha256": "dc97dbf87126cda7d47d63095119577a02f55dea7b980f729499d7ffe2d5228c",
+      "rawSHA256": "cc2ec2bd2d75ba1bec7760da88a683d7284ab1220dd9b937a23fa78a276d08eb"
+    },
+    {
+      "file": "candidate/project/app/src/debug/res/xml/config.xml.gz",
+      "bytes": 165,
+      "sha256": "f22e65ca6729e34945994a16f5a547158ffbfca4b7fe9534c1c9f679ea13c3b0",
+      "rawSHA256": "250ced4fcb53ca7053b22e2b121565a3733e8ffef2dbd3284bce1d7305b4fb9b"
+    },
+    {
+      "file": "candidate/project/app/src/main/AndroidManifest.xml.gz",
+      "bytes": 767,
+      "sha256": "23be56b470b87107274e024ab12e8511f23c29c4a4d33bf96e1b4ab16ef4937c",
+      "rawSHA256": "3d9786c0d32b3488c2405a9861ee5161d9795bde82e0ba525f000087ed9ffe62"
+    },
+    {
+      "file": "candidate/project/app/src/main/assets/capacitor.config.json.gz",
+      "bytes": 288,
+      "sha256": "013a65cc8801d2763269744361f06fca84bac3cf3ac2869fc6b7742f6bdeba4d",
+      "rawSHA256": "e04ed37fb2d88e79da7e89854639390f0724d6bc3f8e8bbbd2f350b23faf3bbe"
+    },
+    {
+      "file": "candidate/project/app/src/main/assets/capacitor.plugins.json.gz",
+      "bytes": 159,
+      "sha256": "4fd9b704622895d1c53dec5f076412a544e11be42f218073455899ec90ccc331",
+      "rawSHA256": "0ddc9f6e7a00eb060efa04b2da1974ae7794edd4a61a85609bc2da6e006b6e7e"
+    },
+    {
+      "file": "candidate/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchActivity.java.gz",
+      "bytes": 1016,
+      "sha256": "74b1153c097cc7099b0b9f15297a18c419df155e0fd98e67de3d8834a16ef8f6",
+      "rawSHA256": "1d18818359f3a485e65a2a1ae403dac63e3f371b151514b78c802ac80e9792ae"
+    },
+    {
+      "file": "candidate/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchChromeClient.java.gz",
+      "bytes": 451,
+      "sha256": "2bc75fb7901f8a0dfe9edd37f7cc41ba5b57545e13bd73a0e60997f988b96983",
+      "rawSHA256": "cc735742b2dcad197361f595bfe142c7dec5c56d2bcd14be8586345da3bd70d5"
+    },
+    {
+      "file": "candidate/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchGuardPlugin.java.gz",
+      "bytes": 767,
+      "sha256": "f7f3f07d9a01a12d13a77e9e64be48bb1d0f33abb36630c41e26819610326992",
+      "rawSHA256": "e10477010309e96c4b7e63b414c05becd314862229eddec83a22f6ce6f9d0afd"
+    },
+    {
+      "file": "candidate/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchLockedWebViewPlugin.java.gz",
+      "bytes": 312,
+      "sha256": "10edaa0eb096e43fbc4c28bc06cc502ee395bea393e2202b555916fc97456ade",
+      "rawSHA256": "e665c331052a42091c17414f5ad5368890335d845bd0d77e055391093cb8367b"
+    },
+    {
+      "file": "candidate/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchUrlPolicy.java.gz",
+      "bytes": 691,
+      "sha256": "dce0bb55589611b472f884a2b79c45e695edd30e6700968a3dfdda552e5382e1",
+      "rawSHA256": "99f1d1489624357c1a7412892d5fbff02f9194c6ec38a1f1d513f5ce13cf0362"
+    },
+    {
+      "file": "candidate/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchWebViewClient.java.gz",
+      "bytes": 972,
+      "sha256": "3f8051695f1d1448173b66094b1eeb4882824d5907de827402a70cedd5f63057",
+      "rawSHA256": "01df4eb69956600d7862d670b5596feceed998b9cd2888bdda7e7f72b267d85e"
+    },
+    {
+      "file": "candidate/project/build.gradle.gz",
+      "bytes": 307,
+      "sha256": "82c6d094aec75c7c309757e9ecd5d039459432d83945603d07d9687221960b57",
+      "rawSHA256": "2db6f23e9d87c30d2ba678d2f9e146d81cacb822cd490bab1a5ad42a13a5894f"
+    },
+    {
+      "file": "candidate/project/gradle.properties.gz",
+      "bytes": 154,
+      "sha256": "4628828866b71e0a87b917ae988ccd806f59d95f2912e194e9658ff8f8302127",
+      "rawSHA256": "c1da42645cb3151c102ae1a26205b954ab0d4d514b158665e8a49c7412423ac9"
+    },
+    {
+      "file": "candidate/project/local.properties.gz",
+      "bytes": 70,
+      "sha256": "74bab17ecd2f667171a9f46884d8be16092cca6efab0b9a7f760f5d4f8236ade",
+      "rawSHA256": "b21fb8fb50915fb69a61a7c53556bd2e2f315789a0b998c2cf9f6648897ddb23"
+    },
+    {
+      "file": "candidate/project/settings.gradle.gz",
+      "bytes": 658,
+      "sha256": "6e18af175354f14ef43351b4d6ddb9cba0f9769fa62d804d16625a58ad0888dc",
+      "rawSHA256": "178e6b37571b7c263d312cb2df08b3a08a40d308b336a37eb970602955f1f3d1"
+    },
+    {
+      "file": "candidate/reviewed-graph.json.gz",
+      "bytes": 1351,
+      "sha256": "a03e2f715182548cb934ce780deeea847a54bba00397b50aa191f3ec42c16904",
+      "rawSHA256": "062609505151ea626ce97e5208492ec5266813a09cbe3a9d50f00adfcdbce663"
+    },
+    {
+      "file": "candidate/signature.txt.gz",
+      "bytes": 461,
+      "sha256": "4073da7f5f8eda46a541849a9db6504f8cf4c30859bb773598247511fd997b1e",
+      "rawSHA256": "6a628391ca035d2982a60e1a536e36d9a6555335bbcf3c192825f45db9cd789b"
+    },
+    {
+      "file": "canonical-typecheck-fixed.json.gz",
+      "bytes": 636,
+      "sha256": "0b09870556bbf2bf4e2d666f48848faa916b00b1008ce76eac09647de83199b8",
+      "rawSHA256": "a30f3a73a1ca29573767e521a63e3207d098d2401f621815947cd9d2611b509c"
+    },
+    {
+      "file": "captures-fixed/candidate-1.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "captures-fixed/candidate-2.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "captures-fixed/candidate-3.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "captures-fixed/reference-1.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "captures-fixed/reference-2.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "captures-fixed/reference-3.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "check_fixed.mjs.gz",
+      "bytes": 1047,
+      "sha256": "335a0aaef327c729e04597ade6c730bb6ea4015237292ff83b707b6f488c62f3",
+      "rawSHA256": "c270bd71c157798694907ab8cf4c014b338a7cd0043fb416273bdc68b660b40f"
+    },
+    {
+      "file": "combine.py.gz",
+      "bytes": 1180,
+      "sha256": "ef8573836f47deff54396571be89d383aed3349b42e25162c3f80631fc181b0b",
+      "rawSHA256": "a32a9c88751f6bdacc1fddcc88f0b9d5b58c042ab620b1fa1d48c1fea933ebb0"
+    },
+    {
+      "file": "data-source.ts.gz",
+      "bytes": 1743,
+      "sha256": "ed35dc30d5f35dcc1a44b119298e63d9b784ea06103152b1f4f3eecffc1da76f",
+      "rawSHA256": "879a629032dd8e418ecdd384de197eac878acd18730de979dcef7d5bd05f6a33"
+    },
+    {
+      "file": "dataset-proof.json.gz",
+      "bytes": 1463,
+      "sha256": "50b3fc7f95276f45aaa9214228ca84a7abdec751cd9ab5ff2b3b413f5be3c360",
+      "rawSHA256": "75b3cad31c17ba30693926d52ad3b8fc0493c3e27d5a345c5c0f6e00074d2806"
+    },
+    {
+      "file": "final-format.mjs.gz",
+      "bytes": 1183,
+      "sha256": "d798c7a67c2ecb0062cedef6d5612a571b3f2c4914a87edf07221df3dc9ebef4",
+      "rawSHA256": "07f8393069127f504805ebb3d06ea9c48d8a76a842f98dabf2fa44d5d9ea607f"
+    },
+    {
+      "file": "final-format.mjs.before-format-v2.txt.gz",
+      "bytes": 1190,
+      "sha256": "f0e182c03f461a317d96464f8ba1614f8b84ebc70193a940f5ba8c8999a8cec1",
+      "rawSHA256": "8e66d10a43e6a2c0c921b2843bcbb468ff3af3920bd527f3d5c4ab4938a8f165"
+    },
+    {
+      "file": "final-quality.json.gz",
+      "bytes": 263,
+      "sha256": "dcb8de8a8feaa45441b1af4a82c91fed5377b1931631af1d42b01c50ccfe3a04",
+      "rawSHA256": "1a578017e4538b6a0abe0ee0d7ffa1f90252fa983632de9ef0a1ceb4bb0de672"
+    },
+    {
+      "file": "finish.mjs.gz",
+      "bytes": 4036,
+      "sha256": "0c86db90c419557dba7903ffc44715525abccdda5254604a97bf07258ae5035b",
+      "rawSHA256": "f13a967ff0177c12f70b2b6e38005e58d38b8db9a8208e86586796be6db58a34"
+    },
+    {
+      "file": "finish.mjs.before-format-v2.txt.gz",
+      "bytes": 4052,
+      "sha256": "bbb141b90bb7317fd215426340dcd7786b4351193298a63414a2b5f064eb2c91",
+      "rawSHA256": "5a358edd080664d7d0add8a8683ed76e4ad097c6d16d9a6b7311f8c648cd38a9"
+    },
+    {
+      "file": "fixed-bootstrap.ts.gz",
+      "bytes": 4730,
+      "sha256": "6f391e7dc87cad44f4e2f57c5e247d1e0b9d3e8f5ea19feab21ab4303a81543f",
+      "rawSHA256": "a3cb006c1a5f4129c31ae4f584e078b8bfdb282e66b9b3f423273600de09fafa"
+    },
+    {
+      "file": "fixtures-v2/12-2134-1443-elevation.webp.gz",
+      "bytes": 135015,
+      "sha256": "283473c2326dda0d6493093b82d4d3a3f9b7655b2d2abdc5d47521eb821a42c2",
+      "rawSHA256": "3c94436364d870bfe4d669449c773f1e5643d2bc2d3d1f302dd4c4674b6894df"
+    },
+    {
+      "file": "fixtures-v2/14-8537-5772-color.webp.gz",
+      "bytes": 10441,
+      "sha256": "5b7b1a64ee685fd7a11c977211c73faba23d6a1fabd3e4a254e768d7d312804d",
+      "rawSHA256": "cbc66286139cff29f4adbdcd1b10fb53ca88e1382f3d14f930d3221101ac7c26"
+    },
+    {
+      "file": "fixtures-v2/14-8537-5773-color.webp.gz",
+      "bytes": 11077,
+      "sha256": "74bd826f2945e448ff1b05aff8a183cb60074427f3b309e0ea113540d4fe176f",
+      "rawSHA256": "7b477bb03f758eaa31c1f76001b978c62cceeffbcd2f858ab4649e225b162755"
+    },
+    {
+      "file": "fixtures-v2/14-8538-5772-color.webp.gz",
+      "bytes": 12711,
+      "sha256": "2ed8702b11c0eea9f44a3be6ba470fc438df0c6c7f820bb7af9ef25d4e86475f",
+      "rawSHA256": "f0cc547e15f66167498661f015185013993b0bf9aa5e88a2e9bcb512e2743010"
+    },
+    {
+      "file": "fixtures-v2/14-8538-5773-color.webp.gz",
+      "bytes": 15261,
+      "sha256": "9c8f19d86fa583f12688473c36b67800993de673925519dfe1db27bd3c79b2a5",
+      "rawSHA256": "c24fdf7dc712baf92fc9986f5c80a9d5a251f2e41dbbcb4341429753e22a31b3"
+    },
+    {
+      "file": "gate.ts.gz",
+      "bytes": 295,
+      "sha256": "a93e7ca60c9a986e09af277896339c8a770ac692b7f9afbda16e3b0290ec7aba",
+      "rawSHA256": "69d399ed8abc3acb8aa743eecc23a3b3b918ff74941382b3402c29a4e7f19991"
+    },
+    {
+      "file": "initial-guard-setup/browser-failure-fixed.json.gz",
+      "bytes": 3913,
+      "sha256": "6cf3408a2db20120c8cc9c02a855639e9c6d98d8050774c2ec09343c672042a5",
+      "rawSHA256": "93e7224a219f6aadaec5811356acbf67d50a7500cc07df866702853872a66982"
+    },
+    {
+      "file": "initial-guard-setup/captures-fixed/reference-1.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-guard-setup/captures-fixed/reference-2.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-guard-setup/captures-fixed/reference-3.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-guard-setup/source-quality-fixed.json.gz",
+      "bytes": 745,
+      "sha256": "3b6f5f68b3b1a38c2b844b0a131d127d8a76911baca7dc2f6917aba337ee0d67",
+      "rawSHA256": "98b56fc092ee2dbf8572607b485dc29928e2b8040b8b27f521ab21133b83a9cb"
+    },
+    {
+      "file": "initial-metadata/browser-tests-fixed.json.gz",
+      "bytes": 7470,
+      "sha256": "91cafb7510cb9f06c24ecaf9d33b5d249e1a1aa2246e5478a48549b43b2ef40d",
+      "rawSHA256": "faf8630e4ee229d671c27cf7e972a292f3ea96ed6e81408e007e52b1b16d1255"
+    },
+    {
+      "file": "initial-metadata/build-fixed.log.gz",
+      "bytes": 1002,
+      "sha256": "059772bf7b3042308410c6858f80e344a35e11e97abf5366e79a871dd7d7befa",
+      "rawSHA256": "39f938a172ee012ada5aff84863cd7f446e99f65903c5ecc0e0c7f2e80b7f5b4"
+    },
+    {
+      "file": "initial-metadata/bundle-candidate-fixed.json.gz",
+      "bytes": 6236,
+      "sha256": "e7376425b9db89880408acafc264e535738879e4a9366a6fafc353b124ca2401",
+      "rawSHA256": "fcd5a1b7f84582b21354ac6326d02ed4846ff1947ca5983f2b3c81796a969742"
+    },
+    {
+      "file": "initial-metadata/bundle-reference-fixed.json.gz",
+      "bytes": 5805,
+      "sha256": "332e215c4db683cb586396de38744346df5d57c4f355455680446576b9a6ec9a",
+      "rawSHA256": "17b69b26723fedc4e03d77908ddb4a2c1275e915fee0e74ebef21dd4340d7dfd"
+    },
+    {
+      "file": "initial-metadata/canonical-typecheck-fixed.json.gz",
+      "bytes": 636,
+      "sha256": "0b09870556bbf2bf4e2d666f48848faa916b00b1008ce76eac09647de83199b8",
+      "rawSHA256": "a30f3a73a1ca29573767e521a63e3207d098d2401f621815947cd9d2611b509c"
+    },
+    {
+      "file": "initial-metadata/captures-fixed/candidate-1.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-metadata/captures-fixed/candidate-2.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-metadata/captures-fixed/candidate-3.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-metadata/captures-fixed/reference-1.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-metadata/captures-fixed/reference-2.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-metadata/captures-fixed/reference-3.png.gz",
+      "bytes": 134760,
+      "sha256": "5122e4e0da40eb754d7fd14168b4d624724c6a4f6a2beae1e8dea4383e2f4ab1",
+      "rawSHA256": "d5a0a309895a217c0aeebb02655b8dc9c4103eb8b00ac066b575b21ab438650d"
+    },
+    {
+      "file": "initial-metadata/origin-admission.ts.txt.gz",
+      "bytes": 1667,
+      "sha256": "a00dd0dd5e8bd7f70527504cf027dad3279459a43782a4ff2f211634ae324434",
+      "rawSHA256": "2fdc19e52d0b9773e7bbe6b5a73d8ae4199e11a4af1dd0884ded99f67eb8a47f"
+    },
+    {
+      "file": "initial-metadata/origin-failure.json.gz",
+      "bytes": 282,
+      "sha256": "ed0bb1c12c5ead076d30959f6756d7c722c5ad94a123d35ef02ab1d6e31a9405",
+      "rawSHA256": "86eee365c3017b01e2b6949d27898346eb708a14fd57965b3303973fbb0343b0"
+    },
+    {
+      "file": "initial-metadata/prepare.py.txt.gz",
+      "bytes": 1829,
+      "sha256": "30a989754b48935179260f9acbaf3f9703941187ad1193bd7843c63cb9a1d413",
+      "rawSHA256": "d0f03a3a3434ad9aa81f772fa4dec814d62c0c85f14c9157fbcea7f062106b5d"
+    },
+    {
+      "file": "initial-metadata/reference-typecheck.json.gz",
+      "bytes": 519,
+      "sha256": "d93d02a7b8ab8b521f90c284de37b04d73ff8ded58765b5cd8b2997b46e80122",
+      "rawSHA256": "267cb25785eea3549f2021714115f5ab4c1c5a03232e135513ab544476f079b6"
+    },
+    {
+      "file": "initial-metadata/source-quality-fixed.json.gz",
+      "bytes": 744,
+      "sha256": "8cedfc37ceb376bb3a19d06e09fe73111cef3f3a8737cb4546708b782454d41a",
+      "rawSHA256": "b57532eeccd6f3df6e9822b7bdff58909c817b9701b34d59585a7ea90e1f4636"
+    },
+    {
+      "file": "initial-metadata/test_fixed.mjs.txt.gz",
+      "bytes": 4132,
+      "sha256": "b1f7c0e2413b4dc11898c5b79f4c3f5e48d4345abbafa1a33ee10d8a53fcee8c",
+      "rawSHA256": "e9f9e7cc7a388ea9f0e3191d4f287c0856cc07557e41b036f8133fede20f9335"
+    },
+    {
+      "file": "initial-metadata/test_origin.mjs.txt.gz",
+      "bytes": 4093,
+      "sha256": "9a655729c87a1bc4cd7829afd7972354af036d3fea2860befa74f562bd7581da",
+      "rawSHA256": "1f499df033e8b85e5fb15b626fb025b4e8c915018f2ef5704ce74daed3675de1"
+    },
+    {
+      "file": "input-pins.json.gz",
+      "bytes": 1229,
+      "sha256": "9079c716a745ac24acabf97cf7198f0b1c04d9b996111d0feda11b00aba37536",
+      "rawSHA256": "d421feb4074eb1ad212ff291d837b930ad34679824d099eefb7828616f3be68d"
+    },
+    {
+      "file": "inventory.json.gz",
+      "bytes": 11166,
+      "sha256": "bb01058b87e2ca6ff7f51e48b253e8d719e4f99063141037f12e96f98cc6c6f8",
+      "rawSHA256": "873306b2af8d192398fd1e27355c03a2b3ac5e600d0188b91e47d8e64abb4e32"
+    },
+    {
+      "file": "lighting-cases.json.gz",
+      "bytes": 486,
+      "sha256": "2669693096e4c14d80c7e0decaef4a66fb89714699035cd751ada0f44bc3422b",
+      "rawSHA256": "6944c8b996840becf316b38add6b454b6c3ea58fd2dcc75c331270f94608f096"
+    },
+    {
+      "file": "lighting-cases.ts.gz",
+      "bytes": 1618,
+      "sha256": "512265f06a4a1d158fc2a60d59968d12eac7d1a13c600bd5ee2e26016c9a90b5",
+      "rawSHA256": "abbf34b9ce750da33205588389b4960b58d457ae2a4f2a544ed37adf2d4e4102"
+    },
+    {
+      "file": "lighting-control.ts.gz",
+      "bytes": 781,
+      "sha256": "79e679fa49925d310ac2f218b5d7be4584c1a0c8a53f03b9a32dc0a5f7f1c96a",
+      "rawSHA256": "b3923d547a363aa1d52faf46db19de5174f4b330f2710258b2c77b7e62be6da4"
+    },
+    {
+      "file": "lighting.html.gz",
+      "bytes": 151,
+      "sha256": "20784be3e1f5a006f0be40bb620341682aa3dda04a0c17209672f1e4f0c12ea5",
+      "rawSHA256": "fe7f8d7ca6510387967404dcfe8badac7766a6ec8d428cfb761815633e560f96"
+    },
+    {
+      "file": "metadata-diagnostic.json.gz",
+      "bytes": 201,
+      "sha256": "1613227cf119425c1d572e9a3be8ecf1b19596e13dbb294874213e36d6e1772e",
+      "rawSHA256": "ba826edcd8576c93be14ddd259de259315bc4571ddf76003935ff311e3a9ad78"
+    },
+    {
+      "file": "origin-admission.ts.gz",
+      "bytes": 1644,
+      "sha256": "04fafad214991d1eab8986afb52778e6fa61d06ec4763daf441cda77e5e9ddd1",
+      "rawSHA256": "45c0a2134d0bf5e5fb9c51d2db89ceffbf16bad00db6e6f66a0fbaf973e2778f"
+    },
+    {
+      "file": "origin-tests.json.gz",
+      "bytes": 2161,
+      "sha256": "a5fe116a0411b9e0392bb483d327d501155a121e09facfff48250c231a53880a",
+      "rawSHA256": "3b1d178826ce832444f34b4ff419fe6057e7b348c90ea4c41032aa90b6b3db2c"
+    },
+    {
+      "file": "overall-summary.json.gz",
+      "bytes": 1490,
+      "sha256": "db7aa885e9465267961816a45f1a95df6bc97a509103e8cfeeaa15fd8c8b996a",
+      "rawSHA256": "0ae119c0a0af5970eefc86a98a1521b321f4729d66619dce670a4772615c03b7"
+    },
+    {
+      "file": "overlay-manifest.json.gz",
+      "bytes": 1394,
+      "sha256": "9e77765891c942b3beff687276365f2b69e08a7c9515ec07843d9529957b57d7",
+      "rawSHA256": "e4bc35c0e152f0cc6316dca8e3a7e0e06825075d61fe73049448bc4ed7770b27"
+    },
+    {
+      "file": "pair-profile-pin.ts.gz",
+      "bytes": 119,
+      "sha256": "70194326441a3cbb51a6fd58846672de6b9bb9236aabffc8d2898fd6802d1b4d",
+      "rawSHA256": "cc74e4d5dbdf3719c19128f49390ece7a9b6c8f04cb9be99e4e2e7ed01b4e6a7"
+    },
+    {
+      "file": "pair-profile.json.gz",
+      "bytes": 1258,
+      "sha256": "835bd81e988f5ab2a07b5f10d5bc28cff3458474d9af21d1557292f831ab7a6a",
+      "rawSHA256": "a848c1264b987b5c7022bab59ab2158eea530a904001d396fe4fbfe7ae9df692"
+    },
+    {
+      "file": "prepare.py.gz",
+      "bytes": 1832,
+      "sha256": "f787fc30cc280cc12aaf98a0a32dfbb3febfd49eb353e13b54da875658b1ccf6",
+      "rawSHA256": "2188c824059fa131b5c0fac6fbed419aca14d5a09bfcd724ed3dd650c89e6ed1"
+    },
+    {
+      "file": "prepare_apk.py.gz",
+      "bytes": 2355,
+      "sha256": "fce075c209cd1cfcdbf09fa0a78b863607ffb9873cf080527f648a50018a844a",
+      "rawSHA256": "8d9ce07b2be35071d273ea18abf2e18c2b00350631e149f600d7d615642195db"
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "bytes": 9309,
+      "sha256": "f1526b16dae3c7451e39b4e03407e4ebd66638abff400c29e29d356af87419ec",
+      "rawSHA256": "91e7ede9bad537c2f13add8b3345cc017076c1ae42d487b1fe337cb793debfe5"
+    },
+    {
+      "file": "product-check.log.gz",
+      "bytes": 246,
+      "sha256": "eed904fabb810feffeae22d0ba95309b66eb63472ce100275ca22f195d9a66b9",
+      "rawSHA256": "15d94b224e002b15ce6a7bc9313f14e2aecc19ceae67805722495ef496360f98"
+    },
+    {
+      "file": "product-exits.json.gz",
+      "bytes": 60,
+      "sha256": "bd136dbca64f7101d3db2869922f5e9ec1d6b485b5ab397d299703206143cf9f",
+      "rawSHA256": "d703c5d2f6923835150045502771838a59a90a5b9dc0230b6652a7cfe5c7273e"
+    },
+    {
+      "file": "product-lint.log.gz",
+      "bytes": 68,
+      "sha256": "d2f43497bd3bdd6013b060f83315256995f971b00bd2351ad3e30203714457d1",
+      "rawSHA256": "3306c72cd8a7a69f2ed59a5bc2dc7628f834f38eb2921430aca0c5d06460528d"
+    },
+    {
+      "file": "product-tests-final.log.gz",
+      "bytes": 598,
+      "sha256": "653173df5b6088b57a4d3b192299c309272f669576d11dd0e2c8d587590b0025",
+      "rawSHA256": "fc1bffa0d31523c846adf4b63fa521057c630c94308ac3cee7cdae245bddb0e1"
+    },
+    {
+      "file": "quality.json.gz",
+      "bytes": 17512,
+      "sha256": "777b4133bc509dd1325d5b3b0e708dda5e431aa2347d4f3cf60885f6af24124c",
+      "rawSHA256": "08024215aa2ea18e71893aaf722ed064c431b04a3642919962dae0f84dea70d7"
+    },
+    {
+      "file": "reference-typecheck-initial.json.gz",
+      "bytes": 663,
+      "sha256": "7ba4075da07b1960e885ff0050fefecf868f24305244cf2e6d6471d972c2a6ef",
+      "rawSHA256": "56382d7501a8d08e11f3b1027dfbea6a580b7c29bd90ba83df2f26b997350615"
+    },
+    {
+      "file": "reference-typecheck.json.gz",
+      "bytes": 519,
+      "sha256": "d93d02a7b8ab8b521f90c284de37b04d73ff8ded58765b5cd8b2997b46e80122",
+      "rawSHA256": "267cb25785eea3549f2021714115f5ab4c1c5a03232e135513ab544476f079b6"
+    },
+    {
+      "file": "reference/alignment.txt.gz",
+      "bytes": 5735,
+      "sha256": "ca1178c6775dac7148725f150023bca0a827ff8bcdd6f99a93bdb0bde4e6b50a",
+      "rawSHA256": "9a295e111f31b2257c15082b08759291a948b16aa1a86a0159eaa844ae443eb8"
+    },
+    {
+      "file": "reference/apk-content.json.gz",
+      "bytes": 19441,
+      "sha256": "89975f1c8be2ddfb87b84fadfd515d3f39286806668dd7739d9f3ed7051dc501",
+      "rawSHA256": "8348ab55f3d701e783e10826a8abd6fe459262c2611776b2503214ebe792d4d2"
+    },
+    {
+      "file": "reference/badging.txt.gz",
+      "bytes": 1019,
+      "sha256": "34a193dc647309b46582eec7f6e9a107eb837604a695f7bc6913ad3f546a31c8",
+      "rawSHA256": "2eeea31982bfc3e0cb0e7f1505709598b4ac5d4348f84f395ebfa3e89f802702"
+    },
+    {
+      "file": "reference/build-gate.json.gz",
+      "bytes": 166,
+      "sha256": "52bc2bf87762b5840fa3f249b750852977e8d40862201166d8e8e054ae9ac31b",
+      "rawSHA256": "0bea28cd091bc16ce1f609fe47c469d0fcf361b9f9c67321fe7208592c3d32ee"
+    },
+    {
+      "file": "reference/compiled-cordova-config.txt.gz",
+      "bytes": 189,
+      "sha256": "b5afe010b2541cf4dbf825c3fd7b51500e2509a7f89565e2eae1da8a5158dbaa",
+      "rawSHA256": "1eb4312ad32d5c02f15c217be9834984b6a359512139aed4b15a8d684a8181a0"
+    },
+    {
+      "file": "reference/dex-summary.json.gz",
+      "bytes": 750,
+      "sha256": "418ec42b9805b90262ef515a876cf68538167671a954f57282efee7d4745a5c0",
+      "rawSHA256": "fa11cd6559a7078613ad7e43b85e3895cb2aafa598edb1a5d4f24c36cb09f3ea"
+    },
+    {
+      "file": "reference/execution-observe.gradle.gz",
+      "bytes": 874,
+      "sha256": "893fca6a83c5ce487c8b6df3446fbaa9c16dae99be0ab16f5782d2e43b89eab3",
+      "rawSHA256": "5c9bd3086b0e4a2d5637af35b712946271e10b468ac89ba166ef0e8cfe342ddf"
+    },
+    {
+      "file": "reference/execution/attempt.json.gz",
+      "bytes": 1019,
+      "sha256": "501b0328623247f93af3b4f717e1093785b6290f92fc28b27ceea52802d58f60",
+      "rawSHA256": "df5e2b0fbbc8c170f562041af25045e25e3696fe4689a5f44e39acd7003f5ecf"
+    },
+    {
+      "file": "reference/execution/execution.json.gz",
+      "bytes": 301,
+      "sha256": "9cd4d85aece7c2dbdec14d1f4c8f20784f00724935c8d8a03bd1eec59c5437d6",
+      "rawSHA256": "2d33ce0bacee113347c2926f0797e6c9b9f5b2207f9129b470018ee6e0c65004"
+    },
+    {
+      "file": "reference/execution/gradle.log.gz",
+      "bytes": 2619,
+      "sha256": "32413994e83545b55345db98f69f981ce372b9c22afc9f3137cba0dccef351dd",
+      "rawSHA256": "f210337247416323d90831702a4d25cc940ff773a0a47cf6345a01b37212b115"
+    },
+    {
+      "file": "reference/execution/task-graph.json.gz",
+      "bytes": 3912,
+      "sha256": "43981b8f874faaa29399fed05cdf47c883e742cb3fa383c9d0ddc85fb0320cfc",
+      "rawSHA256": "8f1933dd799f382cd7015cf2752f718582a172adbd35f43a64b838fa8c6abc80"
+    },
+    {
+      "file": "reference/preflight-observe.gradle.gz",
+      "bytes": 879,
+      "sha256": "32eafb422d7dfa01faacc0a9a29c206dc272e988a9e95a42cb879840c500186c",
+      "rawSHA256": "b49acac52984f4f0541b0b8647e84e0d4fa69d2a5a1d84360e819e4b35bb01f5"
+    },
+    {
+      "file": "reference/preflight/attempt.json.gz",
+      "bytes": 1026,
+      "sha256": "12142ba85aa200db092992398c0c400d8d0f66997fe70a8b71a5073e52badde2",
+      "rawSHA256": "a389e0d72c7f4c0ff532a94085f198b0114f5fb171e2ea8f6ccfdb54d44837e9"
+    },
+    {
+      "file": "reference/preflight/execution.json.gz",
+      "bytes": 304,
+      "sha256": "a96bf27239bfe1323c7d748d1c7b80c661c35736311e8448b38415ac89f87f3c",
+      "rawSHA256": "55351addc963479f7a843c58a58573473e1aecf90288b43bed1ca71dd44f7539"
+    },
+    {
+      "file": "reference/preflight/gradle.log.gz",
+      "bytes": 1895,
+      "sha256": "a15168f79b9474ae64cea07659e2f6cf53c838f42f5864766822046500f0f9ee",
+      "rawSHA256": "ebb652ec124f879efe14f05b6379aa40d07473f23c71997db2240056aa10addb"
+    },
+    {
+      "file": "reference/preflight/task-graph.json.gz",
+      "bytes": 3913,
+      "sha256": "3166019cb554e3a946d5658dbdba1defc74f9099fbe1d13ef8bcd4fc15cff1ae",
+      "rawSHA256": "a53c26655535c4b1fe4fcf8a9691c4afc5527b54a43d0ea20b1d1dea9098a392"
+    },
+    {
+      "file": "reference/project/app/build.gradle.gz",
+      "bytes": 728,
+      "sha256": "fd03b5fc79a4cceb86673311f772491c8084a58b466860750319ffc85dc5e651",
+      "rawSHA256": "309cd2cd4c27ae257348912d0807a94db932b774f14ae9d68df537b584c85a0e"
+    },
+    {
+      "file": "reference/project/app/src/debug/res/values/strings.xml.gz",
+      "bytes": 136,
+      "sha256": "56891cf5d8d2605337e58c7bb5f9c17b06e61d1e5b0a009b1c0dfad8b0d4cd81",
+      "rawSHA256": "42ed96eb49bc03e7415ba24aa63a782baf0c117a0785e029ffc26c00b88dd38e"
+    },
+    {
+      "file": "reference/project/app/src/debug/res/xml/bench_backup_rules.xml.gz",
+      "bytes": 166,
+      "sha256": "89f2e23bb53d23b43d3325c0a66119d5069b45e8645653f8df63cf8de9c6ef25",
+      "rawSHA256": "8fa2edde135d5a79762cc85c96873f8e828bdb8f26cc72c6ea2a42ea494ae10a"
+    },
+    {
+      "file": "reference/project/app/src/debug/res/xml/bench_data_extraction_rules.xml.gz",
+      "bytes": 203,
+      "sha256": "dc97dbf87126cda7d47d63095119577a02f55dea7b980f729499d7ffe2d5228c",
+      "rawSHA256": "cc2ec2bd2d75ba1bec7760da88a683d7284ab1220dd9b937a23fa78a276d08eb"
+    },
+    {
+      "file": "reference/project/app/src/debug/res/xml/config.xml.gz",
+      "bytes": 165,
+      "sha256": "f22e65ca6729e34945994a16f5a547158ffbfca4b7fe9534c1c9f679ea13c3b0",
+      "rawSHA256": "250ced4fcb53ca7053b22e2b121565a3733e8ffef2dbd3284bce1d7305b4fb9b"
+    },
+    {
+      "file": "reference/project/app/src/main/AndroidManifest.xml.gz",
+      "bytes": 767,
+      "sha256": "23be56b470b87107274e024ab12e8511f23c29c4a4d33bf96e1b4ab16ef4937c",
+      "rawSHA256": "3d9786c0d32b3488c2405a9861ee5161d9795bde82e0ba525f000087ed9ffe62"
+    },
+    {
+      "file": "reference/project/app/src/main/assets/capacitor.config.json.gz",
+      "bytes": 288,
+      "sha256": "013a65cc8801d2763269744361f06fca84bac3cf3ac2869fc6b7742f6bdeba4d",
+      "rawSHA256": "e04ed37fb2d88e79da7e89854639390f0724d6bc3f8e8bbbd2f350b23faf3bbe"
+    },
+    {
+      "file": "reference/project/app/src/main/assets/capacitor.plugins.json.gz",
+      "bytes": 159,
+      "sha256": "4fd9b704622895d1c53dec5f076412a544e11be42f218073455899ec90ccc331",
+      "rawSHA256": "0ddc9f6e7a00eb060efa04b2da1974ae7794edd4a61a85609bc2da6e006b6e7e"
+    },
+    {
+      "file": "reference/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchActivity.java.gz",
+      "bytes": 1016,
+      "sha256": "74b1153c097cc7099b0b9f15297a18c419df155e0fd98e67de3d8834a16ef8f6",
+      "rawSHA256": "1d18818359f3a485e65a2a1ae403dac63e3f371b151514b78c802ac80e9792ae"
+    },
+    {
+      "file": "reference/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchChromeClient.java.gz",
+      "bytes": 451,
+      "sha256": "2bc75fb7901f8a0dfe9edd37f7cc41ba5b57545e13bd73a0e60997f988b96983",
+      "rawSHA256": "cc735742b2dcad197361f595bfe142c7dec5c56d2bcd14be8586345da3bd70d5"
+    },
+    {
+      "file": "reference/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchGuardPlugin.java.gz",
+      "bytes": 767,
+      "sha256": "f7f3f07d9a01a12d13a77e9e64be48bb1d0f33abb36630c41e26819610326992",
+      "rawSHA256": "e10477010309e96c4b7e63b414c05becd314862229eddec83a22f6ce6f9d0afd"
+    },
+    {
+      "file": "reference/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchLockedWebViewPlugin.java.gz",
+      "bytes": 312,
+      "sha256": "10edaa0eb096e43fbc4c28bc06cc502ee395bea393e2202b555916fc97456ade",
+      "rawSHA256": "e665c331052a42091c17414f5ad5368890335d845bd0d77e055391093cb8367b"
+    },
+    {
+      "file": "reference/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchUrlPolicy.java.gz",
+      "bytes": 691,
+      "sha256": "dce0bb55589611b472f884a2b79c45e695edd30e6700968a3dfdda552e5382e1",
+      "rawSHA256": "99f1d1489624357c1a7412892d5fbff02f9194c6ec38a1f1d513f5ce13cf0362"
+    },
+    {
+      "file": "reference/project/app/src/main/java/com/suntrail/threejs/benchmark/BenchWebViewClient.java.gz",
+      "bytes": 972,
+      "sha256": "3f8051695f1d1448173b66094b1eeb4882824d5907de827402a70cedd5f63057",
+      "rawSHA256": "01df4eb69956600d7862d670b5596feceed998b9cd2888bdda7e7f72b267d85e"
+    },
+    {
+      "file": "reference/project/build.gradle.gz",
+      "bytes": 307,
+      "sha256": "82c6d094aec75c7c309757e9ecd5d039459432d83945603d07d9687221960b57",
+      "rawSHA256": "2db6f23e9d87c30d2ba678d2f9e146d81cacb822cd490bab1a5ad42a13a5894f"
+    },
+    {
+      "file": "reference/project/gradle.properties.gz",
+      "bytes": 154,
+      "sha256": "4628828866b71e0a87b917ae988ccd806f59d95f2912e194e9658ff8f8302127",
+      "rawSHA256": "c1da42645cb3151c102ae1a26205b954ab0d4d514b158665e8a49c7412423ac9"
+    },
+    {
+      "file": "reference/project/local.properties.gz",
+      "bytes": 70,
+      "sha256": "74bab17ecd2f667171a9f46884d8be16092cca6efab0b9a7f760f5d4f8236ade",
+      "rawSHA256": "b21fb8fb50915fb69a61a7c53556bd2e2f315789a0b998c2cf9f6648897ddb23"
+    },
+    {
+      "file": "reference/project/settings.gradle.gz",
+      "bytes": 658,
+      "sha256": "6e18af175354f14ef43351b4d6ddb9cba0f9769fa62d804d16625a58ad0888dc",
+      "rawSHA256": "178e6b37571b7c263d312cb2df08b3a08a40d308b336a37eb970602955f1f3d1"
+    },
+    {
+      "file": "reference/reviewed-graph.json.gz",
+      "bytes": 1349,
+      "sha256": "520b14a2557a06fcd4fcd4009edf7d4d7559ec41d2b142436393f4c444301cec",
+      "rawSHA256": "ebb3ee67a11781b565a16f03f81f3246627e0c09985396785163409c402a7f28"
+    },
+    {
+      "file": "reference/signature.txt.gz",
+      "bytes": 461,
+      "sha256": "4073da7f5f8eda46a541849a9db6504f8cf4c30859bb773598247511fd997b1e",
+      "rawSHA256": "6a628391ca035d2982a60e1a536e36d9a6555335bbcf3c192825f45db9cd789b"
+    },
+    {
+      "file": "review.json.gz",
+      "bytes": 45226,
+      "sha256": "79522c724c1e3bb3998e3ce4da77380578ea48a76dc8fb7e9611c999e32cb960",
+      "rawSHA256": "4e4566218388cf6dadf3db434a1651463ba8e1e505055179cd51f11fb02e994a"
+    },
+    {
+      "file": "run_apk.py.gz",
+      "bytes": 1680,
+      "sha256": "7070c210bbb0898299e08282d06a438e04de466c371374718afe595c4027d51d",
+      "rawSHA256": "72aa482dd32845818770fcc0e7cc460691783bdb81161acd107cfbe2bf5d8fde"
+    },
+    {
+      "file": "seal_graph.py.gz",
+      "bytes": 1121,
+      "sha256": "a00e85cc182e7991ac884f6f7d9554e2dc59b49c85ad42cedb936548a2fc81e0",
+      "rawSHA256": "2ba7539009a93b6d604668b4abf6058bb8093878127b714e535a25d8efb8227e"
+    },
+    {
+      "file": "signing/bench-debug.der.gz",
+      "bytes": 758,
+      "sha256": "15d3c604a8624e71ee30e6b828c2c4dc9224bc97ab6baf0de072dd4f686226f9",
+      "rawSHA256": "2a12fd11569c8cc82aa029a4492aa1ee49a06e6a6caca041507a8e1f9680dc29"
+    },
+    {
+      "file": "signing/identity.json.gz",
+      "bytes": 320,
+      "sha256": "369f6a45dd9826fd1797a6c7dc654c8ed784b88216c2eb3fc2297700fe747b98",
+      "rawSHA256": "a6628c9a97f59e67f3dcdcd615a9270a1b8ba52e7cd27ce17260def36863d511"
+    },
+    {
+      "file": "source-copy.json.gz",
+      "bytes": 3627,
+      "sha256": "37c73c9abfcd3f787b3b8ceaf129346bf33469220c504062c75b3b0dec2e1be2",
+      "rawSHA256": "bd9e1d86b77bab0211ee908050f60bbd9afddc340ce3a2d3825fbfe91ffe9a8c"
+    },
+    {
+      "file": "source-quality-fixed.json.gz",
+      "bytes": 743,
+      "sha256": "d20f4ea0b3f22c97dab1a4739da61a135d636fb3e01986e623f0b5669877dcf0",
+      "rawSHA256": "dfebc7845b29022d5522742e939d6e321b985538e716d0232b7a9f376ac5337e"
+    },
+    {
+      "file": "source-quality-initial.json.gz",
+      "bytes": 745,
+      "sha256": "822cc68fceeb906552c7f9b8406a4daade4a578db2f3def78c5c4e71d614087a",
+      "rawSHA256": "c78bf3ad017a6416de7fd568729c2ec72ed2f31c62949e8a00be2ca5b04ac89c"
+    },
+    {
+      "file": "summary.json.gz",
+      "bytes": 717,
+      "sha256": "49f1d9d325b0fc99f7037a5cb230e2855a188c6c9753a8bfa0362d0fd68fd34c",
+      "rawSHA256": "194a059dd9fd0b0d1fe5df06bc43af4cb5e6c1d2b5de674c9f5f3d8e314a7e6c"
+    },
+    {
+      "file": "test-controls.mjs.gz",
+      "bytes": 1033,
+      "sha256": "cb70036739183b684c2a2f4030a694798bf02de38a4d3446a099ee0ee057be2e",
+      "rawSHA256": "101f70cf203d6fa3bb860667121450ac4d3b969a4c8ff361043937e91f0e5a76"
+    },
+    {
+      "file": "test_fixed.mjs.gz",
+      "bytes": 4134,
+      "sha256": "c240332e036f9669c27bf133332e7effdfc7cce7fe6724cd85698d6ea407a8f8",
+      "rawSHA256": "5766baf0a7c3393af654368678435083357aff9f161d4656f2b77af9fbcd7aee"
+    },
+    {
+      "file": "test_origin.mjs.gz",
+      "bytes": 4086,
+      "sha256": "1d0f630678ddde8ef595a8f2a4ce6a1daf963ae1b5cf34a08a4393139e4465d5",
+      "rawSHA256": "9a911a36c29c0eefd20d99bfef007d1b4041e206da00fdea45027d54b5b34df0"
+    },
+    {
+      "file": "typecheck_fixed.mjs.gz",
+      "bytes": 1355,
+      "sha256": "a6321b4b6293b808c3554b13ea9f82d0863d331e91ca3aebbf40d1c627e3df76",
+      "rawSHA256": "acb7ec40f723467e3fa517e4ed9724137531cf700079d70dc74ca5ececa36725"
+    },
+    {
+      "file": "web-quality.json.gz",
+      "bytes": 8500,
+      "sha256": "c290ad9b7d75f21aa586897e6213b623725cb1f1164862e43b9efdfcda992a45",
+      "rawSHA256": "655aeaaaca6b7fb229b1626d962c9ced69130276d0e8f359aafc91b574961596"
+    }
+  ],
+  "allPayloadsGzipToPreserveExactBytes": true,
+  "noAPKOrPackCopy": true
+}
