@@ -1210,6 +1210,22 @@ inconnus. Suite locale : conducteur de collecte Banc avec ancres et durée de tr
 compatibles 60 s, avant admission et calibration indépendante. Voir
 [l'analyseur et ses limites](NORMALES_ANALYSE_TRACE_60S_BANC_LOCAL_2026-10-21.md).
 
+## 21 octobre — conducteur Banc/60 s vérifié en simulation
+
+Le conducteur injecté relie identité, huit ancres sur une horloge hôte, fenêtre
+de 60 s, fin de trace et analyse hors ligne. Budget partagé de 100 s dont 3 s
+réservées au seul nettoyage détenu ; lecture d'ancre complète limitée à 250 ms.
+21 tests passent, incluant vrai adaptateur fichiers Python sur données/CSV
+synthétiques, perte d'accusé, délais, dérives, disque plein et double erreur.
+Un passage complet et quatre refus sont conservés. Anciennes sources intactes.
+
+Aucun transport natif ni accès téléphone ; seules les simulations sont acceptées.
+Le brouillon FrameTimeline/process stats de 70 s n'est pas exécuté. Les adaptateurs
+Banc réels (contexte, horloge, rendu 60 s et propriété/transfert de trace) restent
+à raccorder puis tester en navigateur appartenant au banc. Attribution et bornes
+physiques, calibration, PSS et bénéfice candidat restent inconnus. Voir
+[le conducteur et ses limites](NORMALES_CONDUCTEUR_BANC_60S_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
