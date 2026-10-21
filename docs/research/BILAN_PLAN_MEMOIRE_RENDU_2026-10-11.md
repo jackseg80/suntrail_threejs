@@ -1226,6 +1226,22 @@ Banc réels (contexte, horloge, rendu 60 s et propriété/transfert de trace) re
 physiques, calibration, PSS et bénéfice candidat restent inconnus. Voir
 [le conducteur et ses limites](NORMALES_CONDUCTEUR_BANC_60S_LOCAL_2026-10-21.md).
 
+## 21 octobre — adaptateurs navigateur et vraie fenêtre de 60 s
+
+13 tests déterministes et un passage réel dans Chromium passent sur les quatre
+tuiles du banc existant, sans reconstruction : 3 601 dessins soumis pendant
+60 000 ms prescrites, callback de fin observé 2,3 ms après, deux images exactes
+hors fenêtre. Ressources/caméra et compteur renderer cohérents. Rechargement :
+lecteur refusé sans nouvelle requête ou rebinding ; texte exact non capturé.
+Aucun appel extérieur ou erreur de page/fermeture observé.
+
+Aucun accès A53, APK ou code produit. Les adaptateurs appartiennent au navigateur
+de test et ne sont pas encore intégrés au conducteur, qui reste en simulation.
+Aucune trace FrameTimeline/BOOT ou qualification de présentation native ; SwiftShader
+ne classe pas le candidat. Suite locale : mode navigateur explicite du conducteur,
+puis trace détenue et contrôles. Horloges physiques, calibration et PSS restent
+ouverts. Voir les [adaptateurs vérifiés](NORMALES_ADAPTATEURS_NAVIGATEUR_60S_LOCAL_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
