@@ -1044,6 +1044,18 @@ utilisé. Suite : lecture des caches A53 avant mutation, puis contrôle fonction
 référence/candidat/référence après accord distinct. Reprise native et vitesse
 restent non qualifiées. Voir la [reprise du banc](NORMALES_REPRISE_BANC_LOCAL_2026-10-21.md).
 
+### 21 octobre — reprise référence/candidat/référence validée sur A53
+
+Après lecture des caches connus, les trois mises à jour/lancements autorisés
+passent sans reset ni suppression. L'empreinte des caches et les images GPU
+restent exactement identiques ; les captures Android montrent le terrain.
+Le candidat RG affiche une estimation applicative de textures de tuiles de7Mio
+contre9Mio pour la référence, sans preuve de PSS réel ou de gain de vitesse.
+La référence corrigée est remise, autres identités SunTrail préservées. Suite
+locale : protocole du coût de contrôle image puis mesure bornée, limite≤5ms
+maintenue. Aucun échantillon de performance ouvert dans ce lot. Voir la
+[reprise sur A53](NORMALES_REPRISE_BANC_A53_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
