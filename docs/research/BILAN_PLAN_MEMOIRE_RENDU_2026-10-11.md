@@ -1087,6 +1087,17 @@ installation, avant la comparaison alternée du candidat. Coût natif de capture
 coût de l'observateur sur le rendu Android, fluidité et mémoire totale restent
 ouverts. Voir le [collecteur préparé](NORMALES_COLLECTEUR_ANDROID_LOCAL_2026-10-21.md).
 
+## 21 octobre — pilote A53 arrêté avant les mesures
+
+Le pilote de méthode autorisé sur la référence existante s'est arrêté en
+environ 1,81 seconde : SunTrail Banc n'a pas été confirmé au premier plan.
+Aucune redirection, connexion de mesure, lecture de cache, capture de pixels
+ou fenêtre de dessin ouverte ; aucun réessai ou lecture après refus.
+APK, réglages et sources inchangés. Ce refus de disponibilité ne renseigne
+pas la vitesse du candidat. Reprise après affichage de SunTrail Banc sur
+« Terrain de test prêt » et confirmation d'un nouvel essai court. Voir le
+[compte rendu A53](NORMALES_PILOTE_METHODE_A53_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
