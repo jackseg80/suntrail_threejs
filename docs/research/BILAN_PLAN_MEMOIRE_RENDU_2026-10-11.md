@@ -1098,6 +1098,20 @@ pas la vitesse du candidat. Reprise après affichage de SunTrail Banc sur
 « Terrain de test prêt » et confirmation d'un nouvel essai court. Voir le
 [compte rendu A53](NORMALES_PILOTE_METHODE_A53_2026-10-21.md).
 
+## 21 octobre — Banc prêt, capture différée A53 refusée
+
+Après confirmation du propriétaire, une lecture d'activités reconnaît Banc
+au premier plan. Reprise du même pilote autorisé, avec nouvel identifiant,
+sans modifier le collecteur ni rejouer la tentative close. Quatre tuiles et
+quatre maillages natifs sont confirmés ; le cache initial connu est admis.
+
+Le premier contrôle d'image dépasse le budget : 29,8 ms de travail actif pour
+5 ms admises. Arrêt avant sondage de clôture, copie/hachage final ou fenêtre de
+rendu ; redirection détenue supprimée, aucun réessai ou lecture après refus.
+Ce résultat concerne le contrôle de mesure et ne classe pas les moteurs.
+Suite locale : revoir le contrôle d'image avant un nouvel essai natif. Voir le
+[refus de capture A53](NORMALES_CAPTURE_DIFFEREE_A53_REFUS_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
