@@ -1126,6 +1126,22 @@ changement produit. Seul l'observateur de capture diffère. La méthode native,
 la fluidité du candidat et la mémoire totale restent ouvertes. Voir la
 [préparation avec attente préalable](NORMALES_ATTENTE_AVANT_CAPTURE_LOCAL_2026-10-21.md).
 
+## 21 octobre — attente préalable native refusée, revue du protocole
+
+Le pilote à deux attentes GPU est clos : capture active 12,8 ms pour 5 ms,
+instantané d'état à 1,4 ms. Arrêt avant tout sondage de la seconde clôture et
+toute fenêtre de dessin,
+connexion fermée/redirection supprimée, aucun réessai ou lecture après refus.
+Même PID que précédemment ; pas de comparaison froide ni gain 29,8 → 12,8 déduit.
+
+La revue distingue le plafond historique de 5 ms des métadonnées de celui ajouté
+à la copie complète de l'image dans le banc. Les deux refus d'image restent
+négatifs et ne classent pas les moteurs. Suite locale : préparer un contrat
+distinct séparant validation visuelle et fenêtre de mesure, avec coûts publiés,
+stabilisation/calibration et garde de métadonnées à 5 ms conservée. Aucun nouveau contrat
+ou essai Android admis ici. Voir le
+[résultat et la revue des limites](NORMALES_ATTENTE_AVANT_CAPTURE_A53_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
