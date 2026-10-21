@@ -1056,6 +1056,23 @@ locale : protocole du coût de contrôle image puis mesure bornée, limite≤5ms
 maintenue. Aucun échantillon de performance ouvert dans ce lot. Voir la
 [reprise sur A53](NORMALES_REPRISE_BANC_A53_2026-10-21.md).
 
+## 21 octobre — méthode de mesure et contrôle d'image différé
+
+Préparation locale uniquement, après la reprise native fonctionnelle validée.
+L'observateur mesure la soumission des appels de rendu et leur cadence JavaScript,
+sans prétendre mesurer les présentations écran ou le temps GPU. La copie d'image
+synchrone a dépassé 5 ms ; ses refus sont conservés. La lecture WebGL2 différée
+finale conserve exactement les pixels et passe un budget actif cumulé de 5 ms,
+allocation et libération comprises, dans les neuf contrôles locaux finaux.
+
+Les 22 contrôles propres aux observateurs et trois passages locaux référence →
+candidat → référence passent. Les coûts Chromium logiciel ne classent pas les
+variantes sur A53. Aucun téléphone, nouvel APK ou changement produit ; Three.js
+reste retenu. Prochaine étape locale : raccorder le transport et le délai global
+Android, puis proposer un pilote de méthode sur la référence déjà installée,
+avant toute comparaison de performance. Voir la
+[préparation de mesure](NORMALES_PREPARATION_MESURE_FLUIDITE_2026-10-21.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
