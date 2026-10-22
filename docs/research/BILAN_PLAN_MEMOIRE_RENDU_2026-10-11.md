@@ -1363,6 +1363,20 @@ non autorisé, le conducteur n'a pas été exécuté. Suite : accord puis essai 
 de disponibilité/coût, sans le confondre avec un pont complet ou un gain moteur.
 Voir [NORMALES_LECTEUR_NATIF_HORLOGES_PREPARE_2026-10-22.md](NORMALES_LECTEUR_NATIF_HORLOGES_PREPARE_2026-10-22.md).
 
+## Lecteur natif d'horloges réussi sur A53, 22 octobre 2026
+
+Après accord explicite, l'essai unique acquiert les deux triplets attendus,
+vérifie nonce/boot/UID et empreinte DEX avant/après. Les fichiers temporaires
+sont conservés ; aucun APK, réglage ou lancement/arrêt/dessin SunTrail. Le passage
+dure 2,593 s, dont 1,745 s pour l'appel lecteur complet. Ce coût refuse son usage
+tel quel sous le plafond de 250 ms des ancres ; la disponibilité seule est acquise.
+Les deux compteurs diffèrent d'environ 8,9 jours. Les enveloppes internes de
+9,346/1,384 µs ne qualifient pas une précision physique ni le domaine Samsung.
+Suite locale : préparer un lecteur démarré une seule fois hors fenêtre, puis
+qualifier les échanges, domaines et précisions avant calibration. Aucun FPS ou
+gain candidat ajouté. Voir
+[NORMALES_LECTEUR_NATIF_HORLOGES_A53_2026-10-22.md](NORMALES_LECTEUR_NATIF_HORLOGES_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
