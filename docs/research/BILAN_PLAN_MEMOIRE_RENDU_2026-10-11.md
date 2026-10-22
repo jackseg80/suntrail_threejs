@@ -1389,6 +1389,17 @@ nouveau coût A53, qualification physique ou gain candidat. Suite locale :
 assembler et vérifier le futur pilote natif avant un accord pour ce nouveau DEX.
 Voir [NORMALES_LECTEUR_PERSISTANT_HORLOGES_LOCAL_2026-10-22.md](NORMALES_LECTEUR_PERSISTANT_HORLOGES_LOCAL_2026-10-22.md).
 
+## Pilote A53 du lecteur persistant préparé, 22 octobre 2026
+
+Le conducteur est assemblé sans modifier le lecteur : un démarrage hors demandes,
+deux demandes complètes limitées à 250 ms, arrêt acquitté puis boot/empreinte finaux,
+budget partagé 60 s et aucun réessai. Quatorze nouveaux tests locaux passent ;
+les 36 cas précédents sont réutilisés après empreintes identiques. Aucun ADB réel
+ou téléphone contacté. Le plan reste non autorisé ; suite : accord spécifique
+pour le nouveau DEX de 8 132 octets et ce pilote unique. Aucun coût natif, précision
+physique, FPS ou gain candidat ajouté. Voir
+[NORMALES_PILOTE_LECTEUR_PERSISTANT_PREPARE_2026-10-22.md](NORMALES_PILOTE_LECTEUR_PERSISTANT_PREPARE_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
