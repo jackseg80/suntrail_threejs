@@ -1400,6 +1400,19 @@ pour le nouveau DEX de 8 132 octets et ce pilote unique. Aucun coût natif, pré
 physique, FPS ou gain candidat ajouté. Voir
 [NORMALES_PILOTE_LECTEUR_PERSISTANT_PREPARE_2026-10-22.md](NORMALES_PILOTE_LECTEUR_PERSISTANT_PREPARE_2026-10-22.md).
 
+## Pilote du lecteur persistant réussi sur A53, 22 octobre 2026
+
+L'essai unique autorisé réussit : démarrage 630,0363 ms hors demandes, deux
+demandes complètes de 3,1074 et 2,3119 ms sous 250 ms, arrêt acquitté et enfant
+ADB sorti à 0 sans erreur ni sortie supplémentaire. Global 2 406,3136 ms,
+boot/nonce/PID déclaré et empreinte DEX finaux vérifiés. Fichier temporaire
+conservé, aucun APK/réglage/lancement/arrêt/dessin SunTrail. Le budget de demande
+passe dans ce pilote ; ni précision physique, ni stabilité longue ou neutralité
+ne sont admises. Suite locale : raccorder le flux au collecteur d'ancres avec
+identités et domaines explicites avant pont/60 s/calibration. Aucun FPS/PSS/gain
+candidat ajouté. Voir
+[NORMALES_PILOTE_LECTEUR_PERSISTANT_A53_2026-10-22.md](NORMALES_PILOTE_LECTEUR_PERSISTANT_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
