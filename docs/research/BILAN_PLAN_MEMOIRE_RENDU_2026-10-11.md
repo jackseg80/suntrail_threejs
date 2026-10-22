@@ -1326,6 +1326,17 @@ essai natif de cette proposition et acceptation explicite encore requise.
 Anciens refus intacts, progression/calibration/A-B non admis. Voir
 [NORMALES_DIAGNOSTIC_METADONNEES_A53_2026-10-22.md](NORMALES_DIAGNOSTIC_METADONNEES_A53_2026-10-22.md).
 
+## Pilote30dessins accepté réussi, 22 octobre 2026
+
+Après acceptation explicite du contrat séparé :30dessins/compteur+30, images exactes
+avant/après, historique Android8→32soit24nouveaux instants sur la couche ciblée.
+Session5801,9313ms, ressources/caméra/fenêtres inchangées, APK identique avant/après,
+nettoyage sans erreur. Le signal de présentation progresse ; cela ne signifie
+ni24dessins présentés sur30ni6images perdues, aucun FPS/gain admis. Anciens refus
+préservés, aucun APK/reset/réglage. Horloges, coût/indépendance/continuité60s et
+calibration restent à qualifier avant A/B. Voir
+[NORMALES_PRESENTATION_30_DESSINS_REUSSIE_A53_2026-10-22.md](NORMALES_PRESENTATION_30_DESSINS_REUSSIE_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
