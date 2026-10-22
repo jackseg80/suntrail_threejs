@@ -1425,6 +1425,19 @@ locale : transport persistant vers l'adaptateur navigateur CDP, avec reçus Node
 conservés séparément et enveloppe Python, avant qualification native/calibration.
 Voir [NORMALES_COLLECTEUR_FLUX_HORLOGES_LOCAL_2026-10-22.md](NORMALES_COLLECTEUR_FLUX_HORLOGES_LOCAL_2026-10-22.md).
 
+## Transport navigateur raccordé localement, 22 octobre 2026
+
+Le collecteur Python pilote maintenant un vrai Chromium local via un processus
+Node persistant. Quinze tests passent et un essai de 60 secondes fournit huit
+ancres, 3 601 soumissions, des images identiques et des fermetures confirmées.
+Les reçus Node complets sont conservés séparément ; toutes les enveloppes restent
+sur l'horloge Python. Le lecteur JVM est réel mais ses horloges natives sont
+simulées : aucune performance A53, précision physique ou calibration n'est admise.
+Suite locale : préparer l'adaptateur du document Android de Banc, dont l'URL HTTPS
+est volontairement interdite par l'adaptateur local actuel. Aucun téléphone ni
+code produit modifié. Voir
+[NORMALES_TRANSPORT_NAVIGATEUR_HORLOGES_LOCAL_2026-10-22.md](NORMALES_TRANSPORT_NAVIGATEUR_HORLOGES_LOCAL_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
