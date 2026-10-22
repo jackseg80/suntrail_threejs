@@ -1350,6 +1350,19 @@ bornée des deux horloges, puis qualifier ce pont avant calibration. Aucun accè
 téléphone dans ce lot. Voir
 [NORMALES_DOMAINES_HORLOGES_PRESENTATION_LOCAL_2026-10-22.md](NORMALES_DOMAINES_HORLOGES_PRESENTATION_LOCAL_2026-10-22.md).
 
+## Lecteur natif des deux horloges prêt localement, 22 octobre 2026
+
+Un lecteur DEX séparé de 4 772 octets est compilé hors ligne avec les outils
+existants, sans reconstruire SunTrail. Huit cas JVM, sept tests de décodage et
+deux tests d'autorisation passent. Il prépare deux triplets BOOT/MONO/BOOT ;
+aucune exécution Android, acquisition physique ou calibration n'est admise.
+Le pilote proposé exige un accord spécifique pour copier ce seul fichier dans
+un dossier neuf temporaire sur l'A53, puis l'exécuter une fois et le conserver.
+Aucun APK, réglage, lancement/arrêt ou dessin SunTrail n'est prévu. Le plan reste
+non autorisé, le conducteur n'a pas été exécuté. Suite : accord puis essai unique
+de disponibilité/coût, sans le confondre avec un pont complet ou un gain moteur.
+Voir [NORMALES_LECTEUR_NATIF_HORLOGES_PREPARE_2026-10-22.md](NORMALES_LECTEUR_NATIF_HORLOGES_PREPARE_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
