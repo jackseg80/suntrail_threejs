@@ -1,0 +1,110 @@
+{
+  "files": [
+    {
+      "file": "HANDOFF.md.gz",
+      "bytes": 1043,
+      "sha256": "1946a7387455881f744339e6acf17bcc8e8ee3ad67003369d7a24f13fdb6975b",
+      "rawSHA256": "445c86dd9e2be32f9841913460f26581fa6c589ce944cfc5888552c435eb30c5"
+    },
+    {
+      "file": "domain_bridge.py.gz",
+      "bytes": 1771,
+      "sha256": "0880e8af8a61adce5d59856f1b635d8f3d987125b722902133f4d9e459d92bb8",
+      "rawSHA256": "49f15d3694ab9cd2b9961c83aea66998baf21962ca2b393ad9704803cad52f6f"
+    },
+    {
+      "file": "finish.before-format.mjs.txt.gz",
+      "bytes": 1913,
+      "sha256": "1d601aa4e944a8c88f511415cd338b9c321bf577fa2de5b329c8eab254534a65",
+      "rawSHA256": "5d7a0df3a42fdd20d3a635d7b2327dfdc37e5ba8b3c9d98331e59cd9058a938b"
+    },
+    {
+      "file": "finish.mjs.gz",
+      "bytes": 2052,
+      "sha256": "bb461fbef3d0adcb70a092ad0e79ac78472765ffa76291601e046cb5642b09a9",
+      "rawSHA256": "9a7c1c500ba804ede52f8521f5d228a9d1bab88a2ec8e5e48bfdcca1525cee4a"
+    },
+    {
+      "file": "local-initial-refusal.json.gz",
+      "bytes": 241,
+      "sha256": "11b4cfcf6d2671b6daa0183e7e9c9a7fcf8b1f9e6c99344312a445e888936c59",
+      "rawSHA256": "5cfb176f8878c950f446f69d381e2d4aff18968fb15c162d5de322e671cf6d92"
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "bytes": 9309,
+      "sha256": "ef9e3d72956ecd7c64c4ae43f9c56eb6b455fbce548d2b0f0bed785d097b6686",
+      "rawSHA256": "2f930b9c2521823b9026d922c94710c7fa5810652a60fe7304ca48aa27746151"
+    },
+    {
+      "file": "review.json.gz",
+      "bytes": 457,
+      "sha256": "35d50833d0305372efa45bec3ae1f9d44f4fc097e29c7354c9bc963548ecc022",
+      "rawSHA256": "325ade8843aaea31abd0b3bf33fc890747d784943304a34b44d0925ae794d9e6"
+    },
+    {
+      "file": "style-quality.json.gz",
+      "bytes": 82,
+      "sha256": "974d438d99c5dd9a2acba82c80e465e42b7ed037392f6eebdbf2fbd75d5b5dc2",
+      "rawSHA256": "180644fb1fbc4854f80ed45dd370e6c8559a9113c352fb242aca7cf0bd6db6d5"
+    },
+    {
+      "file": "synthetic-integration.json.gz",
+      "bytes": 833,
+      "sha256": "863b3dd769a38d8618cf31b16483ded22dfa32faae86a60af9bb7fd252dd7210",
+      "rawSHA256": "9bfac5518afacf4849685d52421f25427c52af97a6985d72670426488642e7d8"
+    },
+    {
+      "file": "test_domain_bridge.py.gz",
+      "bytes": 1531,
+      "sha256": "ee70fb5ea7ab2012ec8f68adb163a82f8875a58c4de152f395ac0d1ac23decfa",
+      "rawSHA256": "1bfb085f7d94e5a59022d12fa67f23a4a255d83d62d7937b2e545bfd0eb5f8f9"
+    },
+    {
+      "file": "tests-final.log.gz",
+      "bytes": 378,
+      "sha256": "9f1022d865dfc6919ee8361ffec5a87046489825fb47a71e906c8f4cb7734ac2",
+      "rawSHA256": "156053710dafb93ec6c1cc6582ca82d2bb862509adee7473717292a5ff6d83f1"
+    },
+    {
+      "file": "verification-final/pilot-clock-audit.json.gz",
+      "bytes": 399,
+      "sha256": "f9d953106bcecd3f7d119fd5ad732aa5479df7a757b9b723f226435ce2c341e6",
+      "rawSHA256": "4630940feeebcb67103e5711136a32e61f3d46cd605f1c0ed8589bbb57e35e44"
+    },
+    {
+      "file": "verification-final/quality.json.gz",
+      "bytes": 820,
+      "sha256": "edfcd668c8f0f5035ba3b54c40c0a24fc58d7719bf322c72b46d506d29709c7f",
+      "rawSHA256": "e65cc4b6e60755b5f505d7210aa44e86250cf58e7f462a6728418b1b63639928"
+    },
+    {
+      "file": "verification-final/synthetic-integration.json.gz",
+      "bytes": 833,
+      "sha256": "863b3dd769a38d8618cf31b16483ded22dfa32faae86a60af9bb7fd252dd7210",
+      "rawSHA256": "9bfac5518afacf4849685d52421f25427c52af97a6985d72670426488642e7d8"
+    },
+    {
+      "file": "verification-final/tests-final.log.gz",
+      "bytes": 378,
+      "sha256": "9f1022d865dfc6919ee8361ffec5a87046489825fb47a71e906c8f4cb7734ac2",
+      "rawSHA256": "156053710dafb93ec6c1cc6582ca82d2bb862509adee7473717292a5ff6d83f1"
+    },
+    {
+      "file": "verify.initial.py.txt.gz",
+      "bytes": 2011,
+      "sha256": "23147ecdf11b15e3efaf8a5486fc4c483dae4af9b45c5907f673111528f45403",
+      "rawSHA256": "3b0351ef54799401d96eaef374cfb80b04e4791fe566e1a7d4b6d96b606917b2"
+    },
+    {
+      "file": "verify.py.gz",
+      "bytes": 2030,
+      "sha256": "bcd565fe5a1fb678f0b8321508a95ce576f4cc3008724e1481e6c904812abd06",
+      "rawSHA256": "b07358ab4504090faf72de4daf63bd8f549ae3f147135f4eb2081690a86c0445"
+    }
+  ],
+  "phoneAccess": false,
+  "noAPKOrPackCopy": true,
+  "nativeAlignmentQualified": false,
+  "calibrationQualified": false
+}

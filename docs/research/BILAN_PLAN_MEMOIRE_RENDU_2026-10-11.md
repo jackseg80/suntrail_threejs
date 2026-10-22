@@ -1337,6 +1337,19 @@ préservés, aucun APK/reset/réglage. Horloges, coût/indépendance/continuité
 calibration restent à qualifier avant A/B. Voir
 [NORMALES_PRESENTATION_30_DESSINS_REUSSIE_A53_2026-10-22.md](NORMALES_PRESENTATION_30_DESSINS_REUSSIE_A53_2026-10-22.md).
 
+## Domaines des horloges de présentation, préparation locale du 22 octobre 2026
+
+Le raccordement envisagé nécessite un pont explicite : l'alignement existant
+utilise BOOTTIME via `/proc/uptime`, tandis que les fences de présentation AOSP
+utilisent MONOTONIC. Un helper séparé compose les intervalles sans modifier les
+anciens outils ; 11 tests, un oracle de 1 089 cas et l'exemple synthétique 60 s
+passent. Ce calcul reste conditionnel : aucune acquisition native du pont ni
+preuve physique Samsung n'est fournie. Le pilote 30 dessins reste réussi ;
+aucun FPS, perte ou gain candidat n'est ajouté. Suite : préparer l'acquisition
+bornée des deux horloges, puis qualifier ce pont avant calibration. Aucun accès
+téléphone dans ce lot. Voir
+[NORMALES_DOMAINES_HORLOGES_PRESENTATION_LOCAL_2026-10-22.md](NORMALES_DOMAINES_HORLOGES_PRESENTATION_LOCAL_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
