@@ -1270,6 +1270,18 @@ ou code produit modifié. Three.js reste retenu. Voir
 La suite utile est la preuve indépendante de présentation et le raccordement natif,
 avant comparaison A/B ; aucun intérêt à répéter ce même passage Web.
 
+## Lecteur de présentation Android préparé, 22 octobre 2026
+
+Le lecteur hors ligne d'historiques SurfaceFlinger est testé (six tests et trois
+refus synthétiques). Aucun nouveau passage Web, accès A53 ou APK. Deux réponses
+construites donnent trois instants distincts ; ce n'est pas une mesure téléphone.
+Le profil strict 127 lignes/16Kio, deux lectures de 250ms maximum, refuse les
+réponses vides, erreurs et changements d'identité. Aucun FPS ni continuité60s,
+horloge, lien WebGL ou indépendance physique qualifiés. La prochaine étape utile
+nécessite l'A53 : compatibilité de deux lectures ciblées sans reset ni installation,
+arrêt au premier refus. A/B toujours non admis. Voir
+[NORMALES_LECTEUR_PRESENTATION_ANDROID_LOCAL_2026-10-22.md](NORMALES_LECTEUR_PRESENTATION_ANDROID_LOCAL_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
