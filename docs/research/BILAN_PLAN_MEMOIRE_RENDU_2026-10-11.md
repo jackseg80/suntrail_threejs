@@ -1257,6 +1257,19 @@ Suite utile : trace détenue dans le navigateur, avec origine et transfert born�
 sans la confondre avec FrameTimeline Android. Aucun gain candidat déduit. Voir
 [le conducteur Web intégré](NORMALES_CONDUCTEUR_NAVIGATEUR_INTEGRE_LOCAL_2026-10-21.md).
 
+## Trace Web attribuée, 22 octobre 2026
+
+Un seul passage de référence de 60 s : 3 601 dessins soumis, images avant/après
+conformes, trace légère de 60 426 octets sans perte déclarée. Deux repères uniques
+du même contexte et même thread encadrent la fenêtre : enveloppe 60 028,5 ms,
+marges 2,3/26,2 ms. Les 24 tests passent. L'attribution de cette enveloppe est
+validée ; ni tranche exacte, calibration d'horloges, profil CPU, frames présentées,
+PSS, comparaison du candidat ou gain A53 n'en découlent. Aucun téléphone, APK
+ou code produit modifié. Three.js reste retenu. Voir
+[NORMALES_TRACE_NAVIGATEUR_60S_LOCAL_2026-10-22.md](NORMALES_TRACE_NAVIGATEUR_60S_LOCAL_2026-10-22.md).
+La suite utile est la preuve indépendante de présentation et le raccordement natif,
+avant comparaison A/B ; aucun intérêt à répéter ce même passage Web.
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
