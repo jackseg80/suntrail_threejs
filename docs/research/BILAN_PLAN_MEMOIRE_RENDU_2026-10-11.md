@@ -1303,6 +1303,18 @@ reset ou modification de réglage. Suite utile : petit pilote de progression
 pendant des dessins connus, avec identité de document et image, avant calibration
 et A/B. Lire [NORMALES_PRESENTATION_ANDROID_V2_A53_2026-10-22.md](NORMALES_PRESENTATION_ANDROID_V2_A53_2026-10-22.md).
 
+## Pilote30dessins arrêté avant rendu, 22 octobre 2026
+
+Après un refus Awake, l'utilisateur réveille le téléphone. La tentative neuve
+référence s'arrête à image-before sur la garde métadonnées5ms/horloge : zéro dessin
+ou lecturelatency ; connexion fermée et redirection supprimée. Durée exacte perdue
+par la sérialisation d'erreur, donc cause précise inconnue. Diagnostic corrigé
+localement (5tests), runtime30dessins testé7cas simulés ; aucun réessai natif ou
+plafond changé. Prochaine tentative : recueillir valeur/étape exactes du préalable,
+sans admission rétroactive ni préchauffage favorable. Progression/calibration/A-B
+non admis ; succès des deux lectures statiques précédent conservé. Voir
+[NORMALES_PRESENTATION_30_DESSINS_A53_2026-10-22.md](NORMALES_PRESENTATION_30_DESSINS_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
