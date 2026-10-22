@@ -1293,6 +1293,16 @@ il n'a pas été testé sur téléphone. Aucun FPS, continuité60s, horloge, ind
 calibration ou gain A53 qualifié. Suite : contrôle court v2 avant calibration/A-B.
 Voir [NORMALES_PRESENTATION_ANDROID_A53_2026-10-22.md](NORMALES_PRESENTATION_ANDROID_A53_2026-10-22.md).
 
+## Deux lectures v2 A53 réussies, 22 octobre 2026
+
+Le contrôle de format passe :110,5073/117,2963ms, écart711,0119ms, sous budgets.
+Deux réponses identiques,15instants terminés communs, zéro nouvel instant. Aucun
+dessin ou geste provoqué, donc aucun gain de fluidité ni progression qualifiés.
+Lecteur et ses huit tests inchangés, refus v1 préservé ; aucune installation,
+reset ou modification de réglage. Suite utile : petit pilote de progression
+pendant des dessins connus, avec identité de document et image, avant calibration
+et A/B. Lire [NORMALES_PRESENTATION_ANDROID_V2_A53_2026-10-22.md](NORMALES_PRESENTATION_ANDROID_V2_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
