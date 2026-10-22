@@ -1377,6 +1377,18 @@ qualifier les échanges, domaines et précisions avant calibration. Aucun FPS ou
 gain candidat ajouté. Voir
 [NORMALES_LECTEUR_NATIF_HORLOGES_A53_2026-10-22.md](NORMALES_LECTEUR_NATIF_HORLOGES_A53_2026-10-22.md).
 
+## Lecteur persistant préparé localement, 22 octobre 2026
+
+Un nouveau DEX de 8 132 octets conserve un processus ouvert et répond à des
+demandes numérotées, puis acquitte son arrêt. Le client sépare démarrage 10 s et
+relevés complets 250 ms. Vingt cas Java et seize tests Python passent localement,
+dont deux scénarios de vrais tuyaux JVM à horloges synthétiques et sept refus
+conservés. Une première suite bloquée en bac à sable est interrompue ; sa cause
+reste inconnue, la suite passe dans l'environnement Windows normal. Aucun ADB,
+nouveau coût A53, qualification physique ou gain candidat. Suite locale :
+assembler et vérifier le futur pilote natif avant un accord pour ce nouveau DEX.
+Voir [NORMALES_LECTEUR_PERSISTANT_HORLOGES_LOCAL_2026-10-22.md](NORMALES_LECTEUR_PERSISTANT_HORLOGES_LOCAL_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
