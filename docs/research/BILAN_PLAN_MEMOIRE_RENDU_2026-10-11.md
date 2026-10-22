@@ -1315,6 +1315,17 @@ sans admission rétroactive ni préchauffage favorable. Progression/calibration/
 non admis ; succès des deux lectures statiques précédent conservé. Voir
 [NORMALES_PRESENTATION_30_DESSINS_A53_2026-10-22.md](NORMALES_PRESENTATION_30_DESSINS_A53_2026-10-22.md).
 
+## Métadonnées12ms et proposition séparée, 22 octobre 2026
+
+Le diagnostic natif mesure snapshot12ms >5ms, refus avant copie/dessins/latency.
+Connexion et redirection propres fermées ; cause interne du coût inconnue.
+Une proposition locale change explicitement le contrat : relevé complet avant/après
+hors dessins, plafond1000ms/coût publié, garde légère toujours5ms. Identités
+complètes, images10s/30dessins5s/session60s conservées. Onze tests passent ; aucun
+essai natif de cette proposition et acceptation explicite encore requise.
+Anciens refus intacts, progression/calibration/A-B non admis. Voir
+[NORMALES_DIAGNOSTIC_METADONNEES_A53_2026-10-22.md](NORMALES_DIAGNOSTIC_METADONNEES_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
