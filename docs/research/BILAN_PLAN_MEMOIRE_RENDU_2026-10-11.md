@@ -1413,6 +1413,18 @@ identités et domaines explicites avant pont/60 s/calibration. Aucun FPS/PSS/gai
 candidat ajouté. Voir
 [NORMALES_PILOTE_LECTEUR_PERSISTANT_A53_2026-10-22.md](NORMALES_PILOTE_LECTEUR_PERSISTANT_A53_2026-10-22.md).
 
+## Collecteur de flux raccordé localement, 22 octobre 2026
+
+Le nouveau collecteur construit huit ancres sur une seule horloge Python, sans
+mélanger les bornes Node et sans fabriquer un ancien texte d'uptime. Domaine
+MONOTONIC/BOOTTIME et précision native sont explicites dans un contrat distinct ;
+les anciens outils restent intacts. Vingt-trois tests passent, dont un flux JVM
+réel avec navigateur simulé. Le calcul reste conditionnel et l'admission native
+refusée faute de preuves physiques. Aucun ADB/CDP ou téléphone contacté. Suite
+locale : transport persistant vers l'adaptateur navigateur CDP, avec reçus Node
+conservés séparément et enveloppe Python, avant qualification native/calibration.
+Voir [NORMALES_COLLECTEUR_FLUX_HORLOGES_LOCAL_2026-10-22.md](NORMALES_COLLECTEUR_FLUX_HORLOGES_LOCAL_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
