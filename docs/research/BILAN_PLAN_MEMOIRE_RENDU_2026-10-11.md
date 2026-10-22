@@ -1282,6 +1282,17 @@ nécessite l'A53 : compatibilité de deux lectures ciblées sans reset ni instal
 arrêt au premier refus. A/B toujours non admis. Voir
 [NORMALES_LECTEUR_PRESENTATION_ANDROID_LOCAL_2026-10-22.md](NORMALES_LECTEUR_PRESENTATION_ANDROID_LOCAL_2026-10-22.md).
 
+## Réponse de présentation A53 et refus v1, 22 octobre 2026
+
+Banc ouvert par l'utilisateur, processus et couche visible recoupés. Une commande
+--latency réussie en118,5997ms fournit127lignes/1516octets ; le parseur v1 refuse
+une ligne à temps souhaité nul. Arrêt : seconde lecture non lancée, aucun réessai,
+installation, reset ou réglage. Le v1 reste refusé. Un lecteur v2 distinct vérifié
+hors ligne (huit tests) retrouve15instants effectifs dans ce même historique ;
+il n'a pas été testé sur téléphone. Aucun FPS, continuité60s, horloge, indépendance,
+calibration ou gain A53 qualifié. Suite : contrôle court v2 avant calibration/A-B.
+Voir [NORMALES_PRESENTATION_ANDROID_A53_2026-10-22.md](NORMALES_PRESENTATION_ANDROID_A53_2026-10-22.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
