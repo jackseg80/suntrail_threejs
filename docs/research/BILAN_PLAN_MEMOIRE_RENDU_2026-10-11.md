@@ -1450,6 +1450,18 @@ CDP nécessaires au nouveau lecteur. Aucun pilote A53 prêt ni qualification
 native n'est revendiqué. Voir
 [NORMALES_LECTEUR_DOCUMENT_ANDROID_LOCAL_2026-10-23.md](NORMALES_LECTEUR_DOCUMENT_ANDROID_LOCAL_2026-10-23.md).
 
+## Canal CDP avec événements raccordé, 23 octobre 2026
+
+Le nouveau transport relaie les notifications de contexte et se raccorde au
+lecteur Android sans modifier l'ancien pilote. Quinze tests et deux scénarios
+sur de vrais WebSocket/Chromium locaux passent : quatre lectures, contexte reçu
+avant réponse, reload refusé sans requête supplémentaire et fermeture confirmée.
+Les indicateurs Android et les déclarations natives restent simulés ; aucun
+téléphone, code produit ou nouveau résultat de performance. Suite locale :
+assembler le lanceur avec précontrôles Android et redirection possédée avant
+de proposer un court essai A53. Voir
+[NORMALES_CANAL_CDP_EVENEMENTS_LOCAL_2026-10-23.md](NORMALES_CANAL_CDP_EVENEMENTS_LOCAL_2026-10-23.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
