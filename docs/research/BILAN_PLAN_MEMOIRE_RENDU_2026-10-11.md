@@ -1438,6 +1438,18 @@ est volontairement interdite par l'adaptateur local actuel. Aucun téléphone ni
 code produit modifié. Voir
 [NORMALES_TRANSPORT_NAVIGATEUR_HORLOGES_LOCAL_2026-10-22.md](NORMALES_TRANSPORT_NAVIGATEUR_HORLOGES_LOCAL_2026-10-22.md).
 
+## Lecteur du document Android préparé localement, 23 octobre 2026
+
+Un lecteur distinct contrôle l'URL HTTPS native, la cible CDP, le loader, le
+contexte et l'origine temporelle autour de lectures fixes sans dessin ni
+injection. Dix-sept tests et deux scénarios Chromium/CDP finaux passent ;
+Capacitor et les déclarations Android y restent simulés. Aucun téléphone,
+code produit, APK ou nouveau résultat de performance. Il reste à raccorder
+le transport natif : son ancienne interface `call/close` ignore les événements
+CDP nécessaires au nouveau lecteur. Aucun pilote A53 prêt ni qualification
+native n'est revendiqué. Voir
+[NORMALES_LECTEUR_DOCUMENT_ANDROID_LOCAL_2026-10-23.md](NORMALES_LECTEUR_DOCUMENT_ANDROID_LOCAL_2026-10-23.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
