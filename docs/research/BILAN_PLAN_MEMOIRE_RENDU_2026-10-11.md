@@ -1522,6 +1522,17 @@ Aucun téléphone, résultat candidat ou calibration dans ce lot. Suite : un ess
 natif de méthode autorisé avant pont/calibration/A-B. Voir
 [NORMALES_LANCEUR_FENETRE_ANDROID_PREPARE_2026-10-24.md](NORMALES_LANCEUR_FENETRE_ANDROID_PREPARE_2026-10-24.md).
 
+## Essai de fenêtre A53 arrêté avant mesure, 24 octobre 2026
+
+Le plan de fenêtre autorisé est lancé une seule fois après vérification de ses
+52 empreintes. Arrêt après 11 commandes de lecture, en 1 815,1399 ms : processus
+Banc non trouvé par `pidof`, alors que l'APK installé est conforme à la référence.
+Aucun dessin, lecture d'horloge document, module, socket ou forwarding créé.
+Pas de réessai ni commande téléphone supplémentaire. La validation native reste
+ouverte ; ouvrir Banc et confirmer un nouvel essai du même plan sera nécessaire.
+Les preuves locales et ce refus sont conservés. Voir
+[NORMALES_FENETRE_ANDROID_A53_2026-10-24.md](NORMALES_FENETRE_ANDROID_A53_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
