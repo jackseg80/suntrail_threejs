@@ -1546,6 +1546,20 @@ présentées, précision physique, calibration ou gain du candidat. Suite locale
 pont vers horloges Android/compositeur et coût d'observation avant A/B. Voir
 [NORMALES_FENETRE_ANDROID_A53_2026-10-24.md](NORMALES_FENETRE_ANDROID_A53_2026-10-24.md).
 
+## Lecteur et fenêtre sur horloge Node commune, 24 octobre 2026
+
+Le raccordement local passe 30 tests et une fenêtre Chromium/WebSocket/JVM réelle
+de 60 secondes : huit lectures document et quatre demandes JVM, douze ancres
+distinctes sur une même horloge Node. Lecteur acquitté/arrêté avant transfert,
+module et socket fermés. Les valeurs Android restent simulées. L'analyse
+conditionnelle conserve les timestamps et traite explicitement leur représentation
+IEEE-754/JSON ; les calculs d'intervalles antérieurs restent identiques. L'ancien
+succès A53 sans ces ancres n'est pas réinterprété. Aucun téléphone ni code produit
+modifié, aucune admission physique ou performance. Suite locale : raccordement
+des présentations et nouveau conducteur commun, sans élargir l'ancien plan natif.
+Voir
+[NORMALES_PONT_HORLOGES_FENETRE_LOCAL_2026-10-24.md](NORMALES_PONT_HORLOGES_FENETRE_LOCAL_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
