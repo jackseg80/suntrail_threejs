@@ -1485,6 +1485,19 @@ locale : fenêtre Android et raccordement aux ancres avant pont/calibration/A-B.
 Aucun test natif supplémentaire lancé. Voir
 [NORMALES_PILOTE_HORLOGE_DOCUMENT_A53_2026-10-24.md](NORMALES_PILOTE_HORLOGE_DOCUMENT_A53_2026-10-24.md).
 
+## Fenêtre Android de 60 secondes préparée localement, 24 octobre 2026
+
+La nouvelle fenêtre passe 23 tests et un essai Chromium réel de 60 secondes :
+3 601 appels de rendu retournés, compteur exact et images identiques. La garde
+légère reste sous 5 ms (maximum local ~0,2 ms) ; les relevés complets et images
+restent hors des dessins chronométrés. Android/Capacitor sont simulés : aucun
+nouveau résultat A53, frame présentée, gain candidat ou calibration. Le refus
+initial de lancement sandbox est conservé ; aucun téléchargement de navigateur.
+Suite locale : transport natif distinct et raccordement aux ancres, avec son
+propre budget global. L'ancien canal reste en lecture seule et les accords
+natifs précédents sont consommés. Aucun téléphone ni code produit modifié. Voir
+[NORMALES_FENETRE_ANDROID_60S_LOCALE_2026-10-24.md](NORMALES_FENETRE_ANDROID_60S_LOCALE_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
