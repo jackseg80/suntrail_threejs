@@ -1560,6 +1560,18 @@ des présentations et nouveau conducteur commun, sans élargir l'ancien plan nat
 Voir
 [NORMALES_PONT_HORLOGES_FENETRE_LOCAL_2026-10-24.md](NORMALES_PONT_HORLOGES_FENETRE_LOCAL_2026-10-24.md).
 
+## Collecteur de présentations raccordé localement, 24 octobre 2026
+
+Le collecteur de présentations et le modèle d’horloges sont raccordés localement :
+29 tests passent ; 243 lectures sur 60 secondes virtuelles encadrent les 7 200 instants
+synthétiques connus entre 7 197 et 7 203. Les contrôles refusent pertes d’historique,
+identités divergentes, départ/fin insuffisants et signal figé. Le décodeur v2 est inchangé.
+
+Les hypothèses FIFO/stabilité/ordre/unicité et le domaine d’horloge restent à qualifier
+physiquement. Aucun accès A53 ni FPS natif dans ce lot ; toutes les admissions de performance
+restent fermées. Prochaine étape locale : conducteur conjoint et transport natif explicite.
+Voir [le rapport](NORMALES_PRESENTATIONS_FENETRE_LOCALES_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
