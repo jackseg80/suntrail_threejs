@@ -84,7 +84,14 @@ final sont couvertes et inchangées par rapport aux essais.
 
 ## Limites et suite
 
-La prochaine étape est l'accord puis **un essai natif de méthode sur la référence**.
+Suivi du même jour : après un premier arrêt sur PID et une nouvelle demande
+humaine, le pilote A53 réussit sa fenêtre de 60 secondes, ses huit lectures et
+son nettoyage. Voir le
+[rapport natif et ses limites](NORMALES_FENETRE_ANDROID_A53_2026-10-24.md).
+Le présent rapport conserve la préparation locale et son plan inchangé.
+
+À la clôture de cette préparation, l'étape suivante était l'accord puis
+**un essai natif de méthode sur la référence**.
 Ce n'est pas encore une comparaison référence/candidat. Aucun gain A53, FPS présenté,
 temps GPU, précision physique, alignement JS/compositeur ou calibration n'est
 qualifié. Les horloges Android et les frames présentées restent à raccorder après

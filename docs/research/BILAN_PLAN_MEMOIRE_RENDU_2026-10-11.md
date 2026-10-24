@@ -1533,6 +1533,19 @@ ouverte ; ouvrir Banc et confirmer un nouvel essai du même plan sera nécessair
 Les preuves locales et ce refus sont conservés. Voir
 [NORMALES_FENETRE_ANDROID_A53_2026-10-24.md](NORMALES_FENETRE_ANDROID_A53_2026-10-24.md).
 
+## Fenêtre de référence réussie sur A53, 24 octobre 2026
+
+Après ouverture humaine de Banc et nouvel accord explicite, le même plan réussit
+sur l'A53 : fenêtre de 60 secondes, 7 184 appels de rendu et incréments exacts,
+huit lectures sous 250 ms, image native identique et identité/boot stables.
+Global 64 165,7889 ms ; garde maximale ~1,8 ms sous 5 ms. Module retiré, socket
+fermé, forwarding retiré et absence vérifiée. Aucun APK, réglage ou fichier
+téléphone modifié, ni commande postérieure à la vérification finale. Premier
+refus conservé ; pas d'autre essai. Ce succès de méthode ne qualifie pas frames
+présentées, précision physique, calibration ou gain du candidat. Suite locale :
+pont vers horloges Android/compositeur et coût d'observation avant A/B. Voir
+[NORMALES_FENETRE_ANDROID_A53_2026-10-24.md](NORMALES_FENETRE_ANDROID_A53_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
