@@ -1510,6 +1510,18 @@ locale : connecteur WebSocket possédé et lanceur natif avec pré/postcontrôle
 budget global distinct ; aucun nouvel essai A53 prêt. Voir
 [NORMALES_FENETRE_ANCRES_CDP_LOCALES_2026-10-24.md](NORMALES_FENETRE_ANCRES_CDP_LOCALES_2026-10-24.md).
 
+## Lanceur Android de la fenêtre préparé localement, 24 octobre 2026
+
+Le socket dédié et le lanceur avec pré/postcontrôles natifs sont assemblés.
+Trente et un tests et deux scénarios Chromium/WebSocket réels passent, avec les
+commandes Android simulées : fenêtre de 60 secondes/huit lectures, puis annulation
+contrôlée. Module et socket fermés, forwarding simulé retiré et tiers préservé.
+Le nouveau plan borné à 150 secondes cible la référence Banc, sans APK ni donnée
+téléphone modifiée ; il exige un accord distinct avant toute exécution A53.
+Aucun téléphone, résultat candidat ou calibration dans ce lot. Suite : un essai
+natif de méthode autorisé avant pont/calibration/A-B. Voir
+[NORMALES_LANCEUR_FENETRE_ANDROID_PREPARE_2026-10-24.md](NORMALES_LANCEUR_FENETRE_ANDROID_PREPARE_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
