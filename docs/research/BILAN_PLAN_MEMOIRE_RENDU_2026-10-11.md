@@ -1498,6 +1498,18 @@ propre budget global. L'ancien canal reste en lecture seule et les accords
 natifs précédents sont consommés. Aucun téléphone ni code produit modifié. Voir
 [NORMALES_FENETRE_ANDROID_60S_LOCALE_2026-10-24.md](NORMALES_FENETRE_ANDROID_60S_LOCALE_2026-10-24.md).
 
+## Fenêtre et ancres du document raccordées localement, 24 octobre 2026
+
+Un canal CDP distinct partage l'époque du lecteur Android avec la fenêtre de
+60 secondes et récupère les mesures par blocs bornés. Vingt-quatre tests et deux
+essais Chromium complets passent : 3 602 appels de rendu, huit relevés d'horloge et
+images identiques par essai ; module retiré et session CDP détachée. Android et les
+déclarations APK/PID/boot restent simulés. Aucun téléphone, code produit, gain
+candidat ou calibration. L'ancien canal en lecture seule est inchangé. Suite
+locale : connecteur WebSocket possédé et lanceur natif avec pré/postcontrôles et
+budget global distinct ; aucun nouvel essai A53 prêt. Voir
+[NORMALES_FENETRE_ANCRES_CDP_LOCALES_2026-10-24.md](NORMALES_FENETRE_ANCRES_CDP_LOCALES_2026-10-24.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
