@@ -1596,6 +1596,16 @@ les coûts actuels. Il faudra ensuite préparer explicitement un protocole sépa
 complets aux bornes et gardes légères. Aucune admission de performance.
 Voir [le rapport](NORMALES_INSPECTION_NATIVE_PREPAREE_2026-10-25.md).
 
+## Inspection A53 arrêtée sur le précontrôle Android, 25 octobre 2026
+
+L’A53 est reconnu (SM-A536B, SDK 36, utilisateur 0), mais le pilote s’arrête après cinq
+commandes : `dumpsys power` renvoie 255, sans timeout local. Aucune inspection de couche
+n’est atteinte. Les enfants locaux sont fermés et le pilote n’est pas rejoué.
+
+Sur demande suivante de l’utilisateur, l’APK Banc est vérifié et son activité est ramenée
+au premier plan. Un diagnostic isolé avec l’ancien mode d’entrée standard renvoie aussi 255. Cause non attribuée ; aucune admission de performance. Préparer un précontrôle de
+veille compact et vérifiable avant un nouvel essai. Voir [le rapport](NORMALES_INSPECTION_NATIVE_A53_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
