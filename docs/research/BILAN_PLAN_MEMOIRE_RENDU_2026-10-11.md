@@ -1583,6 +1583,19 @@ Les présentations et leur lien d’horloge restent modélisés, sans preuve d�
 physique. Il reste à préparer l’inspecteur de propriété natif et le lanceur complet avant
 un nouveau pilote A53 distinctement autorisé. Voir [le rapport](NORMALES_CONDUCTEUR_CONJOINT_LOCAL_2026-10-25.md).
 
+## Inspection native préparée et contrainte de coût identifiée, 25 octobre 2026
+
+L’inspecteur de propriété et le pilote de lecture seule sont préparés : 33 tests locaux
+passent, sans accès à l’A53. Le replay des reçus du 22 octobre donne 470,309 ms pour deux
+contrôles complets fenêtre/SurfaceFlinger, avant processus et présentation, contre 250 ms
+pour un relevé dans le protocole conjoint actuel. Ces coûts sont historiques, pas remesurés.
+
+Le lancement conjoint reste fermé ; aucun budget n’est relâché. Le prochain essai utile
+est l’inspection native seule, sans rendu ni installation, pour vérifier le format et
+les coûts actuels. Il faudra ensuite préparer explicitement un protocole séparant contrôles
+complets aux bornes et gardes légères. Aucune admission de performance.
+Voir [le rapport](NORMALES_INSPECTION_NATIVE_PREPAREE_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
