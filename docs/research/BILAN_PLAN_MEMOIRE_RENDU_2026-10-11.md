@@ -1647,6 +1647,14 @@ Le contrôle externe, les canaux séparés, le lecteur interactif et l’adaptat
 
 Le prochain point est la qualification du transport avant toute comparaison candidat, avec un éventuel pilote de référence A53 soumis au nouveau plan et à son accord. Ces refus locaux ne mesurent pas la fluidité du téléphone. Produit et travaux étrangers préservés ; aucun APK ni accès appareil. Rapport : [lanceur conjoint et limites](NORMALES_LANCEUR_NATIF_CONJOINT_LOCAL_2026-10-25.md).
 
+## Pilote natif conjoint A53 refusé par la garde PC, 25 octobre 2026
+
+L’unique essai de référence autorisé s’arrête après **6,906 s**, sans réessai. L’image et la propriété initiales sont conformes. Quatre lectures natives de présentation finissent entre **120,075 et 136,540 ms**, sous 250 ms, et deux paquets d’horloges sont rejoués. La cinquième lecture est arrêtée par le plafond de 5 ms de la garde légère du PC, avant sa commande de présentation.
+
+Cette garde inclut l’écriture synchrone de son journal ; l’origine exacte du retard reste inconnue. Le coût fautif n’est pas conservé, car les statistiques ne comptent que les gardes réussies. La fenêtre 60 s et les contrôles après restent absents : **aucun FPS ni gain candidat**. Arrêt acquitté du lecteur, module/session/socket et canaux fermés, redirection possédée retirée et absence vérifiée.
+
+Quatre tests d’audit partiel passent ; les 27 tests locaux du montage sont réutilisés par identité. Les journaux bruts restent privés sur le PC, avec empreintes ; archive dérivée et commit local, sans installation, copie téléphone ou réglage changé. La suite est locale : coût et diagnostic du journal, traitement des gardes refusées, compatibilité CRLF et emballage des reçus natifs. Aucun besoin du téléphone pour cette préparation. Rapport : [pilote conjoint A53](NORMALES_PILOTE_CONJOINT_A53_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
