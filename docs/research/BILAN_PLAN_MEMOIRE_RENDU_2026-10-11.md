@@ -1572,6 +1572,17 @@ physiquement. Aucun accès A53 ni FPS natif dans ce lot ; toutes les admissions 
 restent fermées. Prochaine étape locale : conducteur conjoint et transport natif explicite.
 Voir [le rapport](NORMALES_PRESENTATIONS_FENETRE_LOCALES_2026-10-24.md).
 
+## Conducteur conjoint validé localement, 25 octobre 2026
+
+Le conducteur conjoint passe en local : 46 tests, fenêtre Chromium de 60 secondes,
+3 602 appels de rendu, 12 ancres et 230 relevés de présentation simulés. Les arrêts,
+annulations et échecs concurrents sont vérifiés ; les deux refus de fixture sont conservés.
+Les ressources locales sont fermées. Aucun accès A53, aucune admission de gain ou de FPS.
+
+Les présentations et leur lien d’horloge restent modélisés, sans preuve d’indépendance
+physique. Il reste à préparer l’inspecteur de propriété natif et le lanceur complet avant
+un nouveau pilote A53 distinctement autorisé. Voir [le rapport](NORMALES_CONDUCTEUR_CONJOINT_LOCAL_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
