@@ -1655,6 +1655,14 @@ Cette garde inclut l’écriture synchrone de son journal ; l’origine exacte d
 
 Quatre tests d’audit partiel passent ; les 27 tests locaux du montage sont réutilisés par identité. Les journaux bruts restent privés sur le PC, avec empreintes ; archive dérivée et commit local, sans installation, copie téléphone ou réglage changé. La suite est locale : coût et diagnostic du journal, traitement des gardes refusées, compatibilité CRLF et emballage des reçus natifs. Aucun besoin du téléphone pour cette préparation. Rapport : [pilote conjoint A53](NORMALES_PILOTE_CONJOINT_A53_2026-10-25.md).
 
+## Journal en mémoire bornée et garde observable validés localement, 25 octobre 2026
+
+L’écriture d’un fichier par événement pendant la mesure est remplacée par une sérialisation immédiate en mémoire bornée, puis une sauvegarde après collecte et fermeture. Les plafonds restent actifs, dont les gardes à 5 ms et lectures à 250 ms. Les statistiques conservent désormais les coûts refusés. Le rejeu admet LF/CRLF sans réécrire les octets et inclut les reçus du canal de contrôle.
+
+**40 tests locaux passent**, ainsi qu’une nouvelle fenêtre réelle locale de **60 s** avec 3 601 dessins, 183 lectures simulées et 199 processus locaux. Les 553 gardes passent (maximum 0,1448 ms) ; 1 712 événements sont sauvegardés après mesure en 14,4981 ms. Journal et reçus sont rejoués exactement, analyse conditionnelle et fermetures validées.
+
+Ce succès reste une simulation Android, sans gain téléphone ni admission physique. Aucun essai A53 n’a été relancé ; son précédent refus reste conservé. Le nouveau lanceur/plan attend un nouvel accord avant un pilote de référence A53, avec une réserve de sauvegarde incluse dans les 150 s globales. Rapport : [journal borné et preuve locale](NORMALES_JOURNAL_BORNE_LOCAL_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
