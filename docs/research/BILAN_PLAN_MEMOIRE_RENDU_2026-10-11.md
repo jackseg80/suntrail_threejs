@@ -1639,6 +1639,14 @@ Les **15 tests locaux** passent. Une fenêtre réelle de **60 secondes** avec Ch
 
 Les données Android restent simulées : ce succès ne qualifie ni la présentation native indépendante ni un gain de performance. Le lanceur complet et l’analyse des reçus natifs restent à assembler localement avant un nouvel essai appareil. Les sources produit, les cinq espaces de travail et les travaux étrangers sont préservés ; les contrôles produit antérieurs sont réutilisés par identité, avec leurs sept défauts historiques de formatage. Rapport : [adaptateur natif des bornes](NORMALES_ADAPTATEUR_NATIF_BORNES_LOCAL_2026-10-25.md).
 
+## Lanceur conjoint et analyse native assemblés, fenêtre réelle encore refusée, 25 octobre 2026
+
+Le contrôle externe, les canaux séparés, le lecteur interactif et l’adaptateur des présentations sont raccordés. Le lecteur réutilise exclusivement le DEX préexistant dont l’empreinte est contrôlée avant/après ; aucune copie, installation ou ouverture d’application n’est incluse. L’analyse distingue les réponses natives archivées des simulations et conserve les qualifications physiques et de performance à faux.
+
+**27 tests locaux réussissent**, dont le montage complet avec fenêtre virtuelle, les refus, le rejeu des octets et les fermetures. En revanche, deux nouvelles fenêtres avec vrais Chromium/WebSocket/JVM/processus Node sont **refusées vers 45 secondes** sur le plafond de lecture de 250 ms. Les ressources sont fermées, les refus conservés et aucune garde relâchée. La cause racine du ralentissement local reste inconnue ; aucune fenêtre réelle complète ni mesure A53 nouvelle n’est validée.
+
+Le prochain point est la qualification du transport avant toute comparaison candidat, avec un éventuel pilote de référence A53 soumis au nouveau plan et à son accord. Ces refus locaux ne mesurent pas la fluidité du téléphone. Produit et travaux étrangers préservés ; aucun APK ni accès appareil. Rapport : [lanceur conjoint et limites](NORMALES_LANCEUR_NATIF_CONJOINT_LOCAL_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
