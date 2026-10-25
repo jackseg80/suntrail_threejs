@@ -1671,6 +1671,14 @@ Le refus au relevé 5 est `Settled history overlap lost`. La comparaison actuell
 
 La fenêtre 60 s reste invalide : aucun FPS, gain candidat ou choix de moteur. Quatre tests d’audit local passent, 40 tests du montage réutilisés. Brut privé conservé, archive dérivée et commit local ; aucun APK, copie téléphone ou réglage changé. Suite locale : formaliser et vérifier un raccordement prudent des parties achevées des relevés intermédiaires dans Node et Python, avec refus des pertes réelles. Aucun besoin d’A53 pour cette préparation. Rapport : [pilote A53 à journal borné](NORMALES_PILOTE_JOURNAL_BORNE_A53_2026-10-25.md).
 
+## Raccordement des images en cours vérifié localement, 25 octobre 2026
+
+Un nouveau profil conditionnel raccorde chaque relevé adjacent en conservant les parties achevées. Une image en cours doit persister ou être confirmée avec sa paire demandé/prêt inchangée ; perte, modification, ambiguïté et ordre incohérent restent refusés. Les bornes entièrement achevées et une queue résolue restent requises. Les hypothèses physiques et les plafonds ne sont pas relâchés.
+
+**74 tests passent**, avec décisions identiques Node/Python sur 22 cas. Les cinq réponses A53 sauvegardées se raccordent sous cette règle et confirment trois promesses ; leur ancien essai reste refusé, sans fenêtre complète ni contrôles après inventés. Aucun test téléphone n’a été lancé.
+
+Une nouvelle fenêtre réelle locale de **60 s** réussit : 3 601 dessins, 179 relevés simulés, 88 images en cours confirmées, zéro restante, 541 gardes sans refus. Journal, relecture, analyse conditionnelle et fermetures sont vérifiés. Aucun FPS ou gain téléphone. Le nouveau plan attend un accord explicite avant un pilote A53. Rapport : [raccordement des images en cours](NORMALES_RACCORDEMENT_IMAGES_EN_COURS_LOCAL_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
