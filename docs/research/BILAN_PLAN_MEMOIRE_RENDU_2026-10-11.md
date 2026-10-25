@@ -1619,6 +1619,18 @@ Une paire fenêtre/SurfaceFlinger coûte ici 335,2871 ms ; sa projection doublé
 complets aux bornes et gardes légères pendant la fenêtre. Le test conjoint et toute admission
 de FPS/performance restent fermés. L’A53 est libéré. Voir [le rapport](NORMALES_PRECONTROLES_COMPACTS_A53_2026-10-25.md).
 
+## Gardes légères et propriété aux bornes préparées localement, 25 octobre 2026
+
+Le nouveau contrat est validé localement : deux inspections complètes aux bornes,
+gardes documentaires locales et contrôle d’historique pendant la fenêtre. 32 tests passent ;
+essai Chromium/JVM réel de 60 secondes, 3 601 dessins et 230 relevés simulés. Maximum observé
+d’une garde sur le PC : 0,1689 ms. Les ressources locales sont fermées.
+
+La fraîcheur est explicitement limitée aux bornes pour la propriété native ; aucune identité
+mise en cache n’est présentée comme rafraîchie à chaque relevé. Les sources natives restent
+simulées, aucune admission de FPS/performance. La suite est le raccordement natif local et
+un nouveau manifeste ; aucun besoin immédiat de l’A53. Voir [le rapport](NORMALES_GARDES_LEGERES_LOCALES_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
