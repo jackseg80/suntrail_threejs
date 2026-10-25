@@ -1663,6 +1663,14 @@ L’écriture d’un fichier par événement pendant la mesure est remplacée pa
 
 Ce succès reste une simulation Android, sans gain téléphone ni admission physique. Aucun essai A53 n’a été relancé ; son précédent refus reste conservé. Le nouveau lanceur/plan attend un nouvel accord avant un pilote de référence A53, avec une réserve de sauvegarde incluse dans les 150 s globales. Rapport : [journal borné et preuve locale](NORMALES_JOURNAL_BORNE_LOCAL_2026-10-25.md).
 
+## Pilote A53 borné : gardes conformes, raccordement historique refusé, 25 octobre 2026
+
+L’essai de référence autorisé avec le journal corrigé s’arrête après **7,141 s**, sans réessai. Les **17 gardes réussissent**, maximum **0,0916 ms**, et le journal complet est sauvegardé/vérifié. Image et identité initiales conformes ; quatre lectures admises de 125,859 à 138,148 ms. Nettoyage des ressources et retrait de la redirection possédée confirmés.
+
+Le refus au relevé 5 est `Settled history overlap lost`. La comparaison actuelle ignore les relevés 2–4 contenant chacun une image en cours, puis compare les relevés 1 et 5 sans recouvrement. Les réponses adjacentes ont pourtant des recouvrements exacts de **3, 34, 73 et 90 triplets achevés**. Ce cas est reproduit sur les octets sauvegardés ; aucune règle n’est modifiée ni nouvelle méthode admise dans ce lot.
+
+La fenêtre 60 s reste invalide : aucun FPS, gain candidat ou choix de moteur. Quatre tests d’audit local passent, 40 tests du montage réutilisés. Brut privé conservé, archive dérivée et commit local ; aucun APK, copie téléphone ou réglage changé. Suite locale : formaliser et vérifier un raccordement prudent des parties achevées des relevés intermédiaires dans Node et Python, avec refus des pertes réelles. Aucun besoin d’A53 pour cette préparation. Rapport : [pilote A53 à journal borné](NORMALES_PILOTE_JOURNAL_BORNE_A53_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
