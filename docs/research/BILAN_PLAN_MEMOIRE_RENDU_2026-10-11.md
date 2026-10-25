@@ -1631,6 +1631,14 @@ mise en cache n’est présentée comme rafraîchie à chaque relevé. Les sourc
 simulées, aucune admission de FPS/performance. La suite est le raccordement natif local et
 un nouveau manifeste ; aucun besoin immédiat de l’A53. Voir [le rapport](NORMALES_GARDES_LEGERES_LOCALES_2026-10-25.md).
 
+## Adaptateur natif des bornes raccordé et vérifié localement, 25 octobre 2026
+
+Le fournisseur est raccordé aux commandes natives bornées et au parseur de propriétaire existant, avec un canal possédé distinct du contrôle et du lecteur interactif. Les deux captures complètes de huit commandes restent hors fenêtre ; les lectures de la couche exacte sont plafonnées à 250 ms. La fermeture concurrente du fournisseur et du canal évite un blocage à l’annulation, sans accepter une fermeture non confirmée.
+
+Les **15 tests locaux** passent. Une fenêtre réelle de **60 secondes** avec Chromium, WebSocket et JVM a soumis **3 601 dessins**, produit **12 ancrages** et traité **181 lectures synthétiques** à travers **197 vrais processus Node**. Le rejeu des réponses brutes de propriété et la correspondance exacte des octets de latence sont validés. Ressources possédées fermées ; aucun ADB ni accès au téléphone.
+
+Les données Android restent simulées : ce succès ne qualifie ni la présentation native indépendante ni un gain de performance. Le lanceur complet et l’analyse des reçus natifs restent à assembler localement avant un nouvel essai appareil. Les sources produit, les cinq espaces de travail et les travaux étrangers sont préservés ; les contrôles produit antérieurs sont réutilisés par identité, avec leurs sept défauts historiques de formatage. Rapport : [adaptateur natif des bornes](NORMALES_ADAPTATEUR_NATIF_BORNES_LOCAL_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
