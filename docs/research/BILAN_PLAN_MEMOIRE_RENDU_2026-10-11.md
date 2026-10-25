@@ -1606,6 +1606,19 @@ Sur demande suivante de l’utilisateur, l’APK Banc est vérifié et son activ
 au premier plan. Un diagnostic isolé avec l’ancien mode d’entrée standard renvoie aussi 255. Cause non attribuée ; aucune admission de performance. Préparer un précontrôle de
 veille compact et vérifiable avant un nouvel essai. Voir [le rapport](NORMALES_INSPECTION_NATIVE_A53_2026-10-25.md).
 
+## Précontrôles compacts et inspection A53 réussis, 25 octobre 2026
+
+Le précontrôle compact et le transport des dumps sont corrigés : 58 tests locaux passent.
+Le pilote natif final réussit en 3,159 s / 24 commandes : APK et activité Banc avant/après,
+même processus aux bornes, fenêtre visible et buffer 26195 / PID 4302 / UID 10276 cohérents.
+Les refus intermédiaires et leurs versions de sources restent conservés ; leur cause exacte
+n’est pas entièrement isolée. Aucun dessin piloté, installation ou réglage changé.
+
+Une paire fenêtre/SurfaceFlinger coûte ici 335,2871 ms ; sa projection doublée est
+670,5742 ms, avant les relevés de processus. La prochaine étape reste locale : contrôles
+complets aux bornes et gardes légères pendant la fenêtre. Le test conjoint et toute admission
+de FPS/performance restent fermés. L’A53 est libéré. Voir [le rapport](NORMALES_PRECONTROLES_COMPACTS_A53_2026-10-25.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
