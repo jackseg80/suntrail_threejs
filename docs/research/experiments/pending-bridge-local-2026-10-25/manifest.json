@@ -895,5 +895,12 @@
   "privateTestRawExcluded": true,
   "noAPKOrPackCopy": true,
   "nativeAdmission": false,
-  "performanceQualified": false
+  "performanceQualified": false,
+  "unitTests": 74,
+  "metadataCorrections": [
+    {
+      "file": "metadata-correction.json",
+      "sha256": "20ad475df476bd306f79694ce0cea092ff34092eab8a546b12cd28213f3f48a3"
+    }
+  ]
 }
