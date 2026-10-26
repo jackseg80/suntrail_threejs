@@ -1727,6 +1727,21 @@ Nouvelle bibliothèque : service encodé, création exclusive, démarrage/acquit
 
 **25 tests passent**, dont 20 scénarios de protocole (trois succès de transport, 17 refus attendus) par processus Node réels et horloge simulée ; aucun vrai passage 60/70 s ni contenu de trace natif. Suite locale : raccorder le rendu Banc, images et horloges, puis l’analyse FrameTimeline du fichier reçu. Le plan de transport seul reste `draw:false` ; le pilote complet n’est pas encore prêt. Produit inchangé, A53 inutile à cette préparation. Rapport : [adaptateur de capture local](NORMALES_ADAPTATEUR_CAPTURE_LOCAL_2026-10-26.md).
 
+## Chaîne Banc/capture raccordée localement, 26 octobre 2026
+
+Préparation, images, huit ancres, rendu, transfert possédé et analyse du fichier
+reçu sont raccordés sous une échéance commune. **20 tests passent** et un unique
+essai Chromium rend réellement pendant 60 secondes (3 601 dessins, deux images
+identiques), avec fermeture de toutes les ressources possédées. Le nouveau profil
+explicite d’arrondi IEEE conserve les horodatages et refuse les vrais dépassements.
+
+Les données BOOT/Android/FrameTimeline sont simulées : les bornes synthétiques
+2..3 ne mesurent pas les dessins réels ou l’A53. Aucun gain candidat, synchronisation
+physique ou pilote natif complet qualifié. Suite locale : conducteur natif, lecteur
+BOOT annulable et plan composite ; le transport précédent reste `draw:false`.
+Produit inchangé, aucun accès téléphone. Rapport :
+[chaîne Banc/capture locale](NORMALES_CHAINE_BANC_CAPTURE_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
