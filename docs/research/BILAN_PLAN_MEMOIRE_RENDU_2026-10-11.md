@@ -1809,6 +1809,20 @@ documentée en amont mais n’est pas encore implémentée dans le conducteur.
 A53 inutile à la préparation ; aucune comparaison de performances obtenue.
 Rapport : [image native validée et sortie refusée](NORMALES_ATTENTE_BANC_A53_IMAGE_VALIDEE_SORTIE_REFUSEE_2026-10-26.md).
 
+## Sortie de trace par le service corrigée localement, 26 octobre 2026
+
+Le conducteur ne crée plus de sous-dossier shell : un nouveau fichier à nonce
+est demandé directement au service Perfetto, avec création exclusive et
+propriétaire observé. Client et service sont identifiés séparément ; inode,
+liens, mode, UID, taille et empreinte sont contrôlés jusqu’à la fin du transfert.
+
+**58 tests passent**, transport et conducteur complet simulés. Collision de
+création réelle sur PC sans écrasement ; métadonnées Android et captures toujours
+simulées. Durées/tampon/global et seuils de mesure inchangés. Aucun accès A53,
+produit inchangé, anciens refus privés préservés. Nouveau plan v3 préparé sans
+accord ; suite : pilote unique autorisé sur A53 réveillé et déverrouillé.
+Rapport : [sortie créée par le service](NORMALES_SORTIE_SERVICE_PERFETTO_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque

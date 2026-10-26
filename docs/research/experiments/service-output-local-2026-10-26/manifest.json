@@ -1,0 +1,193 @@
+{
+  "kind": "service-created-exclusive-trace-output-local-v3",
+  "unitTests": 58,
+  "phoneAccess": false,
+  "nativeAuthorized": false,
+  "performanceQualified": false,
+  "rawNativeDataArchived": false,
+  "compositePlanSHA256": "7758b73550e845c924ee962c70199d21523f90246130395590dea758ee28c068",
+  "entries": [
+    {
+      "file": "adapter.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/adapter.mjs",
+      "sourceSHA256": "fc994b02dc5b5142be4d576e32f2a84c5d9e683c9fd90976cf4eabe7dc9649d2",
+      "compressedSHA256": "261d4a2ab20eda7e3c942b135072af87d658903e4849beb9ed0d8ab6c42fab0e",
+      "bytes": 2907
+    },
+    {
+      "file": "fake-adb.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/fake-adb.mjs",
+      "sourceSHA256": "88f8eaf42ddbf6f534b0fc35d0b6cfa7b51fc734f07b9c574f1a33aefa1f8e90",
+      "compressedSHA256": "86c284e4d996f4162bdaa313dfc23ddb29d191b1281701bd6e7444bf5b6152fd",
+      "bytes": 2000
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/finish.mjs",
+      "sourceSHA256": "9bc96d536252e3ba67f514b5654486cdba5ea002ceee965b6ee975b4d59cd530",
+      "compressedSHA256": "e4214ee66c1d350a3954dbc72c12867543324a93c61caa48d6254624704f758c",
+      "bytes": 2647
+    },
+    {
+      "file": "fixture.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/fixture.mjs",
+      "sourceSHA256": "15f273fffe1c93d0630b1f86e3c152bc37d8baadc792553cf085b7159227f628",
+      "compressedSHA256": "adab583bc60c742be0aa180c267b5f68edfa8d881848dffd7c6d9100923d2b6e",
+      "bytes": 2509
+    },
+    {
+      "file": "io.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/io.mjs",
+      "sourceSHA256": "794494bffc1dc782b8764f1c00d416a07e075fe740cf8abda5ebbda83ec6ebd1",
+      "compressedSHA256": "9eb09a25b5ad41a16df8e9ca00ffe7ff0b3bf28baacb8c44cbdbc702b81fe0fa",
+      "bytes": 2003
+    },
+    {
+      "file": "pilot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/pilot.mjs",
+      "sourceSHA256": "44f97a19490b2204e3c7504464002a8e44a6f57661b34bf2e3d7acea5bd73b18",
+      "compressedSHA256": "3fe6e156e5990aac681cecdd205cf7efa8b455cb65bb21fc2ee0a333c42837b2",
+      "bytes": 4360
+    },
+    {
+      "file": "plan.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/plan.mjs",
+      "sourceSHA256": "e4c9c67e01b686502073047d6de3663eefd15cd99d129cfb86a58599a5216560",
+      "compressedSHA256": "ce0c4a488f3e06acd27e4d887c22998ef880f5d287e60aad32f4235c31e53751",
+      "bytes": 1805
+    },
+    {
+      "file": "prepare-copy.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/prepare-copy.mjs",
+      "sourceSHA256": "e9fcfba53d346ff5858eae71e07d9a562b101fdd39ec63b1862de8b6de7307e1",
+      "compressedSHA256": "ca1a8676d6e0148acd35adab8a46290f936c2ccf320a3633c4d89e8c6cd90544",
+      "bytes": 997
+    },
+    {
+      "file": "proof.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/proof.mjs",
+      "sourceSHA256": "ce0f51b03a9bb3d29cfa5779c0d30473cbb6763db9a31af0fa8cbcd42a06721d",
+      "compressedSHA256": "008329d9119f55ea8c8075dce7bf6788c290886840bc677ca6d23b747c1792a8",
+      "bytes": 1554
+    },
+    {
+      "file": "regression.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/regression.test.mjs",
+      "sourceSHA256": "05ad63122249dc8ff72127b5df5ecc1e4c12078add99c25c9ed2f363abe4e4f7",
+      "compressedSHA256": "c0b4ccaadcfb10e5846901754cee8dd50bc0e7668fe7797bc15f2bc99055e3ac",
+      "bytes": 2814
+    },
+    {
+      "file": "run.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/run.mjs",
+      "sourceSHA256": "ad37a0e95d364ebe512ae45ec59657a735d3041e8ada2774ce999dc1269a3134",
+      "compressedSHA256": "6bade978f5f6607e8a9c12e49099c5f0709a1384741dfcd64157ceac4730aed1",
+      "bytes": 1070
+    },
+    {
+      "file": "seal.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/seal.mjs",
+      "sourceSHA256": "cf0a432a9383ff9a5ab526146812cd65ce9819c9a79166987eb27129de6bd7d8",
+      "compressedSHA256": "57acff293c682534306738d229943c107faf76ef3c8d1cf97e31706087ddd1c2",
+      "bytes": 977
+    },
+    {
+      "file": "trace-plan.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/trace-plan.mjs",
+      "sourceSHA256": "f8b7b2a11dbc7ba589f6e3a5beddf21c8e3c25fbe2f684040595a332a23e0713",
+      "compressedSHA256": "26c641edbf87b5067f83816b6306c28af612427806df8fe263888a8daa0f6503",
+      "bytes": 1563
+    },
+    {
+      "file": "transport.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/transport.test.mjs",
+      "sourceSHA256": "4f5f12035405c83fb6936d82526660e12cde01cf66c5f4eb4c390d5857b43129",
+      "compressedSHA256": "4e442fd8e56fa10af8ee94523749fb424d9130f8984ef94b8a4f5143f1a87948",
+      "bytes": 3053
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/HANDOFF.md",
+      "sourceSHA256": "44a6ea5ad43842cbd33c2fa990cbfe78235eb7bded9b16860ecadac26ee07306",
+      "compressedSHA256": "a320efb58ff5b7206903382ad34140f76e740c4ea94c0469425be3722b309b11",
+      "bytes": 3048
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/sources.json",
+      "sourceSHA256": "5eb4f482d00416a5ffcae8019b751be467469cba2e93023a95ec94223651cf1d",
+      "compressedSHA256": "a41d10823c978059645a950895a77d84d3f93e73e4ae294ec1d8c74999e67762",
+      "bytes": 369
+    },
+    {
+      "file": "copied-source-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/copied-source-pins.json",
+      "sourceSHA256": "808428d194b3339ea808c4edc607e22d9486d3e7a252e898379362d12e192181",
+      "compressedSHA256": "843753a5a58fe8469eaffac38bbe444511ab5ec087cbddbecc6375632f22f9ba",
+      "bytes": 423
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/preservation-before.json",
+      "sourceSHA256": "1c92b862aad564a298a57c9f2896a42df51f54935ad0f7b115e0c3cdbad4e38a",
+      "compressedSHA256": "49ac41c9ef5cc7c92bc5721daf45d77052c2ce4e253747c2ac7a00b4f292cba2",
+      "bytes": 9373
+    },
+    {
+      "file": "prior-native-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/prior-native-pins.json",
+      "sourceSHA256": "fb82ad5c255451ddfbde18afed7e0822646709fbf99be880aa82e58adb3f049b",
+      "compressedSHA256": "cf295f1c51dfec3734574632f8fcc86278f73179c9280d739c660b869ed5d88e",
+      "bytes": 1653
+    },
+    {
+      "file": "tested-source-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/tested-source-pins.json",
+      "sourceSHA256": "b943a45d519ac84270891866d1b2ff194cad783ddf293e1d4f1029bfdc246fbb",
+      "compressedSHA256": "3d5bf54b094b8fd09bb6ce1a61b83187c4d7e2c5a49f9f573cc7bc757a5a45e5",
+      "bytes": 9598
+    },
+    {
+      "file": "transport-tests-initial.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/transport-tests-initial.txt",
+      "sourceSHA256": "d57f1d835259af4d83b1c0b87c9e88522a4fc26dc97d2dad865ad79407bd8f7d",
+      "compressedSHA256": "4d1c776297615b4d021472f7ff4e759744237e94d1521f8dfd71bb420d75cb82",
+      "bytes": 1843
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/tests.txt",
+      "sourceSHA256": "b915c34772f33332284b814c2226633fde424ee5ac56e3ec8b3437ab6edb2d90",
+      "compressedSHA256": "c897a20226e40170debe3b928da24c0f94eb4f149a0b756faa2f639717b7e5c8",
+      "bytes": 2127
+    },
+    {
+      "file": "scenarios.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/scenarios.json",
+      "sourceSHA256": "18ae2fe2221d47437b7d49330ff994419a6914f42159d61af48e01e16e44300c",
+      "compressedSHA256": "af97c857784309d433f12ff23ea24362b9c4c61a7b149cd0da0b0291791a1eae",
+      "bytes": 4902
+    },
+    {
+      "file": "quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/quality.json",
+      "sourceSHA256": "6f45e649a0dc19fad78019e927e7ae43078ab1862397b0654da2c3bab1b29202",
+      "compressedSHA256": "8534baf14f1366b8b6a162abc6ada97869786593c12a13f1b3dd2821555ea5d1",
+      "bytes": 497
+    },
+    {
+      "file": "plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/plan.json",
+      "sourceSHA256": "7758b73550e845c924ee962c70199d21523f90246130395590dea758ee28c068",
+      "compressedSHA256": "2a548700353150a3e2f79cd5e7844219de1ef7c006a997ce6ade50a0bd144340",
+      "bytes": 11564
+    },
+    {
+      "file": "seal.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-service-output-local-2026-10-26/seal.json",
+      "sourceSHA256": "b0f655d63e81184aa90cf7c2d6ae24382688fabffd347e71a1355460f7bf4d8f",
+      "compressedSHA256": "9a8e58e214b67e2a48334c61052b16ce5b9e6fc2dcfe761061ebfb409806fdfe",
+      "bytes": 243
+    }
+  ]
+}
