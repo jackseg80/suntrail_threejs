@@ -1,0 +1,185 @@
+{
+  "kind": "reference-composite-capture-pilot-prepared-v1",
+  "unitTests": 25,
+  "phoneAccess": false,
+  "nativeAuthorized": false,
+  "performanceQualified": false,
+  "compositePlanSHA256": "d6a5d00718427cc7ae6f3e2a192c0248030d24111a8181e6ad6453f5834ae7d9",
+  "entries": [
+    {
+      "file": "boot-child.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/boot-child.mjs",
+      "sourceSHA256": "906bf1320c5126350fe1c2d59209a311f33bde24178ad67e2b69ff5a1ff09e25",
+      "compressedSHA256": "916f897261e385ad004427e3e585203e44590d0a53ed4006965bf6d48b640388",
+      "bytes": 135
+    },
+    {
+      "file": "boot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/boot.mjs",
+      "sourceSHA256": "52889d8296a92144b737d226d1f17d864273cf705246a1e70dd7598d32957450",
+      "compressedSHA256": "b8c57df6fe4713d6625433a271df1d30bde0d6231c0c077291eb5ef3cd413cf8",
+      "bytes": 705
+    },
+    {
+      "file": "control.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/control.mjs",
+      "sourceSHA256": "06f6300166bb19b0bf8bfc76070b18b8fc0533bf479c5570f7d09a51a14842e4",
+      "compressedSHA256": "9c69b4324c946b8411c25865ba195aea27574ea53c0cb66da3d0dd879ec854a0",
+      "bytes": 1239
+    },
+    {
+      "file": "fake-control.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/fake-control.mjs",
+      "sourceSHA256": "a15265bf345fe6a71535767b38273e90b095289c5b69871bf561513e1f67ed84",
+      "compressedSHA256": "2839d2d5998600c99f00a993efe2cf1133f8ebaf1e1c3df3cfa80a0bfbdba97f",
+      "bytes": 1425
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/finish.mjs",
+      "sourceSHA256": "a31832f8ed0c52cf94ab352ee982c63377e12351cba05225673c80fc90da6373",
+      "compressedSHA256": "cf1518bef90b0374062c86325226880617369d7476d6edb8e980d3f4956fc941",
+      "bytes": 2638
+    },
+    {
+      "file": "fixture.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/fixture.mjs",
+      "sourceSHA256": "61267c803fe46dacf1b811d4a7f21b29af7de25f19bb99115e6f97a89e9e0de2",
+      "compressedSHA256": "c43f1e53ebcc8f714edfb0c2dd6ab26d74293c9a93b02998c0ec47e3c7ef6176",
+      "bytes": 2135
+    },
+    {
+      "file": "host-analysis.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/host-analysis.mjs",
+      "sourceSHA256": "63152bec9c05146a5050a452b0ee44682ed886f6b9ee171fab6657acaa7a3a7b",
+      "compressedSHA256": "eeef0a4a594194810678602aa19a9d850f5adf36f75f577d5a5e95f214d349a8",
+      "bytes": 1172
+    },
+    {
+      "file": "pilot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/pilot.mjs",
+      "sourceSHA256": "97190dd401ec3e288e074f89f23c2a75fcc0d3cd546711e94ffad979028d83d3",
+      "compressedSHA256": "8a25f8f182a8a9482b529bd15ff685a34f54d3b7190d525cd8d6a962e4d11a73",
+      "bytes": 4354
+    },
+    {
+      "file": "pilot.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/pilot.test.mjs",
+      "sourceSHA256": "1bb3c7f18bd48fb5dc77ae822cc0ff9892899679287c4190dc01f273d0e79eaf",
+      "compressedSHA256": "c8a90bf293d01e068229949790ad44e32c1b8752ffadfbd2e365fe1601018eb5",
+      "bytes": 2791
+    },
+    {
+      "file": "plan.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/plan.mjs",
+      "sourceSHA256": "c6d694638360a16974cf7c1f669f82b623e137d5ffbcd3f5eaa75bbe4950dd79",
+      "compressedSHA256": "d8f5fe5af6c765fae295800e986363b31af87cc243d4488ff812f1caa274fdc9",
+      "bytes": 1689
+    },
+    {
+      "file": "run.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/run.mjs",
+      "sourceSHA256": "ad37a0e95d364ebe512ae45ec59657a735d3041e8ada2774ce999dc1269a3134",
+      "compressedSHA256": "6bade978f5f6607e8a9c12e49099c5f0709a1384741dfcd64157ceac4730aed1",
+      "bytes": 1070
+    },
+    {
+      "file": "seal.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/seal.mjs",
+      "sourceSHA256": "9cee2f7cf16421bc54b286a5b46303f37574b7fe455936f595fe3d6f2ddcd74e",
+      "compressedSHA256": "82bcba02b3e308ddcf07e029ca2df854fa34438a8a8dba46951335ae4f22255a",
+      "bytes": 1405
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/HANDOFF.md",
+      "sourceSHA256": "a2a2bb5eb6755ceea0fd66b7f5d0f8c572033209280696e6240b4cef013ecca0",
+      "compressedSHA256": "b5a52fd49e4bacd1b3a9e025dc1e65ae7d16c2a711c5b94f2ff38ec2d097dea9",
+      "bytes": 2661
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/preservation-before.json",
+      "sourceSHA256": "2bf77cfe7b213214f3d7c0f56ce426a7efdb985bab83c625f56c27f2b4b89b62",
+      "compressedSHA256": "93af93a01d5ca83e5e8926419d2496455ba6871e9f7faa09ab05a695489f3fc6",
+      "bytes": 9372
+    },
+    {
+      "file": "tests-initial.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/tests-initial.txt",
+      "sourceSHA256": "807f7e7a478ed62bb9f371fdd5e7d0c94555dd3cd688eef78e929779f8bc1cb1",
+      "compressedSHA256": "9ea5d5ad82eebc040628adb4a2d381d5695f8ff4e53040064014ec782653842a",
+      "bytes": 810
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/tests.txt",
+      "sourceSHA256": "aafe87fbd301b80446e37a012ae14bf76af68ed5c42ac9e838d8d62f567291ac",
+      "compressedSHA256": "bfc6012aa0f534f8aac83085e496513dc965f6b5e5cbf62d1e1f6fb6cb007bcb",
+      "bytes": 1018
+    },
+    {
+      "file": "tests-final.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/tests-final.txt",
+      "sourceSHA256": "18409298ef9aea6bfa5495e0b0b059171e11b17bfcd414a8e3ee6beacebb85f2",
+      "compressedSHA256": "14c724fc06092ebe709c4a266ae13bcd4bbaf1be1993b3c0a05b40c6aa624aa9",
+      "bytes": 1057
+    },
+    {
+      "file": "scenarios.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/scenarios.json",
+      "sourceSHA256": "9cb602142e350278d7191efa63583e5ef32dbd7a90201b575edc2c80048f5a03",
+      "compressedSHA256": "48c2d29fdabb243368250fc69e4ef1fb52a78c50bbcba47b5f832b021a7e0356",
+      "bytes": 2976
+    },
+    {
+      "file": "scenarios-final.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/scenarios-final.json",
+      "sourceSHA256": "478bce3047817dbfea2f9adbddd8c993e31482baf7502e078f0cd73b36d2e721",
+      "compressedSHA256": "1ed072526e548d832756573ab54329e49a917f4e538361f41464f6d88896841e",
+      "bytes": 2973
+    },
+    {
+      "file": "preparation-refusal.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/preparation-refusal.json",
+      "sourceSHA256": "34bcb6c8a3d0327ae9df520f61c7de0dc2ec44d82c277ef70d988e84cf7973ec",
+      "compressedSHA256": "79e6865a9723c3e0d43fa34956ca92572bcf822486f3d018df3ddbf87f83a57e",
+      "bytes": 251
+    },
+    {
+      "file": "seal.mjs.before-bundle-pin.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/seal.mjs.before-bundle-pin.txt",
+      "sourceSHA256": "10d0fe1767b15107448b51fbddda0024ac8873dfb081413f66fba4c2fec56c37",
+      "compressedSHA256": "8adde2b7b6850eec7f823252a4dc65e72d596c4a74f1f8e8e4629f2eb1c869f4",
+      "bytes": 1221
+    },
+    {
+      "file": "finish.mjs.before-bundle-pin.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/finish.mjs.before-bundle-pin.txt",
+      "sourceSHA256": "dabbb6202fa0ca8afdee82b3cf30e5231deeb9af7a6e2bf765441b43d5a6008e",
+      "compressedSHA256": "3a7347c4cfad0823da786c2bca69605040039c6f16168fd5f5538c8f9fa88b2f",
+      "bytes": 2599
+    },
+    {
+      "file": "quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/quality.json",
+      "sourceSHA256": "338ad0b62eaa49c5a391feb26b742eaac2dbc9b71f8c0f999d01990ec615c8c8",
+      "compressedSHA256": "62130d9566635c74638e33527aca1db3cef434a273b4932f511b318d383c8309",
+      "bytes": 531
+    },
+    {
+      "file": "plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/plan.json",
+      "sourceSHA256": "d6a5d00718427cc7ae6f3e2a192c0248030d24111a8181e6ad6453f5834ae7d9",
+      "compressedSHA256": "ad0417fb7d933bd3beb2d8d4e16060f0cae43518483e44aa546d696a28733934",
+      "bytes": 9941
+    },
+    {
+      "file": "seal.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/seal.json",
+      "sourceSHA256": "38cc2802c297df9543735ce54294752b880345539e62ed2ee09407c622173bb8",
+      "compressedSHA256": "ba58ee7ee7a24c42d649c3b56d6fdf49159c6ab200255cd86f9e8f088b2f2df3",
+      "bytes": 257
+    }
+  ]
+}

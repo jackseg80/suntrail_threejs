@@ -1742,6 +1742,21 @@ BOOT annulable et plan composite ; le transport précédent reste `draw:false`.
 Produit inchangé, aucun accès téléphone. Rapport :
 [chaîne Banc/capture locale](NORMALES_CHAINE_BANC_CAPTURE_LOCAL_2026-10-26.md).
 
+## Pilote natif complet de référence préparé, 26 octobre 2026
+
+Le conducteur relie maintenant identité Android, ouverture de Banc, connexion
+possédée, minute de rendu, capture système finie et analyse du fichier reçu.
+**25 tests locaux passent** : douze scénarios (deux succès simulés, dix refus),
+accord composite, lectures BOOT et annulations de sous-processus. La redirection
+étrangère est conservée ; une fin distante inconnue reste signalée.
+
+Le nouveau plan couvre explicitement ouverture, rendu et écritures de trace ;
+aucun accord natif créé ni téléphone utilisé. Le premier essai réel doit encore
+établir couverture et précision, notamment la lecture BOOT sous les seuils
+inchangés. Les coûts de l’horloge virtuelle ne sont pas des mesures A53.
+Suite : accord pour ce pilote de référence, avant toute comparaison du candidat.
+Rapport : [pilote de capture préparé](NORMALES_PILOTE_CAPTURE_REFERENCE_PREPARE_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
