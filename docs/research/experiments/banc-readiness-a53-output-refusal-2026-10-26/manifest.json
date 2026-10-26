@@ -1,0 +1,126 @@
+{
+  "kind": "A53-ready-image-pass-output-directory-refusal-v1",
+  "auditPassed": true,
+  "nativeAttemptPassed": false,
+  "readinessNativeObserved": true,
+  "initialNativeImageVerified": true,
+  "traceStarted": false,
+  "measuredRenderWindowStarted": false,
+  "rawPrivateFilesArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/plan.json",
+      "sha256": "4af514c2d93fd7fb8a9a85a6e3ff995231b2321afe4b0f90a330e4e27d40b3a2",
+      "bytes": 42165
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/authorization-a53-ready-20261026-two.json",
+      "sha256": "d2b3e9b3a2c5c4732b918c953ca84e8659ca753c49a7224762754c5f68289153",
+      "bytes": 506
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/capture/adapter-result.json",
+      "sha256": "b394ee4bfee6bc7077d18e2ec5d6c05cdb24674f06d438586c1cc8cc8febc381",
+      "bytes": 923
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/capture/private-command-001.json",
+      "sha256": "a603d7a15cf099598242711202a007dfc134a5c651f24ddbd7a2bc2d5693202b",
+      "bytes": 261906
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/capture/private-command-002.json",
+      "sha256": "179ed9712dd543f175e043c6d115abcaf32295c6d42fedfdf0b8c7b3683df76c",
+      "bytes": 794
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/host-result.json",
+      "sha256": "da19f368cf6416ca1898674eb68f24d38e05324066129674bc073bd4b7440d2f",
+      "bytes": 1804
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-000.jsonl",
+      "sha256": "b2a39984825b1ee1cfdc10bcdac107d1e593e3afdb570f0eecd2b3edd5abfb37",
+      "bytes": 40190
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-001.jsonl",
+      "sha256": "be9bdc6f93eb46c5924827ffc7931fa174cc781005401687de9131a2778279ce",
+      "bytes": 243785
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-002.jsonl",
+      "sha256": "a73a1a05b6eb2e85b2d3c91eb3f9fbc96de6c1b4aed997b503d5acb2fe0cb435",
+      "bytes": 247033
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-003.jsonl",
+      "sha256": "8bb1ddfc48d84e89a39121963ee27ff64a9011dff12cd136b347621a6b7b592c",
+      "bytes": 126768
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-004.jsonl",
+      "sha256": "aca215f3664dca3554d2895fc2c90879c0e1981ac507e9f4b855fa7a557b84f8",
+      "bytes": 505988
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-005.jsonl",
+      "sha256": "d26d4840bf20035445e908eace4fc80cbcbaccf75ae654f4d467736ba4907cc5",
+      "bytes": 62742
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/journal-manifest.json",
+      "sha256": "ae5bd1958d99667231a288029a1cd3f92e6b05a68b5edfe22820971a20e3dfbf",
+      "bytes": 1493
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-two/pilot-result.json",
+      "sha256": "565eaed8f5a3b41d62cb4bfcba8bf6e88ed04eb1c993f373edeef500b57d7a84",
+      "bytes": 10239
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit-two.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/audit-two.mjs",
+      "sourceSHA256": "e634ba4b4b5703980f9a34ccc4074f4ea1f86f94a191a8f5e9a8a25194784cfc",
+      "compressedSHA256": "e6afda68e0c222f7bf123aaa817a4e18480273a65b098e7def8cb92e24b9cfa8",
+      "bytes": 1795
+    },
+    {
+      "file": "finish-two.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/finish-two.mjs",
+      "sourceSHA256": "f2a79c9a5ffa423c89a7ee15be4516bf86dd18787c8a42c10d1d2dcd522af8ed",
+      "compressedSHA256": "e470b740832c6c88893138e436351073c5a5add4f82a962e60aeaf8563de9bb0",
+      "bytes": 1724
+    },
+    {
+      "file": "HANDOFF-two.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/HANDOFF-two.md",
+      "sourceSHA256": "ab397f63bc640c9ac57b822d934179e56260be05bef1b84a27170eed92ec3964",
+      "compressedSHA256": "ece44f7c8076ead838f273febb6d317e7474fe62e37a25cb63eba3f9022f3799",
+      "bytes": 2568
+    },
+    {
+      "file": "audit-two.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/audit-two.json",
+      "sourceSHA256": "0b20ffac3b0c0221537799c3c22e4dd95bc042a3f79d510f0e1daaed495b857a",
+      "compressedSHA256": "22880d867a7485a9b7fdf9c7302a2c0f8e5e350af438f420a990055968da37ea",
+      "bytes": 1576
+    },
+    {
+      "file": "sources-two.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/sources-two.json",
+      "sourceSHA256": "86df5efb6f6457c771c1dc282bc0627c76edbbf063d9ea1a4025239c45263754",
+      "compressedSHA256": "84066540c9f08c7e8eec1dbb6a5a146f48bf31e4b972572883272a0e31474d45",
+      "bytes": 433
+    },
+    {
+      "file": "preservation-before-two.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/preservation-before-two.json",
+      "sourceSHA256": "e6432565753989ecdbf7496f282ba4cd2074964a701f5b61d8f033f40de4ef9f",
+      "compressedSHA256": "53627d5d26af2f71384f270632e13d87c2b7735abd2e10b92a0711eab123c3d1",
+      "bytes": 9374
+    }
+  ]
+}

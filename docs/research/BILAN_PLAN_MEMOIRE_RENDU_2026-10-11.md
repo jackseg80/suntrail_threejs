@@ -1795,6 +1795,20 @@ Plan corrigé inchangé, aucune nouvelle conclusion de performance. Suite : rév
 et déverrouillage, puis accord pour une nouvelle tentative du même protocole,
 sans nouveau chantier local. Rapport : [refus sur veille](NORMALES_ATTENTE_BANC_A53_REFUS_VEILLE_2026-10-26.md).
 
+## A53 : préparation et image franchies, création de sortie refusée, 26 octobre 2026
+
+La nouvelle tentative passe la disponibilité native (déjà prêt, une lecture),
+puis valide l’image initiale exacte. Le blocage de préparation est franchi.
+Ensuite Android refuse le sous-dossier demandé pour la trace : arrêt avant
+démarrage de l’enregistrement, aucun rendu mesuré ni ancre. Nettoyage complet ; écriture
+de dossier non confirmée, champ d’état conservé à `null`, journaux privés intacts.
+
+Suite locale : contrat de fichier créé directement par le service Perfetto,
+avec création exclusive, propriétaire et transfert vérifiés. Cette solution est
+documentée en amont mais n’est pas encore implémentée dans le conducteur.
+A53 inutile à la préparation ; aucune comparaison de performances obtenue.
+Rapport : [image native validée et sortie refusée](NORMALES_ATTENTE_BANC_A53_IMAGE_VALIDEE_SORTIE_REFUSEE_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
