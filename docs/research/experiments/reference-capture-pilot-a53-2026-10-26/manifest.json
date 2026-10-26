@@ -1,0 +1,112 @@
+{
+  "kind": "single-native-reference-capture-refusal-audit-v1",
+  "auditPassed": true,
+  "nativeAttemptPassed": false,
+  "attempts": 1,
+  "phoneAccess": true,
+  "traceStarted": false,
+  "measuredRenderWindowStarted": false,
+  "performanceQualified": false,
+  "rawPrivateFilesArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/plan.json",
+      "sha256": "d6a5d00718427cc7ae6f3e2a192c0248030d24111a8181e6ad6453f5834ae7d9",
+      "bytes": 38402
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/authorization-a53-reference-20261026-one.json",
+      "sha256": "76569572e6b8b9422df29099998acc6d4fd8777cab63460052134cfdaa5c7223",
+      "bytes": 490
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/host-result.json",
+      "sha256": "9ca62f9a4bca6a297e64cb43b3985debf7ee13bc1454baf744eab676932c2aa6",
+      "bytes": 1812
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-000.jsonl",
+      "sha256": "a369adb1395a9a1760352f39bc06dcb858503b3ac949681bccf75f6cfb87ac09",
+      "bytes": 35630
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-001.jsonl",
+      "sha256": "490587626b95708b7bb424c02fce2a67d72c44a6532962b8abf9f1ff13c37f29",
+      "bytes": 258691
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-002.jsonl",
+      "sha256": "227e85a027b5e41fd54d4c402313e7875be7441b6d87919bf4eb5b6b5c9fad35",
+      "bytes": 260793
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-003.jsonl",
+      "sha256": "95ecfc41a6b6f336341a5985f2c609edf740995f87dabc953420e27bf80b9770",
+      "bytes": 130836
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-004.jsonl",
+      "sha256": "66b2dcc3691b5df47a0349469518d66c1e931577cd9f2f09d1b6f18bf3bb9821",
+      "bytes": 515996
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-005.jsonl",
+      "sha256": "1e70fcd69bf5312d5ed133a6a079961ed2e917caa5d3797259ef802b808c8275",
+      "bytes": 60281
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/journal-manifest.json",
+      "sha256": "703ecef735537706d31a9f16393b14d7319728c184ba3ef35ad8e166125eb989",
+      "bytes": 1493
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-reference-capture-launcher-local-2026-10-26/native-a53-reference-20261026-one/pilot-result.json",
+      "sha256": "10439bc100ad920595c42030c503e046947f35f4448f1b83123e5c36cd0310c3",
+      "bytes": 7809
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-pilot-a53-2026-10-26/audit.mjs",
+      "sourceSHA256": "2e9d8390865337cc6f859355a304aafd109bb3b7a14c3d00ecccf0e85322b77f",
+      "compressedSHA256": "37095f5e0ad816c63dd9927cb5ddb57fd6561936353efc6824fde7727f210d0f",
+      "bytes": 2367
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-pilot-a53-2026-10-26/finish.mjs",
+      "sourceSHA256": "abbcb4eff7799facb585f38075a110bd508dc3233627c6c9ed7a55ca672ecc44",
+      "compressedSHA256": "80dd7852b40b9987d1f1e178e26a7ce2a7172703a31c90ed2430dd94140c3fe8",
+      "bytes": 1888
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-pilot-a53-2026-10-26/HANDOFF.md",
+      "sourceSHA256": "4675e38c75a30b0ff04e001de2a7195320b6963f3fbdeb5d97303d81706974ec",
+      "compressedSHA256": "cb4615f64d3dd910ebc91d997220bba64118b529768c135251ddd4deabdb5191",
+      "bytes": 2123
+    },
+    {
+      "file": "audit.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-pilot-a53-2026-10-26/audit.json",
+      "sourceSHA256": "3dd2690defccf39cc9ff1a3d832c60e7894d77ab16fd259b624b51bead7e42ae",
+      "compressedSHA256": "839bb278cdd727ef5d7e48f4fed34488946638fd4a67a57e7a60b1cf39e73348",
+      "bytes": 1600
+    },
+    {
+      "file": "quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-pilot-a53-2026-10-26/quality.json",
+      "sourceSHA256": "f3a72ebd4f4c549a49b9208918bf2b54862fd6c32abe63ba45b7d011863d3908",
+      "compressedSHA256": "7084d1b7a4c5df2e924e522faac5b7218af0da104ca96d79686dde5ab5f4ae02",
+      "bytes": 282
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-reference-capture-pilot-a53-2026-10-26/preservation-before.json",
+      "sourceSHA256": "e2310380c0b6b595f0e7bd528e0d52a3e7ed3ccb99b4ffe6fb91b313d3b47542",
+      "compressedSHA256": "20ee61493ea050e52b97937c4daca0c9bd7bb9e653390b9dc33a4595ae37b135",
+      "bytes": 9372
+    }
+  ]
+}

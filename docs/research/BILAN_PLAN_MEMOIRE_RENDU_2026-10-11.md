@@ -1757,6 +1757,21 @@ inchangés. Les coûts de l’horloge virtuelle ne sont pas des mesures A53.
 Suite : accord pour ce pilote de référence, avant toute comparaison du candidat.
 Rapport : [pilote de capture préparé](NORMALES_PILOTE_CAPTURE_REFERENCE_PREPARE_2026-10-26.md).
 
+## Pilote A53 clos avant le contrôle initial, 26 octobre 2026
+
+L’essai unique autorisé confirme le bon APK et le propriétaire de Banc, puis
+refuse le contrôle d’image initial : l’application est encore en phase
+`admission`. Arrêt en 7,28 s, module retiré, socket/session fermés et redirection
+possédée supprimée ; journal complet et 28 commandes natives code zéro.
+**Aucune minute mesurée ni trace système démarrée, aucune comparaison obtenue.**
+
+Il manque au conducteur une attente explicite de la fin du chargement de Banc
+avant le contrôle. L’état ultérieur du téléphone n’a pas été relu après ce refus.
+Suite locale : attente bornée de `benchBoot.rendered`, liée au document, avec
+refus sur échec/expiration ; tester et sceller avant un nouvel accord natif.
+A53 inutile à cette correction. Les refus et journaux privés sont conservés.
+Rapport : [refus de préparation sur A53](NORMALES_CAPTURE_REFERENCE_A53_REFUS_PREPARATION_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
