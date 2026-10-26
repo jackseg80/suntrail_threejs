@@ -1,0 +1,23 @@
+# Transfert local et raccordement FrameTimeline — 26 octobre 2026
+
+La chaîne **processus local → fichier transféré → contrôle d’identité → analyse FrameTimeline** est vérifiée sur données entièrement synthétiques. Elle ne constitue pas une capture Perfetto Android et ne rend pas le pilote natif prêt.
+
+## Réalisation et preuves
+
+Le nouveau transport lance exclusivement le programme Node local fourni dans le lot. Il ne possède aucun chemin ADB ni entrée d’exécution native. Il transmet la configuration par l’entrée standard, reçoit les octets par un canal distinct, les écrit dans un fichier exclusif borné, attend la fermeture du processus et publie l’empreinte finale. Le nom du processus local, le nonce de tentative et l’empreinte de configuration sont liés à l’accusé synthétique. Les données peuvent arriver avant cet accusé sur l’autre canal : elles sont conservées, mais le callback de démarrage n’est pas appelé avant validation.
+
+Plafonds du modèle : 2 Mio de données, 8 Kio de diagnostic, 1 s pour l’accusé, 2 s partagées au total et au plus 500 ms supplémentaires pour constater la fermeture après annulation. Les tests abaissent certains plafonds. Les durées sont contrôlées après réception également, pas seulement par minuteur. Le fichier partiel est conservé sur erreur ; le nom définitif n’est publié qu’après fermeture réussie. Une instance consommée ou un dossier existant ne sont pas rejoués/écrasés. Seul le processus créé est fermé, sans recherche par nom.
+
+**17 tests passent**, avec de vrais processus Node et Python locaux : transfert complet et analyse, mauvais accusé, accusé absent, simple message de connexion, dépassement d’octets, sortie non nulle, processus bloqué, callback en échec ou bloqué, réessai interdit, dossier préexistant, contenu tronqué, tentative différente, image système abandonnée, mauvaise surface, octets modifiés et analyse préexistante. Les refus d’analyse conservent une capture transportée valide sans la transformer en mesure admise. Le cas cohérent conserve les bornes conditionnelles synthétiques de deux à trois images.
+
+Cinq passages conservés séparément reproduisent un succès synthétique et quatre refus attendus : message de connexion seul, blocage du processus, abandon côté compositeur et contenu d’une autre tentative. Tous les processus détenus sont fermés. La durée nominale de 70 s est **une métadonnée du modèle** ; aucun passage réel de 60 ou 70 secondes n’a été effectué ici. L’analyse utilise les réponses de requête synthétiques transportées, pas le lecteur binaire de traces. Sa compatibilité SQL réelle reste la preuve distincte du lot précédent.
+
+## Frontière Android encore ouverte
+
+L’accusé JSON employé par le producteur factice est notre protocole de test, **pas un protocole Perfetto**. L’ancien message « Connected to the Perfetto traced service » est explicitement refusé par ce modèle. La [documentation Android](https://developer.android.com/tools/perfetto) décrit `--background-wait` comme attendant le démarrage des sources, et le [client Perfetto de référence](https://android.googlesource.com/platform/external/perfetto/+/c49a1ee75ef07a9d5d3031014d0a8f16fbc84fb6/src/perfetto_cmd/perfetto_cmd.cc) documente son statut de sortie et le PID du processus en arrière-plan. Leur disponibilité et leur comportement sur l’A53 ne sont pas vérifiés ici. La [documentation du mode détaché](https://perfetto.dev/docs/concepts/detached-mode) déconseille ce mode à cause du risque de sessions oubliées ; aucun transport détaché n’est introduit.
+
+La prochaine préparation locale doit spécifier l’adaptateur Android concret : accusé de démarrage effectif, identité du client/session et du fichier de sortie propre à la tentative, durée finie et stratégie d’arrêt sans viser une session étrangère, copie contrôlée puis validation de la trace. Perte d’accusé ou arrêt non confirmé doivent rester visibles, sans déclaration de terminaison distante fondée sur une fermeture locale. Aucun nouveau plan ou accord téléphone n’existe dans ce lot. Les anciens plafonds et contrats ne sont pas changés silencieusement.
+
+## Conservation
+
+Lot : `outputs/progressive-terrain/normal-trace-stream-local-2026-10-26`, notamment `capture.mjs`, `fake-capture.mjs`, `bridge.py`, `capture.test.mjs`, `pipeline.mjs`, `pipeline-result.json`, `runs` et `quality.json`. Archive dérivée : `docs/research/experiments/trace-stream-local-2026-10-26`. L’analyseur renforcé précédent est réutilisé par identité, sans mutation. Aucun APK, téléchargement, accès téléphone, donnée utilisateur ou réglage modifié. Sources produit et cinq espaces conservés ; commit local uniquement, sans push. Aucun FPS, gain, calibration ou admission native ; A53 inutile à la prochaine préparation locale.

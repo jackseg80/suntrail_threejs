@@ -1697,6 +1697,12 @@ Nouvel adaptateur explicite autour de l’analyseur du 21 octobre : surface déc
 
 Suite locale : préparer le transport d’une trace détenue, bornée et vérifiable, avant raccordement au contrôle et avant tout nouveau pilote téléphone. La couverture de la WebView/surface exacte, le coût de trace et l’indépendance restent ouverts. Rapport : [couverture FrameTimeline locale](NORMALES_COUVERTURE_FRAMETIMELINE_LOCAL_2026-10-26.md).
 
+## Transport de trace raccordé à l’analyse en simulation locale, 26 octobre 2026
+
+Le modèle utilise de vrais processus Node/Python et des données synthétiques : accusé lié à la tentative, transfert borné, fichier exclusif/empreinte, analyse FrameTimeline renforcée et refus persistants. **17 tests passent** ; cinq passages durables conservent un succès et quatre refus attendus, avec fermeture de tous les processus possédés. Un simple message de connexion ne valide pas le démarrage. Aucun passage réel de 60/70 s ni lecteur binaire simulé présenté comme natif.
+
+L’accusé JSON appartient au producteur factice, pas à Perfetto Android. Suite locale : spécifier l’adaptateur Android concret et sa preuve de démarrage/propriété/fin, sans introduire de session détachée ou relancer le brouillon ancien. Aucun plan/accord téléphone, aucun accès appareil ou changement produit. Rapport : [transport local de trace](NORMALES_TRANSPORT_TRACE_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
