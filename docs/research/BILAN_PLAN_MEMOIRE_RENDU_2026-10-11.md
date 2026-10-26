@@ -1772,6 +1772,20 @@ refus sur échec/expiration ; tester et sceller avant un nouvel accord natif.
 A53 inutile à cette correction. Les refus et journaux privés sont conservés.
 Rapport : [refus de préparation sur A53](NORMALES_CAPTURE_REFERENCE_A53_REFUS_PREPARATION_2026-10-26.md).
 
+## Attente explicite de Banc prêt corrigée localement, 26 octobre 2026
+
+Le conducteur observe maintenant la fin du démarrage, dans le document lié,
+avant installation du module et contrôle d’image. Attente bornée à dix secondes,
+avec refus sur échec, changement de document ou expiration. Préparation explicitement
+plafonnée à 26 s ; global 150 s/réserve 5 s et seuils de mesure inchangés.
+
+**66 tests passent**. Un démarrage réel Chromium, volontairement retardé,
+confirme trois observations de préparation puis disponibilité et image exacte,
+avec nettoyage complet. Plateforme Android simulée ; aucun accès A53 ni nouveau
+rendu chronométré de 60 s. Le refus natif précédent reste conservé. Suite : accord
+pour l’unique pilote de référence corrigé, avant toute comparaison de performances.
+Rapport : [attente de fin de chargement](NORMALES_ATTENTE_BANC_PRET_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
