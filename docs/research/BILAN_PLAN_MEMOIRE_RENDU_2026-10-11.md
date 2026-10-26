@@ -1709,6 +1709,12 @@ Lecteur binaire du service Perfetto et cycle de propriété préparés : accusé
 
 Un contrôle en lecture seule est exécutable séparément : modèle/SDK et version/aide/état de Perfetto, cinq commandes fixes, dix secondes globales, aucun enregistrement ni fichier téléphone. Prochaine action : ce contrôle sur A53 accessible, sans besoin d’ouvrir Banc. Il ne qualifie ni démarrage, ni couverture réelle, ni performance. Rapport : [contrat Android de trace](NORMALES_CONTRAT_TRACE_ANDROID_LOCAL_2026-10-26.md).
 
+## Lecture A53 : Perfetto v49 observé, état binaire encore refusé, 26 octobre 2026
+
+Le premier contrôle lit modèle/SDK/version et l’aide, puis s’arrête sur son code 1 (aide complète, cas identifié hors ligne). Son résultat refusé est conservé. Une seule lecture complémentaire exécute la cinquième commande jusque-là non exécutée, sans répéter les quatre autres : état Perfetto reçu avec code zéro en 147,9057 ms, 105 066 octets, mais décodage refusé. Transport direct suspecté ; aucun octet réparé ou donnée de session inventée. Au total cinq commandes prévues exécutées, aucune trace/installation/écriture téléphone/réglage.
+
+13 tests locaux valident l’audit et un transport base64 strict. La lecture encodée unique est préparée, non exécutée ; l’A53 sera nécessaire, sans ouvrir Banc. Compatibilité complète, sessions/sources, couverture et performances non qualifiées. Rapport : [compatibilité partielle Perfetto A53](NORMALES_COMPATIBILITE_PERFETTO_A53_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
