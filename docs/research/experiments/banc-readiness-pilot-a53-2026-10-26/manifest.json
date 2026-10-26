@@ -1,0 +1,76 @@
+{
+  "kind": "A53-ready-pilot-preflight-sleep-refusal-v1",
+  "auditPassed": true,
+  "nativeAttemptPassed": false,
+  "attempts": 1,
+  "rawPrivateFilesArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/plan.json",
+      "sha256": "4af514c2d93fd7fb8a9a85a6e3ff995231b2321afe4b0f90a330e4e27d40b3a2",
+      "bytes": 42165
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/authorization-a53-ready-20261026-one.json",
+      "sha256": "217017d65674cf075f736732f6efad51907ea8ed0c612a0cbd4c9713665aa848",
+      "bytes": 480
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-one/host-result.json",
+      "sha256": "4e1f95aea13bef859d604a14e9d10eef54370bbd5dd16d5f9dca6ba3fac3895d",
+      "bytes": 723
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-one/journal-000.jsonl",
+      "sha256": "5d6fd5bc26edaeec6ebdab31017f03debf23ca08340a8d69f116e7353704cf7d",
+      "bytes": 6855
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-one/journal-manifest.json",
+      "sha256": "621adaa602682fddd69020bd7819418dd5961a142769c1364e994684e41f186e",
+      "bytes": 483
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-banc-readiness-local-2026-10-26/native-a53-ready-20261026-one/pilot-result.json",
+      "sha256": "5bf6ede3005a73a4befa2e800599eed21f41cd3a6cd188a239a70d56a48108ba",
+      "bytes": 747
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/audit.mjs",
+      "sourceSHA256": "f64aaaa183ca432eae452386f613f65853723f4379b26ed99c9c40142c01d14c",
+      "compressedSHA256": "4389d74d6437d81adcd4bba3342d8253c40654bb87336979686fcdadddfdd9ae",
+      "bytes": 1492
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/finish.mjs",
+      "sourceSHA256": "15dfbe7599a20bc6102d84813d29fc0306eaf179bfa3f25b2d0c47b57c320988",
+      "compressedSHA256": "6993ee672a27ad9fd904e89a324eaa914b13c2570ef6031ca846b2eb035d4cb7",
+      "bytes": 1559
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/HANDOFF.md",
+      "sourceSHA256": "baff9843d1feebd665e18a7b5530efeb24fb176995c7d85050aca45d31e04aaf",
+      "compressedSHA256": "0e17f23fc302c08ade01e093ad79c9787a24fb15db42f56f91106521ab397d5a",
+      "bytes": 1256
+    },
+    {
+      "file": "audit.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/audit.json",
+      "sourceSHA256": "7235d38a607f8244475467a3727680fbf152251e1c5be3134028637f90f13967",
+      "compressedSHA256": "fb7adde284eaec77142bb19da7160f510ccc190202e15f5a73d92775d4b55590",
+      "bytes": 1078
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-banc-readiness-pilot-a53-2026-10-26/preservation-before.json",
+      "sourceSHA256": "242bdffee6a924bbc39518fc4af5ff3429ace8afa26676b6b2a135a860f2aee2",
+      "compressedSHA256": "14ff0453bcf7a93676ae45bce54662085fe6fc74334881d46a30b372bbda7bd9",
+      "bytes": 9374
+    }
+  ]
+}

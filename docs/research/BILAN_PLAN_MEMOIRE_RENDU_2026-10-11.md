@@ -1786,6 +1786,15 @@ rendu chronométré de 60 s. Le refus natif précédent reste conservé. Suite :
 pour l’unique pilote de référence corrigé, avant toute comparaison de performances.
 Rapport : [attente de fin de chargement](NORMALES_ATTENTE_BANC_PRET_LOCAL_2026-10-26.md).
 
+## Pilote corrigé : A53 en veille au contrôle initial, 26 octobre 2026
+
+Le nouvel essai unique autorisé refuse le préflight en 677 ms : état d’alimentation
+non éveillé. Cinq commandes code zéro, tous processus locaux fermés et journal
+complet ; Banc, l’attente de disponibilité et la capture n’ont pas été lancés.
+Plan corrigé inchangé, aucune nouvelle conclusion de performance. Suite : réveil
+et déverrouillage, puis accord pour une nouvelle tentative du même protocole,
+sans nouveau chantier local. Rapport : [refus sur veille](NORMALES_ATTENTE_BANC_A53_REFUS_VEILLE_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
