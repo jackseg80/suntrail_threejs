@@ -1,0 +1,138 @@
+{
+  "kind": "refused-native-pending-bridge-pilot-audit-v1",
+  "attemptId": "pending-reference-20261026-one",
+  "unitTests": 4,
+  "experimentPassed": false,
+  "quality": {
+    "passed": true,
+    "unitTests": 4,
+    "previousCollectorTestsReusedByIdentity": 74,
+    "sourcePinsChecked": 164,
+    "auditPassed": true,
+    "nativeExperimentPassed": false,
+    "nativeAttemptCount": 1,
+    "retry": false,
+    "phoneAccess": true,
+    "APKInstalled": false,
+    "phoneFilesWritten": false,
+    "settingsChanged": false,
+    "complete60SecondWindow": false,
+    "nativeAdmission": false,
+    "performanceQualified": false,
+    "candidateGain": null,
+    "allOwnedCleanupConfirmed": true,
+    "productUnchanged": true,
+    "workspacesPreserved": 5,
+    "planSHA256": "fb6ecd578091891d69fc737b73f16b18373f0097da16b9ab9de9df784f530d9a",
+    "auditSHA256": "c1d4eb7fa46f80bb102af1b4f6fafc671b23bc582c08aebf898199d61896dcd4",
+    "testsSHA256": "72249c778b8df725d4188c46a7544cd58d7d00d453dbbe55d208b41e1e0041f4"
+  },
+  "entries": [
+    {
+      "file": "readiness.mjs.gz",
+      "sourceSHA256": "4ec62717435853af019e2c33ca7c63c28d88e15f0564c553c57f7da2e735b249",
+      "compressedSHA256": "09b5ce975bf857ac6a76c7214d01a24bd2784ae0834ef71fa998d88db2120fa6",
+      "bytes": 1595
+    },
+    {
+      "file": "prepare-attempt.mjs.gz",
+      "sourceSHA256": "df1745a6660d86185946f3d509fca41cd76de7450a5fb5dc6237d51e74db675d",
+      "compressedSHA256": "1a386454aecf1937bf10cc3f0266166015b445254d19f412fb1f6f179b5380ca",
+      "bytes": 716
+    },
+    {
+      "file": "audit.mjs.gz",
+      "sourceSHA256": "f46b692f6596cce87d04efd3aeb0d230ef32c34646fcd891363341aa2d2f5e16",
+      "compressedSHA256": "229b7267bd691aa5e39a9228a5c66db9d5933a77843168576977d8c11d38ad77",
+      "bytes": 2214
+    },
+    {
+      "file": "audit.test.mjs.gz",
+      "sourceSHA256": "b314d595ada9b1c7af7189c54f114f6c1bdb5df3e0759c3e31ffda3962191edd",
+      "compressedSHA256": "c96dad33753968d4489c727c5aa2f4ffa5391487f98e0e9c7b879fa3a17d54e7",
+      "bytes": 484
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceSHA256": "3858e7e101cb1318cb93ef91428b1cef7b18b85d5ea5ed226b50861d7d376f15",
+      "compressedSHA256": "d385d0d1dd64dc97b848832b99976d74c1abb7a35e80effea8c8ba0a9350cd73",
+      "bytes": 1995
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceSHA256": "de75a1b3f51f51a165dafaf61fd7dac36383bd9ea8d0a140d4792bfd468f5e50",
+      "compressedSHA256": "18d38dd154728f433fff85ee13291f3f427221a684c361afeb65dc02f1635baf",
+      "bytes": 1050
+    },
+    {
+      "file": "authorization.json.gz",
+      "sourceSHA256": "e71fffcdf33674518b918d899f9a366847a9e7bff71d9c2dc411adc011217968",
+      "compressedSHA256": "1dc4f5e83a964c796a46efba49be332f676c468fc2df11c54d7c65c1eb30d3c7",
+      "bytes": 342
+    },
+    {
+      "file": "partial-audit.json.gz",
+      "sourceSHA256": "c1d4eb7fa46f80bb102af1b4f6fafc671b23bc582c08aebf898199d61896dcd4",
+      "compressedSHA256": "a80b03d2bb70b3f11fb321d897cc52384ca7a6f0fdde8df0d11e57da8e4914b4",
+      "bytes": 1130
+    },
+    {
+      "file": "quality.json.gz",
+      "sourceSHA256": "b95f8a8cdadf174beed11e7c98469340ab4a33e6f8e81667e533d0e8ad092f72",
+      "compressedSHA256": "79af445eb2b2263c6fb20166a8d4c371cf1662b1fb79e9114c79699d82fa501b",
+      "bytes": 461
+    },
+    {
+      "file": "audit-tests.txt.gz",
+      "sourceSHA256": "72249c778b8df725d4188c46a7544cd58d7d00d453dbbe55d208b41e1e0041f4",
+      "compressedSHA256": "8780744af459ec594d8747bc3a9fd80b4afbb54e482488637d5cd122393e48ca",
+      "bytes": 288
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceSHA256": "d9184ba3b1881c17b1333aa862c318444ffd3a8ea8264bbfdaacad24df4b055e",
+      "compressedSHA256": "5b5d750d3d05057ed97da2ba4e070fb2b9895a45475ad3fa9122ce252ca8bc45",
+      "bytes": 9375
+    },
+    {
+      "file": "016-readiness.json.gz",
+      "sourceSHA256": "c3fa3e3d5c2511d4e557a75fd7cb3a626756be54334827da7ad4fa8c46ce28e8",
+      "compressedSHA256": "52f0528b4c82b9aaa02368132b2c57d62fef2b36731a8319ff8961c65332bba2",
+      "bytes": 648
+    }
+  ],
+  "privateSources": [
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-manifest.json",
+      "sha256": "532d9fc9f67ec467fb34f17db3b26d99650065e8376907fe0f6ea708c5ea7600"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-000.jsonl",
+      "sha256": "1416b082531ae1bc23b181faa95110c4554ddfac662161e26f93153d15409fa7"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-001.jsonl",
+      "sha256": "ffae3c5d8af67a7c014ff2539365cd36521aacf8ed47450bf800303917029362"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-002.jsonl",
+      "sha256": "50d0e4a16b4740f20056e8d78a07f41b745c329a2c6e24ea4a1df3e421da0cf7"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-003.jsonl",
+      "sha256": "41ca878b3d854a3aff0ec0a17f8a6e67d8e36735fb09f14d17d09cc400857809"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-004.jsonl",
+      "sha256": "63d396ede66fda48884c1a93f2eb60092c604387b9c3b308ab548f623bb701ac"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-005.jsonl",
+      "sha256": "8692a15522db04e17869cd5097c0369afb928ed9b07843e292dded21275c004a"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-pending-bridge-local-2026-10-25/runs/pending-reference-20261026-one/journal-006.jsonl",
+      "sha256": "6b6dbab1ada8f17a30b4da5d3f457ac215fdf31a757dbe2a74c6c77f0759d8a8"
+    }
+  ]
+}

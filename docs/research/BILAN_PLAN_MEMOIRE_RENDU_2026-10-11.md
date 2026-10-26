@@ -1679,6 +1679,12 @@ Un nouveau profil conditionnel raccorde chaque relevé adjacent en conservant le
 
 Une nouvelle fenêtre réelle locale de **60 s** réussit : 3 601 dessins, 179 relevés simulés, 88 images en cours confirmées, zéro restante, 541 gardes sans refus. Journal, relecture, analyse conditionnelle et fermetures sont vérifiés. Aucun FPS ou gain téléphone. Le nouveau plan attend un accord explicite avant un pilote A53. Rapport : [raccordement des images en cours](NORMALES_RACCORDEMENT_IMAGES_EN_COURS_LOCAL_2026-10-25.md).
 
+## Pilote du raccordement sur A53 : préfixe accepté, disponibilité inconnue refusée, 26 octobre 2026
+
+L’essai unique autorisé accepte quinze relevés, confirme onze images en cours, puis refuse le seizième : présentation **et** disponibilité inconnues, donc aucune paire d’identification complète (`UNKNOWN_PENDING_KEY`). La fenêtre complète de 60 s n’existe pas ; aucun FPS, gain candidat ou choix final de moteur. Ce refus caractérise la méthode de mesure, sans prouver un ralentissement du moteur.
+
+Cinquante gardes passent (max 0,0958 ms), quinze lectures admises restent sous 250 ms (max 160,9938 ms). Image initiale et identité avant vérifiées. Journal de 338 événements sauvegardé, nettoyage confirmé, aucun réessai. Quatre tests d’audit local passent ; les 74 tests du montage sont réutilisés par identité. Aucun APK, copie téléphone ou réglage changé. Suite locale : déterminer une méthode prouvable pour les images dont la disponibilité est encore inconnue, ou écarter cette source du protocole. A53 débranchable. Rapport : [pilote de raccordement A53](NORMALES_PILOTE_RACCORDEMENT_A53_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
