@@ -1685,6 +1685,12 @@ L’essai unique autorisé accepte quinze relevés, confirme onze images en cour
 
 Cinquante gardes passent (max 0,0958 ms), quinze lectures admises restent sous 250 ms (max 160,9938 ms). Image initiale et identité avant vérifiées. Journal de 338 événements sauvegardé, nettoyage confirmé, aucun réessai. Quatre tests d’audit local passent ; les 74 tests du montage sont réutilisés par identité. Aucun APK, copie téléphone ou réglage changé. Suite locale : déterminer une méthode prouvable pour les images dont la disponibilité est encore inconnue, ou écarter cette source du protocole. A53 débranchable. Rapport : [pilote de raccordement A53](NORMALES_PILOTE_RACCORDEMENT_A53_2026-10-26.md).
 
+## Décision sur les présentations : abandon du polling comme preuve d’admission, 26 octobre 2026
+
+Le préfixe A53 est reproduit à l’identique en JavaScript/Python : quinze relevés acceptés, onze confirmations, puis refus sur deux temps inconnus. Cinq tests locaux montrent notamment le risque de masquer une ligne inconnue et l’absence d’identité déductible du seul premier horodatage. Ils ne prouvent pas des doublons sur le téléphone. Sources AOSP/Perfetto consultées, limites Samsung et SurfaceView conservées.
+
+Décision : écarter `SurfaceFlinger --latency` comme preuve d’admission du banc actuel, conserver ses diagnostics et ne pas développer une troisième clé d’horodatages. Reprendre l’examen local de la voie FrameTimeline déjà préparée le 21 octobre, avec processus/couche/jetons, pertes et horloges à qualifier. Aucun nouveau pilote téléphone ni conclusion moteur. Aucun accès appareil ou changement produit ; l’A53 reste inutile à cette préparation. Rapport : [décision sur la source de présentations](NORMALES_DECISION_SOURCE_PRESENTATIONS_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
