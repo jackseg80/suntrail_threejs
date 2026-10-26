@@ -1703,6 +1703,12 @@ Le modèle utilise de vrais processus Node/Python et des données synthétiques 
 
 L’accusé JSON appartient au producteur factice, pas à Perfetto Android. Suite locale : spécifier l’adaptateur Android concret et sa preuve de démarrage/propriété/fin, sans introduire de session détachée ou relancer le brouillon ancien. Aucun plan/accord téléphone, aucun accès appareil ou changement produit. Rapport : [transport local de trace](NORMALES_TRANSPORT_TRACE_LOCAL_2026-10-26.md).
 
+## Contrat Android défini, prochain contrôle A53 en lecture seule, 26 octobre 2026
+
+Lecteur binaire du service Perfetto et cycle de propriété préparés : accusé CLI, session unique active, identité client stable, fin de session et fichier stable/empreinte. **35 tests locaux** et quatre simulations (un succès sous preuves déclarées, trois refus), sans accès téléphone ni trace Android. Durée finie sans arrêt par signal ni suppression ; transport natif de création/transfert et délais encore à spécifier/qualifier. Aucun relèvement implicite du budget de démarrage ancien.
+
+Un contrôle en lecture seule est exécutable séparément : modèle/SDK et version/aide/état de Perfetto, cinq commandes fixes, dix secondes globales, aucun enregistrement ni fichier téléphone. Prochaine action : ce contrôle sur A53 accessible, sans besoin d’ouvrir Banc. Il ne qualifie ni démarrage, ni couverture réelle, ni performance. Rapport : [contrat Android de trace](NORMALES_CONTRAT_TRACE_ANDROID_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
