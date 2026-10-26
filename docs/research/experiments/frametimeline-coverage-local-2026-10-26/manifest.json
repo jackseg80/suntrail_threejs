@@ -1,0 +1,105 @@
+{
+  "kind": "local-frametimeline-coverage-v1",
+  "unitTests": 17,
+  "phoneAccess": false,
+  "nativeCoverageQualified": false,
+  "performanceQualified": false,
+  "entries": [
+    {
+      "file": "coverage.py.gz",
+      "sourceSHA256": "60d73e64efd14251856b493c89ef8a3f795392aecf6991c7a00d3bba71655330",
+      "compressedSHA256": "5d462e6c3b112cdd650222231001cdfec1b8e0d39044cfb46f8a9f425ee1df76",
+      "bytes": 2249
+    },
+    {
+      "file": "test_coverage.py.gz",
+      "sourceSHA256": "7270654a4b93e851bb41ff31f5777782a25a13afdba79bbb4480e5394a24cd05",
+      "compressedSHA256": "c96f069faefeb183792db2246253762ed179661f3f868b6ee495136f70e07588",
+      "bytes": 2208
+    },
+    {
+      "file": "schema_check.py.gz",
+      "sourceSHA256": "2b0f558a1235d0692cd1bf4c010e6fa62442249cb221356fa4375a2722e49f31",
+      "compressedSHA256": "9344ff73717066f87017667a03a3b8a8fe411ad79349ba7e1b3790dfcae455fc",
+      "bytes": 801
+    },
+    {
+      "file": "example.py.gz",
+      "sourceSHA256": "98fbd9315396b5948307b1d4af892cc584480ac671349451fcc7c8dffcfc61a4",
+      "compressedSHA256": "0b5ec5c2a4ab4a885573e6736180c57fb04cc86e0ac7537f6570e7f90a37222e",
+      "bytes": 301
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceSHA256": "e8970ddb67a61356b17d75f54a40c587e22e9645e07f5c07701f45fef722ec36",
+      "compressedSHA256": "d646f0b12b6cb8636560112c686869b1fbeef073a5502c0af67d899deb0a504a",
+      "bytes": 2482
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceSHA256": "0b0498a6c9a3a44174406161c7b9a255a8ae0ac57c4eff0f776962fdda50b969",
+      "compressedSHA256": "2fac84abe1ad0a54a580cef54fcc3b2e8b382449d5acdefb2177a65f4ba94841",
+      "bytes": 1366
+    },
+    {
+      "file": "quality.json.gz",
+      "sourceSHA256": "f548e7de4f154085cd2acc505f7b9ff4513f34d3e48d25b59043f2eb3b453686",
+      "compressedSHA256": "8229cd6fed68c2b518d365bf9dce3a1217c1930e05d9e6ad0a0c889d5d82663a",
+      "bytes": 387
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceSHA256": "7585ccbfc0b2098a83f8b442eceb35b41aaaafcc8d32668e0ae0fcac679b7616",
+      "compressedSHA256": "2ce2d09de63c49846a9ab9d743ca64d9527df593010062ad58e46dd16fed9431",
+      "bytes": 237
+    },
+    {
+      "file": "dependency-pins.json.gz",
+      "sourceSHA256": "bafb3193842837edfbb501caa78e233b08b1e95999bd4ddc72c8ec22f7adc69d",
+      "compressedSHA256": "bda1fa9b8d43a58bece459584907035f69a82ce326f257274b6893a7acd6081d",
+      "bytes": 2016
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceSHA256": "98698def498882d46ed8f080fde187d6705fabdcca7ddb8a492f66380c32ec41",
+      "compressedSHA256": "e53ff02a1ae14cdcf9f963b5aa8cbcb758a626a1b4b05beb828ad35cc48fcd2b",
+      "bytes": 523
+    },
+    {
+      "file": "schema-frames.sql.gz",
+      "sourceSHA256": "604c305fba7e1179a566e3e343eec63859af2aae39c1a9c4e6f2cc5a837226c5",
+      "compressedSHA256": "eaa78a338e5061412b8bd91d346bda6e696012f4e8a8f8555f046d08df859b46",
+      "bytes": 354
+    },
+    {
+      "file": "schema-frames.csv.gz",
+      "sourceSHA256": "b719b9f859ced51cee4d4ba730ffa4b8cdcb78bcf35c4593314c4b255d060643",
+      "compressedSHA256": "025d8f91fb11801063f6925ecc014b7e6c55dc64b3918f1ee3ae4050c706fa75",
+      "bytes": 127
+    },
+    {
+      "file": "schema-frames.log.gz",
+      "sourceSHA256": "3e9990d437b49d64313412aeef39b1bec59f57f2e3303d4139255eaadf1b3e03",
+      "compressedSHA256": "84f821ad9c29f34c5d91636dac11817956ecf7cec2cdc564c9c8fe4bc764e52c",
+      "bytes": 150
+    },
+    {
+      "file": "schema-check.json.gz",
+      "sourceSHA256": "9f02e26bcaa3689bca971da086a0b1f558a1f9f2fdf3eb16ba9322e01d314f4d",
+      "compressedSHA256": "947c5d9366da18d34ccc1bb1dc47756ee06329baf1222e0884eb4ac033109213",
+      "bytes": 462
+    },
+    {
+      "file": "synthetic-analysis.json.gz",
+      "sourceSHA256": "0237e3fce4d51c19d5327bb07a558df0071471b0a49649b6e3dad3fff1d29a79",
+      "compressedSHA256": "f5950b307708868712ffd653ed2c79f3726bdcd287cd6fab42b1bd6bfd4896cb",
+      "bytes": 1767
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceSHA256": "6d6f78be7dfea27c052053b634b4bd97d4ab572e8823ccfd1795cf628ffc56da",
+      "compressedSHA256": "eb3bd4a387eafefb3acc801bb4152733d38b7f7d00a28b1335a5a13a9c7dcb98",
+      "bytes": 9374
+    }
+  ]
+}

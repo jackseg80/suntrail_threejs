@@ -1691,6 +1691,12 @@ Le préfixe A53 est reproduit à l’identique en JavaScript/Python : quinze rel
 
 Décision : écarter `SurfaceFlinger --latency` comme preuve d’admission du banc actuel, conserver ses diagnostics et ne pas développer une troisième clé d’horodatages. Reprendre l’examen local de la voie FrameTimeline déjà préparée le 21 octobre, avec processus/couche/jetons, pertes et horloges à qualifier. Aucun nouveau pilote téléphone ni conclusion moteur. Aucun accès appareil ou changement produit ; l’A53 reste inutile à cette préparation. Rapport : [décision sur la source de présentations](NORMALES_DECISION_SOURCE_PRESENTATIONS_2026-10-26.md).
 
+## Attribution FrameTimeline renforcée et vérifiée localement, 26 octobre 2026
+
+Nouvel adaptateur explicite autour de l’analyseur du 21 octobre : surface déclarée exacte, instance application, lien unique et statut présenté du compositeur, refus des abandons système/ambiguïtés/redémarrages. Les pertes, horloges et bornes antérieures restent contrôlées. **17 tests locaux passent** ; requête réelle sur SQLite synthétique et une requête du lecteur existant sur trace Diagnostic historique. Les 20 colonnes sont compatibles, mais aucune image Banc n’y figure : aucune qualification A53 ou nouvelle mesure de gain. Sources anciennes intactes, aucun accès appareil ni changement produit.
+
+Suite locale : préparer le transport d’une trace détenue, bornée et vérifiable, avant raccordement au contrôle et avant tout nouveau pilote téléphone. La couverture de la WebView/surface exacte, le coût de trace et l’indépendance restent ouverts. Rapport : [couverture FrameTimeline locale](NORMALES_COUVERTURE_FRAMETIMELINE_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
