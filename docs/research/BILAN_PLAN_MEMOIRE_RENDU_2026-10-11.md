@@ -1721,6 +1721,12 @@ Une seule commande encodée, 163,4116 ms, code zéro : 122 062 octets d’envelo
 
 **46 tests passent** (35 régressions avec le nouveau lecteur, 11 tests dédiés). Compatibilité de lecture vérifiée, aucune source activée, trace, écriture téléphone ou conclusion de performance. Suite locale : transport Android concret de création/fin/transfert, délais et propriété, avec ce lecteur ; la couverture réelle Banc et le coût de trace restent ouverts. A53 débranchable. Rapport : [lecture encodée vérifiée](NORMALES_LECTURE_ENCODEE_PERFETTO_A53_2026-10-26.md).
 
+## Transport Android de capture implémenté et testé localement, 26 octobre 2026
+
+Nouvelle bibliothèque : service encodé, création exclusive, démarrage/acquittement et client stable, session active, callback borné, attente de fin naturelle, transfert encodé et fichier stable/empreinte, vérification finale. Accès natif soumis à un accord lié au plan exact et aux écritures téléphone ; aucun accord créé ni appareil utilisé ici. Aucun signal/suppression/detach. Les états distants non résolus restent visibles après erreur.
+
+**25 tests passent**, dont 20 scénarios de protocole (trois succès de transport, 17 refus attendus) par processus Node réels et horloge simulée ; aucun vrai passage 60/70 s ni contenu de trace natif. Suite locale : raccorder le rendu Banc, images et horloges, puis l’analyse FrameTimeline du fichier reçu. Le plan de transport seul reste `draw:false` ; le pilote complet n’est pas encore prêt. Produit inchangé, A53 inutile à cette préparation. Rapport : [adaptateur de capture local](NORMALES_ADAPTATEUR_CAPTURE_LOCAL_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
