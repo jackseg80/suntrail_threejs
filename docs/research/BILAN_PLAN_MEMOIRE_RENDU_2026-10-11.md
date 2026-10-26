@@ -1715,6 +1715,12 @@ Le premier contrôle lit modèle/SDK/version et l’aide, puis s’arrête sur s
 
 13 tests locaux valident l’audit et un transport base64 strict. La lecture encodée unique est préparée, non exécutée ; l’A53 sera nécessaire, sans ouvrir Banc. Compatibilité complète, sessions/sources, couverture et performances non qualifiées. Rapport : [compatibilité partielle Perfetto A53](NORMALES_COMPATIBILITE_PERFETTO_A53_2026-10-26.md).
 
+## Lecture encodée A53 exploitable et vérifiée indépendamment, 26 octobre 2026
+
+Une seule commande encodée, 163,4116 ms, code zéro : 122 062 octets d’enveloppe, 89 199 octets binaires conservés. L’ancien lecteur refuse les longueurs redondantes ProtoZero ; correction dans un nouveau lecteur puis rejeu des mêmes octets, sans nouvelle lecture téléphone. Le résultat initial refusé reste intact. Deux lecteurs concordent, dont google.protobuf 7.35.0 : 37 sources annoncées, FrameTimeline/statistiques de processus présentes, aucune session visible pour shell au moment du relevé.
+
+**46 tests passent** (35 régressions avec le nouveau lecteur, 11 tests dédiés). Compatibilité de lecture vérifiée, aucune source activée, trace, écriture téléphone ou conclusion de performance. Suite locale : transport Android concret de création/fin/transfert, délais et propriété, avec ce lecteur ; la couverture réelle Banc et le coût de trace restent ouverts. A53 débranchable. Rapport : [lecture encodée vérifiée](NORMALES_LECTURE_ENCODEE_PERFETTO_A53_2026-10-26.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
