@@ -1950,6 +1950,16 @@ trace sauvegardée, sans effacer les erreurs brutes. Aucun nouvel essai A53 ni g
 natif ; nouvel accord requis avant ce pilote. Voir
 [trace périodique préparée](NORMALES_TRACE_PERIODIQUE_LOCAL_2026-10-27.md).
 
+L'essai unique suivant est clos sur A53 : la configuration corrigée est bien
+enregistrée et les deux anciennes alertes disparaissent. Le compteur global est
+toutefois passé de 1 à 2 depuis la trace de référence ; les huit relevés actuels
+restent à 2, sans attribution temporelle de cette hausse. Le dernier relevé ne
+confirme pas non plus la vidange finale (7 demandes, 6 succès, 0 échec déclaré).
+Rendu/images, transfert et fermeture des ressources passent ; relecture locale
+des horloges à 96,12 ms, conditionnelle. Trace toujours refusée, aucune présentation
+ou performance admise, aucun réessai. Suite locale avant tout nouveau pilote. Voir
+[trace périodique A53, refus conservé](NORMALES_TRACE_PERIODIQUE_A53_REFUS_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
