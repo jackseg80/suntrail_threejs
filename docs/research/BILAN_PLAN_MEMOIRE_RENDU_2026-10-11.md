@@ -1868,6 +1868,21 @@ ou candidat conclu. Compatibilité Samsung, nouvelle incertitude et contenu de
 trace restent à qualifier. Voir
 [conducteur persistant préparé](NORMALES_CONDUCTEUR_BOOT_PERSISTANT_LOCAL_2026-10-27.md).
 
+## Pilote persistant A53 arrêté avant capture, 27 octobre 2026
+
+L'essai v4 autorisé valide Banc et son image ; le lecteur répond prêt en
+131,2 ms. Le contrôle initial d'identité dépasse 500 ms et est annulé avec
+un préfixe conservé. Aucun contrôle après complet, aucune ancre, trace ou
+minute de rendu nouvelle.
+
+Le nettoyage obtient la réponse brute `ABSENT\r\n` pour le PID annoncé, mais
+le conducteur attendait LF seul et refuse ce format. L'audit local conserve
+le refus et les flags initiaux de nettoyage distant non confirmé ; toutes
+les ressources PC sont fermées. Aucune nouvelle lecture appareil après arrêt.
+Suite locale : alléger le contrôle d'identité sans relever son budget et
+traiter explicitement CRLF/LF. Produit et cinq espaces préservés, aucun gain
+qualifié. Voir [refus du contrôle d'identité](NORMALES_BOOT_PERSISTANT_A53_REFUS_IDENTITE_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
