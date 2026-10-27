@@ -1912,6 +1912,20 @@ préparation locale : étudier une lecture groupée brute et vérifier son
 encadrement avant/après, sans relever les délais. Voir
 [essai v5 refusé](NORMALES_IDENTITE_ALLEGEE_A53_REFUS_2026-10-27.md).
 
+## Identité groupée préparée localement, 27 octobre 2026
+
+Le pilote v6 lit boot/statut/stat/ligne de commande puis boot/statut/stat en
+une seule invocation, et encode globalement le bloc binaire. Les frontières
+sont liées au PID et aux arguments exacts, octets NUL conservés. Les deux
+étages doivent réussir ; une sortie complète avec code d'échec reste refusée.
+
+**70 tests locaux passent**, dont quatre conducteurs simulés réussis et
+dix-neuf refus. Les données extraites sont identiques sur fichiers fictifs.
+La limite de 500 ms et l'alignement de 100 ms restent inchangés ; coût Samsung
+et précision ne sont pas mesurés. Anciens refus natifs conservés, nouveau plan
+scellé avant accord A53. Voir
+[collecte groupée préparée](NORMALES_IDENTITE_GROUPEE_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
