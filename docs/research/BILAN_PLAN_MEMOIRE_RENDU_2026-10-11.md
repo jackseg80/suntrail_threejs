@@ -1960,6 +1960,16 @@ des horloges à 96,12 ms, conditionnelle. Trace toujours refusée, aucune prése
 ou performance admise, aucun réessai. Suite locale avant tout nouveau pilote. Voir
 [trace périodique A53, refus conservé](NORMALES_TRACE_PERIODIQUE_A53_REFUS_2026-10-27.md).
 
+Le diagnostic local suivant confirme que le dernier paquet de statistiques v7
+précède son marqueur de fin (48 222 contre 48 227). Un modèle vérifié contre le
+code amont montre qu'un même relevé 7/6/inconnu est compatible avec un succès ou
+un échec final : aucune conclusion ne peut en être tirée. Dix-neuf tests ciblés
+passent ; les anciennes preuves restent intactes. La hausse globale 1→2 reste
+non datée. Suite : obtenir des relevés frais de la même session et une preuve
+finale directe, puis valider ce collecteur seul avant une nouvelle minute de
+rendu. Aucun nouveau pilote A53 prêt ou autorisé. Voir
+[chronologie locale des statistiques](NORMALES_TRACE_CHRONOLOGIE_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
