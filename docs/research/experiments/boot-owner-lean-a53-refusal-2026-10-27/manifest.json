@@ -1,0 +1,118 @@
+{
+  "kind": "A53-lean-owner-deadline-CRLF-accepted-v1",
+  "auditPassed": true,
+  "nativeAttemptPassed": false,
+  "readerReadyObserved": true,
+  "ownershipValidated": false,
+  "traceStarted": false,
+  "renderWindowStarted": false,
+  "readerAbsenceCRLFObservedAndAccepted": true,
+  "remoteCleanupPending": false,
+  "journalCleanupConfirmed": true,
+  "independentReaderLifecycleQualified": false,
+  "ownedPCResourcesClosed": true,
+  "performanceQualified": false,
+  "rawNativeFilesArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/plan.json",
+      "sha256": "f54de5644c7d7585241bb19d0be75e7f7aff9bae2f924a15d46dba3cba23e9d1",
+      "bytes": 52950
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/authorization-a53-lean-owner-20261027-one.json",
+      "sha256": "22fcc75a0abc816b259473469fbd22155e7984c623c76dc938a85294e20bbfc1",
+      "bytes": 545
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/start-a53-20261027-one.mjs",
+      "sha256": "1396cd0b9daeba5e743651c570f28f8ae85ebd4df1b171e7416eb3c6d5fee11d",
+      "bytes": 1713
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/launcher-a53-lean-owner-20261027-one.json",
+      "sha256": "05602f56b305648f721da5d437c322cb840ce833d32818c14be82fabae859d94",
+      "bytes": 798
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/preservation-before-a53-lean-owner-20261027-one.json",
+      "sha256": "cb40cf0ade746669b4d3414b4ad16a9107c9848b8b437593fcfb8116efb0b96a",
+      "bytes": 37802
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/preservation-after-a53-lean-owner-20261027-one.json",
+      "sha256": "cb40cf0ade746669b4d3414b4ad16a9107c9848b8b437593fcfb8116efb0b96a",
+      "bytes": 37802
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/host-result.json",
+      "sha256": "a7be1448bc61f4698d7fad2fa8a33cda2315abe6ead65dbd673dcbfd18da54cf",
+      "bytes": 1591
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/journal-000.jsonl",
+      "sha256": "7128e031944b58464b7d29e9149c7955a63b643200713c8d4c91eb1021aa6d08",
+      "bytes": 231583
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/journal-001.jsonl",
+      "sha256": "6d2efbcba2bf07a5c715528f68f954cefe51dafc6083c7815de4e3bcd7e9d66d",
+      "bytes": 198953
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/journal-002.jsonl",
+      "sha256": "75171db6d40a371fc28c27d780d0da31bfca9ceeda673b1f7307b9c293c148fa",
+      "bytes": 123510
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/journal-003.jsonl",
+      "sha256": "83b111fe63c096a902569fd7f7ce6a135206a581fddf2839bcff5e504e0148fe",
+      "bytes": 471130
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/journal-004.jsonl",
+      "sha256": "7bffc8e1510e1016b0293308e2647f63cebd9fa8c1d7057513312f91d9bcdbf9",
+      "bytes": 69213
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/journal-manifest.json",
+      "sha256": "9864251204dfa43dbf921f52dab72d5e577acbd11b2a950bfff96fca2b6e1837",
+      "bytes": 1293
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-a53-lean-owner-20261027-one/pilot-result.json",
+      "sha256": "e4cbaf94eead66def6086bf3f4732e93fa6b663cf14ef4c443ffab8cba9b3343",
+      "bytes": 10092
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-a53-2026-10-27/audit.mjs",
+      "sourceSHA256": "cdd17c3da9de097e5eed83728548eb9a5efdfa68b696b99ef14b6dd536ecd267",
+      "compressedSHA256": "67d9cc53ab77b2edb24f1f8cb0df07db1ee1a3aba0ae7dddb0e516d8f7ba81f9",
+      "bytes": 2315
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-a53-2026-10-27/finish.mjs",
+      "sourceSHA256": "3264c9d99bed19492adc9d23c126499fab7c81e250ec201cdd83bbc353f7c4df",
+      "compressedSHA256": "cf3423bd63cb2d47b1d95c55de1da4a14938a58b09cec97827478ca08a6bbad0",
+      "bytes": 1706
+    },
+    {
+      "file": "audit.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-a53-2026-10-27/audit.json",
+      "sourceSHA256": "d62d056261917c487e7d0322e6bf32f81af824e88bcbbad30f5dd777e2f8fa47",
+      "compressedSHA256": "7a9739938fe494ae2c3c35fda6473ff8b288b9a091225f03f181e7257bbb4f98",
+      "bytes": 1548
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-a53-2026-10-27/HANDOFF.md",
+      "sourceSHA256": "caef1a526d77113ca331cd40b81d8e7f1a6edffd97bcff6de33961d938dd117c",
+      "compressedSHA256": "cac1aa23e3245bafa531911e8b3ecb131f7c6f223260072995dec32e84dbb9ea",
+      "bytes": 1626
+    }
+  ]
+}

@@ -1897,6 +1897,21 @@ refus et ses flags restent intacts. Plan v5 scellé avant nouvel accord A53,
 produit et cinq espaces préservés. Voir
 [contrôle allégé et fins de ligne](NORMALES_IDENTITE_LECTEUR_ALLEGEE_LOCAL_2026-10-27.md).
 
+## Essai v5 A53 : format confirmé, identité encore refusée, 27 octobre 2026
+
+Le lecteur répond prêt en 96,9 ms et l'image de Banc est conforme. La garde
+d'identité dépasse encore 500 ms, avec seulement BOOT complet dans le préfixe
+sauvegardé. Aucune capture, ancre ou minute de rendu nouvelle. La collecte
+ligne par ligne ne résout pas le blocage et n'est pas retenue telle quelle.
+
+La réponse native d'absence CRLF est désormais acceptée ; ressources possédées
+fermées et aucun nettoyage distant en attente selon le contrôle prévu.
+Identité complète et cycle de vie restent non qualifiés. Produit et cinq
+espaces préservés, aucun gain de fluidité ou candidat conclu. Prochaine
+préparation locale : étudier une lecture groupée brute et vérifier son
+encadrement avant/après, sans relever les délais. Voir
+[essai v5 refusé](NORMALES_IDENTITE_ALLEGEE_A53_REFUS_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
