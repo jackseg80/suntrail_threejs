@@ -1941,6 +1941,15 @@ admis, aucun gain candidat. Suite locale : nouvelle configuration d'enregistreme
 bornée, puis plan/accord distinct. Voir
 [identité et horloges A53, refus de trace](NORMALES_IDENTITE_GROUPEE_A53_HORLOGES_ADMISES_TRACE_REFUSEE_2026-10-27.md).
 
+La configuration suivante est préparée localement : tampon circulaire, écritures
+toutes les 5 secondes et vidanges toutes les 10 secondes. Cent tests Node et
+quatre tests Python passent ; le vrai analyseur reproduit les deux anciennes
+alertes et vérifie leur disparition sur de petits fichiers locaux. Un contrat
+prospectif exige le même service et aucune hausse du compteur global depuis la
+trace sauvegardée, sans effacer les erreurs brutes. Aucun nouvel essai A53 ni gain
+natif ; nouvel accord requis avant ce pilote. Voir
+[trace périodique préparée](NORMALES_TRACE_PERIODIQUE_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
