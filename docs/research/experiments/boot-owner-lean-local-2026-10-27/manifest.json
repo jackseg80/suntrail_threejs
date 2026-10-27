@@ -1,0 +1,391 @@
+{
+  "kind": "prepared-reference-lean-owner-trace60-pilot-v5",
+  "tests": 67,
+  "fullModeledSuccesses": 4,
+  "fullModeledRefusals": 19,
+  "phoneAccess": false,
+  "nativeAuthorized": false,
+  "performanceQualified": false,
+  "sealedPlan": {
+    "scope": "reference-banc-lean-owner-trace60-pilot-v5",
+    "planSHA256": "f54de5644c7d7585241bb19d0be75e7f7aff9bae2f924a15d46dba3cba23e9d1",
+    "sourcePins": 236,
+    "toolPins": 4,
+    "nativeAuthorized": false,
+    "phoneAccess": false,
+    "clockStream": true,
+    "globalMs": 150000
+  },
+  "localResultPins": [
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-T5tgpa/attempt/pilot-result.json",
+      "sha256": "d0700dc9a4cdf36f2ce8a8b9f83c8290106d24247c75b19778ee28a39c56b436"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-1qUy64/attempt/pilot-result.json",
+      "sha256": "7ab186e98127d540dd0708551019cd1fbca23e9ef5c3036b46879cb9cced7b18"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-Q0u9u4/attempt/pilot-result.json",
+      "sha256": "55f0606ad44a029a4dd7cc197a4cbe6cb2f3e88307128a30445346e0e35dc201"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-7OOo9Q/attempt/pilot-result.json",
+      "sha256": "78a82a74c484ad095b7452417a9b9a53412ae300d04dd9dab52fbfd162ce7247"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-BlvcIU/attempt/pilot-result.json",
+      "sha256": "df093ef59140578d8f7249c7655ae755edb1607622cc81b2afb5746e5949eabe"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-4xmB4h/attempt/pilot-result.json",
+      "sha256": "569b1f47f69e2a209b55030567da21eb8eb592b2105d65c4782b5c64cfd5acb4"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-4XD2DW/attempt/pilot-result.json",
+      "sha256": "84cf85a14bd29fcb1a4915f8c25586ad60999c3f0eb447d3d7e5df48f22f526c"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-HZ3bM2/attempt/pilot-result.json",
+      "sha256": "87fdc64f8b9dcf3ad1306b8da1b5c76676d86f35e5e359b6b0145e76293c99d5"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-vV0pXm/attempt/pilot-result.json",
+      "sha256": "4e5b312ea69fee89aac4e988a0bde1f5d9aa2da3b95d9046a0e83cfb6fac2c8a"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-2j0Cl5/attempt/pilot-result.json",
+      "sha256": "c6311f0676b55f15c8b00cfa4fd7ba073c11bf4a8a1c0f6f75c8a7655316036c"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-pfdokh/attempt/pilot-result.json",
+      "sha256": "b856b12e8f322375913bab55b340c01d886769b0d3533f9f433c385e6c7afa72"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-pyWUWG/attempt/pilot-result.json",
+      "sha256": "737aaffac53e0bee5dd35a1557e331d9c8e0c1916b802cfa8b3de2725b898e03"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-4i4L4e/attempt/pilot-result.json",
+      "sha256": "d6bb79b1c926c9e9174b9d8f8e6c1dc5dc72b95d8546f50a0f2e941cb1967bbc"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-QrOuFP/attempt/pilot-result.json",
+      "sha256": "4dec1291aa4fd8df9e43a40b4484070b2187fe8b892420585ee989000327184a"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-MFFnXo/attempt/pilot-result.json",
+      "sha256": "3914d6c177cc36a3eb08817adffe8038a159bfa9ca46fc76a3389db2ca632e5a"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-wQKJXx/attempt/pilot-result.json",
+      "sha256": "31b46fdd318dcc6dc74c098bd57f8c0bf9da4eeea3921f82d4617648bff0a430"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-S7h1FF/attempt/pilot-result.json",
+      "sha256": "76be148d801d2755cec614e864df01324adbe51ac532971a4adbb29fbd970f58"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-FAUX9s/attempt/pilot-result.json",
+      "sha256": "167b587d6fbc5bd53ff303b5189acb6eab92f917409de419743af95c938925d3"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-sQ0Rnz/attempt/pilot-result.json",
+      "sha256": "a7249c973e2ec87ac2f3f34958210a6bb75672a9c54c963b913afe8f436811d0"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-i777XF/attempt/pilot-result.json",
+      "sha256": "3dcd5f6fcb06590d146287f2179bd17dbf16079fc236d31328047bb1b264c2a4"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-YB5n6p/attempt/pilot-result.json",
+      "sha256": "db9070ee35fd72bee00abcc4c68ca6fc61bfb05d8ef5780409d2c5dfa5a253bb"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-iM3gzU/attempt/pilot-result.json",
+      "sha256": "b9ab4836ba5f909d9dbad2179d8fbc169d69b8b480dd3e36f08543dfffd24d7c"
+    },
+    {
+      "file": "D:/Python/suntrail_threejs/outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/case-W27juX/attempt/pilot-result.json",
+      "sha256": "3b4f9cb3e6a88d348d891cbd46ae8a404212faa8654eee241be58e03c92590a2"
+    }
+  ],
+  "priorNativePrivatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/plan.json",
+      "sha256": "8aad87b42eb855d7f8b6a73faf1e2e78210151cb8bc9b5094885bdc4bb2b4681",
+      "bytes": 49312
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/authorization-a53-proc-stream-20261027-one.json",
+      "sha256": "55418bf1f671d4d902b7d9e6e8cbd51b2af15f4b752b8274af4468e134ed7c0b",
+      "bytes": 547
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/start-a53-20261027-one.mjs",
+      "sha256": "a5fa1076a6dcd28142ea878b3c09c52774bcecbc4fb7a42e9e4a6136fd909ec4",
+      "bytes": 1720
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/launcher-a53-proc-stream-20261027-one.json",
+      "sha256": "bb9ffb1c14fba4d1bdf789f33c85f516e33fb6c931f9b959545fa6344cd7b82f",
+      "bytes": 797
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/preservation-before-a53-proc-stream-20261027-one.json",
+      "sha256": "67eec9b3786fa4782d190adb0bb1b9464f60d246d92751b2a512f1dfff305022",
+      "bytes": 37802
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/preservation-after-a53-proc-stream-20261027-one.json",
+      "sha256": "67eec9b3786fa4782d190adb0bb1b9464f60d246d92751b2a512f1dfff305022",
+      "bytes": 37802
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/host-result.json",
+      "sha256": "4045225579d643cf134c0c92da2d8f115f950e32d3a9e604881467c31ed9bc44",
+      "bytes": 1601
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/journal-000.jsonl",
+      "sha256": "4373ceb1ce2de827046472420b36497eca3116847a3b115584c0f0de89f12c97",
+      "bytes": 244359
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/journal-001.jsonl",
+      "sha256": "d9c3d04b5bb03272edb18d0c7706ee48a2d8341c4f3a2b396cb1caf9ecba62d9",
+      "bytes": 207450
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/journal-002.jsonl",
+      "sha256": "36ae5b694e74abda3f0c9ae9b1499d97e8c5dfd042cd89ee530d8057bf8d6854",
+      "bytes": 125354
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/journal-003.jsonl",
+      "sha256": "559ceccbee1617a64c7108a89ed31683993015c9bea5f78214e24f24f7faa237",
+      "bytes": 473834
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/journal-004.jsonl",
+      "sha256": "b366c1f2af679f29c9ecd5129f4032e193c7d34fca11ccd81c409a357378523a",
+      "bytes": 70491
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/journal-manifest.json",
+      "sha256": "a4ed590941373555c482ce27aae62843a13311bacb9edf28ad5adf16f45f9b05",
+      "bytes": 1294
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-boot-stream-conductor-local-2026-10-27/native-a53-proc-stream-20261027-one/pilot-result.json",
+      "sha256": "e1c50312d5b93775ad7379463ff39674a430748ff73d0cef47dc36f8e537f368",
+      "bytes": 9389
+    }
+  ],
+  "rawNativeFilesArchived": false,
+  "entries": [
+    {
+      "file": "absence-replay.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/absence-replay.json",
+      "sourceSHA256": "644e1c3ba8c90e985d43b5b0df7618500f6499886cc6c63ab58987bfcb6a0116",
+      "compressedSHA256": "584b1fa26f421cea5bc544f67e3641d53b1ed54e00659fba9a916dea5bed2dc0",
+      "bytes": 268
+    },
+    {
+      "file": "absence.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/absence.mjs",
+      "sourceSHA256": "20c24665eef8a0f6fdcbf329139d7a4c8fc97b3d6c020acf263e44729ddc5c0a",
+      "compressedSHA256": "c3003e806b98a6b8fdd0f8f0349c11c23d8c5401e90cfe0e93dc9a16c2efb42c",
+      "bytes": 287
+    },
+    {
+      "file": "copied-source-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/copied-source-pins.json",
+      "sourceSHA256": "bc8082b1af70c6df0653b8aa7f66c47bd765d1770d70bb6da9b755c25ea88d07",
+      "compressedSHA256": "6e6ad1e0e3d3a866aba0682ff93a85516c25ab50212236511c83b8056e724fd7",
+      "bytes": 735
+    },
+    {
+      "file": "fake-stream.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/fake-stream.mjs",
+      "sourceSHA256": "09a61e563e3df1bc63aa47bba4dea14143e9321c253170e56916c30f35e8385a",
+      "compressedSHA256": "4099bc21b2d22b95ba9203a9e7edabf3927ccac8ac978fa408758312f917361d",
+      "bytes": 438
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/finish.mjs",
+      "sourceSHA256": "59b5d677046cd96ed41f48f5e917f218d6a1a00107e2cec5dd8871183ab34c96",
+      "compressedSHA256": "e1ae679b2ea25a8dfd280c5eff31d830875fb883043ec9968e9ae53d548a3a77",
+      "bytes": 2789
+    },
+    {
+      "file": "fixture-clock.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/fixture-clock.mjs",
+      "sourceSHA256": "d4930a56c819cb112adab1e69d4c96fd21fb00c87324b5d71cc6be9795f8412c",
+      "compressedSHA256": "d25406137844ebb39010473d49c15b614ed2ee1b2f73e2b65db13e922f775724",
+      "bytes": 1202
+    },
+    {
+      "file": "fixture.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/fixture.mjs",
+      "sourceSHA256": "a10afe748590df3fe1792d6015e0321c09140226dc2c17c3284371152b9739f1",
+      "compressedSHA256": "322175b439106c2a0c64cad1db796c72b72ea442b1ec61a50e80cd824072b57f",
+      "bytes": 2561
+    },
+    {
+      "file": "HANDOFF-template.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/HANDOFF-template.md",
+      "sourceSHA256": "751f6e3e5edc2383b049101f768f1d7065883c244ab92a8df5293e93ad488a17",
+      "compressedSHA256": "abb9fe0f4ea6a776c64eb5624e68bbf6ce9ca1326e24f4fda9ae4f6d4205d879",
+      "bytes": 2049
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/HANDOFF.md",
+      "sourceSHA256": "86cb4066dbfd5490274b483a8a70a30299ac3653f010d4246faf02bc856061f0",
+      "compressedSHA256": "47fafd7c9c700aa71b1373af7b3091688856c6fd510f61da23ccf51283df68d2",
+      "bytes": 2142
+    },
+    {
+      "file": "launch-quote.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/launch-quote.test.mjs",
+      "sourceSHA256": "0a4dac893df6d06b35364722919f149a973fd8281e09913418f81897b0f09985",
+      "compressedSHA256": "416bd65110086c5b6b032ad20545bd544d35957037ab8a7b0c0661c2b52bcb0f",
+      "bytes": 1038
+    },
+    {
+      "file": "lean.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/lean.test.mjs",
+      "sourceSHA256": "d1ac7746eeb62ba36847f22eb01e4b6453fabc567cc473abf01e8aeb69008ca6",
+      "compressedSHA256": "d30e20f4980e3c788f27e1e43e66708f126c5abb178c2356b99e5c95bc387747",
+      "bytes": 1962
+    },
+    {
+      "file": "local-result-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/local-result-pins.json",
+      "sourceSHA256": "8f517d489ffc757487e326dd53ccb38bc6fc6fad3c2d2e388955f7cd49731f65",
+      "compressedSHA256": "00899d1f9ce7898ed2df25dca5d0c27bdc1b9e1bf4e28d16014498ec4207fa31",
+      "bytes": 1244
+    },
+    {
+      "file": "native-clock.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-clock.mjs",
+      "sourceSHA256": "8a66e37184c834906aa6830a43ee1e311ed88c83a31032de90b0c0a3488cac49",
+      "compressedSHA256": "aea3d6efbbfc3379c38460a281e51ed3490932f72c71566a6a7339bb593378fe",
+      "bytes": 1042
+    },
+    {
+      "file": "native-clock.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/native-clock.test.mjs",
+      "sourceSHA256": "f9e0f4bb45d99cd70296f261bebf6cad768b7b9e1eb9f069230abad694c3e269",
+      "compressedSHA256": "aef1fb5f3455c07002b9a6154f820a56115ae788082f25f96487db5f62d02bff",
+      "bytes": 1937
+    },
+    {
+      "file": "owner-format.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/owner-format.mjs",
+      "sourceSHA256": "f8cecc404437d48a21875f3d2e2d298867129966685ec111eaa4922063765a75",
+      "compressedSHA256": "7cba029848b3c9df8d1a2a19b95154c18f64f6750c85a612d0de25e5ae6be54f",
+      "bytes": 693
+    },
+    {
+      "file": "owner-wire-receipts.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/owner-wire-receipts.json",
+      "sourceSHA256": "889204ff3fdd80d7050c7374795965d0602071f5aea1d79753f1044b467a3170",
+      "compressedSHA256": "b66d19c2985eed5cfef05d5fe5844aa881e03bde469757d19108453dcd1bd87f",
+      "bytes": 1073
+    },
+    {
+      "file": "pilot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/pilot.mjs",
+      "sourceSHA256": "8c599aa961cf295ab0f227de1bed205b59b4c03cd6091513d1297a46ea7d8eeb",
+      "compressedSHA256": "a17bf4ed16c4070c8e09c3beaa786ab8c4eb31b8a5fe0cc93ee48fe150a749ac",
+      "bytes": 4569
+    },
+    {
+      "file": "plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/plan.json",
+      "sourceSHA256": "f54de5644c7d7585241bb19d0be75e7f7aff9bae2f924a15d46dba3cba23e9d1",
+      "compressedSHA256": "6a46e6fe69da06a607badf9b6f95bf15d4b29dba50fc5282758d297d78c78557",
+      "bytes": 13396
+    },
+    {
+      "file": "plan.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/plan.mjs",
+      "sourceSHA256": "5333f6c5434ad38019b50e913213f96d0f7d269ac25b60d585e5dbf9b7593eed",
+      "compressedSHA256": "bb4eb87a789ebaf470c529047fb1120d4e4eaf23c431cba202188ec1e56cdbf1",
+      "bytes": 1336
+    },
+    {
+      "file": "preservation-before.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/preservation-before.json",
+      "sourceSHA256": "b3dac8cbe8f70afd37d9e6f2f7b406d9997cf75359bc961b37aca22f89b602ad",
+      "compressedSHA256": "91c9f23ac5cbc1000ef1cf17ea62b11ca5f573ea3ec43eb33c8c7fb172d7e346",
+      "bytes": 9373
+    },
+    {
+      "file": "proc-loop.sh.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/proc-loop.sh",
+      "sourceSHA256": "9a31afe380df7dd932f502f74e8c07a063f1ceb2ce65c6dd18521122d430d3e6",
+      "compressedSHA256": "7e80972aed3b5471d8fecc7e8832a1bd0ec1e273261b446fc06b7a76ee34e038",
+      "bytes": 478
+    },
+    {
+      "file": "quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/quality.json",
+      "sourceSHA256": "ce3ac40d5f77e9da45ddcfd65460b013413e255c6742daf8ad59a570b5f7ac6e",
+      "compressedSHA256": "7eb2c14912a70a378cdc3a5ee7349711975c7a130443d49a92fcf2cc86b8d1a3",
+      "bytes": 369
+    },
+    {
+      "file": "regression.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/regression.test.mjs",
+      "sourceSHA256": "da513d202bc265fe821efbbfa81ac28e5755666138dae47dfc8f55a60b7ea361",
+      "compressedSHA256": "e393856761fff526de9a2cfb097a549f92a457deac5b8dfaf5736a1b4ae3d00e",
+      "bytes": 2293
+    },
+    {
+      "file": "run.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/run.mjs",
+      "sourceSHA256": "ece305e96c50b0d1bb66ba4f2c0f07e6c97729828fff142b1812c2ba7ab1cfdc",
+      "compressedSHA256": "8d995e557cb69a81a0cf0fd0dbeb5dc29f9f2ae623ef660dfaf9ed11c55b5c57",
+      "bytes": 1104
+    },
+    {
+      "file": "scenarios-summary.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/scenarios-summary.json",
+      "sourceSHA256": "9239eb070f295aec48415ff4f41804818d4d09aaabf80367c8a57172eb062214",
+      "compressedSHA256": "0f3f260546ee9bc26babccded0dbca47dcfb490628b0de4f7d18b653d5760bea",
+      "bytes": 2369
+    },
+    {
+      "file": "seal.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/seal.json",
+      "sourceSHA256": "9c73800da62a4347ca6e7f9188b81a5a484ebc48c68f70288a2f2b5f8d7d2fdf",
+      "compressedSHA256": "4a404f73171690af1e5c9060d10708d16ae0eee484aaa84f36b4c6da74bc5f86",
+      "bytes": 222
+    },
+    {
+      "file": "seal.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/seal.mjs",
+      "sourceSHA256": "3a5bda4a7beaab3675e7b64dcfc595791cd06b5e3825718bb8d46b973443dba1",
+      "compressedSHA256": "096f7f6738e7db8ebe52de5d855234fcc3f277928b1860eadb1d7e523abc0232",
+      "bytes": 997
+    },
+    {
+      "file": "session.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/session.mjs",
+      "sourceSHA256": "e1ca7566cef3449ca8a2c49dfda557e89a6857f694c4ab3a22df961bd2381f3d",
+      "compressedSHA256": "a63007905959dcf6877bcf6862b81b09bc5cd691c1039f21505d27e1afa460b3",
+      "bytes": 1741
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-boot-owner-lean-local-2026-10-27/tests.txt",
+      "sourceSHA256": "445a31336172e44ffcfc57abd0318b7f3d986ddfe51074d6c62858206adab82b",
+      "compressedSHA256": "813befe5933db3f53c01839cc2a8afdb6c0fdbb6b92eafb439b616548c7ddd1b",
+      "bytes": 2046
+    }
+  ]
+}

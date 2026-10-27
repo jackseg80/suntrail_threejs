@@ -1883,6 +1883,20 @@ Suite locale : alléger le contrôle d'identité sans relever son budget et
 traiter explicitement CRLF/LF. Produit et cinq espaces préservés, aucun gain
 qualifié. Voir [refus du contrôle d'identité](NORMALES_BOOT_PERSISTANT_A53_REFUS_IDENTITE_2026-10-27.md).
 
+## Identité du lecteur allégée et absence CRLF corrigée, 27 octobre 2026
+
+Le pilote v5 conserve les mêmes données d'identité avant/après, avec une seule
+commande externe d'encodage au lieu de six. Les réponses d'absence LF et CRLF
+sont admises explicitement ; les autres formats restent refusés. **67 tests
+locaux passent**, dont quatre conducteurs simulés réussis et dix-neuf refus.
+Ancien et nouveau contrôles restituent les mêmes données sur fichiers fictifs.
+
+Les 500 ms d'identité, les 250 ms par ancre et les 100 ms d'alignement sont
+inchangés. Aucun nouveau coût Samsung ni gain de fluidité mesuré ; l'ancien
+refus et ses flags restent intacts. Plan v5 scellé avant nouvel accord A53,
+produit et cinq espaces préservés. Voir
+[contrôle allégé et fins de ligne](NORMALES_IDENTITE_LECTEUR_ALLEGEE_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
