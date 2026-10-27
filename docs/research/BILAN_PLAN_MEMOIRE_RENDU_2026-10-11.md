@@ -1853,6 +1853,21 @@ son nouveau plan restent à préparer avant tout accord A53. Aucun nouvel accès
 téléphone, aucun changement produit, ancien refus conservé. Voir
 [canal persistant local](NORMALES_CANAL_BOOT_PERSISTANT_LOCAL_2026-10-27.md).
 
+## Lecteur persistant raccordé au pilote, préparation du 27 octobre 2026
+
+Le conducteur complet est maintenant raccordé au lecteur persistant, avec
+identité du processus aux bornes, échéance distante et contrôle séparé de son
+absence après arrêt. **44 tests locaux passent** sur le montage final ; trois
+conducteurs complets simulés réussissent, dix-neuf conservent leur refus.
+Commandes de contrôle et lancement sont vérifiés sur fichiers fictifs locaux.
+
+Le nouveau plan est scellé pour un essai unique après accord distinct ; aucun
+nouvel accès A53 pendant cette préparation. Calcul et limite de 100 ms restent
+inchangés. L'ancien refus A53 à 152,218 ms est conservé, aucun gain de fluidité
+ou candidat conclu. Compatibilité Samsung, nouvelle incertitude et contenu de
+trace restent à qualifier. Voir
+[conducteur persistant préparé](NORMALES_CONDUCTEUR_BOOT_PERSISTANT_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
