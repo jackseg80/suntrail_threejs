@@ -1839,6 +1839,20 @@ réduire ou mieux borner le transport des ancres en local, sans relance native
 automatique ni hausse silencieuse du seuil. Voir
 [capture A53 et refus des horloges](NORMALES_SORTIE_SERVICE_A53_CAPTURE_REUSSIE_HORLOGES_REFUSEES_2026-10-27.md).
 
+## Canal BOOT persistant préparé localement, 27 octobre 2026
+
+Un nouveau canal évite une nouvelle commande par ancre et conserve le format
+BOOT du collecteur. **30 tests locaux passent**, dont le protocole shell réel
+sur fichiers fictifs, les refus terminaux et la reproduction du refus natif
+avec l'algorithme inchangé. Un modèle entièrement synthétique à transport court
+passe sous 100 ms ; aucune précision A53 ni performance n'en est déduite.
+
+Le conducteur n'est pas encore raccordé à ce canal. La supervision et la durée
+du processus distant, sa disparition après annulation, le montage complet et
+son nouveau plan restent à préparer avant tout accord A53. Aucun nouvel accès
+téléphone, aucun changement produit, ancien refus conservé. Voir
+[canal persistant local](NORMALES_CANAL_BOOT_PERSISTANT_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
