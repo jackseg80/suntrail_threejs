@@ -1970,6 +1970,16 @@ finale directe, puis valider ce collecteur seul avant une nouvelle minute de
 rendu. Aucun nouveau pilote A53 prêt ou autorisé. Voir
 [chronologie locale des statistiques](NORMALES_TRACE_CHRONOLOGIE_LOCAL_2026-10-27.md).
 
+Le nouveau collecteur direct est maintenant implémenté : relevés avant démarrage,
+après arrêt et après lecture sur une même connexion, succès final explicite et
+vérification du fichier reconstruit. Quarante-huit tests locaux passent, avec
+service simulé, vrai TCP local et vrai analyseur de format ; les métadonnées Samsung
+sauvegardées restent lisibles, sans réadmission. Un contrôle appareil du collecteur
+seul est préparé : session de 1 seconde, 25 secondes maximum, trace sur le PC,
+aucun APK ni réglage modifié. Nouvel accord nécessaire avant l'essai ; compatibilité
+A53 et mesure de fluidité encore ouvertes. Voir
+[collecteur direct préparé](NORMALES_COLLECTEUR_DIRECT_LOCAL_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
