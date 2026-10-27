@@ -1823,6 +1823,22 @@ produit inchangé, anciens refus privés préservés. Nouveau plan v3 préparé 
 accord ; suite : pilote unique autorisé sur A53 réveillé et déverrouillé.
 Rapport : [sortie créée par le service](NORMALES_SORTIE_SERVICE_PERFETTO_LOCAL_2026-10-26.md).
 
+## Capture A53 récupérée, alignement refusé, 27 octobre 2026
+
+Le pilote v3 autorisé ouvre Banc et franchit l'attente réelle `checking` →
+`rendered`, puis vérifie les images avant/après. Le service crée la sortie avec
+son UID observé 9999 ; une trace de 3,19 Mo est récupérée avec identité et
+empreinte stables. La minute de rendu se termine, huit ancres sont conservées.
+
+L'analyse s'arrête avant les requêtes FrameTimeline : incertitude d'alignement
+152,218 ms, au-dessus des 100 ms autorisées. Le refus est reproduit sur PC avec
+l'algorithme et les données inchangés. Aucune performance ni comparaison
+candidat qualifiée. Ressources temporaires fermées, fichiers conservés, aucun
+APK/réglage changé ; produit et cinq espaces préservés. Prochaine préparation :
+réduire ou mieux borner le transport des ancres en local, sans relance native
+automatique ni hausse silencieuse du seuil. Voir
+[capture A53 et refus des horloges](NORMALES_SORTIE_SERVICE_A53_CAPTURE_REUSSIE_HORLOGES_REFUSEES_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
