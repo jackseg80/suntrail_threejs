@@ -1926,6 +1926,21 @@ et précision ne sont pas mesurés. Anciens refus natifs conservés, nouveau pla
 scellé avant accord A53. Voir
 [collecte groupée préparée](NORMALES_IDENTITE_GROUPEE_LOCAL_2026-10-27.md).
 
+## V6 A53 : identité et alignement admis, trace refusée, 27 octobre 2026
+
+La collecte groupée passe sur A53 : identité à 110,3/188,3 ms, minute de rendu
+terminée et images conformes. L'alignement conditionnel atteint 98,842401 ms
+sous les 100 ms autorisées, avec peu de marge et sans qualification physique.
+Trace de 3,25 Mo transférée avec intégrité et ressources possédées fermées.
+
+L'analyse réelle refuse ensuite la configuration de trace : fichier sans
+vidanges périodiques et tampon DISCARD signalés, plus un compteur global
+d'abandon non attribué à une image. Le diagnostic des compteurs du tampon
+reste distinct du refus original ; aucune couverture FrameTimeline ni FPS
+admis, aucun gain candidat. Suite locale : nouvelle configuration d'enregistrement
+bornée, puis plan/accord distinct. Voir
+[identité et horloges A53, refus de trace](NORMALES_IDENTITE_GROUPEE_A53_HORLOGES_ADMISES_TRACE_REFUSEE_2026-10-27.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
