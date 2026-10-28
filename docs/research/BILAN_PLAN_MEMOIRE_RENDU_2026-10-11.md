@@ -2013,6 +2013,15 @@ des 100 ms autorisées. Nettoyage confirmé, aucun APK/réglage/fichier téléph
 modifié, aucun réessai. La suite est locale ; aucun gain ni nouveau moteur admis.
 Voir [rendu direct A53 refusé](NORMALES_RENDU_DIRECT_A53_REFUSE_2026-10-28.md).
 
+Une nouvelle préparation locale conserve les contrôles d'identité autour de la
+lecture navigateur et horodate seulement la lecture elle-même. Elle ajoute deux
+relevés des compteurs avant/après le rendu, hors des dessins chronométrés, pour
+mieux situer un rejet sans l'ignorer. Les plafonds de 250 ms par lecture et
+100 ms d'incertitude totale restent inchangés. 124 tests locaux passent ; le
+pilote est préparé pour un nouvel accord distinct, sans essai A53 exécuté.
+Le rejet global reste inexpliqué et l'ancien refus ne change pas. Voir
+[lecture encadrée et relevés préparés](NORMALES_MESURES_LECTURE_ENCADREE_PREPAREE_2026-10-28.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
