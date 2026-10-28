@@ -2003,6 +2003,16 @@ La prochaine étape requiert un accord pour une référence de 60 s, collecte de
 70 s et budget global de 150 s. Voir
 [rendu avec collecteur direct préparé](NORMALES_RENDU_COLLECTEUR_DIRECT_LOCAL_2026-10-28.md).
 
+L'essai réel de cette préparation est désormais clos et refusé (28 octobre) :
+la fenêtre de rendu de 60 s s'est terminée, mais le compteur global de rejets est
+passé de 2 à 3. Les pertes surveillées dans le tampon sont nulles et le vidage
+final a réussi ; l'origine du rejet global reste inconnue. Arrêt avant lecture
+du tampon, sans fichier de trace ni analyse des présentations. Un diagnostic
+séparé sur les ancres sauvegardées trouve aussi 104,17 ms d'incertitude, au-delà
+des 100 ms autorisées. Nettoyage confirmé, aucun APK/réglage/fichier téléphone
+modifié, aucun réessai. La suite est locale ; aucun gain ni nouveau moteur admis.
+Voir [rendu direct A53 refusé](NORMALES_RENDU_DIRECT_A53_REFUSE_2026-10-28.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
