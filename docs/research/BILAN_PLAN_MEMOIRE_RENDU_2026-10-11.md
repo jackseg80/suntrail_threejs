@@ -1990,6 +1990,19 @@ Aucune fenêtre de rendu, présentation ou performance admise. Suite : intégrat
 locale aux gardes de rendu et d'horloges avant une nouvelle minute autorisée. Voir
 [collecteur direct, contrôle A53 admis](NORMALES_COLLECTEUR_DIRECT_A53_ADMIS_2026-10-28.md).
 
+Le raccordement au rendu complet est préparé localement : sources annoncées et
+session vérifiées, notification de démarrage attendue avant le rendu, compteurs
+frais et stables, images/horloges/présentations conservées. Les connexions de mesure
+et WebView sont nettoyées séparément, avec contrôle de l'absence de session via
+la même connexion après libération. La relecture de la courte trace sauvegardée
+montre une dispersion d'horloge de 77 ns : le nouveau contrat impose BOOTTIME
+explicitement et propage cette dispersion dans les marges, sans dépasser 100 ms
+ni prétendre prouver l'absence de veille. 82 tests locaux couvrent le raccordement
+et ses refus ; aucun nouvel essai A53, aucun gain qualifié.
+La prochaine étape requiert un accord pour une référence de 60 s, collecte de
+70 s et budget global de 150 s. Voir
+[rendu avec collecteur direct préparé](NORMALES_RENDU_COLLECTEUR_DIRECT_LOCAL_2026-10-28.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
