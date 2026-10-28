@@ -1980,6 +1980,16 @@ aucun APK ni réglage modifié. Nouvel accord nécessaire avant l'essai ; compat
 A53 et mesure de fluidité encore ouvertes. Voir
 [collecteur direct préparé](NORMALES_COLLECTEUR_DIRECT_LOCAL_2026-10-27.md).
 
+Le contrôle court du collecteur est maintenant admis sur A53 (28 octobre) : session
+de 1 seconde, contrôle total de 3,52 s, compteur global 2→2→2 et réussite finale
+explicite (2 vidanges demandées, 2 réussies, zéro échec). Le fichier PC et les
+réponses directes concordent, le véritable analyseur lit la trace, les tampons
+sont libérés avec acquittement et la connexion/redirection sont fermées. Les
+anciens refus restent intacts ; absence distante indépendante non revendiquée.
+Aucune fenêtre de rendu, présentation ou performance admise. Suite : intégration
+locale aux gardes de rendu et d'horloges avant une nouvelle minute autorisée. Voir
+[collecteur direct, contrôle A53 admis](NORMALES_COLLECTEUR_DIRECT_A53_ADMIS_2026-10-28.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque

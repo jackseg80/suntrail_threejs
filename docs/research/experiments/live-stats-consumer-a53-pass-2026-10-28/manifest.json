@@ -1,0 +1,145 @@
+{
+  "kind": "A53-direct-live-statistics-one-second-probe-pass-v1",
+  "auditPassed": true,
+  "nativeProbePassed": true,
+  "collectorCompatibilityPassed": true,
+  "requestedTraceMs": 1000,
+  "totalElapsedMs": 3520.3334999999997,
+  "newGlobalDiscards": "0",
+  "explicitFinalFlushSuccess": true,
+  "buffersFreedAcknowledged": true,
+  "localConnectionClosed": true,
+  "ownedForwardRemoved": true,
+  "remoteSessionAbsenceIndependentlyVerified": false,
+  "methodAdmitted": false,
+  "performanceQualified": false,
+  "rawNativeFilesArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-local-2026-10-27/plan.json",
+      "sha256": "72def7760c9ffa944d99cb88f53a5255d1a9ebfd23850b979768875f9b9b12d3",
+      "bytes": 9941
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/authorization.json",
+      "sha256": "287d61bb7acafc079edadbeb6b13dae0e9c3a71283908da469e6f5b0f09141de",
+      "bytes": 1045
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/prepare.mjs",
+      "sha256": "531e4f014905353f9391aec1d047c074e50167698e63ad61e5cb5087e7bcbe61",
+      "bytes": 1876
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/preservation-before.json",
+      "sha256": "ca0932d67d53394700f9760e37a0b0a5f7ed8c28953cd3369712ffbc1efcedb5",
+      "bytes": 37802
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-local-2026-10-27/native-a53-direct-stats-20261028-one/frames.pftrace",
+      "sha256": "1b1da064d0a88561eaf5213ae3e7c73b2802c514467c90d0a7509558c176a37d",
+      "bytes": 57058
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-local-2026-10-27/native-a53-direct-stats-20261028-one/host-result.json",
+      "sha256": "a199730417e8ba5f6c28c7a0e778cab3dd99f9212222fdaddcd607ab48e55288",
+      "bytes": 143
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-local-2026-10-27/native-a53-direct-stats-20261028-one/journal.jsonl",
+      "sha256": "2b359f9d3203ff21811974ac41acf04d8f67400b048f20783ecedf5baef707f6",
+      "bytes": 90047
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-live-stats-consumer-local-2026-10-27/native-a53-direct-stats-20261028-one/probe-result.json",
+      "sha256": "712a948d93459488074aadd3781e7bfc0b8b2c469919ba217bdce5d2b20fe633",
+      "bytes": 4505
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/audit.mjs",
+      "sourceSHA256": "64d29ce465effbb38bb86735bb6ece1c29d42d07bab4ecd9c4c1a70316b9cc2f",
+      "compressedSHA256": "8c1f7b3365cf6eb6a7fc19329423e7f6a940b83d5489ef9f9c65b2c5b9bb9d1e",
+      "bytes": 2894
+    },
+    {
+      "file": "audit.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/audit.json",
+      "sourceSHA256": "20ea2da4a52945a3dae7c3c445848d07e556e1ca9b34d5ab718d1184203bf904",
+      "compressedSHA256": "9b5b1dcf4d1c52f1538bf936f707767359032c2853984dcf66e3f000ec698379",
+      "bytes": 1348
+    },
+    {
+      "file": "diagnose.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/diagnose.mjs",
+      "sourceSHA256": "1c092ccad0f9d03755940e0bc7c223195d2e196be00a51e6a2b1e9773105b10d",
+      "compressedSHA256": "c9b320dbbb89062d9c19b764ed884677f5f53526747cd1ca07f1576a4aeae928",
+      "bytes": 830
+    },
+    {
+      "file": "diagnose-quality.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/diagnose-quality.mjs",
+      "sourceSHA256": "3232ca33395114535eb539d6a6d418d6324b78ce7cdb97af6adb02c48f3da74d",
+      "compressedSHA256": "362ac8e93fcb46d44605afba89a185af6588ddb1632e04e797c9b06830aad8dd",
+      "bytes": 861
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/finish.mjs",
+      "sourceSHA256": "cd5993df462277ca47d2d966102ec593c78388fcf68f618160c7df55621bd0d4",
+      "compressedSHA256": "fc527a46f8733ce652c5f3cdeb49fd15c767ec4cc891d280503f6cf469acd709",
+      "bytes": 1983
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/sources.json",
+      "sourceSHA256": "30ee943aea5f9b56fc9a1bd9b7968a0ae6a48adb107a7fa707b1dba7f9b63fc3",
+      "compressedSHA256": "941281f25ac62dfebc338f98dd5f578960cb8bfd5ddb1874422f00d2be3856ab",
+      "bytes": 374
+    },
+    {
+      "file": "quality-stats.sql.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/quality-stats.sql",
+      "sourceSHA256": "27ec408cfd7cbcfab6f4c881908af39094315355c20185d027bad6c630faa705",
+      "compressedSHA256": "47c1fc114698a276996b4a54a74b8d550160c559c9bbfcc47ae164b64f7915e4",
+      "bytes": 185
+    },
+    {
+      "file": "quality-stats.csv.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/quality-stats.csv",
+      "sourceSHA256": "e4775eca2fd7143986096512f6d721cb3ee2f83202973652b83189b6ec5ef051",
+      "compressedSHA256": "a390224f396a4fc0f169c2bd3061f4c2f5e3aa8dded7b864830aef36b31e2f8e",
+      "bytes": 567
+    },
+    {
+      "file": "quality-stats.log.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/quality-stats.log",
+      "sourceSHA256": "8746228f3837e0a28947d035f95d0ddf25455d39413fe9ad63c2d5757b0745b6",
+      "compressedSHA256": "057080d8c6d78098d6341e10eef5b9382595cacd1db25dc4fba16d1d192f84ec",
+      "bytes": 150
+    },
+    {
+      "file": "quality-receipt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/quality-receipt.json",
+      "sourceSHA256": "fa46ffaef239d3d54aa5ba6d6cd4fbd536de518f0d1d2a645de49f9539801172",
+      "compressedSHA256": "ab099ddda483a5b129d4b810a095369b5b60f903f78787c7284ac8778333c6c4",
+      "bytes": 313
+    },
+    {
+      "file": "diagnostic-receipt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/diagnostic-receipt.json",
+      "sourceSHA256": "2024ea9eb04968ff1b4f6d5464b8a5dba6b37d9a160feb01f6b0e5de41ff6871",
+      "compressedSHA256": "98e96223dbf44bafeb13dce0c1cd74c1d2a8b9868e6a5b6076855d87df6ce840",
+      "bytes": 293
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-live-stats-consumer-a53-2026-10-28/HANDOFF.md",
+      "sourceSHA256": "46c716f7c02b8d119df1f3ca7df3e97942964f9ea2b87aa75812b8ebb4194fc8",
+      "compressedSHA256": "a3db8ebf5e9b58ae1e4cb55d2f82b0b3c4001ef29cf471381a280a388fa7ff7c",
+      "bytes": 2064
+    }
+  ]
+}
