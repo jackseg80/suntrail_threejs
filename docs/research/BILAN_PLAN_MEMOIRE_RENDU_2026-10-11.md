@@ -2074,6 +2074,14 @@ candidat. Le raccordement d'acquisition et les identités vivantes de Banc reste
 à préparer avant admission et paires mémoire ; aucune adoption ni nouveau plan
 appareil. Voir [lecteur mémoire local](NORMALES_LECTEUR_MEMOIRE_LOCAL_2026-10-29.md).
 
+Le raccordement mémoire du29 octobre est préparé : 24 tests locaux passent,
+identités de processus et liaisons WebView encadrent les relevés, température et
+APK sont vérifiés avant/après. Un seul contrôle de compatibilité sur la référence
+Banc est prêt : ouverture normale, 90 s maximum, sans installation ni dessin
+commandé, arrêt au premier refus. Aucun A53 utilisé dans ce lot ; accord distinct
+encore requis. Un succès ne comparerait pas encore les variantes et ne prouverait
+ni pic ni simultanéité. Voir [acquisition mémoire préparée](NORMALES_ACQUISITION_MEMOIRE_PREPAREE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
