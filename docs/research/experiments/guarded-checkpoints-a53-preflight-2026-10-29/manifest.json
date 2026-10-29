@@ -1,0 +1,113 @@
+{
+  "kind": "closed-A53-guarded-checkpoints-preflight-refusal-v1",
+  "attempts": 1,
+  "nativeAttemptPassed": false,
+  "renderStarted": false,
+  "traceSessionCreated": false,
+  "crashCauseKnown": false,
+  "ownedResourcesClosed": true,
+  "remoteCleanupPending": false,
+  "performanceQualified": false,
+  "newDiagnosticAuthorized": false,
+  "rawNativeFilesArchived": false,
+  "authorizationArchived": false,
+  "fullActivityListingsArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-blockers-local-2026-10-28/plan.json",
+      "sha256": "8261090bdc703cd8b4ee51bb3ff2d8fb055607766e261fdf26d96540de8a8e97",
+      "bytes": 39762
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/authorization.json",
+      "sha256": "9f12e7b41fb3676c23e03924d0a315e380b783ec1e74fe7dc683a3c2ffed08d4",
+      "bytes": 1466
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/prepare.mjs",
+      "sha256": "a116c34f1eb2c5819a39791a49f9dc9cedd07839377ef67d5dee235996409a3f",
+      "bytes": 2292
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/preservation-before.json",
+      "sha256": "c24395399ac46da72afeadf7c515e46f175a38c05d1d263db73efc53c7295e54",
+      "bytes": 37802
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-blockers-local-2026-10-28/native-a53-guarded-checkpoints-20261029-one/host-result.json",
+      "sha256": "fdddc8dc3aa19fa1b2744c7e2b4aaa9d76316cfee23dfd4254f11b9285f952fe",
+      "bytes": 978
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-blockers-local-2026-10-28/native-a53-guarded-checkpoints-20261029-one/journal-000.jsonl",
+      "sha256": "7a33e6f1e1b87b75b99701c23e7317c54c3900d0329467b2b260cd350eddd8f8",
+      "bytes": 254511
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-blockers-local-2026-10-28/native-a53-guarded-checkpoints-20261029-one/journal-001.jsonl",
+      "sha256": "32b4a59db8e2a1dcadab6d4044979ee45a0d12869a59c5c1a0cb896fee63975c",
+      "bytes": 227651
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-blockers-local-2026-10-28/native-a53-guarded-checkpoints-20261029-one/journal-manifest.json",
+      "sha256": "be6f57f5de9ff5ff41023469ed75c2dd48d3acd2ef8493ee75387cab05c19094",
+      "bytes": 690
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-measurement-blockers-local-2026-10-28/native-a53-guarded-checkpoints-20261029-one/pilot-result.json",
+      "sha256": "abdf452f33a585e507b3567011323e1b7359e243a2949c684f61198fb10f46b6",
+      "bytes": 740
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/audit.mjs",
+      "sourceSHA256": "77752e1bc6abc77c38830617bd26b6ae1b3c9f6d48fd4be82f4e054346fc6594",
+      "compressedSHA256": "0067cbe3196bb28c3169f12951ea17bba69953dc733d0c3e25ff0285ca71b374",
+      "bytes": 1683
+    },
+    {
+      "file": "audit-summary.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/audit-summary.json",
+      "sourceSHA256": "bcf185822806d4ec2b5722884d38c18486983fa97c9e3fd587deff4f76fc5864",
+      "compressedSHA256": "215924d8dcfaef1d44660115d1842dfd13b2f44c418aed777ad4495af0d91618",
+      "bytes": 1190
+    },
+    {
+      "file": "propose-diagnostic.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/propose-diagnostic.mjs",
+      "sourceSHA256": "cec297127cc4dbd7b9bb77a30f7d126cd71622e68ae5e15424765b1df5130f43",
+      "compressedSHA256": "f2c06db190378e8ace5f33dfa49922cb946bd65fff2dd760bf04736894931de4",
+      "bytes": 1102
+    },
+    {
+      "file": "diagnostic-proposal.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/diagnostic-proposal.json",
+      "sourceSHA256": "7bf323e9886da200d2c5937bdf7f50f94c4fdf4cfaf4cf5a90e49c100436bcd2",
+      "compressedSHA256": "d2adeec54ae52963848c3a4b299a33973b471af0625b866db94d3b24ffcbd730",
+      "bytes": 767
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/finish.mjs",
+      "sourceSHA256": "20380247e9e6a9668fe67aa352d2ec223583c3268c5619b598c4dd41da47457d",
+      "compressedSHA256": "b41effe532a8c8fbab1d5659e9456b87d618839fff6ef446c643cc2dd9dad0f6",
+      "bytes": 2388
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/sources.json",
+      "sourceSHA256": "44e21efb6ba9745e6e80c5221902492c86bdf3508661cc6759029afff25b27ee",
+      "compressedSHA256": "e2614606ba4935b64c67b37aa9e320f5914deeff819bee5bda55dabcfcb80e12",
+      "bytes": 330
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-guarded-checkpoints-a53-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "ba2b927f285af338c78d2b4e81d46841a527ac2e0c29d0a2beb15dff0c8c1262",
+      "compressedSHA256": "e9ef72649bbe4e7a8e89346e2e00c9a0bac9a2a43cb9ef3fc91447624f42e0f0",
+      "bytes": 1351
+    }
+  ]
+}

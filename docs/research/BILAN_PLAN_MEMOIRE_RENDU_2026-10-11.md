@@ -2022,6 +2022,14 @@ pilote est préparé pour un nouvel accord distinct, sans essai A53 exécuté.
 Le rejet global reste inexpliqué et l'ancien refus ne change pas. Voir
 [lecture encadrée et relevés préparés](NORMALES_MESURES_LECTURE_ENCADREE_PREPAREE_2026-10-28.md).
 
+L'essai de ce pilote sur A53 le 29 octobre est clos après 3,29 s, au contrôle
+d'entrée : Android confirme l'ouverture de Banc, mais le contrôle suivant
+retrouve l'accueil au premier plan et Banc en cours de fermeture. Aucun rendu,
+horodatage ou relevé de trace n'est démarré ; aucune cause de plantage démontrée.
+Commandes locales fermées, aucun nettoyage en attente ni réessai. Une lecture
+distincte des erreurs existantes et de l'historique d'arrêt de Banc est proposée,
+sans nouveau lancement. Voir [contrôle d'entrée refusé](NORMALES_PILOTE_ENCADRE_A53_ENTREE_REFUSEE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
