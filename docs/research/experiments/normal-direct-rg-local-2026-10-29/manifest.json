@@ -1,0 +1,247 @@
+{
+  "kind": "local-direct-RG-worker-experiment-v1",
+  "phoneAccess": false,
+  "productChanged": false,
+  "APKCreated": 0,
+  "targetedTests": 6,
+  "deterministicCases": 384,
+  "productTests": 2015,
+  "productLintPassed": true,
+  "globalCheckPassed": false,
+  "historicalFormattingFailures": 7,
+  "candidateTypeScriptPassed": true,
+  "readyImagesExact": 22,
+  "workerPayloadsByteExact": 24,
+  "normalOutputBytesPer512TileBefore": 1572864,
+  "normalOutputBytesPer512TileAfter": 524288,
+  "temporaryAllocationBytesAvoidedPer512Tile": 1048576,
+  "packingCopyRemoved": true,
+  "nativeMemoryGainQualified": false,
+  "performanceQualified": false,
+  "entries": [
+    {
+      "file": "001-browser.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/browser.mjs",
+      "sourceSHA256": "8b2000f13725b2ccddbef80cebcf5fe47eb269ab7580d6ccbc696f06cb12fc06",
+      "compressedSHA256": "c42705bd436404663d08f3bf45a6ee8ae48e214b967527179f3bd52e182a7bf0",
+      "bytes": 3279
+    },
+    {
+      "file": "002-build-fixed.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/build-fixed.mjs",
+      "sourceSHA256": "86dba5ecdfffa6afc7d10b1a696ba08039e7ede7d9dee072b3bc16d6cddf05bf",
+      "compressedSHA256": "920984493f9c81f326d1fb46304706de803d1d800af638d6b316f55622ecb6d5",
+      "bytes": 2037
+    },
+    {
+      "file": "003-data-source.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/data-source.ts",
+      "sourceSHA256": "ae30d926f33536e29209c2bac1b38659cd9a227c35405791952ca89c42eaa04a",
+      "compressedSHA256": "8731889c6d3a48b0e385544c926eecac04d9f0833afee26d503ccace6bec9902",
+      "bytes": 1517
+    },
+    {
+      "file": "004-direct.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/direct.test.mjs",
+      "sourceSHA256": "572053015adc27fed182e4697c44adedc2a308a5dc25e6a4fbbc270359e8ac4e",
+      "compressedSHA256": "296abd0bb60c5cacf50eb30f45e3036b8cc1ba7765502c5d8da3a622f67280ac",
+      "bytes": 1570
+    },
+    {
+      "file": "005-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/finish.mjs",
+      "sourceSHA256": "aa20612e108069d860d1fd10bc625e9139ee01509fe3d71c02232778b86a2fe1",
+      "compressedSHA256": "b49e899ffc1e3517006050bcd5da825eaecaa7e1f72cbe0a4ec71da57e8eed4e",
+      "bytes": 2705
+    },
+    {
+      "file": "006-fixed-bootstrap.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/fixed-bootstrap.ts",
+      "sourceSHA256": "1d4da6150a59aeb1033ae67360bcc691796b203b136a6a7598f70a87346c3eb0",
+      "compressedSHA256": "d8feae16e611f87efd1e6eb3458f0aa02e516159aefec5c9a8811cb5c9bf56ff",
+      "bytes": 4756
+    },
+    {
+      "file": "007-gate.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/gate.ts",
+      "sourceSHA256": "0fda1a9df85f195c60f87519594d28889ae17503019b040b96d3ad84f4b92b10",
+      "compressedSHA256": "5b36a61c68f281a78e9d7194db90c9f36b0e6fe5bca4e2a7cdad143da6cb233e",
+      "bytes": 318
+    },
+    {
+      "file": "008-lighting-cases.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/lighting-cases.ts",
+      "sourceSHA256": "abbf34b9ce750da33205588389b4960b58d457ae2a4f2a544ed37adf2d4e4102",
+      "compressedSHA256": "e2aedc26f61c016277c2172b77bafe0fe0471daab7985124b6409ec1bb4ae1f7",
+      "bytes": 1617
+    },
+    {
+      "file": "009-lighting-control.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/lighting-control.ts",
+      "sourceSHA256": "b3923d547a363aa1d52faf46db19de5174f4b330f2710258b2c77b7e62be6da4",
+      "compressedSHA256": "7adb39099a212481b05265b16d1d1564a5626d7aa3760a1a915f3c012c3348c9",
+      "bytes": 781
+    },
+    {
+      "file": "010-origin-admission.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/origin-admission.ts",
+      "sourceSHA256": "45c0a2134d0bf5e5fb9c51d2db89ceffbf16bad00db6e6f66a0fbaf973e2778f",
+      "compressedSHA256": "b481aef7ecbbcb91e7cc969eb3281899e14b4b9ef986b1fcec65da3df460e8dd",
+      "bytes": 1658
+    },
+    {
+      "file": "011-pair-profile-pin.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/pair-profile-pin.ts",
+      "sourceSHA256": "cc74e4d5dbdf3719c19128f49390ece7a9b6c8f04cb9be99e4e2e7ed01b4e6a7",
+      "compressedSHA256": "26d0bc11f4d64ebfba8cb371522bcbeeff18b1629155e50cfb3be361721750a3",
+      "bytes": 119
+    },
+    {
+      "file": "012-prepare-browser.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/prepare-browser.mjs",
+      "sourceSHA256": "055ef0b341aec2ce79ac93445e76528c7ef24e89e99c2db6e38f9af672ae8032",
+      "compressedSHA256": "7b84bef37dba185cbe98116a03f3fd66fb27eb7ad0445ead1aa2e7f472ed28af",
+      "bytes": 1131
+    },
+    {
+      "file": "013-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/prepare.mjs",
+      "sourceSHA256": "f45d1369a876fe8f13ec26f4ef148fc093b94e09a545486eabd3ca5b0b5244cc",
+      "compressedSHA256": "b4f8e1161d326eb9ef8a6ee0cf5011b5e6cd25c734dc9c5ae1173247a4f20de9",
+      "bytes": 1806
+    },
+    {
+      "file": "014-quality.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/quality.mjs",
+      "sourceSHA256": "c6de984490e75ff6725ea1353501ab6e78889e00685773eef23b4f76390d0f0f",
+      "compressedSHA256": "31666b5efa47479c482722dab480c062193282e3e11a81ae987260b02c2fd30d",
+      "bytes": 1718
+    },
+    {
+      "file": "015-typecheck_fixed.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/typecheck_fixed.mjs",
+      "sourceSHA256": "acb7ec40f723467e3fa517e4ed9724137531cf700079d70dc74ca5ececa36725",
+      "compressedSHA256": "3bf54429a912749215d076bcfb16aefcaf4d14df805e95cd48c3c78e04bf8310",
+      "bytes": 1355
+    },
+    {
+      "file": "016-overlays_terrainNormalDirectRG.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/overlays/terrainNormalDirectRG.ts",
+      "sourceSHA256": "56a07755664f78e95084362977fcb52731e4149ca3213c30440b9c8e7e18bcb4",
+      "compressedSHA256": "b89b52e88800cded115c309d1342d1660754f7b25d48aa8a4da2ecfb18132c1c",
+      "bytes": 691
+    },
+    {
+      "file": "017-overlays_tileWorker.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/overlays/tileWorker.ts",
+      "sourceSHA256": "c9c973f84487f8c30c63b030d6cf14af4fac68e290dd3ed224beecccfd5521b8",
+      "compressedSHA256": "338cff5d6aef708e06f8748375b80c537c5b4abd78a21269ef1605a87808bd3c",
+      "bytes": 3975
+    },
+    {
+      "file": "018-source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/source-quality.json",
+      "sourceSHA256": "fb9bb6210f71a2cd3ddbd69d625200389aaa72012365d86f4ee3fc2e88e95552",
+      "compressedSHA256": "acfe57f79f20742c422e4e2673940887f9bb859f7dbf3dccbbc2882b38abd5fd",
+      "bytes": 1086
+    },
+    {
+      "file": "019-input-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/input-pins.json",
+      "sourceSHA256": "34b86108a916567cdc11b9c6e00057668ae671dfea31b6d858a798267eb84dbd",
+      "compressedSHA256": "745717da06eed927d390685e737364afde28b30ac1d207ad0fa7459189217d84",
+      "bytes": 1123
+    },
+    {
+      "file": "020-overlay-manifest.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/overlay-manifest.json",
+      "sourceSHA256": "227ffca4fe9f3ac5f1b49e87259dc77934ae1cd4447dfa1b565e579ab4c71dec",
+      "compressedSHA256": "d44ec2f090bb5753f76f1eb93a5e35ed1253e373c28e75cf188024211d3208d8",
+      "bytes": 1423
+    },
+    {
+      "file": "021-pair-profile.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/pair-profile.json",
+      "sourceSHA256": "a848c1264b987b5c7022bab59ab2158eea530a904001d396fe4fbfe7ae9df692",
+      "compressedSHA256": "efdbe5102b46f7801493a8b7663355f25612dc5672090b1a0f08f26277bb6ab1",
+      "bytes": 1288
+    },
+    {
+      "file": "022-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/quality.json",
+      "sourceSHA256": "ba932d323c16639b9bc2683c8f7c50fd5a00a592448b056468a084fe71d361a8",
+      "compressedSHA256": "4a0238382cd5e3c5f5417d8fb8ad6b80a3976230f178d9f7a709d194c8014afd",
+      "bytes": 1512
+    },
+    {
+      "file": "023-tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/tests.txt",
+      "sourceSHA256": "d76cbd847de082972b40d2855f6bf60975cd9c08f5dc0bf713e0de85a20eaed9",
+      "compressedSHA256": "52bfcc2303f75c5843ade86dd0a454a29696db09986b21af93a37004536cb324",
+      "bytes": 472
+    },
+    {
+      "file": "024-browser-tests.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/browser-tests.json",
+      "sourceSHA256": "d7fbaf21ebbc6bdf6cefb20c148e853fe8a318518f9d984fa82c24524291a208",
+      "compressedSHA256": "f8a9a68ceb10e871cfe247336ce0ec63b4bb7a009472bc422a593e61c8e47b5f",
+      "bytes": 885
+    },
+    {
+      "file": "025-canonical-typecheck-fixed.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/canonical-typecheck-fixed.json",
+      "sourceSHA256": "6bc1833ea068bb2e7c4ddef6aeb6b3dd245776540da2e67f1d494f34e37127ed",
+      "compressedSHA256": "d6c32e439dfa15fa239e3002ba5135c3b49cc27688fd35b42fe21ad9ed549267",
+      "bytes": 629
+    },
+    {
+      "file": "026-bundle-reference-fixed.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/bundle-reference-fixed.json",
+      "sourceSHA256": "dda11e665fb537196a551b5071c76a80faf391908b222659d69f56eaa4c87a90",
+      "compressedSHA256": "ab0b9454879cb7e2035bb348aeaaba4768e285bd7145fa9d00e2f601d1929645",
+      "bytes": 5894
+    },
+    {
+      "file": "027-bundle-candidate-fixed.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/bundle-candidate-fixed.json",
+      "sourceSHA256": "3dd4259cca019e0ccf497e65cab036ee71773ef0b5f47d928a4f204763c77a64",
+      "compressedSHA256": "b4518caa3c8b387606697d76cc260cced0a9b4dff819e5fe46b4d124b0101824",
+      "bytes": 6367
+    },
+    {
+      "file": "028-product-check.log.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/product-check.log",
+      "sourceSHA256": "15d94b224e002b15ce6a7bc9313f14e2aecc19ceae67805722495ef496360f98",
+      "compressedSHA256": "6528a098b895ec3891904252fcf368c8063fc36438149726046decbc7c254598",
+      "bytes": 246
+    },
+    {
+      "file": "029-product-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/product-tests.log",
+      "sourceSHA256": "9b5c8a31398f79b64aca203ea9ef1d4e3e83736f55ad104d07928a0de3683bc0",
+      "compressedSHA256": "bcc62196de4a2116b03d176715dff83f9136e249b094f956b823558e346da476",
+      "bytes": 602
+    },
+    {
+      "file": "030-product-lint.log.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/product-lint.log",
+      "sourceSHA256": "3306c72cd8a7a69f2ed59a5bc2dc7628f834f38eb2921430aca0c5d06460528d",
+      "compressedSHA256": "208376f3b276ec907c41e903eabbe57575fdaa4779910e4611c5ef2c6e0fab3d",
+      "bytes": 68
+    },
+    {
+      "file": "031-product-lint-receipt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/product-lint-receipt.json",
+      "sourceSHA256": "c80dc8e6ed7dd4b34e7234831daf046b45377a0df3784b3d85745381531c85d3",
+      "compressedSHA256": "db0cc11c91618e5761fea3ce24f79a9612818815d31358e32197bcc4170385b9",
+      "bytes": 191
+    },
+    {
+      "file": "032-HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-direct-rg-local-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "e54ca90567bc24be0f1a2c9ea175a8b1affd13854c7a2ac741699f0c316a2111",
+      "compressedSHA256": "1105f0fa00e43ffe58819f23953cc1491f6f8f1daf4265e4dbad18ca1c432e96",
+      "bytes": 1605
+    }
+  ]
+}

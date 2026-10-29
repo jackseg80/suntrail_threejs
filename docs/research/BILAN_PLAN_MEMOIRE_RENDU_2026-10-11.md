@@ -24,6 +24,14 @@ vise le raster RGBA temporaire précédant la conversion RG, avec identité d'oc
 obligatoire ; aucun changement produit ni nouvel APK dans ce lot. Voir
 [durée de vie des buffers](NORMALES_DUREE_VIE_BUFFERS_LOCALE_2026-10-29.md).
 
+L'essai local RG direct est maintenant validé : 1 Mio d'allocation temporaire
+évité par tuile de 512 × 512, 24 réponses worker identiques octet par octet et
+22 images exactes. Six tests ciblés et les 2 015 tests produit passent ; les
+sept défauts de format historiques bloquent toujours le check global. Aucun
+gain PSS Android déduit et aucun nouvel APK installé. La suite est la préparation
+locale d'un APK candidat et d'un protocole lié à ses empreintes. Voir
+[génération RG directe](NORMALES_RG_DIRECT_LOCAL_2026-10-29.md).
+
 Mise à jour du 12 octobre : après autorisation distincte, le nouveau Diagnostic
 RG/gardes passe l'admission fonctionnelle A53. Les shaders visibles utilisent les
 normales compactes, gestes et restauration passent ; zéro erreur de suppression
