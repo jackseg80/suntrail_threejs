@@ -2030,6 +2030,15 @@ Commandes locales fermées, aucun nettoyage en attente ni réessai. Une lecture
 distincte des erreurs existantes et de l'historique d'arrêt de Banc est proposée,
 sans nouveau lancement. Voir [contrôle d'entrée refusé](NORMALES_PILOTE_ENCADRE_A53_ENTREE_REFUSEE_2026-10-29.md).
 
+La lecture seule du 29 octobre est terminée (quatre commandes,379 ms) : aucun
+message d'erreur ou arrêt enregistré pour le PID du dernier essai. La revue de
+l'APK exact confirme toutefois un défaut du lanceur : il omettait l'action MAIN
+exigée par Banc, qui appelle finish() sur une création refusée. La commande est
+corrigée en local avec MAIN/LAUNCHER et le composant exact ;62 tests passent,
+dont le démarrage à froid simulé. Aucun APK ni produit modifié. L'exécution
+corrigée sur téléphone attend un nouvel accord ; les obstacles de compteurs et
+d'horloge restent distincts. Voir [lanceur MAIN corrigé](NORMALES_LANCEUR_BANC_MAIN_CORRIGE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
