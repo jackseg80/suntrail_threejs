@@ -7,12 +7,14 @@ ou d’autonomie n’est qualifié.** Ce bilan rapproche les preuves existantes 
 [plan du 1er octobre](../plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md).
 Il ne modifie ni ce plan non suivi, ni ROADMAP.md, ni les variantes expérimentales.
 
-Dernier état du 29 octobre : l'essai des cinq paires mémoire s'arrête avant toute
-installation ou mesure sur un mauvais raccordement du lanceur. Défaut corrigé
-dans une capsule distincte et vérifié par 36 tests, incluant le vrai pilote et
-le transport avec des réponses simulées. Aucun gain mémoire comparatif acquis ;
-la même comparaison A53 reste à lancer sous un nouvel accord, sans refaire le
-pilote du lecteur. Voir [arrêt et correction](NORMALES_MEMOIRE_CINQ_PAIRES_LANCEUR_REFUSE_2026-10-29.md).
+Dernier état du 29 octobre : après correction du lanceur et nouvel accord,
+trois paires mémoire sur cinq sont complètes avant un délai de lecture dépassé.
+Le candidat consomme moins au chargement, mais jusqu'à 44,61 Mio de plus après
+les cycles/retrait. Campagne incomplète, aucune adoption ou promesse générale ;
+la suite revient en local pour examiner cette rétention. L'audit des reçus
+confirme APK entrant, caches et connexions restaurés malgré le drapeau prudent
+de l'automate. Voir [résultat partiel A53](NORMALES_MEMOIRE_CINQ_PAIRES_A53_PARTIEL_2026-10-29.md)
+et [premier arrêt/correction](NORMALES_MEMOIRE_CINQ_PAIRES_LANCEUR_REFUSE_2026-10-29.md).
 
 Mise à jour du 12 octobre : après autorisation distincte, le nouveau Diagnostic
 RG/gardes passe l'admission fonctionnelle A53. Les shaders visibles utilisent les
