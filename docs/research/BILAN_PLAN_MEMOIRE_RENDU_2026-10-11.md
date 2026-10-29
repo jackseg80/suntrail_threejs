@@ -2048,6 +2048,15 @@ aucun fichier de trace lu, aucun gain qualifié. Nettoyage confirmé, aucun APK
 ou réglage modifié. L'essai est clos ; bilan d'utilité avant nouvelle variante,
 pas de relance du même test. Voir [lancement franchi, collecte refusée](NORMALES_LANCEUR_MAIN_A53_RENDU_REFUSE_2026-10-29.md).
 
+La relecture locale du 29 octobre identifie deux défauts du lecteur de traces :
+jeton système NULL au lieu de zéro et préfixe exact TX dans le nom de couche.
+Les 6 015 lignes Banc de l'ancienne trace sont désormais reliées, sans qualifier
+la fenêtre complète ni une vitesse. Dix tests du lecteur et huit du contrôle
+simulé passent. Les refus natifs restent conservés ; l'origine du rejet global
+est inconnue. Une lecture courte des erreurs existantes de traced est préparée,
+sans nouveau rendu, et attend un accord distinct. Pas de relance automatique si
+elle reste inconclusive. Voir [relecture locale](NORMALES_TRACE_RELECTURE_LOCALE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
