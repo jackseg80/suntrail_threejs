@@ -32,6 +32,13 @@ gain PSS Android déduit et aucun nouvel APK installé. La suite est la prépara
 locale d'un APK candidat et d'un protocole lié à ses empreintes. Voir
 [génération RG directe](NORMALES_RG_DIRECT_LOCAL_2026-10-29.md).
 
+La préparation suivante est terminée : un seul nouvel APK RG direct signé,
+référence mémoire réutilisée, payload Android identique et plan distinct lié
+aux nouvelles empreintes. Les 39 tests du conducteur passent, sans accès A53
+ni gain PSS supplémentaire. La prochaine étape est la comparaison native après
+accord distinct ; aucun nouveau pilote du lecteur. Voir
+[APK et comparaison prêts](NORMALES_RG_DIRECT_APK_ET_COMPARAISON_PREPARES_2026-10-29.md).
+
 Mise à jour du 12 octobre : après autorisation distincte, le nouveau Diagnostic
 RG/gardes passe l'admission fonctionnelle A53. Les shaders visibles utilisent les
 normales compactes, gestes et restauration passent ; zéro erreur de suppression
