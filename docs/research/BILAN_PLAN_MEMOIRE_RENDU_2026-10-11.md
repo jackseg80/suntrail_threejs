@@ -2082,6 +2082,14 @@ commandé, arrêt au premier refus. Aucun A53 utilisé dans ce lot ; accord dist
 encore requis. Un succès ne comparerait pas encore les variantes et ne prouverait
 ni pic ni simultanéité. Voir [acquisition mémoire préparée](NORMALES_ACQUISITION_MEMOIRE_PREPAREE_2026-10-29.md).
 
+Le contrôle mémoire A53 du29 octobre est clos avant ouverture de Banc : le rapport
+Samsung d'alimentation dépasse le plafond de262144 octets, après quatre lectures
+réussies. Aucun APK vérifié, aucune lecture mémoire ou dessin démarré. Fermeture
+locale confirmée, terminaison distante de la commande non vérifiée indépendamment,
+pas de session de mesure persistante. Le préfixe est conservé sans admission.
+La suite locale prépare une lecture du seul état d'alimentation, sans relever
+arbitrairement le plafond ni relancer cet essai. Voir [arrêt sur volume du rapport](NORMALES_MEMOIRE_A53_ETAT_ALIMENTATION_REFUSE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
