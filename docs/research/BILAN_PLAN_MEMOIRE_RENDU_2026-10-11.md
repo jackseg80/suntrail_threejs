@@ -16,6 +16,14 @@ confirme APK entrant, caches et connexions restaurés malgré le drapeau prudent
 de l'automate. Voir [résultat partiel A53](NORMALES_MEMOIRE_CINQ_PAIRES_A53_PARTIEL_2026-10-29.md)
 et [premier arrêt/correction](NORMALES_MEMOIRE_CINQ_PAIRES_LANCEUR_REFUSE_2026-10-29.md).
 
+La vérification locale suivante suit 24 buffers de normales par candidat :
+zéro référence persistante après collecte, avec témoin positif de 524 288 octets
+correctement détecté puis libéré. Cela écarte une rétention JavaScript systématique
+dans ce scénario PC, sans expliquer le PSS A53. La prochaine expérience locale
+vise le raster RGBA temporaire précédant la conversion RG, avec identité d'octets
+obligatoire ; aucun changement produit ni nouvel APK dans ce lot. Voir
+[durée de vie des buffers](NORMALES_DUREE_VIE_BUFFERS_LOCALE_2026-10-29.md).
+
 Mise à jour du 12 octobre : après autorisation distincte, le nouveau Diagnostic
 RG/gardes passe l'admission fonctionnelle A53. Les shaders visibles utilisent les
 normales compactes, gestes et restauration passent ; zéro erreur de suppression

@@ -1,0 +1,95 @@
+{
+  "kind": "local-weak-buffer-lifetime-diagnostic-v1",
+  "phoneAccess": false,
+  "productChanged": false,
+  "testsPassed": 10,
+  "readyImagesExact": 21,
+  "scenarios": 3,
+  "forcedCollectionDiagnosticOnly": true,
+  "positiveControlPassed": true,
+  "candidateNormalBuffersRetainedAfterGC": 0,
+  "workerTrackedBuffersRetainedAfterGC": 0,
+  "nativePSSExplained": false,
+  "performanceQualified": false,
+  "APKCreated": 0,
+  "rawNativeFilesArchived": false,
+  "entries": [
+    {
+      "file": "browser.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/browser.mjs",
+      "sourceSHA256": "220b80d56593c63b1b11bf14bf239bfce55eb14c061c506b56984c9afc1fec41",
+      "compressedSHA256": "638d52f655de6cf5d96bd44049670eb376ba36df5e0fcc7e27738a110151f4b8",
+      "bytes": 3416
+    },
+    {
+      "file": "contract.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/contract.mjs",
+      "sourceSHA256": "dcfdec56f83de3d98819caf8646604ceaf4c44aea10b5dda835ffabc8f79983d",
+      "compressedSHA256": "70faaeb35f0d51c4d1de9a5a0bdf7d35004f6de4ed4cc76493b1a78dcd14105e",
+      "bytes": 1276
+    },
+    {
+      "file": "contract.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/contract.test.mjs",
+      "sourceSHA256": "cf701a8ab5618ee3ab22571737f19609cb11341b962f6e16f511d4998ebb3eea",
+      "compressedSHA256": "a7ad1b1125c54a4c601be79c8c45731a5f6aa0af391a98733651992850df1a25",
+      "bytes": 655
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/finish.mjs",
+      "sourceSHA256": "8b19d8b43d86700b37d63e5a8fa65402eb5eff001ca576a840df50ed7b0f50ce",
+      "compressedSHA256": "f13fa6679bdbb169782ace4332319c65294930364b24c25d0650a8dbfbe4500b",
+      "bytes": 2272
+    },
+    {
+      "file": "quality.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/quality.mjs",
+      "sourceSHA256": "8a0bb55a68ae6d24da789ee31005935d782ab32b6b79aea859e56826a8969e05",
+      "compressedSHA256": "9e37688bb5e00f6cd9cc89d8d59cf2ce2a38bc71bfc85e9cc53fe7371274449b",
+      "bytes": 934
+    },
+    {
+      "file": "source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/source-quality.json",
+      "sourceSHA256": "68fbe31be9aa7d688502b092d694e22c8f9ca54ed04b63044530405335e92099",
+      "compressedSHA256": "23167fd592801d305e80185e9fd07fdc2116cf451ae1c4ce2a07e68107eb87fb",
+      "bytes": 478
+    },
+    {
+      "file": "analysis.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/analysis.json",
+      "sourceSHA256": "6ea4824785a7b19ff83632733e8db873d532443eb938a5739167171f0bac9b93",
+      "compressedSHA256": "0d7950e2fd8728787614f68a2670ace86c12474ed2470289b7d05fa73695b803",
+      "bytes": 841
+    },
+    {
+      "file": "result.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/result.json",
+      "sourceSHA256": "200a29b13e48e7418bfcfce557ff57834c1aa414b688bc5bc91caecc1fc66c1e",
+      "compressedSHA256": "f5190093b94c72895c05b1d426dcc6f086c43a79a6ed3bedac393a4fd4034d5d",
+      "bytes": 13230
+    },
+    {
+      "file": "web-input-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/web-input-pins.json",
+      "sourceSHA256": "cd583af2b968cdb8b38f4e4d24dc9c1c3181e67cfd4f5e13f5fb5de86867c0ed",
+      "compressedSHA256": "98d84ea000c95f1b734d6da1edd709c003bb60d4aec85e726e4191c4f14c5a02",
+      "bytes": 1636
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/tests.txt",
+      "sourceSHA256": "92adf61e376987eadf011e30de10eff26fd7b525bb21d517071529c5e4441cfc",
+      "compressedSHA256": "f6b2c9641325af4502d98c40613d4c472ff64128dcb64d51bd4474f9497a4db0",
+      "bytes": 431
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-buffer-lifetime-local-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "19dfcf833d30c0787d931dc45ef9870c98cbf9cf5174385d8da19d178d25aa5d",
+      "compressedSHA256": "04b6803d01048bce89dceab32577fcaafec35bf6e5e1729b0dc70fb7e058db8d",
+      "bytes": 1142
+    }
+  ]
+}
