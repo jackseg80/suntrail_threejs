@@ -2057,6 +2057,14 @@ est inconnue. Une lecture courte des erreurs existantes de traced est préparée
 sans nouveau rendu, et attend un accord distinct. Pas de relance automatique si
 elle reste inconclusive. Voir [relecture locale](NORMALES_TRACE_RELECTURE_LOCALE_2026-10-29.md).
 
+La lecture A53 des journaux existants du 29 octobre est close : cinq commandes
+en861,77 ms, identité du service identique avant/après. Deux messages retracent
+la configuration et la fin de la session précédente ; aucun n'explique le
+rejet global. Attribution inconclusive, aucun nouveau rendu ou changement du
+téléphone. Piste close sans réessai. La suite est une décision locale de méthode
+indépendante avant une nouvelle mesure, sans ignorer le refus actuel. Voir
+[journaux du service](NORMALES_JOURNAUX_SERVICE_A53_INCONCLUSIFS_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
