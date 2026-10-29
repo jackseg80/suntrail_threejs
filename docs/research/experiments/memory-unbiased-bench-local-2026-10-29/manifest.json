@@ -1,0 +1,389 @@
+{
+  "kind": "prepared-five-pair-unbiased-banc-memory-campaign-v1",
+  "unitTests": 28,
+  "readyImagesExact": 22,
+  "cacheAndReleaseChecksPassed": true,
+  "phoneAccess": false,
+  "APKsPrepared": 2,
+  "APKHashes": {
+    "reference": "c31470f0e6bf538420be8f8fa3de0b065230f0c278fbe2f31ede61c0a30892c9",
+    "candidate": "ef631e83cc9a1ea9a77bfcfcb3c9c292cc086cb49282c3eba00ac22f319b1b86"
+  },
+  "APKBytes": [
+    7619781,
+    7619781
+  ],
+  "nativePayloadByteIdentical": true,
+  "certificateUnchanged": true,
+  "privateKeyArchived": false,
+  "rawNativeFilesArchived": false,
+  "authorizationArchived": false,
+  "planSHA256": "01935668790ebe1a189b8829cbeeeb7f0375e065c485897ecfc4ab98afc564d3",
+  "scope": "banc-five-memory-pairs-cache-cycles-v1",
+  "pairs": 5,
+  "runs": 10,
+  "memorySnapshots": 40,
+  "globalMs": 900000,
+  "newNativePlanPrepared": true,
+  "nativeAuthorized": false,
+  "performanceQualified": false,
+  "entries": [
+    {
+      "file": "analyze.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/analyze.mjs",
+      "sourceSHA256": "afdc2868e3dfa5877b3a28509f8dce74f014a86288a8f8353bd865fdf89ad2a6",
+      "compressedSHA256": "a7ad9210c1609464e27ef3f8ff441de1ede4ccf0bf8892f150d6c28d1a41c48e",
+      "bytes": 793
+    },
+    {
+      "file": "analyze.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/analyze.test.mjs",
+      "sourceSHA256": "519efcdfbede49d38237140abed88cddd26b0db0bc99f17088ebf2ec800db5ed",
+      "compressedSHA256": "ae14aecaa5a648ac1ffc01cae317c893b47073b0bd748d3fa959adbcf2fdfd84",
+      "bytes": 757
+    },
+    {
+      "file": "batch-contract.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/batch-contract.mjs",
+      "sourceSHA256": "ebad02350fc8fe15240095205e36830a43cd08fc8a4cbf7af39912a7da626023",
+      "compressedSHA256": "5ebbdbf001a68d9f3b95fb06f4331c876794f4d5d000e66bf7f15d79dddd64a6",
+      "bytes": 868
+    },
+    {
+      "file": "batch-contract.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/batch-contract.test.mjs",
+      "sourceSHA256": "d6416260de8a5480d623a27078caba4fa75a7abbb10c0d2cd53c9ca8593da714",
+      "compressedSHA256": "b40ddd2a525513ecd13ebc0eb88708a00eb50de21a2d1a564f02eeceabeaf51b",
+      "bytes": 769
+    },
+    {
+      "file": "browser-cache.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/browser-cache.mjs",
+      "sourceSHA256": "d523549304518d26b51898f5f60ce3c6cf36c29c214cd65c8cf1ad64a5a5821a",
+      "compressedSHA256": "1f9d08f12c89c3bcf6f7498cdb33028fdf481c9d78515e21f332da1fd65088f8",
+      "bytes": 3178
+    },
+    {
+      "file": "browser-release.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/browser-release.mjs",
+      "sourceSHA256": "6019c6a7d945c1e3c2d2bbbe8711725830718b0e234f610becece56165ffd44a",
+      "compressedSHA256": "15ef65b7a48dc9719435b0d18050e52253a222fe61db5ac35b54eca49489fe04",
+      "bytes": 3033
+    },
+    {
+      "file": "browser.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/browser.mjs",
+      "sourceSHA256": "f3efa9b4ba5ef4c2749bebe7e2bb9b88653bf7712a7365a54b7d67d954b8abe4",
+      "compressedSHA256": "0ba9d5fd7fcb83b8d3806408459117282f1e0310b6b9a3b690a5877ba26bbffd",
+      "bytes": 2830
+    },
+    {
+      "file": "build-fixed.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/build-fixed.mjs",
+      "sourceSHA256": "86dba5ecdfffa6afc7d10b1a696ba08039e7ede7d9dee072b3bc16d6cddf05bf",
+      "compressedSHA256": "920984493f9c81f326d1fb46304706de803d1d800af638d6b316f55622ecb6d5",
+      "bytes": 2037
+    },
+    {
+      "file": "coordinator.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/coordinator.mjs",
+      "sourceSHA256": "8fe3045b5e0981197f0f21aaecdc5393b7d807ae6e52ccc3594bcae276a528ab",
+      "compressedSHA256": "2fbd4dcaac4d984f625e0f94359e305d2fe5ec53035c3649c680f46a09ed64a6",
+      "bytes": 1158
+    },
+    {
+      "file": "coordinator.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/coordinator.test.mjs",
+      "sourceSHA256": "06ce099270cd2048f4a57a82cbf9aabbcf28d209dda722aad88cb486c21ecc96",
+      "compressedSHA256": "7e499575d60bcdc00ae797eb0cfc3967d2d3830e779957b2a741142b39b47835",
+      "bytes": 1460
+    },
+    {
+      "file": "data-source.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/data-source.ts",
+      "sourceSHA256": "ae30d926f33536e29209c2bac1b38659cd9a227c35405791952ca89c42eaa04a",
+      "compressedSHA256": "8731889c6d3a48b0e385544c926eecac04d9f0833afee26d503ccace6bec9902",
+      "bytes": 1517
+    },
+    {
+      "file": "finalize.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/finalize.mjs",
+      "sourceSHA256": "5afd786fefca80ed30ca50df41c6619affc38a5029a73fa561e957ab7bd45d27",
+      "compressedSHA256": "a9c16cecb52eae78be80285f177dcaca92793fa44c3b60da51fcfa6f7a6b2cec",
+      "bytes": 1134
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/finish.mjs",
+      "sourceSHA256": "a5353f2fa56320fdcb44a5ba14bdf266b7a22b901f4e7ae6734142533237ce96",
+      "compressedSHA256": "062efcd239e56177c732babfe38f0a639786d3e0313f69d724c16333b1ff22d6",
+      "bytes": 2289
+    },
+    {
+      "file": "fixed-bootstrap.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/fixed-bootstrap.ts",
+      "sourceSHA256": "1d4da6150a59aeb1033ae67360bcc691796b203b136a6a7598f70a87346c3eb0",
+      "compressedSHA256": "d8feae16e611f87efd1e6eb3458f0aa02e516159aefec5c9a8811cb5c9bf56ff",
+      "bytes": 4756
+    },
+    {
+      "file": "gate.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/gate.ts",
+      "sourceSHA256": "0fda1a9df85f195c60f87519594d28889ae17503019b040b96d3ad84f4b92b10",
+      "compressedSHA256": "5b36a61c68f281a78e9d7194db90c9f36b0e6fe5bca4e2a7cdad143da6cb233e",
+      "bytes": 318
+    },
+    {
+      "file": "lighting-cases.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/lighting-cases.ts",
+      "sourceSHA256": "abbf34b9ce750da33205588389b4960b58d457ae2a4f2a544ed37adf2d4e4102",
+      "compressedSHA256": "e2aedc26f61c016277c2172b77bafe0fe0471daab7985124b6409ec1bb4ae1f7",
+      "bytes": 1617
+    },
+    {
+      "file": "lighting-control.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/lighting-control.ts",
+      "sourceSHA256": "b3923d547a363aa1d52faf46db19de5174f4b330f2710258b2c77b7e62be6da4",
+      "compressedSHA256": "7adb39099a212481b05265b16d1d1564a5626d7aa3760a1a915f3c012c3348c9",
+      "bytes": 781
+    },
+    {
+      "file": "memory-collect.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/memory-collect.mjs",
+      "sourceSHA256": "e97b5436dbc4e48c37a0c53ee5513a763569614ac0423982b8a54401e1a2313f",
+      "compressedSHA256": "2ec6d93b128a36873bf593647e828b16e899291ace2e8719a7eef3bebdd92f99",
+      "bytes": 2392
+    },
+    {
+      "file": "native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/native-port.mjs",
+      "sourceSHA256": "a1b2a768cc3f41fdbb4b2221427ad0d3c99ad2768b41237349a84ca03c92d8bc",
+      "compressedSHA256": "95cdcca070234db4b09d7e218d3b1700ec2cc74dea2c8542e4254e565f3bda62",
+      "bytes": 4233
+    },
+    {
+      "file": "native-port.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/native-port.test.mjs",
+      "sourceSHA256": "744276a3612a8645bc3d340022ade3e0b29ad49bbf243bd1656969e69e594264",
+      "compressedSHA256": "926d0f63d358a02abd47d85b055ac698f9f782db3de01a5e82014c900a5700ae",
+      "bytes": 1778
+    },
+    {
+      "file": "origin-admission.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/origin-admission.ts",
+      "sourceSHA256": "45c0a2134d0bf5e5fb9c51d2db89ceffbf16bad00db6e6f66a0fbaf973e2778f",
+      "compressedSHA256": "b481aef7ecbbcb91e7cc969eb3281899e14b4b9ef986b1fcec65da3df460e8dd",
+      "bytes": 1658
+    },
+    {
+      "file": "package_apk.py.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/package_apk.py",
+      "sourceSHA256": "58d8b77152be0aee52025723d236ddf1a0b35929ec532c8768cca5f788afc7af",
+      "compressedSHA256": "e6b651c2e96b4b7a8b6b4a0840a2af669826ad609857e35bcd95b672c2a08c00",
+      "bytes": 2549
+    },
+    {
+      "file": "pair-profile-pin.ts.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/pair-profile-pin.ts",
+      "sourceSHA256": "cc74e4d5dbdf3719c19128f49390ece7a9b6c8f04cb9be99e4e2e7ed01b4e6a7",
+      "compressedSHA256": "26d0bc11f4d64ebfba8cb371522bcbeeff18b1629155e50cfb3be361721750a3",
+      "bytes": 119
+    },
+    {
+      "file": "prepare-batch.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/prepare-batch.mjs",
+      "sourceSHA256": "7fc7eb91b84d5c8308dc90dfe06bbe3ca5e8c93c9a5f3c9cb35e20b06be4beab",
+      "compressedSHA256": "847321a48051999d5fd180da3271be311f6270c442e9545bddc0826e37009b7d",
+      "bytes": 2286
+    },
+    {
+      "file": "prepare-cache-test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/prepare-cache-test.mjs",
+      "sourceSHA256": "394008571a195172f18b247563ae55b1bbb457d9fd55792023e261cb6b853916",
+      "compressedSHA256": "91a0da43098442856cd492d9739a70d67d90d2d4762b2a7fb72894e6b3ee50a6",
+      "bytes": 494
+    },
+    {
+      "file": "prepare-release-test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/prepare-release-test.mjs",
+      "sourceSHA256": "6a69c42533be1cef5e24c3cfb60ed7dfc434b181595312cd38448d9a9d301d4f",
+      "compressedSHA256": "6c85f3950b002df51352a5d25f3652b775ee1e9fa29b9ba25b22fafee16e62a8",
+      "bytes": 542
+    },
+    {
+      "file": "prepare-snapshot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/prepare-snapshot.mjs",
+      "sourceSHA256": "e951d4aff866039d326467dd046aba4a5be2f9bb944186622c123db3693e88fd",
+      "compressedSHA256": "fdc491c13eafdb0592b627b3e02902e05d97a646e2d056f3e81dda47ac185d15",
+      "bytes": 295
+    },
+    {
+      "file": "prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/prepare.mjs",
+      "sourceSHA256": "bc91629c60193ca520013b2c046046e4808565d1af18bbd8d577992c8aa3146e",
+      "compressedSHA256": "f4aded49887ebf87f7c182284dd969c4748c680b68cc57fe42fc3759b0a90738",
+      "bytes": 1975
+    },
+    {
+      "file": "quality.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/quality.mjs",
+      "sourceSHA256": "8e5f496236b86c6c564b1d5e071a7e441834f06e5d81e473aa15b5907669b23f",
+      "compressedSHA256": "e07a899b206cdf6d2113c9f5c19b86a4c58f914d1c2bdd8ad9ea7c7c88afe994",
+      "bytes": 916
+    },
+    {
+      "file": "run-batch.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/run-batch.mjs",
+      "sourceSHA256": "682c5174d2069310bbeb06aef3231d693b91a473e098e453a5ae16a4ee5d55a5",
+      "compressedSHA256": "6f43ae9f23c42e4067eebab7d79962cf195998ffd8d5b754d8e0064efd064070",
+      "bytes": 1256
+    },
+    {
+      "file": "scene.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/scene.mjs",
+      "sourceSHA256": "f3dc7b6a39b52952f47273f451d170e4160abfa73ff9e3f429222f4950b678c6",
+      "compressedSHA256": "3c2cfcab9dd5fbe7cdf7d3f4147c928308e4d256fe0e76b239a474ba35e103dc",
+      "bytes": 1598
+    },
+    {
+      "file": "scene.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/scene.test.mjs",
+      "sourceSHA256": "1a49a63022606085a9a60bab4c077525b22b5b6a91fe7000c125266fc7d63cf8",
+      "compressedSHA256": "b818c6e0895a80ad73a9a396b63ca885ab556243a2e856ef602d4ba93f0c2060",
+      "bytes": 974
+    },
+    {
+      "file": "seal.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/seal.mjs",
+      "sourceSHA256": "298f3a39f8c3754dff80bac1357ffda1f7ce0ff187bda03e2318b1975cb395c4",
+      "compressedSHA256": "9a0b7a375e2e878c46dc76e1f2a30d5ec8c3ea301868bf6af89bb76d54a0068d",
+      "bytes": 1422
+    },
+    {
+      "file": "snapshot-contract.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/snapshot-contract.mjs",
+      "sourceSHA256": "7f53858ab7a36c0b25c31ebd8fafe89def82745f63992e2d622cbf6596de9d69",
+      "compressedSHA256": "b89b7f52aad11c49d362113ba5027414485837f092ab52729cbe524fb7541d62",
+      "bytes": 449
+    },
+    {
+      "file": "snapshot.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/snapshot.test.mjs",
+      "sourceSHA256": "4b31d75ea8eefbb7cf240c69ca965417147b3512a6cf7c7a034789a0605092b2",
+      "compressedSHA256": "db7f689d35dfae041a39a81d5afbbd41a5b55d48422d186108758c4aba80e77c",
+      "bytes": 1035
+    },
+    {
+      "file": "typecheck_fixed.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/typecheck_fixed.mjs",
+      "sourceSHA256": "acb7ec40f723467e3fa517e4ed9724137531cf700079d70dc74ca5ececa36725",
+      "compressedSHA256": "3bf54429a912749215d076bcfb16aefcaf4d14df805e95cd48c3c78e04bf8310",
+      "bytes": 1355
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/sources.json",
+      "sourceSHA256": "ec98064cef286eacc234de1f28d1586278ab1b60ea308ffa38e22a84278a516e",
+      "compressedSHA256": "098d85d1172aaa984f7d7e50ab492ee45b27a338c067ecc9519b18c4590a793c",
+      "bytes": 1786
+    },
+    {
+      "file": "review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/review.json",
+      "sourceSHA256": "65f531254cd5ebbe07c23260ae5b47b37f95f586f0de2b8ef690d1f67a3994de",
+      "compressedSHA256": "0124f9103d515e9d794a24355db971dc337fe97cab4b03e295bfd548067841ed",
+      "bytes": 1022
+    },
+    {
+      "file": "batch-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/batch-plan.json",
+      "sourceSHA256": "01935668790ebe1a189b8829cbeeeb7f0375e065c485897ecfc4ab98afc564d3",
+      "compressedSHA256": "71d21d6e61b53fb4f3d48174b0a320ad45ffe105d2541978510ab8eba7a5d48b",
+      "bytes": 8944
+    },
+    {
+      "file": "apk-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/apk-quality.json",
+      "sourceSHA256": "ad3c45cafab39f6d7c54a4bc07854ba5313b98fb5bea5df70d484eec91f9ac55",
+      "compressedSHA256": "cc45bcf28514bd61ef387fd4158423f15909dcc819050a869c55608cf0c1cb1b",
+      "bytes": 45316
+    },
+    {
+      "file": "old-apk-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/old-apk-review.json",
+      "sourceSHA256": "9512d52623f71c316da95207d78280c75dbf1cc9e3086a7b211044c9a3c1b66e",
+      "compressedSHA256": "afa790905eb179411c3df69a2a33d49c00c9650c36913031030b2bfe9dba8e7b",
+      "bytes": 465
+    },
+    {
+      "file": "input-pins.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/input-pins.json",
+      "sourceSHA256": "193e2c66161aa02f623030d1dd9206606dc0f58ad152ef2efa9608063485696a",
+      "compressedSHA256": "784bb686be8ee5054e5b6cee02bac2043552730afc97d70ead7a68bc665c0ea2",
+      "bytes": 1084
+    },
+    {
+      "file": "pair-profile.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/pair-profile.json",
+      "sourceSHA256": "a848c1264b987b5c7022bab59ab2158eea530a904001d396fe4fbfe7ae9df692",
+      "compressedSHA256": "efdbe5102b46f7801493a8b7663355f25612dc5672090b1a0f08f26277bb6ab1",
+      "bytes": 1288
+    },
+    {
+      "file": "overlay-manifest.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/overlay-manifest.json",
+      "sourceSHA256": "e4bc35c0e152f0cc6316dca8e3a7e0e06825075d61fe73049448bc4ed7770b27",
+      "compressedSHA256": "fb2b52f9cef19980953e584b23ba6ffc533ceb11781807b894cc5609047bca58",
+      "bytes": 1394
+    },
+    {
+      "file": "reference-typecheck.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/reference-typecheck.json",
+      "sourceSHA256": "ce9564109594d7859fe10918b0a8e613a1ff701ea1ae92810b341086c3c91a38",
+      "compressedSHA256": "0eef80bd10b2b56c00d2ce783812b948d8752b651b8ef9820df90d7830b98b7b",
+      "bytes": 520
+    },
+    {
+      "file": "canonical-typecheck-fixed.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/canonical-typecheck-fixed.json",
+      "sourceSHA256": "b276e86c8fd81cbcf1e37c0e7b2e2695a08385557c8756ce0266d7763ac6790a",
+      "compressedSHA256": "a6b6aa9869330455707c0c5ddc91926703437ab916e358b4b0bec33038758969",
+      "bytes": 640
+    },
+    {
+      "file": "final-source-quality-v2.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/final-source-quality-v2.json",
+      "sourceSHA256": "55bf8ac0105a331c89a182c74883fdcde69aa6f6a04fb26c319a3363b8cd0639",
+      "compressedSHA256": "0115dcf85c25f2b9e97665c4b5a942de548188a2503a7b963933563c3bf83831",
+      "bytes": 1763
+    },
+    {
+      "file": "final-unit-tests-v2.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/final-unit-tests-v2.txt",
+      "sourceSHA256": "e46ae36d1d07d48949ef6240f0467b2f194f3def837d80d6d23f8be0ff9d08ca",
+      "compressedSHA256": "1a7a2135d521f35fcffdbfb8cf8f0c2c45b314320e93e6f58393fc9eb4ebe14b",
+      "bytes": 1422
+    },
+    {
+      "file": "browser-tests-cache.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/browser-tests-cache.json",
+      "sourceSHA256": "1574414dcab75e230b8f53154856de40434262e7d766e31be182c89be498cdbf",
+      "compressedSHA256": "324ecb642e47b1b6afd44740f6661afbe85d4a7b13fe687a3bd7f5ca17e5f292",
+      "bytes": 906
+    },
+    {
+      "file": "browser-tests-release.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/browser-tests-release.json",
+      "sourceSHA256": "1574414dcab75e230b8f53154856de40434262e7d766e31be182c89be498cdbf",
+      "compressedSHA256": "324ecb642e47b1b6afd44740f6661afbe85d4a7b13fe687a3bd7f5ca17e5f292",
+      "bytes": 906
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-unbiased-bench-local-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "36d31812f3a334908ae4a300dc27dd9a162b5b208febbed486b0d8c17ccfac7c",
+      "compressedSHA256": "d1e5007c5037f9f2725d57484666b886f7ac03458514c435cce9223ae875ae78",
+      "bytes": 1993
+    }
+  ]
+}

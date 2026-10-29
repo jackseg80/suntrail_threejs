@@ -2106,6 +2106,16 @@ Le rejeu hors ligne des22réponses passe ; aucun nouvel ADB. Les29tests locaux
 restent valides. L'admission du lecteur est close : préparer les phases mémoire
 référence/candidat, sans refaire ce pilote identique. Voir [lecture A53 admise](NORMALES_LECTURE_MEMOIRE_A53_ADMISE_2026-10-29.md).
 
+La préparation comparative du29 octobre corrige deux effets du banc : conservation
+forte des matériaux retirés et extraction de pixels propre à la référence. Les
+workers et les huit différences candidat restent inchangés ;22images et les
+caches aprèscycles sont exacts,28tests conducteur passent. DeuxAPK Banc nouveaux
+sont signés/vérifiés (payload Android inchangé), noninstallés. Cinqpaires alternées
+et40instantanés au total sont préparés, avec retourAPK entrant et15min max.
+Un accord installation distinct reste requis. Aucun résultat mémoire comparatif
+ni pic/FPS/énergie établi ; lescycles ne sont pas des pertes decontexte. Voir
+[comparaison mémoire prête](NORMALES_COMPARAISON_MEMOIRE_CINQ_PAIRES_PREPAREE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
