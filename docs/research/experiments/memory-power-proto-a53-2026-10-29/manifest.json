@@ -1,0 +1,196 @@
+{
+  "kind": "admitted-A53-memory-reader-compatibility-v2",
+  "attempts": 1,
+  "nativeReaderCompatibilityPassed": true,
+  "commandsCompleted": 22,
+  "totalElapsedMs": 3560.7874,
+  "launchState": "HOT",
+  "selectedReportsPssKiB": 163471,
+  "snapshotsAreSimultaneous": false,
+  "performanceQualified": false,
+  "comparisonQualified": false,
+  "peakPSSQualified": false,
+  "offlineReplayPassed": true,
+  "oldNativeRefusalsUnmodified": true,
+  "newNativePlanPrepared": false,
+  "rawNativeFilesArchived": false,
+  "authorizationArchived": false,
+  "privatePins": [
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/authorization.json",
+      "sha256": "2999782a5265f148db579de3c58fcdcedd026caba3d4ec9f10c7ca8b0fc40def"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/runner-receipt.json",
+      "sha256": "43885eef2c78d7b616b86e4613637830392dfaacb49fb4bff4f7e81e8a3e7327"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/runner-stdout.txt",
+      "sha256": "2c256ed456b95b34e56037efbf8efcd27adee5c0f7e25d1839cb4ed1c1410649"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/runner-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/preservation-before.json",
+      "sha256": "8fe1c6c0691f0c2f45359b17694cd4bb1ee198d75f01efbbda1e7cc4a864d64f"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/plan.json",
+      "sha256": "ce17565e6c6ede186b7becfec2004f82a802b9f6c5ff3aa1fa7db973b303b443"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/accepted-authorization.json",
+      "sha256": "2999782a5265f148db579de3c58fcdcedd026caba3d4ec9f10c7ca8b0fc40def"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/accepted-plan.json",
+      "sha256": "ce17565e6c6ede186b7becfec2004f82a802b9f6c5ff3aa1fa7db973b303b443"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/apk-after-hash.bin",
+      "sha256": "e7dffa1da534b37c48a2e2f53cb9720e502c5aa723573d8efcdc986db7c3b6bd"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/apk-after-path.bin",
+      "sha256": "b32bbba3d8d1fbc3f915091f98e51be56a4ec6f03c0c1d4a22712611ad51b6e1"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/apk-before-hash.bin",
+      "sha256": "e7dffa1da534b37c48a2e2f53cb9720e502c5aa723573d8efcdc986db7c3b6bd"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/apk-before-path.bin",
+      "sha256": "b32bbba3d8d1fbc3f915091f98e51be56a4ec6f03c0c1d4a22712611ad51b6e1"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/commands.json",
+      "sha256": "712471d2e77f2a7a87826dce92d9a83d1a333afd69b9660dfca87ea0e7cefd24"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/device.bin",
+      "sha256": "5a49c5eb1807bf1dd12637504e6a6e49f1c9c4bce601ae34c9984843074b129c"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/host-after.bin",
+      "sha256": "ad50cedabc21090dd35d70cca4004afbe0d324af196e946e24bdced0c0c3f4c9"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/host-before.bin",
+      "sha256": "34bbbbe1adc330e6518fd539b4762afd06bfa9ca7db4d6047f53812e3bebe1cb"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/host-pid.bin",
+      "sha256": "ef3b033e1c0c81aa75c42615c90c5464586042f6ad76f96dae8bb6fba20fffb4"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/launch.bin",
+      "sha256": "aa10764f6f05d61daa971d3bc89bc49b668b902d7e55f626172b5168a83cf51e"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/memory-host.bin",
+      "sha256": "1f38f2242ad75ed39292ac93c26f96d474ddb350c17d1d9b35cc79343b870902"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/memory-renderer-31155.bin",
+      "sha256": "d28ae37f562ca0e57958cdac9a1624898d7784541bc50237849ef345ad9c7696"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/model.bin",
+      "sha256": "983a0f0175066c5424b7bdf23ba33b9a3f5863bd0a8d0cb7363498c2acf80c93"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/observations.json",
+      "sha256": "b8563af1d4f5724515975f43e940d243fd33c4cccd59565050765c2d6251075c"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/policy.bin",
+      "sha256": "a16ae38bf29a98147b19a28a26c770a99a08b29c60b7d1415fdbdc0dbe139d05"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/power.bin",
+      "sha256": "65a54a1c95aaaa1778fcf824a58e0bb6dc3d9419d2e1881ddcd6e82168bc69e2"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/renderer-after-31155.bin",
+      "sha256": "764c50fc75cb6a3f14ea5a7aa9e8b014dc7ce83f9f2b84a25e49a2fe2e8011a8"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/renderer-before-31155.bin",
+      "sha256": "c08b282a72763fff53185b4c4e715828b1e8139ec3c6ccb16492112a06266399"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/result.json",
+      "sha256": "57cb4f8cf84bc7b5c42d0218a95def6146d155d69c1877514659fcfe317c17e2"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/sdk.bin",
+      "sha256": "0a6b5e02cbe592ef9285db1440db99874166326dff103608c6dfd5068ec714f5"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/services-after.bin",
+      "sha256": "91f4d27ebeba5913f8c33562b8ea140986a2668954e1e122ec8373cc68864600"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/services-before.bin",
+      "sha256": "1b309dc5b18e6f16f110a7331b5e075080c425202a7efae1fa704e2f8f1ecae1"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/thermal-after.bin",
+      "sha256": "8eb2264ad093b6fdc9278741087ab7864582fc45d73c336a9bdb0c79665677b9"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/thermal-before.bin",
+      "sha256": "8eb2264ad093b6fdc9278741087ab7864582fc45d73c336a9bdb0c79665677b9"
+    },
+    {
+      "file": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/native-a53-memory-power-proto-20261029-one/user.bin",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    }
+  ],
+  "entries": [
+    {
+      "file": "audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/audit.mjs",
+      "sourceSHA256": "4425d6f2f0518bf162883666332d016914e03ed4a69b0a1bf4c0bca1fe3888ea",
+      "compressedSHA256": "ab62a86517fd110fc50179fbabaa6db8786f4cd3bc4bb3d29c3570b1f5441025",
+      "bytes": 2371
+    },
+    {
+      "file": "audit.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/audit.json",
+      "sourceSHA256": "499d830e7692d969937006368336a5cbe25535eb38324252a192046219b6b9f9",
+      "compressedSHA256": "2a0b71cb1855996f2340ce0fb19628f0330ffd10b185730c364873bd7362c9c3",
+      "bytes": 2656
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/finish.mjs",
+      "sourceSHA256": "f1eaf45f2aac67f7bf98cf8b0a814c81f5e61878b89c57726523843567c2e4e7",
+      "compressedSHA256": "254b64788bab59a42c576b532ad07dc8bd5db3c4afa955766759473ef7627dd9",
+      "bytes": 1872
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/sources.json",
+      "sourceSHA256": "335a0a9a3203e46b64f4f1c23a2d5e9c73ad74265b1c48e414b8449a575d6b10",
+      "compressedSHA256": "93624035f6bffd53850bb3cf3704cd58ff37626738b81bcf02c82ab88878d78c",
+      "bytes": 291
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "99a66bc6bdaac280eab7627610d701c1f7b5cdeb09a7dd74a59364dbd7a7ba79",
+      "compressedSHA256": "8536dea0d2f41d8f457bd3339f828b5a3add2745201c998ce46c820b89952c5c",
+      "bytes": 1448
+    },
+    {
+      "file": "runner-receipt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-a53-2026-10-29/runner-receipt.json",
+      "sourceSHA256": "43885eef2c78d7b616b86e4613637830392dfaacb49fb4bff4f7e81e8a3e7327",
+      "compressedSHA256": "89fe5b348852575a623f9a76e0f024d9b178cbffc61a86ab2da3be707be87532",
+      "bytes": 242
+    }
+  ]
+}

@@ -2098,6 +2098,14 @@ passent. Le nouveau protocole v2 garde90s/34commandes et requiert un nouvel
 accord avant un seul essai. Le refus v1 demeure intact ; aucun nouveau résultat
 mémoire. Voir [état compact raccordé](NORMALES_MEMOIRE_ETAT_COMPACT_PREPARE_2026-10-29.md).
 
+La lecture mémoire v2 est admise sur A53 le29 octobre :22commandes en3,56s,
+APK référence exact avant/après, host/renderer et liaisons stables, température0.
+Le retour HOT de Banc est confirmé. La somme de deux rapports PSS successifs
+est163471Kio ; ce descriptif ne qualifie ni gain, pic, cinq cycles ou comparaison.
+Le rejeu hors ligne des22réponses passe ; aucun nouvel ADB. Les29tests locaux
+restent valides. L'admission du lecteur est close : préparer les phases mémoire
+référence/candidat, sans refaire ce pilote identique. Voir [lecture A53 admise](NORMALES_LECTURE_MEMOIRE_A53_ADMISE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
