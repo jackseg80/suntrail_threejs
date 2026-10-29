@@ -7,7 +7,16 @@ ou d’autonomie n’est qualifié.** Ce bilan rapproche les preuves existantes 
 [plan du 1er octobre](../plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md).
 Il ne modifie ni ce plan non suivi, ni ROADMAP.md, ni les variantes expérimentales.
 
-Dernier état du 29 octobre : après correction du lanceur et nouvel accord,
+Dernière décision du 29 octobre : la comparaison RG direct est terminée,
+cinq paires et 40 PSS validés. Médiane candidat–référence : -10,04 Mio chargé,
+-10,11 Mio après retours chauds, puis +39,12 Mio après évictions et +45,26 Mio
+après retrait. Surcoût après cycles dans les cinq paires : **ne pas intégrer ce
+candidat pour la mémoire, conserver les textures de normales actuelles**. Cette
+piste est close pour l’intégration, sans répéter le même pilote. APK entrant,
+caches, identités et connexions restaurés. Le plan complet reste ouvert ;
+voir [décision A53 RG direct](NORMALES_RG_DIRECT_MEMOIRE_A53_DECISION_2026-10-29.md).
+
+Premier essai comparatif du 29 octobre : après correction du lanceur et nouvel accord,
 trois paires mémoire sur cinq sont complètes avant un délai de lecture dépassé.
 Le candidat consomme moins au chargement, mais jusqu'à 44,61 Mio de plus après
 les cycles/retrait. Campagne incomplète, aucune adoption ou promesse générale ;
@@ -404,7 +413,7 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 | 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                                                                       | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
 | 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                                                               | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
 | 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                                                               | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
-| 7 — Formats et durée de vie              | Admission fonctionnelle A53 passée : normales RG liées aux shaders visibles, gestes et restauration ; zéro erreur de suppression observée contre au moins 128 en référence | Candidat isolé admissible aux mesures contrôlées ; couverture, PSS, fluidité présentée et rétention natives restent à qualifier ; aucune intégration                       |
+| 7 — Formats et durée de vie | RG et gardes admis fonctionnellement ; RG direct comparé sur A53 : cinq paires complètes, gain initial mais surcoût PSS après évictions dans les cinq paires | RG direct non retenu pour intégration mémoire ; conserver les textures actuelles. Pas de répétition identique. Gardes de durée de vie, FPS et autres formats restent des sujets distincts |
 | 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                                                                         | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |
 
 Ce tableau décrit l’avancement des expériences, pas un pourcentage de livraison.
