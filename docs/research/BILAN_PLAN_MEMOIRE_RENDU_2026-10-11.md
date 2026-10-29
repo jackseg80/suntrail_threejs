@@ -2039,6 +2039,15 @@ dont le démarrage à froid simulé. Aucun APK ni produit modifié. L'exécution
 corrigée sur téléphone attend un nouvel accord ; les obstacles de compteurs et
 d'horloge restent distincts. Voir [lanceur MAIN corrigé](NORMALES_LANCEUR_BANC_MAIN_CORRIGE_2026-10-29.md).
 
+L'essai MAIN/LAUNCHER du29 octobre a franchi l'ouverture et terminé60 s de rendu.
+Les huit ancres sauvegardées passent le contrôle nominal d'horloge à79,70 ms,
+sous100 ms ; cela reste conditionnel, sans preuve du domaine d'une trace.
+La collecte est refusée au relevé après rendu et ancres : rejets globaux3→4,
+contre3 avant rendu. Origine inconnue, pertes surveillées du tampon nulles,
+aucun fichier de trace lu, aucun gain qualifié. Nettoyage confirmé, aucun APK
+ou réglage modifié. L'essai est clos ; bilan d'utilité avant nouvelle variante,
+pas de relance du même test. Voir [lancement franchi, collecte refusée](NORMALES_LANCEUR_MAIN_A53_RENDU_REFUSE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
