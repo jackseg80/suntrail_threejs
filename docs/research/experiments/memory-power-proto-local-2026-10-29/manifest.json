@@ -1,0 +1,138 @@
+{
+  "kind": "prepared-banc-memory-power-proto-integration-v2",
+  "testsPassed": 29,
+  "phoneAccess": false,
+  "planSHA256": "ce17565e6c6ede186b7becfec2004f82a802b9f6c5ff3aa1fa7db973b303b443",
+  "scope": "banc-memory-reader-compatibility-v2-power-proto",
+  "sourcePins": 60,
+  "oldAttemptStillRefused": true,
+  "compactReaderUnmodified": true,
+  "savedPowerTransportBytes": 2492,
+  "savedPowerDecodedBytes": 1819,
+  "newNativePlanPrepared": true,
+  "nativeAuthorized": false,
+  "performanceQualified": false,
+  "rawNativeFilesArchived": false,
+  "authorizationArchived": false,
+  "entries": [
+    {
+      "file": "collect.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/collect.mjs",
+      "sourceSHA256": "320971f886090f7de127fc876b6cfee3e6f474a1d7366339bdd6da317e1b9ad4",
+      "compressedSHA256": "844c8035f1ef6f40cf1be99790a8f62e6aeb19a710c77abd6b7a3ead9cea1557",
+      "bytes": 2386
+    },
+    {
+      "file": "collect.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/collect.test.mjs",
+      "sourceSHA256": "44517d4334ccbf3498834f633044320933e48cf0f47fae9de39b54813c66e745",
+      "compressedSHA256": "7df06dc0ced4949a74e845f2ab7e0750f0a031c817941a3d381bfa33626e81ba",
+      "bytes": 1839
+    },
+    {
+      "file": "contract.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/contract.mjs",
+      "sourceSHA256": "cc3bdb120af88ac28631732f4efd468023b8b64f8b9badc5cf86d0cfe47f30b2",
+      "compressedSHA256": "44e3f0b0831e57a24bf0f683a2022bf7ceed19725a660a03fad4c0d56df5169b",
+      "bytes": 868
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/finish.mjs",
+      "sourceSHA256": "3810e7bad4cf6529c1aeb58f181eddf9746f3572661be7682c27bef0d8ab6568",
+      "compressedSHA256": "c3db7ada91290a58d11f7a2b648d5cdb288f373c8e3077d56fb544760b13d7d4",
+      "bytes": 1804
+    },
+    {
+      "file": "fixture.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/fixture.mjs",
+      "sourceSHA256": "0d5bb3e4f2f374db15f7268ee8c277e58418b708ae181d4f18d07d6bd94a4d0c",
+      "compressedSHA256": "c472517964f96b91c8b41120fff4fbd4d8754761ac30ddb005d18bbbd1443873",
+      "bytes": 1917
+    },
+    {
+      "file": "power-integration.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/power-integration.test.mjs",
+      "sourceSHA256": "bc878da55f56d19e5941883f5d24e4371a7a45fa8b82bd2cbecedaf7d29146c3",
+      "compressedSHA256": "52a60f49d8c72e374a8ecb36e695c3b6b594ddfde50da71e8de4a5c154f7f39e",
+      "bytes": 1071
+    },
+    {
+      "file": "prepare-copy.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/prepare-copy.mjs",
+      "sourceSHA256": "c72c5b0ba922735367d4fb0aca548a96645dc3d6fe438ad25b66c8db93100e34",
+      "compressedSHA256": "c72e2b82ffdba432dc59dd2a3001e53eb203dc1bfd9ea2baa62bb180862c2907",
+      "bytes": 1235
+    },
+    {
+      "file": "prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/prepare.mjs",
+      "sourceSHA256": "0950deae0cf8b7a5afd92685b81bb4a066b1d559023c2fcdde2b43efc439f3ea",
+      "compressedSHA256": "35408fb619323fc2b040a4e60413d0b5f4d3a7eb035bda2736cb51de44664647",
+      "bytes": 1539
+    },
+    {
+      "file": "proc.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/proc.mjs",
+      "sourceSHA256": "0f80ed00cc2e59439fd61e7b9ce8df72aac0e1b1d60c2c595a0e7ccb3b07b835",
+      "compressedSHA256": "e224d23c91b7029d0ed238c8ba522149f471c4326f8f6d0e03d6361d7ad337a8",
+      "bytes": 727
+    },
+    {
+      "file": "run.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/run.mjs",
+      "sourceSHA256": "4399149202c95dcca4e0ac1f489411ede7a659ed12305f2901411f7e56d8e626",
+      "compressedSHA256": "bcc6b8ad0f17b83ae8b9b182397bde8ae3d7841ed8e79a8f2414ccd83acb98fe",
+      "bytes": 983
+    },
+    {
+      "file": "saved-power.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/saved-power.mjs",
+      "sourceSHA256": "958f3f1ed8e301cff13e7d573fb183367e837945e87260f27b23d16a41e48708",
+      "compressedSHA256": "c23cf0f438c4c116ef96605b0c0eca54239e9d763fa2e54ca9f7f25e73ef64ef",
+      "bytes": 564
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/sources.json",
+      "sourceSHA256": "65edafb6cdd1e7af3450c826a0552f3fbd6e45ad324993498c2252da5eb64dc2",
+      "compressedSHA256": "bd24660be05c623b8188302391738baaf8e2917d7358004f06477f173bc160c8",
+      "bytes": 640
+    },
+    {
+      "file": "plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/plan.json",
+      "sourceSHA256": "ce17565e6c6ede186b7becfec2004f82a802b9f6c5ff3aa1fa7db973b303b443",
+      "compressedSHA256": "3abf14cb89ea5831fe2cc36403dc3f166c291500de4b465f36b20a0c9c53c0ac",
+      "bytes": 3542
+    },
+    {
+      "file": "review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/review.json",
+      "sourceSHA256": "e210e60d0c876d443549293f082cc822fc4e1394bf08b6aac34c059cd2bf4802",
+      "compressedSHA256": "3b6eaf13b07fee6f6c7832f2959ff88581db2a42fc9dc9e75086b64f23593836",
+      "bytes": 841
+    },
+    {
+      "file": "copy-contract.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/copy-contract.json",
+      "sourceSHA256": "74a52c1c9487cc9151e3ff4743511ea8c34dce2f6e7306d97fc8e905c55481ae",
+      "compressedSHA256": "67304e8dd3984dd710f8719ab5481bd208a340e592286376fe9377898f598647",
+      "bytes": 809
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/tests.txt",
+      "sourceSHA256": "6f3c4930910ae5c372779ec15fc58cea425ce50bf9c83b666cea0500fb2e76fb",
+      "compressedSHA256": "6418bb400cdf9e542e70e2de0216cb0d64bdc3414e772f72f2e09bf836314b7f",
+      "bytes": 1132
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-power-proto-local-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "5973a4e99bf24131608a123cc1bf343de2504b651f2ee7bed1f8fac78f029dbb",
+      "compressedSHA256": "adefab607a1770ec27e9e6c029a5eb2a4f637f6bdacb9bfc9c8d9d07ff148aa4",
+      "bytes": 1281
+    }
+  ]
+}

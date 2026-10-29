@@ -2090,6 +2090,14 @@ pas de session de mesure persistante. Le préfixe est conservé sans admission.
 La suite locale prépare une lecture du seul état d'alimentation, sans relever
 arbitrairement le plafond ni relancer cet essai. Voir [arrêt sur volume du rapport](NORMALES_MEMOIRE_A53_ETAT_ALIMENTATION_REFUSE_2026-10-29.md).
 
+Le raccordement mémoire est corrigé localement le29 octobre en réutilisant le
+lecteur d'état proto déjà présent et exécuté avec succès sur A53 (2492 octets
+transportés). Son décodeur reste inchangé ; seule la phase power du conducteur
+est remplacée. Les autres gardes mémoire restent identiques et29 tests locaux
+passent. Le nouveau protocole v2 garde90s/34commandes et requiert un nouvel
+accord avant un seul essai. Le refus v1 demeure intact ; aucun nouveau résultat
+mémoire. Voir [état compact raccordé](NORMALES_MEMOIRE_ETAT_COMPACT_PREPARE_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
