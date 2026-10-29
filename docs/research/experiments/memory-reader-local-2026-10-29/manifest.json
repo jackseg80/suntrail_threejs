@@ -1,0 +1,81 @@
+{
+  "kind": "offline-pss-owner-reader-v1",
+  "testsPassed": 8,
+  "phoneAccess": false,
+  "nativeBancCompatibilityQualified": false,
+  "performanceQualified": false,
+  "newNativePlanPrepared": false,
+  "rawNativeFilesArchived": false,
+  "fixturePins": [
+    {
+      "file": "outputs/progressive-terrain/cpu-upload-prefetch-a53-2026-10-04/v4-grindelwald-k/loaded-android.json",
+      "sha256": "5770a51ede39890514c9de2c89e070685c9eea7c7b9d58a2f5fef39cb40fe918"
+    },
+    {
+      "file": "outputs/progressive-terrain/cpu-upload-prefetch-a53-2026-10-04/v4-grindelwald-k/settled-android.json",
+      "sha256": "72fd364a359e7d4057929f0b763b79991112c259f6a6a06a1e13f45b5226b55f"
+    },
+    {
+      "file": "outputs/progressive-terrain/cpu-upload-prefetch-a53-2026-10-04/v4-grindelwald-a/loaded-android.json",
+      "sha256": "b44171864250e92d38f7abd52115cfe9d3f7bfb742a08fb5ecd5b45eba462a23"
+    }
+  ],
+  "entries": [
+    {
+      "file": "pss-snapshot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/pss-snapshot.mjs",
+      "sourceSHA256": "c02030eb620b398ee5e2fe9fc7294e3b93ea505ea98ddcb9319b9528ce500fdc",
+      "compressedSHA256": "c91224dbb2c1cc52181e0c8cc86661fbe1084b29e50321aa577819fdbda8ac43",
+      "bytes": 1597
+    },
+    {
+      "file": "pss-snapshot.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/pss-snapshot.test.mjs",
+      "sourceSHA256": "a579bf7f54e1793980e1aec80a9dacb94470b8e97f5efcd1b577689e73ee3753",
+      "compressedSHA256": "e261ef319c01e1b2f699eb7b10f1b4b9b050c13594a88bb90781696265fbc3ab",
+      "bytes": 1314
+    },
+    {
+      "file": "prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/prepare.mjs",
+      "sourceSHA256": "41f7e67933a1ab9be2b8f4d96ebb1f45c759aa4cf683cf15e405b24c6492eb18",
+      "compressedSHA256": "b603ba6043c4d8a75d20d4eb939043b114fff30ba06a8ac690ce0af2e628dd96",
+      "bytes": 1534
+    },
+    {
+      "file": "finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/finish.mjs",
+      "sourceSHA256": "e560b22913ff9d24c4d506398669322fa7760e025a610f116281b22f32346a36",
+      "compressedSHA256": "a44c98d74ee577e0ea245ea9a9aa9a3979cdcc2a28b9a5cb329bc27358f133ce",
+      "bytes": 1766
+    },
+    {
+      "file": "sources.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/sources.json",
+      "sourceSHA256": "ee91cbf5d86762b6ffcb789d677ed44ab41e2f8dd0d56877513f639b7fe5f9f2",
+      "compressedSHA256": "067c9549eb68f51e17e7a206a35eae41468dcb3efcb6decad5bd3830fc01f015",
+      "bytes": 322
+    },
+    {
+      "file": "tests.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/tests.txt",
+      "sourceSHA256": "f04d5756a89acfbc49922711bf03b7c8233ef380485f7eeed2038000b7a78a6c",
+      "compressedSHA256": "fd711134bd14d5f340ba096f22b91aeeae1628239bd292f9b85c9fa46e964caa",
+      "bytes": 550
+    },
+    {
+      "file": "review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/review.json",
+      "sourceSHA256": "f9986a45a249ff14626919e52b2dc426111ac93617c46fdc9d3c66b14a8f4e76",
+      "compressedSHA256": "95e52113ca5271d38e982128edffa60a186c9e3d146bf7a33396677cf61206e8",
+      "bytes": 1051
+    },
+    {
+      "file": "HANDOFF.md.gz",
+      "sourceFile": "outputs/progressive-terrain/normal-memory-reader-local-2026-10-29/HANDOFF.md",
+      "sourceSHA256": "e1c19817cad81de3c47aeba361d51fbef46648ac21b6ac909ca14c270c347b35",
+      "compressedSHA256": "699254388d56c55667c5fcce67e8dcce82f04dac90e1417499e7afc6aad5a896",
+      "bytes": 1139
+    }
+  ]
+}

@@ -2065,6 +2065,15 @@ téléphone. Piste close sans réessai. La suite est une décision locale de mé
 indépendante avant une nouvelle mesure, sans ignorer le refus actuel. Voir
 [journaux du service](NORMALES_JOURNAUX_SERVICE_A53_INCONCLUSIFS_2026-10-29.md).
 
+La suite locale du 29 octobre donne priorité au volet mémoire du candidat de
+normales, indépendamment de la capture de présentations Android. Un lecteur PSS
+vérifie host, renderers et clients des services sur trois rapports Diagnostic
+historiques ; huit tests passent, sans additionner swap/estimations graphiques.
+L'alerte thermique historique reste exclue. Ce n'est pas une nouvelle mesure du
+candidat. Le raccordement d'acquisition et les identités vivantes de Banc restent
+à préparer avant admission et paires mémoire ; aucune adoption ni nouveau plan
+appareil. Voir [lecteur mémoire local](NORMALES_LECTEUR_MEMOIRE_LOCAL_2026-10-29.md).
+
 ## Critères globaux restant à qualifier
 
 Pour un candidat effectivement retenu : scènes pertinentes du plan, manque
