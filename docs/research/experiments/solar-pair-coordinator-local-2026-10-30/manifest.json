@@ -1,0 +1,218 @@
+{
+  "kind": "current-Diagnostic-AM-functional-pair-coordinator-local-v1",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "applicationOpened": false,
+  "installation": false,
+  "phoneSettingsChanged": false,
+  "realUserApprovalCreated": false,
+  "nativeRunAuthorized": false,
+  "nativePreferenceRestorationQualified": false,
+  "fullCampaignRunnerPrepared": false,
+  "performanceAdmission": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "functionalPairRunnerPrepared": true,
+  "planSHA256": "70bcce883868e6f1ed96d41aaf5b162c62ed40aad96e0f28d64778ca0d1ebc6e",
+  "unitTestsPassed": 28,
+  "realDesktopPreferenceRestorationPassed": true,
+  "desktopRestartProofs": 2,
+  "exactPreferenceKeys": 15,
+  "initialFailuresPreserved": true,
+  "ownedBrowserProfilesRemoved": true,
+  "oldRawNativeEvidencePreserved": true,
+  "existingAPKsUnchanged": true,
+  "binaryAPKOrPackArchived": false,
+  "realPreferencesOrConsentArchived": false,
+  "entries": [
+    {
+      "file": "001-browser-preferences-hard.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-hard.mjs",
+      "sourceSHA256": "1b511da54a1cbec6d6ee263840f1955ebdb007880073ce48f6779abe33a0fa55",
+      "compressedSHA256": "b6515ee97ee94d33b0d7571dd413b1618668367e67b945dea3109f2d30a3838c",
+      "bytes": 1530
+    },
+    {
+      "file": "002-browser-preferences-paused.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-paused.mjs",
+      "sourceSHA256": "7aac1f6152b1b53a13d5f78cbb3ccc5610591b4b272efcc42c0064ab4a15aa02",
+      "compressedSHA256": "1c9f1154631a3fdb109b1fad9be357bc452b02b6569d2a7adbfd85ac65391f10",
+      "bytes": 1578
+    },
+    {
+      "file": "003-browser-preferences.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences.mjs",
+      "sourceSHA256": "1b805cb19671036759d3f2740608301383929f479ef68383464be216578f0383",
+      "compressedSHA256": "ad1e9b74868ed8f5677e97899cb82060d52a47124e0e56d2b4525fa3cfcabf05",
+      "bytes": 1535
+    },
+    {
+      "file": "004-consent.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/consent.mjs",
+      "sourceSHA256": "5614cfc9ef9e4b5ecef3993a5514fc448db71dd25375e76aabc7f865fc240892",
+      "compressedSHA256": "c69727065d3a1bdb2ac2932730883b3df541c484e7a0a49f0bbeb4e4ebd5f8ce",
+      "bytes": 610
+    },
+    {
+      "file": "005-coordinator.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/coordinator.mjs",
+      "sourceSHA256": "21ebf4d0d0efaf1ab0aa427bab3cd762db664279738065b6f3ea6c0cffb55dbd",
+      "compressedSHA256": "da55f1c593d79497d4fb3731d9db928701678ff6bde4fc9a6322b41559a04116",
+      "bytes": 907
+    },
+    {
+      "file": "006-coordinator.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/coordinator.test.mjs",
+      "sourceSHA256": "6da6e2df12ab569b1ce57b83ee96a52642f1b47408e2141daea39a0b8cf3eaaf",
+      "compressedSHA256": "eef89a28f912b138923b6da0e80a317d2531bf0f49b760f6630ebd109143e158",
+      "bytes": 4380
+    },
+    {
+      "file": "007-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "e83c2b5062437e01737228f9ea70bc52f8b3ae4b8e63ca28b31565b818dc52e7",
+      "compressedSHA256": "cfd3786e96e2ef083fe32ce99648a059386ea86560ee615aec9302a78c8ed5df",
+      "bytes": 2877
+    },
+    {
+      "file": "008-freeze-diagnosis.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/freeze-diagnosis.mjs",
+      "sourceSHA256": "4806ca1f2b7553056c8d31a9370514b4a00e903b5563d06e30b4b106ecdaa1b0",
+      "compressedSHA256": "f4a8f5efd495641c0623151c138627eef171acace3d1d8eac2162fc8d20faff0",
+      "bytes": 1045
+    },
+    {
+      "file": "009-local-browser.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/local-browser.mjs",
+      "sourceSHA256": "72f2e1d4ca6cbdc338d8d5a024083a9c6743d3b1c9fc65694312f9426f2a5c5c",
+      "compressedSHA256": "04a91cd7c99f83889c207a60f39cc42f6dcc4f8334b89f8feae6a6ccbc48e12d",
+      "bytes": 1341
+    },
+    {
+      "file": "010-native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/native-port.mjs",
+      "sourceSHA256": "35b6a8a232ed77d989a83c367ca1d28f39e0607ae42b9e8456db990ff6fb1153",
+      "compressedSHA256": "7b92c7bf92f95155ea0786bb11254b045af823850859ef0044686b39988a10bd",
+      "bytes": 4980
+    },
+    {
+      "file": "011-preferences-before-debugger.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/preferences-before-debugger.mjs",
+      "sourceSHA256": "0e3d957574f097ac4cb728f006417ae017f60c5e9efd8acbb3824205a307eddf",
+      "compressedSHA256": "d4f7299092d9ad656cae0fbc1c81ddb9d95ce85d4b7811e62f3d52f96f7203c0",
+      "bytes": 1335
+    },
+    {
+      "file": "012-preferences.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/preferences.mjs",
+      "sourceSHA256": "923b981dc937d722805e011cbf0afd56af514eeefa23cd6e0083da3c3f34f743",
+      "compressedSHA256": "fa3b0d2d8450b8d021afcaeb46f59f971120569b5b5b50f80b685b56ffb12376",
+      "bytes": 1636
+    },
+    {
+      "file": "013-prepare-paused-browser.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/prepare-paused-browser.mjs",
+      "sourceSHA256": "dd25448eddd1d60794c11ed84d58b95a4b905c54333b1f485a4151a316fa3057",
+      "compressedSHA256": "622e2a0c911eade64cd5977915b97267ef82f92b3cd5fbc90094a362cc42ec2f",
+      "bytes": 457
+    },
+    {
+      "file": "014-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "ce7878e3c0baee1e878e4faae331ee49e18adf3246b9411f4aadf2a76223f3ad",
+      "compressedSHA256": "0ca0e9d485da5eaeb7ae974a3c05d57d31428120c932a014ad14056be29a0412",
+      "bytes": 1824
+    },
+    {
+      "file": "015-run-pair.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/run-pair.mjs",
+      "sourceSHA256": "70f247c42bf1bb22777b22dfc250e76739d560e94189a49f106efc20248b13ae",
+      "compressedSHA256": "3fd6729b57f143c5b474fe8afc94154fbab53812bece90b01e0f0e67d39c90c7",
+      "bytes": 1241
+    },
+    {
+      "file": "016-wake.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/wake.mjs",
+      "sourceSHA256": "8d05fbced6082ab52dd382912298b334d5e272f1dda9ecc600c9c3d1536a1ecf",
+      "compressedSHA256": "4305f11075a85664b6c7caa8191325898fae264d6d5572ea9b9b44725e822103",
+      "bytes": 532
+    },
+    {
+      "file": "017-source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/source-quality.json",
+      "sourceSHA256": "6cbf04eafd2164ae34f38659288d815e83f9242ce4496e90890f9d915cc5ae66",
+      "compressedSHA256": "9551cea8867ab7163e559ceb7ec124c8ca71b61722653799c7995c2d4cd1c2e6",
+      "bytes": 948
+    },
+    {
+      "file": "018-unit-tests-final.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/unit-tests-final.log",
+      "sourceSHA256": "7222e13005c4d7fd7e62d56e70f80c039a52f71df271ad95ed6c9fe34ee74e63",
+      "compressedSHA256": "19f7432b29549e77f412a5ad14071eea3b451585316321efd1b7b9c19911fc08",
+      "bytes": 1413
+    },
+    {
+      "file": "019-pair-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/pair-plan.json",
+      "sourceSHA256": "70bcce883868e6f1ed96d41aaf5b162c62ed40aad96e0f28d64778ca0d1ebc6e",
+      "compressedSHA256": "4409f4deef5072bb5a834d3d2f973c8593350a55c74e5e4f8ea8e61fc1e56187",
+      "bytes": 11775
+    },
+    {
+      "file": "020-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/review.json",
+      "sourceSHA256": "616f87a2d78ef01b6356bc5ea552906630d89f55b71d8759d3af1b45224e62a4",
+      "compressedSHA256": "55af2f3bbb5232ab84ee221077cdfe04ec96c27cb653f2467c3fbe3fe01bd53b",
+      "bytes": 501
+    },
+    {
+      "file": "021-browser-preferences-failure.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-failure.json",
+      "sourceSHA256": "d5ff01f26c522260c22430b31598b41cc8ad587b242f3c68c313c6d27e9ab54b",
+      "compressedSHA256": "ee6c66a222d3807b4fd35d52b0d950342f1aa5e9a02adecd012778a34ff07845",
+      "bytes": 439
+    },
+    {
+      "file": "022-browser-preferences-cleanup.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-cleanup.json",
+      "sourceSHA256": "f80dbfc7daebdb66c1218860d0cf96af6081ef6429c744bc6d551969c8dcaa82",
+      "compressedSHA256": "e0a09283ac5d03dea9149a4750b93ce6b4c64686aa7c688e7c442a7268711140",
+      "bytes": 94
+    },
+    {
+      "file": "023-browser-preferences-hard-failure.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-hard-failure.json",
+      "sourceSHA256": "b079f491af97ec222f00d013562d222bfacfbe34e6fd222a615ef9bc16f58bd6",
+      "compressedSHA256": "37cc40ca29569defc66e6bd690eff94fcbe313987239003d4ef05dc2516cae92",
+      "bytes": 446
+    },
+    {
+      "file": "024-browser-preferences-hard-cleanup.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-hard-cleanup.json",
+      "sourceSHA256": "b830664e872425f81f31e67e26e80e7d5a28a23d1473120eaa60fbc0f8c01a0c",
+      "compressedSHA256": "6cb5a3e59ee93b780609297bc164fa974139957f841583291cef155cf63fc228",
+      "bytes": 95
+    },
+    {
+      "file": "025-freeze-diagnosis.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/freeze-diagnosis.json",
+      "sourceSHA256": "e26503425496303c45a949ec2878fb206fa75e490757c4091b0964eeb3ed885b",
+      "compressedSHA256": "da66de8c986c1d5ae21334a75b9d8f301862d68674b77c5dae8f9f1401f720f9",
+      "bytes": 353
+    },
+    {
+      "file": "026-browser-preferences-paused.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-paused.json",
+      "sourceSHA256": "95e63510568c7236d7f30272f64494826e31b39cfdae4f5ec6d83fe989cff18c",
+      "compressedSHA256": "7c3e8b025039108728239a0b69036d847bad2112c07283a01ec0c160d9e996de",
+      "bytes": 420
+    },
+    {
+      "file": "027-browser-preferences-paused-cleanup.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-coordinator-local-2026-10-30/browser-preferences-paused-cleanup.json",
+      "sourceSHA256": "9e2993341724acf1246c003a29afd7d5990014ef7f85db6fd8e9a1894d946908",
+      "compressedSHA256": "a7a88770eec65348420aa8af1ed9c19b1f0b2a08e4cea265bb024db2adc2e319",
+      "bytes": 96
+    }
+  ]
+}

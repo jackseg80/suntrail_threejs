@@ -64,3 +64,8 @@ Les [preuves compactes](experiments/solar-incoming-recovery-a53-2026-10-30/manif
 ne contiennent aucun APK, pack, segment binaire, relevé privé appareil ou accord
 utilisateur réel. Sources produit, artefacts précédents et cinq espaces Git
 préservés. Commit local uniquement, sans publication.
+
+Suite locale : le [coordinateur fonctionnel A/M](SONDE_SOLAIRE_M_COORDINATEUR_A53_LOCAL_2026-10-30.md)
+prépare le contrôle des APK actuels et la restitution de quinze préférences.
+La nouvelle méthode de pause est vérifiée sur navigateur local ; sa qualification
+sur A53 et la campagne complète restent distinctes et ouvertes.
