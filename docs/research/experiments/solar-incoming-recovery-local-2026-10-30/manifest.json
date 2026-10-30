@@ -1,0 +1,118 @@
+{
+  "kind": "incoming-A-signed-APK-recovery-preparation-v1",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "applicationOpened": false,
+  "installation": false,
+  "phoneFilesWritten": false,
+  "realAPKCreated": false,
+  "realAPKCopied": false,
+  "realUserApprovalCreated": false,
+  "recoveryRunAuthorized": false,
+  "APKRecoveryProven": false,
+  "settingsBackupProven": false,
+  "installationReady": false,
+  "measurementReady": false,
+  "defaultMActivation": false,
+  "globalQualification": false,
+  "recoveryPrepared": true,
+  "planSHA256": "065125fba94b81d43c00f17bad11faf03f55b34e34305c66f6d84b7abe220fe2",
+  "localTestsPassed": 21,
+  "expectedLiteralBytes": 35434515,
+  "privateDeviceDataArchived": false,
+  "realConsentArchived": false,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-child.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/child.mjs",
+      "sourceSHA256": "c8ae149d308e89e18d4041ef839c53436542902bc421492a3040c878efbf7442",
+      "compressedSHA256": "212d4fd0c6d8d7acc93b2ab0f506b83503586072a724105a5cff6656789198ee",
+      "bytes": 1031
+    },
+    {
+      "file": "002-consent.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/consent.mjs",
+      "sourceSHA256": "63f5a30b16b538b851614d82edfcc2d78bdec3ba88d47ee0fb2a7e8484328d76",
+      "compressedSHA256": "369033e75a64ba475b3f0034e601fd7b276973d6eba602ad9bd917a053623ae2",
+      "bytes": 562
+    },
+    {
+      "file": "003-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "19aefdd165b776b6a5334ed7f53654abbb5020b01646d9a326a177698e9042bb",
+      "compressedSHA256": "e61712ad5fd471d72fe7743e6f8fd4680120f0ac2b8fe5c26c6023c1338a7625",
+      "bytes": 2639
+    },
+    {
+      "file": "004-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "eacc7446408eb1404c59d19585a0951f6bd3fe008de1579cafa1edfeb2092004",
+      "compressedSHA256": "e561dca7975399511562624c343fe2a242da6bc896b93837e66b5696a923d179",
+      "bytes": 1451
+    },
+    {
+      "file": "005-recovery.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/recovery.test.mjs",
+      "sourceSHA256": "304ef5f920dd0949a0876ba6bedba580d9c31ce596dfcd969be0596cafb4f5a9",
+      "compressedSHA256": "7abc7bdad842f9fe7b55e1ce17079064bc41ce94fa24944f0dc1624a3273ac8d",
+      "bytes": 1375
+    },
+    {
+      "file": "006-run-recovery.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/run-recovery.mjs",
+      "sourceSHA256": "49e2a9a64620ea110079a7d18c551abb90bcafcfb4f6e18cd16436930f18f128",
+      "compressedSHA256": "38fd815d9a94dd71524cfe8ac753b717726a136ffd1f5a17f4cedfad88b6c39d",
+      "bytes": 2202
+    },
+    {
+      "file": "007-workflow.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/workflow.mjs",
+      "sourceSHA256": "ebe3f2f933a86cca29adf90f1863ee8e27634be9405c0a42a85ed8adbc5002bf",
+      "compressedSHA256": "41abf181274fdc2d78345e61060cb1fe6c94c868c4498b945f83bb7e89a141d1",
+      "bytes": 418
+    },
+    {
+      "file": "008-workflow.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/workflow.test.mjs",
+      "sourceSHA256": "4f9ad9aabfd6f6a4d993aa3d7970af78330b06b06f27cc6a729846e71b4aa37a",
+      "compressedSHA256": "2ff03505837471f60df3295419f62c9e0c27f0f0a6efce8a8a35e38b4b9e6941",
+      "bytes": 865
+    },
+    {
+      "file": "009-freeze_apk.py.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/freeze_apk.py",
+      "sourceSHA256": "6ad1e28ea86ae6f3157b11946a13d8d798893d5686682f24255606f5094d1e7a",
+      "compressedSHA256": "c9719c9fbb216f74ab1fbda711795fd5eab2ceb279487005297c171581a4b1fe",
+      "bytes": 1788
+    },
+    {
+      "file": "010-test_freeze.py.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/test_freeze.py",
+      "sourceSHA256": "a2ea9783eec21e283a781fb5520cb3b3d59cc576a29005e36edcf86720dc1933",
+      "compressedSHA256": "c47900bd3e630bce699313d32009f6f7928f6c321f1af86de2f03fa3f337e207",
+      "bytes": 990
+    },
+    {
+      "file": "011-recovery-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/recovery-plan.json",
+      "sourceSHA256": "065125fba94b81d43c00f17bad11faf03f55b34e34305c66f6d84b7abe220fe2",
+      "compressedSHA256": "d38efa571471cd7a05ad360dacc8fb88e9658943a28e204767118a837c25aaf6",
+      "bytes": 3432
+    },
+    {
+      "file": "012-test-evidence.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/test-evidence.json",
+      "sourceSHA256": "cbb33b0aa62c6d711d989f3852590f1550be4c6788ca9f7176de5b93e8cd8121",
+      "compressedSHA256": "2f9ce973a627dc677c3a434137c599794a21f91fe61722a081f336d5bec4e418",
+      "bytes": 694
+    },
+    {
+      "file": "013-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-local-2026-10-30/review.json",
+      "sourceSHA256": "459ea2096b6c4b50b4282679c877d290c0705c10c5ac6cb2a08d1c28a1169675",
+      "compressedSHA256": "147a716a5f62d99c7c1ca79472541c747f1abd0242ba38187678a6746e874d0e",
+      "bytes": 442
+    }
+  ]
+}

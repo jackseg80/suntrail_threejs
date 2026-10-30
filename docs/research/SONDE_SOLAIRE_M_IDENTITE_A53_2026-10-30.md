@@ -64,3 +64,7 @@ Les [preuves compactes](experiments/solar-current-entry-a53-2026-10-30/manifest.
 ne contiennent ni réponse brute appareil, ni numéro de série, UID, chemin
 d'installation, identifiant de démarrage ou accord utilisateur privé. Les cinq
 espaces Git, les sources produit et les artefacts existants restent préservés.
+
+Suite locale : la [récupération compacte de l'APK entrant](SONDE_SOLAIRE_M_SAUVEGARDE_APK_PREPARATION_2026-10-30.md)
+est préparée et testée, sans nouvelle lecture du téléphone. Elle exige son accord
+distinct avant exécution et ne comporte aucune installation.
