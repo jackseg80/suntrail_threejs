@@ -124,3 +124,12 @@ leurs sources inchangées. Les
 [preuves du correctif](experiments/solar-pair-path-fix-local-2026-10-30/manifest.json)
 et son relais `REPRISE.md` conservent cette distinction. Aucun nouvel essai A53,
 installation ou réglage du téléphone dans cette revue locale.
+
+## Contrôle d'entrée natif suivant
+
+La tentative v2 autorisée s'est ensuite arrêtée avant toute ouverture ou
+installation : le lecteur d'espace libre refusait l'alias de montage annoncé
+par Android. Veille USB restituée, connexions fermées et copies APK temporaires
+PC retirées après vérification. Aucun résultat A/M n'est produit.
+Le [compte rendu et correctif v3](SONDE_SOLAIRE_M_CONTROLE_ENTREE_A53_2026-10-30.md)
+conservent le refus et préparent la suite, soumise à un nouvel accord.

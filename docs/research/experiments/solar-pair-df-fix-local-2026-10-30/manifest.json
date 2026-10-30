@@ -1,0 +1,138 @@
+{
+  "kind": "Diagnostic-AM-closed-native-entry-refusal-and-local-df-fix-v3",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "nativeAttemptAlreadyClosed": true,
+  "priorNativeEntryRefusalPreserved": true,
+  "newNativeAttemptAuthorized": false,
+  "scope": "solar-current-functional-pair-v3",
+  "planSHA256": "22ee9dfe8ac9745deda7038ad8e5a0e96c62c5463137554d079dc8725ff5c987",
+  "newTestsPassed": 20,
+  "priorTestsStillValid": 34,
+  "priorRealDesktopRestartProofsStillValid": 2,
+  "actualCapturedDfResponseValidatedLocally": true,
+  "dfQueryAndKiBUnitsUnchanged": true,
+  "ambiguousOrMalformedSpaceStillRefused": true,
+  "preInstallUnusedPCAPKCleanupPrepared": true,
+  "APKIdentityAndRestorationControlsUnchanged": true,
+  "measurementScopeUnchanged": true,
+  "sourceAndBinaryArtifactsPreserved": true,
+  "workspacesPreserved": 5,
+  "nativePreferenceRestorationQualified": false,
+  "currentAMPerformanceQualified": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "closedNativeAttempt": {
+    "planSHA256": "a3121699e672921b96edf674d5a1036bf20f9af56bc399cd01835d3ae878c103",
+    "attempt": "pair-a53-20261030-one",
+    "applicationOpened": false,
+    "installation": false,
+    "measurementStarted": false,
+    "stayAwakeRestored": true,
+    "connectionsClosed": true,
+    "bytesFreed": 1961530086
+  },
+  "rawPrivatePhoneEvidenceArchived": false,
+  "binaryAPKOrPackArchived": false,
+  "realPreferencesOrConsentArchived": false,
+  "entries": [
+    {
+      "file": "001-consent.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/consent.mjs",
+      "sourceSHA256": "12da461acd9fa48af61c6dccbdb97a1834ee2ac98ec779524c0a56e6650dde9a",
+      "compressedSHA256": "0900a316487148b04c526ce8c47af0f4e64bfbc6bf590bd5c62f6c919ad0b4b9",
+      "bytes": 610
+    },
+    {
+      "file": "002-df.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/df.test.mjs",
+      "sourceSHA256": "b02e227a4e976f420584e236902351abbcc94fba93c8150b57aef83cba2db271",
+      "compressedSHA256": "193693e0fab4e4087c3e5d7e4a68b045b36c330748206ed3ec95c41c2e963903",
+      "bytes": 1185
+    },
+    {
+      "file": "003-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "51969412b2f199b62b69a6b2fec259fe62240ece6685a1396a4de297b4245973",
+      "compressedSHA256": "ade8a8be291faadf4884e9fe4ffea00680e3387be4a6d332a63b3191b97f84dd",
+      "bytes": 2975
+    },
+    {
+      "file": "004-native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/native-port.mjs",
+      "sourceSHA256": "ef240c5d333c2269366ac8ae1f46ebf4eed64b1b564ef6c62047a5c299f10f70",
+      "compressedSHA256": "ee4ff7a7fc48299a2bd189443e7081afcea50017f104eb85b60d66e3308029d7",
+      "bytes": 1680
+    },
+    {
+      "file": "005-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "02c8b0f22d46a959088029d1e61d97c6fd9781b80e5be13395040b9bdd54dbb3",
+      "compressedSHA256": "bddaea5e177a1a31badd60347dcd42a51b89af7fc186b514860df4673fb43c36",
+      "bytes": 987
+    },
+    {
+      "file": "006-run-pair.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/run-pair.mjs",
+      "sourceSHA256": "d90d7a7311b59bfc13994507b3ef861909f60440ccd3ee43cd4995035d159316",
+      "compressedSHA256": "fe2bdc9bb257df8f7dfea14f39db2e728f68be5f07368b4fbc512f52709dfda7",
+      "bytes": 1250
+    },
+    {
+      "file": "007-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-entry-refusal-a53-2026-10-30/audit.mjs",
+      "sourceSHA256": "c76d8f286242b7f5325250aa1aa31f891ed2f682ca97014b186bf24fac84e9bb",
+      "compressedSHA256": "7fb52aeaea071baf26fc89d042a7aa6369758d7c59767f949a47dc7373ba53b1",
+      "bytes": 1988
+    },
+    {
+      "file": "008-source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/source-quality.json",
+      "sourceSHA256": "53d2aee700649808725ca522509355a9433e5a232cd2e8e2d018df830e0071bb",
+      "compressedSHA256": "05a545c7ec5aa57f64d271ec3d3e33703c76ee944d016e74ec71f5010c2f74d6",
+      "bytes": 539
+    },
+    {
+      "file": "009-unit-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/unit-tests.log",
+      "sourceSHA256": "81f4759680a2d234d15262db493e21ca1f83fb7048afd54902a51a35f67fc1ac",
+      "compressedSHA256": "a1547d9d733a416f2112b744a45491d9d5ae838116e0eb6f72afc8b98b36e83b",
+      "bytes": 749
+    },
+    {
+      "file": "010-pair-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/pair-plan.json",
+      "sourceSHA256": "22ee9dfe8ac9745deda7038ad8e5a0e96c62c5463137554d079dc8725ff5c987",
+      "compressedSHA256": "a4f50bb254d4cc49d940d725c0a5541464dd6bbab274fe0ccd06024c5927a93f",
+      "bytes": 12872
+    },
+    {
+      "file": "011-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/review.json",
+      "sourceSHA256": "4c86dc33bf40bbec01d20f85c4e9b0c7a31e68ee9f1a7c5ed038c40d443ffa00",
+      "compressedSHA256": "616da5ae26b7f866e8d84144c243827960e1440e7b4ec861f795e8bef867e5e6",
+      "bytes": 486
+    },
+    {
+      "file": "012-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30/REPRISE.md",
+      "sourceSHA256": "6ec213b03b6f97fc5052f3271a3bbc18b12588d4bc68c06798f20fc5ce9e778f",
+      "compressedSHA256": "482cd01bfb5a9d1f5fa361cfd15d0e00532efc174e9561c394f664c62b7cace4",
+      "bytes": 1166
+    },
+    {
+      "file": "013-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-entry-refusal-a53-2026-10-30/report.json",
+      "sourceSHA256": "aa4d7aec418fff78c0151be5b7b5d737891c519c274f966440cf79ba39dc2590",
+      "compressedSHA256": "388574eda051bd9c4ac04a53589986c6c060c0c2ec4918fe2c9cc668257a7798",
+      "bytes": 959
+    },
+    {
+      "file": "014-df-data-captured.txt.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-entry-refusal-a53-2026-10-30/df-data-captured.txt",
+      "sourceSHA256": "8a6efe3ab332d0f2fb1af6695b7baf791f06b07b34d25abb4da4548ddb982b16",
+      "compressedSHA256": "c9509195197e47a4f74dd834f61ecb30f8cd4ff1802623715570808a835ee1c4",
+      "bytes": 145
+    }
+  ]
+}
