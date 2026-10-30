@@ -93,3 +93,8 @@ Les cinq espaces Git, les sept changements étrangers et les preuves des essais
 précédents sont préservés. Aucun push, tag, APK, upload ou déploiement.
 Capsule : `outputs/progressive-terrain/solar-envelope-main-optin-local-2026-10-30/`.
 Voir [preuves compactes](experiments/solar-envelope-main-optin-local-2026-10-30/manifest.json).
+
+Complément local du même jour : les [artefacts Diagnostic actuels A/M](SONDE_SOLAIRE_M_ARTEFACTS_ACTUELS_2026-10-30.md)
+sont signés et reconstructibles exactement avec stockage compact. Le contrôle
+de préparation du terrain refuse encore la stabilisation de A dans son délai ;
+aucune nouvelle qualification fonctionnelle A/M ni campagne appareil admise.
