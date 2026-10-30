@@ -1,0 +1,37 @@
+{
+  "kind": "current-solar-AM-functional-pair-A53-v3",
+  "date": "2026-10-30",
+  "phoneAccess": true,
+  "nativeAttemptClosed": true,
+  "functionalPairPassed": true,
+  "restorationPassed": true,
+  "selectedPreferenceRestartProofs": 2,
+  "currentAMPerformanceAdmitted": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "rawPhoneAndPreferencesExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-functional-pair-a53-2026-10-30/finish.mjs",
+      "sourceSHA256": "975a75bfcf314137f4d3199df34921a76d84cf63cf5a6b20ad8366d382f18197",
+      "compressedSHA256": "a13a59d4673196ad0f455cca1418e5dfbbe4cd64b99d32831d32162d907bda19",
+      "bytes": 4087
+    },
+    {
+      "file": "002-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-functional-pair-a53-2026-10-30/report.json",
+      "sourceSHA256": "ad7150fd830d671db35230348ed308160ac9a3dc49fb9053cd895f6679ea2787",
+      "compressedSHA256": "a777938e639c5fb83a813cc07f0358c7d4b296fea1f1929a6dc00849a6f26c36",
+      "bytes": 2158
+    },
+    {
+      "file": "003-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-functional-pair-a53-2026-10-30/REPRISE.md",
+      "sourceSHA256": "19315a2e443cd6aabd53f4e673ee8e6b0409abffa8014c55ea5ecc0adcb22c4d",
+      "compressedSHA256": "7d50117df28d86757e57c34e0ca380a6fc499f75bbcb9ba2ee2f2ca8139f4d7e",
+      "bytes": 1518
+    }
+  ]
+}

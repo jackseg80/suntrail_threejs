@@ -45,3 +45,10 @@ Capsule locale : `outputs/progressive-terrain/solar-pair-df-fix-local-2026-10-30
 Compte rendu privé : `outputs/progressive-terrain/solar-pair-entry-refusal-a53-2026-10-30/`.
 [Sources et preuves compactes](experiments/solar-pair-df-fix-local-2026-10-30/manifest.json),
 sans APK, pack, préférence réelle ni accord utilisateur privé.
+
+## Suite vérifiée
+
+La [tentative v3 autorisée suivante](SONDE_SOLAIRE_M_PAIRE_FONCTIONNELLE_A53_2026-10-30.md)
+réussit : contrôle d'espace natif, paire fonctionnelle A/M et restauration de l'APK
+entrant/des quinze préférences sur deux redémarrages A53. Le refus v2 reste
+conservé comme échec de son lecteur initial ; il n'est pas reclassé en succès.
