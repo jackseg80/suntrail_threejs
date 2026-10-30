@@ -2,7 +2,9 @@ import * as THREE from 'three';
 import SunCalc from './suncalcCompat';
 import { state } from './state';
 import { activeTiles } from './terrain';
-import { queryTiles } from './tileSpatialIndex';
+import { queryTiles, iterateIndexedTiles } from './tileSpatialIndex';
+import { createTerrainEnvelopeSampler } from './terrain/terrainEnvelopeSampler';
+import { isSolarTerrainEnvelopeEnabled } from './terrain/terrainEnvelopeSamplerConfig';
 import { worldToLngLat, lngLatToWorld, decodeTerrainRGB } from './geo';
 
 export const GPX_SURFACE_OFFSET = 12;
@@ -181,6 +183,19 @@ export function runSolarProbe(
     const gps = worldToLngLat(worldX, worldZ, state.originTile);
     const steps = 48;
     const terrainDataAvailable = hasTerrainData();
+    // This probe is synchronous: no tile jobs/bounds updates can interleave.
+    // Include the reference cache and index-only tiles, not just activeTiles.
+    const altitudeAt =
+        terrainDataAvailable && isSolarTerrainEnvelopeEnabled()
+            ? createTerrainEnvelopeSampler(
+                  (function* () {
+                      yield lastUsedTile;
+                      yield* activeTiles.values();
+                      yield* iterateIndexedTiles();
+                  })(),
+                  getTerrainAltitudeAt
+              )
+            : undefined;
 
     let totalSunlightMinutes = 0;
     let firstSunTime: Date | null = null;
@@ -197,7 +212,7 @@ export function runSolarProbe(
         );
 
         const inShadow = terrainDataAvailable
-            ? isAtShadow(worldX, worldZ, altitude, sunPosVector)
+            ? isAtShadow(worldX, worldZ, altitude, sunPosVector, altitudeAt)
             : false;
         const hasSun = sunPos.altitude > 0 && !inShadow;
 

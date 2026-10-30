@@ -166,6 +166,13 @@ numérotés `1…n` sur la carte comme dans le panneau.
 
 Les flags de release et les droits Pro sont séparés.
 
+Expérimentation solaire M intégrée localement le 30 octobre 2026 :
+`VITE_SOLAR_TERRAIN_ENVELOPE=1` active uniquement l'enveloppe de la sonde solaire
+ponctuelle synchrone. Absence ou `0` conserve A ; aucune activation par URL ou
+préférence persistée. Les deux modes passent 2 033 tests locaux, sans nouvelle
+qualification appareil ou activation générale. Voir
+[intégration opt-in](docs/research/SONDE_SOLAIRE_M_INTEGRATION_OPTIN_2026-10-30.md).
+
 Valeurs de build dans `releaseFlags.ts` :
 
 | Flag                 |  Défaut   |

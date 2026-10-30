@@ -7,6 +7,14 @@ ou d’autonomie n’est qualifié.** Ce bilan rapproche les preuves existantes 
 [plan du 1er octobre](../plans/SUNTRAIL_MEMORY_OPTIMIZATION_EXPERIMENT_PLAN_2026-10-01.md).
 Il ne modifie ni ce plan non suivi, ni ROADMAP.md, ni les variantes expérimentales.
 
+État du 30 octobre : **M est intégré au principal en opt-in, désactivé par défaut**.
+Les cinq fichiers runtime/configuration reprennent exactement M qualifié, avec
+deux tests de cycle de vie ajoutés. Les deux modes passent chacun 2 033 tests,
+TypeScript et lint ; les builds JS A/M et budgets passent sans recopier les packs.
+Aucune activation générale ou nouvelle mesure appareil. La suite locale consiste
+à rapprocher les qualifications M restantes des preuves déjà disponibles avant
+un nouveau contrôle A/M. Voir [intégration solaire opt-in](SONDE_SOLAIRE_M_INTEGRATION_OPTIN_2026-10-30.md).
+
 Dernière décision du 29 octobre : la comparaison RG direct est terminée,
 cinq paires et 40 PSS validés. Médiane candidat–référence : -10,04 Mio chargé,
 -10,11 Mio après retours chauds, puis +39,12 Mio après évictions et +45,26 Mio
@@ -392,7 +400,7 @@ Reste l'assemblage du futur conducteur et sa calibration. Voir
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
 | Caméra                        | Convergence automatique, arrêt des demandes résiduelles au repos ; essai A53 et retour humain sans saut gênant ; qualification locale complète                                               | Intégré localement, commit `f909fb00` ; pas publié dans ce travail                                              |
 | Zoom avant 2D                 | La carte chargée reste visible pendant l’attente des détails ; preuve visuelle locale et A53, demandes inchangées et fonds libérés à convergence                                             | Intégré localement, commit `17ecefcb` ; bénéfice de continuité, sans accélération ni économie mémoire démontrée |
-| M, enveloppe de sonde solaire | Cinq paires A53 comparables : environ 90 % de durée en moins pour un lot de trois sondes, sorties exactes ; une paire ultérieure de navigation chaude de 60 s est fonctionnellement appariée | Candidat séparé, opt-in, absent de `main/src` ; aucune adoption générale                                        |
+| M, enveloppe de sonde solaire | Cinq paires A53 comparables : environ 90 % de durée en moins pour un lot de trois sondes, sorties exactes ; une paire ultérieure de navigation chaude de 60 s est fonctionnellement appariée | Intégré au principal en opt-in le 30 octobre, désactivé par défaut ; aucune activation générale                                        |
 | Continuité 2D→3D              | Conservation et libération des images existantes démontrées ; essai chaud ABBA sans avantage visuel régulier ; essais précoces arrêtés par le coût du contrôle                               | Prototype isolé ; aucune adoption ; série d’admission précoce close                                             |
 
 La sonde solaire calcule l’exposition/les ombres d’un point pendant la journée.
@@ -411,7 +419,7 @@ de performance, et les calculs solaires sont hors de la fenêtre de navigation.
 | 2 — Dédupliquer le parent                | F réduit les appels de lecture ; E réduit les intervalles de calcul du relief dans 15 paires natives sur trois scènes                                                      | Aucun gain global régulier de fluidité/RAM ; pas de promotion. Les essais F historiques à horloge figée ne qualifient pas la navigation normale                            |
 | 3 — Buffer CPU et upload communs         | K supprime une représentation bitmap DEM éligible ; preuves locales, tests natifs prolongés et variante minimale corrigée                                                  | Les observations mémoire positives du premier prototype ne se transfèrent pas au lot minimal : deux paires corrigées montrent fluidité/PSS variables. K reste expérimental |
 | 4 — Partager les données résidentes      | Audit et prototype CPU exacts ; 24 tests avec cache borné, source commune et propriétaires contrôlés                                                                       | Variante CPU avec cache 64/256/1024 Kio close : lectures locales encore 2,36 à 6,63× plus lentes. Pas d’intégration, de gain PSS ou de qualification GPU/native            |
-| 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                                                               | L non promu ; M non intégré au principal. Qualification générale, usages asynchrones et invalidations supplémentaires restent distincts                                    |
+| 5 — Samplers préparés                    | L accélère certains usages sur relief connu en desktop ; M accélère la sonde solaire sur A53                                                                               | L non promu ; M intégré opt-in, désactivé par défaut. Qualification générale et usages asynchrones restent distincts                                    |
 | 6 — Pool GPU borné                       | Piste conditionnelle du plan                                                                                                                                               | Pas de prototype qualifié retrouvé. À envisager seulement après preuve d’allocations coûteuses et budget de rétention explicite                                            |
 | 7 — Formats et durée de vie | RG et gardes admis fonctionnellement ; RG direct comparé sur A53 : cinq paires complètes, gain initial mais surcoût PSS après évictions dans les cinq paires | RG direct non retenu pour intégration mémoire ; conserver les textures actuelles. Pas de répétition identique. Gardes de durée de vie, FPS et autres formats restent des sujets distincts |
 | 8 — Envois GPU                           | Les mécanismes de cache existants sont pris en compte dans l’audit                                                                                                         | Pas de duplication d’uploads qualifiée justifiant une réécriture du renderer ; priorité basse et conditionnelle                                                            |

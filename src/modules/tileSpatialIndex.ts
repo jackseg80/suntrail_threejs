@@ -90,6 +90,14 @@ export function queryTiles(worldX: number, worldZ: number): SpatialTile[] {
     return results;
 }
 
+/** All references queryTiles can return, including index-only/large tiles.
+ * May yield a tile more than once; no additional persistent registry is retained.
+ */
+export function* iterateIndexedTiles(): Generator<SpatialTile> {
+    for (const set of grid.values()) yield* set;
+    yield* largeTiles;
+}
+
 export function clearIndex(): void {
     grid.clear();
     tileCells.clear();
