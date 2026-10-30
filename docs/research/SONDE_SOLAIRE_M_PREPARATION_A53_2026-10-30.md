@@ -95,3 +95,8 @@ Contrat, plan final, contrôleur `run-entry.mjs` et tests sont conservés avec l
 [preuves compactes](experiments/solar-current-native-entry-local-2026-10-30/manifest.json).
 Aucun APK, pack, segment binaire, accord utilisateur réel ou journal privé
 appareil n'est ajouté à Git. Aucune publication.
+
+Exécution autorisée ensuite : le [contrôle d'entrée A53](SONDE_SOLAIRE_M_IDENTITE_A53_2026-10-30.md)
+réussit en 19 secondes et identifie l'ancien A installé. Son APK exact n'est pas
+dans le catalogue de restauration local contrôlé ; aucune installation n'a
+donc lieu et sa récupération reste à préparer avant toute mise à jour.

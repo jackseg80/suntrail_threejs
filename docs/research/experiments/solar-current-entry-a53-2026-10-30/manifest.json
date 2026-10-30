@@ -1,0 +1,49 @@
+{
+  "kind": "current-solar-incoming-A53-readonly-entry-v1",
+  "date": "2026-10-30",
+  "nativeEntrySucceeded": true,
+  "commands": 67,
+  "elapsedMs": 19119.5152,
+  "stableSunTrailApplications": 5,
+  "knownIncomingVariant": "Historical Diagnostic A",
+  "incomingSHA256": "d69483582600bfe9869e5a5d39bbe9decee5f9976fd79ebe37e39cf22e6de331",
+  "exactIncomingAPKAvailable": false,
+  "installation": false,
+  "applicationOpened": false,
+  "settingsChanged": false,
+  "oneNativeAttemptOnly": true,
+  "recordedCommandsReplayPassed": true,
+  "fullCampaignQualified": false,
+  "privateNativeDataArchived": false,
+  "realConsentArchived": false,
+  "entries": [
+    {
+      "file": "001-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-entry-a53-2026-10-30/audit.mjs",
+      "sourceSHA256": "2b9ac4daf3917b91d2abfd0509a859db35cfcb4ba6a0788378e24de82e295ff7",
+      "compressedSHA256": "1e2718c70f377eded701707d9676eea7c0062447ca97ec991bdbc65ed476c521",
+      "bytes": 1860
+    },
+    {
+      "file": "002-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-entry-a53-2026-10-30/finish.mjs",
+      "sourceSHA256": "b2d285aee03e5db2ae0ce4abe6c8fc2aeb29e145e4d7b49bc3398891d5af7481",
+      "compressedSHA256": "b95691f23ce1a5fa0295589deb9c1cabe3663d912dfbf66998ae367bfe83d2e9",
+      "bytes": 2120
+    },
+    {
+      "file": "003-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-entry-a53-2026-10-30/report.json",
+      "sourceSHA256": "fef6e82e93f1212fd1dc7b356cbf2570a3d4b460f2b3fd63441e333918e6efad",
+      "compressedSHA256": "6d92152eaf356fd4567d31185f107655a0b4cda5b56162b38b172ae3ec7a7858",
+      "bytes": 757
+    },
+    {
+      "file": "004-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-entry-a53-2026-10-30/review.json",
+      "sourceSHA256": "c89b1fd32b22cdd46d10b05291f4ac73b53f5cbe7a92231f445c46493a7b4378",
+      "compressedSHA256": "36a560c1093ca49e3573da003e2368436d9af71ecf3edaa76168d4bba4b114d8",
+      "bytes": 254
+    }
+  ]
+}
