@@ -69,3 +69,7 @@ Plan `recovery-plan.json`, contrôleur `run-recovery.mjs`, compactage
 conservent les scripts et résultats locaux ; aucun APK, pack, accord réel ou
 relevé privé appareil n'est ajouté à Git. Sources produit et cinq espaces Git
 préservés, sans publication.
+
+Exécution autorisée ensuite : la [sauvegarde A53](SONDE_SOLAIRE_M_SAUVEGARDE_APK_A53_2026-10-30.md)
+réussit en 56 secondes. L'ancien A est maintenant reconstructible exactement
+depuis sa recette compacte ; aucun APK complet supplémentaire n'est conservé.

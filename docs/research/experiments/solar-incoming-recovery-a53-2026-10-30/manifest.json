@@ -1,0 +1,54 @@
+{
+  "kind": "incoming-A53-Diagnostic-A-exact-compact-backup-v1",
+  "date": "2026-10-30",
+  "nativeRecoverySucceeded": true,
+  "oneAttemptOnly": true,
+  "elapsedMs": 56399.122899999995,
+  "readCommands": 134,
+  "oneAPKPull": true,
+  "sourceSHA256": "d69483582600bfe9869e5a5d39bbe9decee5f9976fd79ebe37e39cf22e6de331",
+  "exactIncomingAPKAvailable": true,
+  "streamedReconstructionAuditPassed": true,
+  "literalBytes": 35434515,
+  "fullAPKRetained": false,
+  "stableSunTrailApplications": 5,
+  "applicationOpened": false,
+  "installation": false,
+  "phoneFilesWritten": false,
+  "settingsBackupProven": false,
+  "globalQualification": false,
+  "binarySegmentsArchived": false,
+  "privateDeviceDataArchived": false,
+  "realConsentArchived": false,
+  "catalogueSHA256": "ea2a759ce9f03d4e56a39d3b2f3c9eec42200c5ed2016142c92ff2fe55fb6302",
+  "entries": [
+    {
+      "file": "001-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-a53-2026-10-30/audit.mjs",
+      "sourceSHA256": "f51b53fc6c2859efa39725ec021f7d67063fc317455e43af8cb69e4b81bb0cea",
+      "compressedSHA256": "c6b6cb4d2f336a08bb71ee06a61d921d54b1c0565416fd34b6322540999e4f48",
+      "bytes": 2621
+    },
+    {
+      "file": "002-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-a53-2026-10-30/finish.mjs",
+      "sourceSHA256": "c01ffb0759e4482baa3bd8df406bb6529f0715ffbb0a40704e6e4787e185b18c",
+      "compressedSHA256": "f79a3977d39a1421424fa087e4da80761ca53b060702dc44fe9691cb278ca73c",
+      "bytes": 2300
+    },
+    {
+      "file": "003-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-a53-2026-10-30/report.json",
+      "sourceSHA256": "556cb616bbfe1e3409554234bcf426a5ab41a265c7a4fb480b91f76d48f60722",
+      "compressedSHA256": "0110ecac77145fa4f0b8f0c12d59e3006ffb542dea2f6a7a40360a4eea83d0a4",
+      "bytes": 624
+    },
+    {
+      "file": "004-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-incoming-recovery-a53-2026-10-30/review.json",
+      "sourceSHA256": "4cc7241b39970001caa3d3e8ba9a168b6fac27c431fac2d05da280052730d862",
+      "compressedSHA256": "41003cbd4d57ed667fb98b23e7fe9badd9a306822a93344b9f6e876f7260baf8",
+      "bytes": 288
+    }
+  ]
+}

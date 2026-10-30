@@ -98,3 +98,9 @@ Complément local du même jour : les [artefacts Diagnostic actuels A/M](SONDE_S
 sont signés et reconstructibles exactement avec stockage compact. Le contrôle
 de préparation du terrain refuse encore la stabilisation de A dans son délai ;
 aucune nouvelle qualification fonctionnelle A/M ni campagne appareil admise.
+
+État ultérieur du 30 octobre : le [contrôle local avec GPU](SONDE_SOLAIRE_M_CONTROLE_LOCAL_GPU_2026-10-30.md)
+réussit sans assouplir les critères. L'A53 est ensuite identifié en lecture seule
+et son [APK entrant A est récupéré et vérifié](SONDE_SOLAIRE_M_SAUVEGARDE_APK_A53_2026-10-30.md),
+avec conservation compacte. Aucun essai A/M natif actuel ni installation dans
+ces étapes ; coordinateur, réglages et complément de qualification restent ouverts.
