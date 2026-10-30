@@ -94,3 +94,9 @@ Recettes `A-recipe.json`/`M-recipe.json`, reconstructeur `apk_delta.py`,
 Les [preuves compactes](experiments/solar-envelope-current-apks-local-2026-10-30/manifest.json)
 conservent scripts, recettes et contrôles ; aucun APK, segment binaire, pack ou
 clé privée n'est ajouté à Git.
+
+Complément du même jour : le [contrôle local avec GPU](SONDE_SOLAIRE_M_CONTROLE_LOCAL_GPU_2026-10-30.md)
+réussit pour A et M avec les délais initiaux et des résultats solaires exacts.
+Il lève le blocage local de préparation dans cet environnement ; les refus
+ci-dessus restent conservés. Aucun changement des artefacts ni validation
+appareil supplémentaire.

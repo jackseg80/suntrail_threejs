@@ -1,0 +1,152 @@
+{
+  "kind": "current-solar-M-desktop-hardware-functional-compatibility-v1",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "productCodeChanged": false,
+  "APKChanged": false,
+  "defaultActivation": false,
+  "nativeQualification": false,
+  "globalQualification": false,
+  "performanceAdmission": false,
+  "nativeRunnerPrepared": false,
+  "nativeRunAuthorized": false,
+  "localFunctionalComparisonPassed": true,
+  "localPreparationBlockerCleared": true,
+  "criteriaRelaxed": false,
+  "artifactsChanged": false,
+  "oldSoftwareRefusalsPreserved": true,
+  "binaryPacksOrAPKsArchived": false,
+  "visuals": [
+    {
+      "file": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/hardware-browser-attempt-1/browser-A.png",
+      "sha256": "27b9a51fb7cf34b0cec0149d4d8d3cd84368cdb0d21cc1665937e8f3fb4f1cdb",
+      "inspected": true
+    },
+    {
+      "file": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/hardware-browser-attempt-1/browser-M.png",
+      "sha256": "3f87b60c58952c2f55882a96c500a7299d527103e65a8b78ac7968394dd0c404",
+      "inspected": false
+    }
+  ],
+  "entries": [
+    {
+      "file": "001-solar-envelope-preload-diagnosis-local-2026-10-30-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "bed872ae00b01d7227183b2e7324c8a10717662447fa6947dfb16f67d2cc7345",
+      "compressedSHA256": "271256683b3ddfe3669c1b53d5683830df3c1d6a00cde2d1d36a3bb3c671b6aa",
+      "bytes": 3126
+    },
+    {
+      "file": "002-solar-envelope-preload-diagnosis-local-2026-10-30-gpu-check.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/gpu-check.mjs",
+      "sourceSHA256": "17933dd5cc5854b6878b4e9f1778ceee84f3bbc96e2edd61863408ffab2011c2",
+      "compressedSHA256": "75041afcaaaf70d6b04eac732d3b26b8b8cc587dc429c13b83cd080a3dd0c572",
+      "bytes": 672
+    },
+    {
+      "file": "003-solar-envelope-preload-diagnosis-local-2026-10-30-page-diagnosis.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/page-diagnosis.mjs",
+      "sourceSHA256": "ec130a20b2617cf8fc585d8e7de0c3445f05691c0bc6dce5485656f27927736c",
+      "compressedSHA256": "8b5c84aa5b6b335a956af113c6913e32130bace1c266b25baaff0178df5ff4f6",
+      "bytes": 1551
+    },
+    {
+      "file": "004-solar-envelope-preload-diagnosis-local-2026-10-30-prepare-gpu.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/prepare-gpu.mjs",
+      "sourceSHA256": "fa3583fac5c0ef20b804061568e3af665111b919bf4e7e5feb3256aab2c39e4d",
+      "compressedSHA256": "e3ade021ff10570456cdf65f1f0c91724c9544c69048248cdc9a47d4c5fd815c",
+      "bytes": 914
+    },
+    {
+      "file": "005-solar-envelope-preload-diagnosis-local-2026-10-30-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "81dbe67e77602062601abb848d6c288f7e0f9aa524e94c948a71654b0d56f63f",
+      "compressedSHA256": "2cb8bb0f8739b9ae81bfb9640f518819875a2b818957b7b861f43d9615b813c0",
+      "bytes": 1182
+    },
+    {
+      "file": "006-solar-envelope-preload-diagnosis-local-2026-10-30-run-gpu-compatibility.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/run-gpu-compatibility.mjs",
+      "sourceSHA256": "336745574b689a119597ad26460aa2d57d56e718eea06d0e20e9636852ca9d41",
+      "compressedSHA256": "c848bbf6ebc18e8e6eac2a6ac7b34d79b468747554401827b3e55a61052344b2",
+      "bytes": 3518
+    },
+    {
+      "file": "007-solar-envelope-preload-diagnosis-local-2026-10-30-run.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/run.mjs",
+      "sourceSHA256": "e5bb66e2d0d0184d61897ca8633167485275547929736de8fcfdd44eb0651df7",
+      "compressedSHA256": "c7894a8bfd26266c2df09217e380bfabb710d98a8019ae173a6520d61495001b",
+      "bytes": 2783
+    },
+    {
+      "file": "008-solar-envelope-preload-diagnosis-local-2026-10-30-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/plan.json",
+      "sourceSHA256": "07c218898fb6b2521a920cc0319eb02072ef5ae65a26001662d968e3e6dde5d3",
+      "compressedSHA256": "67c28eb46a6ad4bfec99702af0adbc958822b864515e3116c87c57cc8000e446",
+      "bytes": 3654
+    },
+    {
+      "file": "009-solar-envelope-preload-diagnosis-local-2026-10-30-gpu-check.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/gpu-check.json",
+      "sourceSHA256": "d823667aca5322b80051421551f1a4b082475bf880744e3006d0eb522c6a55b3",
+      "compressedSHA256": "8f11bbc46c765d6889b682bbc886a7a869048468335e5e0986929e9f254089c3",
+      "bytes": 250
+    },
+    {
+      "file": "010-solar-envelope-preload-diagnosis-local-2026-10-30-gpu-compatibility-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/gpu-compatibility-plan.json",
+      "sourceSHA256": "b69bd5f33ab539821024db569245c9b1068b86704eb4491a60b7da6c102313f2",
+      "compressedSHA256": "de0fba4e97b46148e861059df8d1fb33e1a8bfad21747c722391cff736bf8e7f",
+      "bytes": 426
+    },
+    {
+      "file": "011-solar-envelope-preload-diagnosis-local-2026-10-30-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/review.json",
+      "sourceSHA256": "276ed5e39f7901c8bc33ba4f7e31dfad73654a75c6128c39096e6c8991d7e040",
+      "compressedSHA256": "67b5d8235171d54acc4f90ef7e5af573de1618de8e9c5397fff21c02a185dff5",
+      "bytes": 649
+    },
+    {
+      "file": "012-browser-attempt-1-diagnosis.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/browser-attempt-1/diagnosis.json",
+      "sourceSHA256": "7bb629d904caaa39c4ddc81371d0a8dcd4c55aeb54cbae077c092bb816507fd0",
+      "compressedSHA256": "bfb6de04f0d17c220954b1a15b79b21c3660316eb1705a05309a3717ca6a4d49",
+      "bytes": 37381
+    },
+    {
+      "file": "013-browser-attempt-1-browser-cleanup.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/browser-attempt-1/browser-cleanup.json",
+      "sourceSHA256": "d56b9563a49122824694f6a6c1355861b8e3f58dc619b149ab82d167b0f7bf51",
+      "compressedSHA256": "36d40b421ac01a4de7121e9cfefce4018a8dc6a529bee4c9e1c06e50c506901f",
+      "bytes": 86
+    },
+    {
+      "file": "014-hardware-browser-attempt-1-browser-A.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/hardware-browser-attempt-1/browser-A.json",
+      "sourceSHA256": "8aadb4df38140b7ca8821475ecfd53e59f7c6b2d278cdc3515dd98dd375594ae",
+      "compressedSHA256": "d6ac942449c33b2924003309abe90844be6380030ec1bdc6748d597209b1cf99",
+      "bytes": 336965
+    },
+    {
+      "file": "015-hardware-browser-attempt-1-browser-M.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/hardware-browser-attempt-1/browser-M.json",
+      "sourceSHA256": "de23d078661cd5d8253ea39e8be49acb2f31dd7d9b7f72622268b47bcbd1bae0",
+      "compressedSHA256": "f8410c63dda921e9766c5000ad2e629971c8d1a2a3781f80fdee3f790743fdd8",
+      "bytes": 332504
+    },
+    {
+      "file": "016-hardware-browser-attempt-1-browser-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/hardware-browser-attempt-1/browser-quality.json",
+      "sourceSHA256": "c20e8675bca8e1c0b92c3549082cde823a0407db589705b3577e7419d2d7086a",
+      "compressedSHA256": "d2c755d9a5a353a2ddd3596b400c3f62db2fb4ed0433456ead583833a3cc69aa",
+      "bytes": 635
+    },
+    {
+      "file": "017-hardware-browser-attempt-1-browser-cleanup.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-preload-diagnosis-local-2026-10-30/hardware-browser-attempt-1/browser-cleanup.json",
+      "sourceSHA256": "d56b9563a49122824694f6a6c1355861b8e3f58dc619b149ab82d167b0f7bf51",
+      "compressedSHA256": "36d40b421ac01a4de7121e9cfefce4018a8dc6a529bee4c9e1c06e50c506901f",
+      "bytes": 86
+    }
+  ]
+}
