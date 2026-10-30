@@ -80,3 +80,8 @@ contrôle apparié `hardware-browser-attempt-1/browser-quality.json` et deux
 captures. Les [preuves compactes](experiments/solar-envelope-preload-diagnosis-local-2026-10-30/manifest.json)
 conservent les scripts et les résultats ; aucun pack, APK ou segment binaire
 n'est ajouté à Git.
+
+Suite locale : le [complément A53](SONDE_SOLAIRE_M_PREPARATION_A53_2026-10-30.md)
+reprend les quinze paires prévues et prépare le contrôle d'identité entrant en
+lecture seule. Le coordinateur de campagne complète reste à préparer ; aucun
+accord d'installation n'est déduit de ce contrôle local.

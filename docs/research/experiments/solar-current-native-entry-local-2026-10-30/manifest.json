@@ -1,0 +1,128 @@
+{
+  "kind": "current-solar-native-readonly-entry-preparation-v1",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "applicationOpened": false,
+  "APKCreated": false,
+  "productCodeChanged": false,
+  "installation": false,
+  "realUserApprovalCreated": false,
+  "writeCoordinatorPrepared": false,
+  "fullCampaignRunnerPrepared": false,
+  "nativeRunAuthorized": false,
+  "defaultMActivation": false,
+  "globalQualification": false,
+  "entryPlanSHA256": "74b17fd4f3a7bf89ca38d01aadac3f3a0c59a7121566831adae4b8e3ad438c27",
+  "readOnlyEntryPrepared": true,
+  "localTestsPassed": 14,
+  "criteriaUnchanged": true,
+  "requiredPairsPerDevice": 15,
+  "artifactBinaryOrPrivatePhoneDataArchived": false,
+  "entries": [
+    {
+      "file": "001-approval.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/approval.mjs",
+      "sourceSHA256": "3ddabaaea1f442343a87abbbc06a27b510c57c16596866e6126ddc73b580ccac",
+      "compressedSHA256": "bce0705543bdcd770b1af4887291250f949100991a31784a415ddf3b20d676ce",
+      "bytes": 614
+    },
+    {
+      "file": "002-entry.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/entry.mjs",
+      "sourceSHA256": "9c3e493af4f4e08742da049453fac741661e2ab0c7998384007de537f99f1de8",
+      "compressedSHA256": "c74edee55d434585559467bb34d59cd1ac4acb40d2366f73986e7558483d46f2",
+      "bytes": 2421
+    },
+    {
+      "file": "003-entry.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/entry.test.mjs",
+      "sourceSHA256": "81ed5911fe384c3bb01f4d10fa3260c91f72b095fbc1aa9985fd7353a7946169",
+      "compressedSHA256": "ba120641910d7d06ac52235ceff8be7edf7048fdcdfdfe69e55e489c9dfc007a",
+      "bytes": 2633
+    },
+    {
+      "file": "004-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "76b89fced83a87e3453f88b01c9ff9f6b7b8cc88d3c15556329e3080f9cd4721",
+      "compressedSHA256": "d5e27c14fdbf49e1b3ad3106fd05d74292d96fd650a720f3eae1d7c67226a6f2",
+      "bytes": 2533
+    },
+    {
+      "file": "005-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "a796c4e11d92d655d7dbe796063619815b18affbf3afbbe37d1c49e246c670eb",
+      "compressedSHA256": "370121938b3e16692be0d9e1610ff6b89ab55d9752354d7ffaee34890d79065f",
+      "bytes": 2199
+    },
+    {
+      "file": "006-repin-style.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/repin-style.mjs",
+      "sourceSHA256": "841ae8b0d67dd3c844fde4d3fba0774ba694da1f1a9e85a7588ef1fb7ca6886a",
+      "compressedSHA256": "42a9fdbb51d8373ca608b32fa12e7428d679bcfea29df0292d06b3985fa1208f",
+      "bytes": 407
+    },
+    {
+      "file": "007-repin.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/repin.mjs",
+      "sourceSHA256": "f10b2873ac56d9c2569b6a1067e22182e1cb7b9ff5224ad9cf45365a645deb9a",
+      "compressedSHA256": "6adbf9170cb5358aeba17e54261fe72f50238e0a712f996a439d7ad685bcaf2e",
+      "bytes": 751
+    },
+    {
+      "file": "008-run-entry.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/run-entry.mjs",
+      "sourceSHA256": "04b5123f17ed60c0bf2771a0f9e1e6150954b8b83af10ada7b6a85ab7baa4cb0",
+      "compressedSHA256": "a422a531cde207078bf03429c26b1b0baa5e336931e5043107a7a61b7fe176ec",
+      "bytes": 1455
+    },
+    {
+      "file": "009-entry-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/entry-plan.json",
+      "sourceSHA256": "74b17fd4f3a7bf89ca38d01aadac3f3a0c59a7121566831adae4b8e3ad438c27",
+      "compressedSHA256": "6e3acd7df4d6f900acca2151b4b111f5f5c94d48e1dea29d12ca9adbe3933157",
+      "bytes": 9036
+    },
+    {
+      "file": "010-entry-plan-draft-1.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/entry-plan-draft-1.json",
+      "sourceSHA256": "28657e0bda4ace0d0bbb12808759ca25c20d8cbd47c067be14d76b7f9f1a205d",
+      "compressedSHA256": "81e021a1b3e024bf4799f596ff045f2539e2c8f8b5ebf71ca521cb001ffd4ce3",
+      "bytes": 1485
+    },
+    {
+      "file": "011-entry-plan-draft-2.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/entry-plan-draft-2.json",
+      "sourceSHA256": "e006357553878d020d1c922a2c701ef0843e2ac1f9629da21b924b3f7fa442ef",
+      "compressedSHA256": "97979e9886304c4dd45924d3d007886292b474fb8ac28dd741f9044627470b02",
+      "bytes": 9032
+    },
+    {
+      "file": "012-qualification-contract.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/qualification-contract.json",
+      "sourceSHA256": "820714b725a4be1c3a282048c7908e713c5dace6c77f4f960b5c496abc49820c",
+      "compressedSHA256": "b994a19f36c6c58b8fa7d35e71b2b5f09017d48298ed05e1c6105862110a8453",
+      "bytes": 1431
+    },
+    {
+      "file": "013-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/review.json",
+      "sourceSHA256": "84d0ae83f233e18edb90460427452b48921ef89e04c612eaed25fa8f41650be6",
+      "compressedSHA256": "30a9de74b18a12bb94d40d06ed8171df3e5dd72319c61c01f743cb11ab9ccfd1",
+      "bytes": 456
+    },
+    {
+      "file": "014-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-current-native-entry-local-2026-10-30/tests.log",
+      "sourceSHA256": "b268f914adbcdbd258880a9b668b372fd639cd944777b238d18280043eb405eb",
+      "compressedSHA256": "92427a11d7563ada89c9fc78b748a489c0b5db30b65af33fa6b48489bce62786",
+      "bytes": 759
+    },
+    {
+      "file": "015-PROCHAIN_CONTROLE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-envelope-integration-2026-10-08/PROCHAIN_CONTROLE.md",
+      "sourceSHA256": "c74f1aad5e484473e7444c6d13b6677ab16f49e6fb373cc8159437e831a044ce",
+      "compressedSHA256": "530b7c37aaf7a2445cccae060c8c6b350531d2333deb4c2f0ae286eab44ea7c6",
+      "bytes": 2423
+    }
+  ]
+}
