@@ -1,0 +1,180 @@
+{
+  "kind": "solar-repeatability-three-separate-scene-plans-local-v1",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "nativeRunAuthorized": false,
+  "unitTestsPassed": 30,
+  "syntax": true,
+  "lint": true,
+  "realCapturedShapeReplayPassed": true,
+  "replayCreatesNoNewNativePairs": true,
+  "sourceIndependentNativePairsStillOne": true,
+  "priorNativeRestorationProofPreserved": true,
+  "priorUnitTestsStillValid": 54,
+  "scenes": [
+    "grindelwald",
+    "zurich",
+    "zermatt"
+  ],
+  "pairsPerScene": 5,
+  "passesPerScene": 10,
+  "sceneCeilingMs": 3300000,
+  "measurementBudgetMs": 2700000,
+  "cleanupReserveMs": 600000,
+  "maximumDiagnosticInstallationsPerScene": 7,
+  "scope": "Three separately authorized solar-repeatability sessions, not the complete qualification campaign",
+  "tenFreshProcessesPerSceneRequired": true,
+  "noReplacingFailedPasses": true,
+  "noAutomaticRetries": true,
+  "withinAndAcrossPairTerrainExact": true,
+  "screenshotPerPassUnique": true,
+  "partialSeriesNeverAggregatedAsFivePairs": true,
+  "allSamplesAndNegativePairsRetained": true,
+  "conditionalUSBAwakeRestorationUnchanged": true,
+  "fullCampaignPrepared": false,
+  "nativePerformanceQualified": false,
+  "defaultMActivation": false,
+  "noAPKRebuilt": true,
+  "noCountryPackDuplicated": true,
+  "existingProofsAndFiveWorkspacesPreserved": true,
+  "plans": [
+    {
+      "sceneId": "grindelwald",
+      "file": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plans/grindelwald.json",
+      "sha256": "580a46b9e9294f8daadf8bc107b00c52abb76288bdbbbf9e1f93495239551a13"
+    },
+    {
+      "sceneId": "zurich",
+      "file": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plans/zurich.json",
+      "sha256": "469e003889ed10f4d94c19aea4e06d1fe42b0a277b242d60cca1279be8e014fd"
+    },
+    {
+      "sceneId": "zermatt",
+      "file": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plans/zermatt.json",
+      "sha256": "8002cc9c4730d8571c05badb14357ed5c40938e4c3a5c8e67eed074711bf6251"
+    }
+  ],
+  "rawNativePreferencesOrConsentArchived": false,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-consent.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/consent.mjs",
+      "sourceSHA256": "27e34b31f543f0d5e3b00bfb67cb6619bebcb09ef9eaf8e523fef66dc6e3e5df",
+      "compressedSHA256": "2f16130360f970dfef89f4b2a91b22ddbe1a4b814e4293f812ee61fbc65402a9",
+      "bytes": 828
+    },
+    {
+      "file": "002-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "7a0a984c7c8f8cd593d6b7793a1a3e5a3422ae2ae50eebf4e3f0d6c0c2d4a82c",
+      "compressedSHA256": "e32dca2b3f545508bbdf1424a90f29ed27462a07a37a7bfe98b20d8d14372ba7",
+      "bytes": 3136
+    },
+    {
+      "file": "003-native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/native-port.mjs",
+      "sourceSHA256": "1e8d691359cf33d33a3336a8659c1e6ce0c4bb4b1e72558d7854f80fe37384b8",
+      "compressedSHA256": "72d3be68421f6eb5fe2d71891fde82cbd3f3d590a709c28b123a0157fc24cfe5",
+      "bytes": 636
+    },
+    {
+      "file": "004-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "919edeef07c3e4bd36bc78019d2bc2622ccb6447f722319a2c9cdbeb0591438b",
+      "compressedSHA256": "3e6897ffa697756468e1f2569600b50fb238d1f087b5e3a1e5daddd00af1a5d1",
+      "bytes": 1395
+    },
+    {
+      "file": "005-replay-local.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/replay-local.mjs",
+      "sourceSHA256": "92152649a22820ee19837dbd4afce241dda26070681db9b4a5c86738450b0366",
+      "compressedSHA256": "0eb10826110a61a7ed31596005be92d9726ceebd00849ddbf807964251b93dca",
+      "bytes": 1066
+    },
+    {
+      "file": "006-run-series.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/run-series.mjs",
+      "sourceSHA256": "3d3dd8bc595797cc367ac6b144651d3034108aeb0730a75b17f4d8138cc6ed73",
+      "compressedSHA256": "5d1b52d7079a445590142cf745355d4d5c35ef41377f691c461fe0b8bafa3b28",
+      "bytes": 1353
+    },
+    {
+      "file": "007-series.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/series.mjs",
+      "sourceSHA256": "6f52d37f6c305fbe8730afef5a269ea0149d4cfc366184cfa4f4f6731d31ebfd",
+      "compressedSHA256": "9320fd92c282ef397d6cd775a7c59f977df45382ce07443af3361758c72499a9",
+      "bytes": 1852
+    },
+    {
+      "file": "008-series.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/series.test.mjs",
+      "sourceSHA256": "56c05ea148407ccb31b8aabe0c4f2d23cf81670731618c3d12c4aba848703c58",
+      "compressedSHA256": "c9c677ca15807dc9523d3e033fd38a817ea910045a57a09b50dc211c11dc4452",
+      "bytes": 3709
+    },
+    {
+      "file": "009-source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/source-quality.json",
+      "sourceSHA256": "27bcc3d5be5350a52927e655ddf71f71f904c30b2bbd11856fc87aedea04d629",
+      "compressedSHA256": "c71be4676ab79503a21c536f59b210c1c4ffc359d6985bd0068aedab51278481",
+      "bytes": 571
+    },
+    {
+      "file": "010-unit-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/unit-tests.log",
+      "sourceSHA256": "59122d77d61e17d2a9befa14cdb55007dad1506031c1594b97696dcf89cde20a",
+      "compressedSHA256": "9ccb75a3345c45b1da2e9f517814b1b68ddd24879261d9411a06b1343aabc3b9",
+      "bytes": 1253
+    },
+    {
+      "file": "011-replay-local.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/replay-local.json",
+      "sourceSHA256": "5b9d4d5517a1ec41e4ce0d04e47be3b0f2e82de6105512919de19a8afe107069",
+      "compressedSHA256": "a67fcaa4d5402637a83c99adebae21180870f698ffbf0a0e6b75489d56ea7c01",
+      "bytes": 496
+    },
+    {
+      "file": "012-plan-index.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plan-index.json",
+      "sourceSHA256": "1983f7de8c422ce9342dc5f012cf1ed4cb590fb6bbaf6181815bb89f3aee3e57",
+      "compressedSHA256": "a94051882f5a7fa874d3ff54daeb712e47ec2a68eeef687797a36b7fdd75d581",
+      "bytes": 423
+    },
+    {
+      "file": "013-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/review.json",
+      "sourceSHA256": "71ad99f68eddd0af66cd8df79f668f9bfe085f0c73aaf35c29abb5ab06c2360d",
+      "compressedSHA256": "1c8fec66efef711c434264f660d5fc41dbf040bc246ecb1d946be94cc2da47e8",
+      "bytes": 895
+    },
+    {
+      "file": "014-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/REPRISE.md",
+      "sourceSHA256": "61fc9b081f8eddf6c3e8ce1189e830e66f28da1f98cc2ced91f6fc314f328901",
+      "compressedSHA256": "3a1d707075783362302e120d6f3d13809c491a1f21096d2859b8e33c3969f51e",
+      "bytes": 1645
+    },
+    {
+      "file": "015-grindelwald.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plans/grindelwald.json",
+      "sourceSHA256": "580a46b9e9294f8daadf8bc107b00c52abb76288bdbbbf9e1f93495239551a13",
+      "compressedSHA256": "d9d6a7a9b6dce9b3f9881b21da52153c6f5c13da4ef1abf6db5fb81705d690fc",
+      "bytes": 13877
+    },
+    {
+      "file": "016-zurich.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plans/zurich.json",
+      "sourceSHA256": "469e003889ed10f4d94c19aea4e06d1fe42b0a277b242d60cca1279be8e014fd",
+      "compressedSHA256": "f323d25fc9bef5462da5fae6de32beeed7270ce2b1cf9755bd3b493ee13a939c",
+      "bytes": 13872
+    },
+    {
+      "file": "017-zermatt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-local-2026-10-30/plans/zermatt.json",
+      "sourceSHA256": "8002cc9c4730d8571c05badb14357ed5c40938e4c3a5c8e67eed074711bf6251",
+      "compressedSHA256": "a17a769a1c9520a8f0a37063078796e05224ad100806e2f2e8b4f3fc8fbe0cea",
+      "bytes": 13873
+    }
+  ]
+}

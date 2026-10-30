@@ -70,3 +70,8 @@ cadence calibrée, mémoire attribuée et S23) restent ouverts. Cette paire
 fonctionnelle n'est pas comptée comme une répétition de performance de la campagne.
 La suite immédiate peut être préparée en local avec le coordinateur maintenant
 fonctionnel ; le périmètre natif suivant devra être concret et nouvellement autorisé.
+
+La [préparation locale des trois sessions solaires répétées](SONDE_SOLAIRE_M_SERIES_REPETEES_LOCAL_2026-10-30.md)
+est désormais disponible : cinq paires alternées par scène, dix processus neufs,
+accord distinct et restauration par session. Elle ne clôt pas les autres critères
+de qualification et ne crée aucune nouvelle observation native.
