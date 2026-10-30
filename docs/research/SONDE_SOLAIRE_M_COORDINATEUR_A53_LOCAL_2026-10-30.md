@@ -101,3 +101,26 @@ Plan `pair-plan.json`, contrôleur `run-pair.mjs`, acteurs et tests.
 Les [preuves compactes](experiments/solar-pair-coordinator-local-2026-10-30/manifest.json)
 excluent tout APK, pack, préférence utilisateur réelle et accord natif privé.
 Les sources produit, artefacts vérifiés et cinq espaces Git restent préservés.
+
+## Revue finale : chemin d'installation Android
+
+La revue locale suivante relève qu'une mise à jour Android peut déplacer le
+fichier APK dans un nouveau dossier `/data/app/`, même avec restauration exacte
+du même APK signé et conservation de l'identité applicative. La comparaison
+brute des chemins aurait donc pu produire un faux refus final.
+
+Le plan **v2**, dans
+`outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/`, remplace le
+plan local v1 avant toute autorisation ou utilisation native. Il permet uniquement
+le changement du chemin de l'APK Diagnostic ; SHA-256, UID, première installation,
+version et ensemble des APK restent exigés. Les chemins et identités des autres
+applications restent stricts. Le périmètre des mesures et de la restitution ne
+change pas. L'ancien plan et ses sources restent intacts.
+
+Six tests supplémentaires passent, dont l'appel au véritable acteur de
+restauration après deux preuves de préférences et le refus d'un UID différent.
+Les 28 tests et les deux redémarrages de bureau précédents restent valides sur
+leurs sources inchangées. Les
+[preuves du correctif](experiments/solar-pair-path-fix-local-2026-10-30/manifest.json)
+et son relais `REPRISE.md` conservent cette distinction. Aucun nouvel essai A53,
+installation ou réglage du téléphone dans cette revue locale.

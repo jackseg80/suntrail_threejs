@@ -1,0 +1,104 @@
+{
+  "kind": "current-Diagnostic-AM-install-path-fix-local-v2",
+  "date": "2026-10-30",
+  "phoneAccess": false,
+  "nativeRunAuthorized": false,
+  "nativePreferenceRestorationQualified": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "functionalPairRunnerPrepared": true,
+  "fullCampaignRunnerPrepared": false,
+  "planSHA256": "a3121699e672921b96edf674d5a1036bf20f9af56bc399cd01835d3ae878c103",
+  "supersededUnusedPlanSHA256": "70bcce883868e6f1ed96d41aaf5b162c62ed40aad96e0f28d64778ca0d1ebc6e",
+  "newTestsPassed": 6,
+  "priorTestsPassedStillValid": 28,
+  "priorDesktopRestartProofsStillValid": 2,
+  "onlyDiagnosticInstallPathMayChange": true,
+  "APKHashUIDFirstInstallAndVersionStillExact": true,
+  "otherAppsPathsStillExact": true,
+  "oldSourcesAndPlansPreserved": true,
+  "backupPrivatePinsPreserved": true,
+  "workspacesPreserved": 5,
+  "measurementScopeUnchanged": true,
+  "binaryAPKOrPackArchived": false,
+  "realPreferencesOrConsentArchived": false,
+  "entries": [
+    {
+      "file": "001-consent.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/consent.mjs",
+      "sourceSHA256": "a356ec513daece8833237e9d29c765033564b69867331370e6cc6e28c8562d72",
+      "compressedSHA256": "1a727449732023ad37d97759f001cffdc3d1c54d23b86e8a870df2ab60c2150d",
+      "bytes": 611
+    },
+    {
+      "file": "002-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/finish.mjs",
+      "sourceSHA256": "33f1383af1faf4a0b8f7b48d213a62a9c6d34fcea6566724024b9fd74d44ac34",
+      "compressedSHA256": "b288dbcf207911e3382796942cfa03a5dd24ad628b58537873bda364b9fd7dbd",
+      "bytes": 2610
+    },
+    {
+      "file": "003-identity.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/identity.test.mjs",
+      "sourceSHA256": "d1c86501d09349e86440031bc9fd0eba2d3e633baed0e32f6921558c38077419",
+      "compressedSHA256": "4dfe9c93949e235698c6696b9daaf64a126b098f9f2f0a27a32985da7908098f",
+      "bytes": 1120
+    },
+    {
+      "file": "004-native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/native-port.mjs",
+      "sourceSHA256": "bec2c15a4f1ff7ee56d73cb97d885303a1e8fbf3a8f0cb75d816789a28b4d112",
+      "compressedSHA256": "d9ae78890f2dad0ffd4ab6d004e7c195915e6914f7cedca766dada9a550160d6",
+      "bytes": 1164
+    },
+    {
+      "file": "005-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/prepare.mjs",
+      "sourceSHA256": "c27a6562bd12d9d7acd5236d04153c6afdc68eebcd5cb20219c278c68b4e977e",
+      "compressedSHA256": "d08c8e2d395e935c2fd6204e2b59d1f6e4c37fcc2bb018f6102f5855612ee23a",
+      "bytes": 764
+    },
+    {
+      "file": "006-run-pair.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/run-pair.mjs",
+      "sourceSHA256": "d90d7a7311b59bfc13994507b3ef861909f60440ccd3ee43cd4995035d159316",
+      "compressedSHA256": "fe2bdc9bb257df8f7dfea14f39db2e728f68be5f07368b4fbc512f52709dfda7",
+      "bytes": 1250
+    },
+    {
+      "file": "007-source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/source-quality.json",
+      "sourceSHA256": "05b2ab2803cc17819221b9717d5a227e15da51fcda4b4fa99bb9135c9ff9cb8e",
+      "compressedSHA256": "3630822ec3558d91607c088be6b2b8b074f46c5b79f2b911fcfff7d2301b9469",
+      "bytes": 486
+    },
+    {
+      "file": "008-unit-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/unit-tests.log",
+      "sourceSHA256": "63dd938a205bc0bc15eb4e3d0bd11e9758eba597519a6743e9df9620b6290e74",
+      "compressedSHA256": "e0ec81fead4c79ff34f3f055055ac0f1cc72a39b60a309020c1b22846fbcb000",
+      "bytes": 476
+    },
+    {
+      "file": "009-pair-plan.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/pair-plan.json",
+      "sourceSHA256": "a3121699e672921b96edf674d5a1036bf20f9af56bc399cd01835d3ae878c103",
+      "compressedSHA256": "72b2f448b924575e13c5746764ca7d19fc051ca496d2f675b8bff7d297f5cebb",
+      "bytes": 12276
+    },
+    {
+      "file": "010-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/review.json",
+      "sourceSHA256": "40049a8182ea50643d8ab1e85039ec9892279f3438f881b7122feb9e9839690b",
+      "compressedSHA256": "1e3432ba366ca98c587d52a2a9af135e92c0aa920f37f77a43794376aa1c6406",
+      "bytes": 468
+    },
+    {
+      "file": "011-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-pair-path-fix-local-2026-10-30/REPRISE.md",
+      "sourceSHA256": "312b47a27c9dc178dd24c8e90f32ee951c89354d47e81ff77e41336b4dfb6061",
+      "compressedSHA256": "762445c937bb39091550c2f076185aaf5c75aa7eb997fa922ead44c7d3e04ffb",
+      "bytes": 1072
+    }
+  ]
+}
