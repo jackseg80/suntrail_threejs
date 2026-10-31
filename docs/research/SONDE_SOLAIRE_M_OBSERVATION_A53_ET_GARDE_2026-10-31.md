@@ -1,5 +1,11 @@
 # Sonde solaire M — observations A53 et garde de validité du scénario
 
+Mise à jour après la série gardée : quatre paires acceptées, arrêt thermique
+sur la cinquième, restitution des préférences encore non vérifiée. Voir le
+[rapport de cette tentative](SONDE_SOLAIRE_M_GRINDELWALD_GARDE_A53_2026-10-31.md).
+La restauration complète décrite ci-dessous concerne le diagnostic A/A
+antérieur, pas cette nouvelle série.
+
 Le 31 octobre 2026, **les deux passages de référence A autorisés réussissent et
 la restauration est complète**. Ils ne reproduisent pas le retrait des 15 tuiles.
 Une expérience contrôlée sur le bureau reproduit ensuite ce retrait et révèle
