@@ -88,3 +88,9 @@ doit conserver les chargements normaux et l'appariement strict. Allonger le
 délai, ignorer la bordure manquante ou remplacer la paire exclue ne résout pas
 la différence constatée. Une nouvelle session longue attendra une méthode
 concrète vérifiée ; l'accord de cette tentative est consommé.
+
+La [reproduction locale et la préparation d'observation ciblée](SONDE_SOLAIRE_M_CHARGEUR_REPRO_LOCAL_2026-10-31.md)
+reproduisent le mécanisme de retrait des 15 clés avec un angle interne périmé,
+sans démontrer la cause native. Le refus de cette série reste inchangé. Un
+diagnostic séparé de deux passages A est préparé, sans nouvelle autorisation
+téléphone ni qualification de gain.
