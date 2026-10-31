@@ -1,5 +1,9 @@
 # Restitution des préférences A53 — vérification seule préparée
 
+Tentative native ultérieure close avant tout accès au téléphone : A53 introuvable
+dès la première commande. Voir le [bilan](VERIFICATION_RESTITUTION_PREFERENCES_A53_2026-10-31.md).
+La validation locale ci-dessous reste distincte ; la restitution native reste en attente.
+
 La [série Grindelwald gardée](SONDE_SOLAIRE_M_GRINDELWALD_GARDE_A53_2026-10-31.md)
 est close après quatre paires acceptées et un refus thermique. L'APK entrant
 est réinstallé et sa première écriture des quinze préférences est attestée,
