@@ -43,3 +43,26 @@ Preuves brutes privées :
 Rapport et archive compacte :
 `docs/research/experiments/solar-preferences-verification-a53-2026-10-31`.
 Aucune valeur personnelle ni consentement réel n'est versionné. Aucune publication.
+
+## Deuxième tentative après reconnexion annoncée
+
+Un nouvel accord explicite autorise `prefs-a53-20261031-two`. Même refus dès
+la première lecture de l'identifiant de démarrage : périphérique introuvable,
+aucune réponse du téléphone, aucun démarrage de Diagnostic ni lecture de
+préférence. Tentative close immédiatement ; son refus est conservé séparément.
+
+Une lecture distincte et unique de l'inventaire **local du PC** (`adb devices -l`)
+donne ensuite une liste vide en 45 ms. Aucun appareil Android n'est vu par ADB,
+ce n'est donc pas seulement un autre identifiant dans cette liste. Ce relevé
+n'envoie aucune nouvelle commande au shell du téléphone, ne redémarre pas le
+serveur ADB et ne relance pas le contrôle. La cause USB exacte reste inconnue.
+
+La prochaine étape consiste à rétablir la connexion de débogage USB (câble de
+données, port USB, téléphone éveillé/déverrouillé et acceptation de la demande
+USB si elle apparaît), puis confirmer une nouvelle tentative distincte. Le
+code, les seuils et les résultats solaires ne changent pas. Aucune troisième
+tentative automatique. La restitution reste non vérifiée.
+
+Preuves brutes de la seconde tentative : dossier frère
+`runs/prefs-a53-20261031-two`. Archive :
+`docs/research/experiments/solar-preferences-verification-a53-2026-10-31-second`.
