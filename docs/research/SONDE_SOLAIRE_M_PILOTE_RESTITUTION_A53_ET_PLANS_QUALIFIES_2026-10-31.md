@@ -1,5 +1,10 @@
 # A53 — nouvelle restitution réussie, plans solaires liés à sa preuve
 
+**Exécution ultérieure de Grindelwald réussie :** cinq paires solaires exactes,
+gain favorable à M dans chaque paire, restitution complète et connexions fermées.
+Voir le [bilan de la série refroidie](SONDE_SOLAIRE_M_GRINDELWALD_REFROIDI_A53_2026-10-31.md).
+Zurich et Zermatt ne sont pas exécutés avec cet accord ; les plans restent séparés.
+
 Le 31 octobre 2026, l'unique pilote autorisé réussit en environ **76 secondes**,
 sous le plafond de cinq minutes. Les quinze réglages actuels sont lus deux fois,
 sauvegardés durablement sur PC, puis ces mêmes valeurs sont réécrites une fois
