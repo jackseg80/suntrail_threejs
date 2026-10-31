@@ -87,3 +87,12 @@ Capsules locales :
 [Sources, contrôles et plan compactés](experiments/solar-loader-repro-local-2026-10-31/manifest.json).
 Sources produit, binaires, packs, preuves et cinq espaces Git préservés ; aucun
 APK construit ou téléphone utilisé pendant cette préparation.
+
+## Suite vérifiée
+
+Le [diagnostic A53 suivant et l'expérience locale de fin de geste](SONDE_SOLAIRE_M_OBSERVATION_A53_ET_GARDE_2026-10-31.md)
+réussissent avec restauration native complète. Les deux passages A n'ont pas
+reproduit la perte de terrain. Une intervention locale contrôlée la reproduit
+et montre une garde manquante de l'état prescrit ; la garde ajoutée refuse cette
+condition. La cause exacte de l'ancien cas natif demeure non démontrée et son
+exclusion n'est pas levée.

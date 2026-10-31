@@ -1,0 +1,200 @@
+{
+  "kind": "A53-reference-observation-and-local-active-demand-validity-guard",
+  "date": "2026-10-31",
+  "nativeObservationCompleted": true,
+  "restorationPassed": true,
+  "localSyntheticEndReproduction": true,
+  "expectedGuardRefusalValidated": true,
+  "nativeCauseOfOldExcludedPairUnproven": true,
+  "newUnitTestsPassed": 9,
+  "rawPhoneBrowserPreferencesAndConsentExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "defaultMActivation": false,
+  "plans": [
+    {
+      "sceneId": "grindelwald",
+      "file": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plans/grindelwald.json",
+      "sha256": "e4bdff1cb62a50ace74f24e58c1e54877135e94b7ee472cbb36028bed6845ea7"
+    },
+    {
+      "sceneId": "zurich",
+      "file": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plans/zurich.json",
+      "sha256": "108f07473aa8a3dae56ed6af6a4a236ac86f6358cdb3b705bcb643826c73a53c"
+    },
+    {
+      "sceneId": "zermatt",
+      "file": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plans/zermatt.json",
+      "sha256": "b871a19106e3e5db1b7ed01faf4531b9dbe3ddebed807fc07aa26b6004ddacd9"
+    }
+  ],
+  "entries": [
+    {
+      "file": "001-browser-controlled-end.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/browser-controlled-end.mjs",
+      "sourceSHA256": "f0cd9eb24dc37d36d4dabc3809718acf644162dfead452930983fa1d0a58bd85",
+      "compressedSHA256": "e99b095b34b8eeca250dbd963406c91f9397ab1ed24c0a622c1ca5d7e52c47e8",
+      "bytes": 3479
+    },
+    {
+      "file": "002-consent.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/consent.mjs",
+      "sourceSHA256": "6a307c0399d5c2a0b9b7fc5a172b3a8bd7c61ef3a4473398f4c0b4c7d97526e3",
+      "compressedSHA256": "3dc2bb58c856cd71724c5803468ac2b4bf0cc75b7db6b5e374518bef6033254e",
+      "bytes": 854
+    },
+    {
+      "file": "003-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/finish.mjs",
+      "sourceSHA256": "c9ce6ca843661dc4fba5f30fd2968a3dc0bd8371f5fa8265307d53b643a48493",
+      "compressedSHA256": "8a1330809f100cfb5eaa96eb9bd30c9da3a04e21528d73751f33b1c194b3a713",
+      "bytes": 3436
+    },
+    {
+      "file": "004-guard.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/guard.test.mjs",
+      "sourceSHA256": "537c29f9eb499436d90de578d69d35819ad7f9d2472ed825011806c31616fea4",
+      "compressedSHA256": "a4b8135d79867b028a6cef70a46051e855d31c1a6f5b43306dcc97f0270d4595",
+      "bytes": 2411
+    },
+    {
+      "file": "005-guarded-camera.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/guarded-camera.mjs",
+      "sourceSHA256": "6f8fba71d89a9fb522e1b9ea065ed98a31b6e368f7cf6d532e1bbb4bd90a1434",
+      "compressedSHA256": "b83aa0df6ff00f151d7ffb658ab13b363c1b1085604a661388d76f8cb5d98489",
+      "bytes": 2684
+    },
+    {
+      "file": "006-native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/native-port.mjs",
+      "sourceSHA256": "ba18a4153368a42c09ec1f75d3ecf9d59f88879dbc50a75b7e23dc57bfe5149c",
+      "compressedSHA256": "d6efdf50668a035fc6f9ffe2e895a2dab0e7e65a33eb3b745818a09683dcc558",
+      "bytes": 1177
+    },
+    {
+      "file": "007-page-pilot-end.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/page-pilot-end.mjs",
+      "sourceSHA256": "4483f37d400e7c3810c7e68455671121afbde09c3b6c45d995ef16bd7c452b06",
+      "compressedSHA256": "9545b56bcb136dc644b88b9986eb41582966de253c27813a52bcad66af43fadd",
+      "bytes": 1552
+    },
+    {
+      "file": "008-page-pilot.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/page-pilot.mjs",
+      "sourceSHA256": "ca8650aae479f2439215775824a246d679781e8b50d9cf3b616a4d3abff6f033",
+      "compressedSHA256": "d0b50b03127a869f2a3e9195d0830dff4fbb7bd967e8bec7d6ea9332ce9b1740",
+      "bytes": 1330
+    },
+    {
+      "file": "009-prepare-series.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/prepare-series.mjs",
+      "sourceSHA256": "5e80d567de84ea97e1228d070e0c070c221d74a20341c693ac0c68de2bf00d98",
+      "compressedSHA256": "7ebc15f1360535d79402fce638f0ad4d3856d68f74c956c5e04858666dafc886",
+      "bytes": 1610
+    },
+    {
+      "file": "010-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/prepare.mjs",
+      "sourceSHA256": "20da0dd065de0b8ac49c463b644f4c69537519315580087402309cb79c99eea3",
+      "compressedSHA256": "93c4182feb9eaac5fba8919c8ed1aab96ce23ac26f8311aca3caf5dfafbe3de0",
+      "bytes": 1096
+    },
+    {
+      "file": "011-run-series.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/run-series.mjs",
+      "sourceSHA256": "65f4adb97846227908be243e5576e4eb7a3f613016866d879b68d7726662efe3",
+      "compressedSHA256": "fc45e9427633eedf9fe591e2da1e9533a8803fdeb5dfaf498c36c675c498070d",
+      "bytes": 1365
+    },
+    {
+      "file": "012-browser-controlled-end.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-input-end-repro-local-2026-10-31/browser-controlled-end.mjs",
+      "sourceSHA256": "bd32e0d46f869d1ecb9e65bea1ef2293db2ca070a02c4dfa3300e3fca46fce1a",
+      "compressedSHA256": "41db4e6e13993bce97c54b368caf5745fede755555d2c69ce74970f0c6c9328a",
+      "bytes": 3440
+    },
+    {
+      "file": "013-page-pilot-end.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-input-end-repro-local-2026-10-31/page-pilot-end.mjs",
+      "sourceSHA256": "bc8c7008c942d421dcdb2cdec9838d06fec489725231c8f78da610aaba2f19df",
+      "compressedSHA256": "b3c655cfac7db59717aa4f4e56543be3cf5008283e3c5ed8b37de03307ad2edb",
+      "bytes": 1544
+    },
+    {
+      "file": "014-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-input-end-repro-local-2026-10-31/prepare.mjs",
+      "sourceSHA256": "b48e2f7c5d9e5666be8966dd0ef50345cc4c0b389b48a7ba706837fad44c194e",
+      "compressedSHA256": "d1454752686b99bb461843af978806038396afe181a4c120748da4083c554242",
+      "bytes": 1115
+    },
+    {
+      "file": "015-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-loader-observation-a53-2026-10-31/audit.mjs",
+      "sourceSHA256": "e52bed20d5926f248ca374f2e6dc58e8a8acd5211285b1b9b218c8ea5ac8cca0",
+      "compressedSHA256": "a4e1f5a6399cc6b613b8074185d3061c82ff401fd9857f95513a45c68772f3e8",
+      "bytes": 2593
+    },
+    {
+      "file": "016-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-loader-observation-a53-2026-10-31/report.json",
+      "sourceSHA256": "4feff5135714c41eac2bde3b31d7a520df98717a7b7dcf36129f7a12811cfbfc",
+      "compressedSHA256": "4f9d6b11975fd8622a9f0d22f56e5681709e73c0e1258278e73245bb48fb144e",
+      "bytes": 2078
+    },
+    {
+      "file": "017-review.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/review.json",
+      "sourceSHA256": "922893d1fc615af9564bd29fb8c5910c3df8c3722c0f5486c1fb0c616c1a7c8c",
+      "compressedSHA256": "97e0be86a7989fa60db63049f5345988fc5bcb29edf4eb113ebe9b88078a00c3",
+      "bytes": 452
+    },
+    {
+      "file": "018-source-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/source-quality.json",
+      "sourceSHA256": "009ef1b8ed69a3ea78854a8a41f4437a0862bcd11c17fdbfc326137e97c4cba3",
+      "compressedSHA256": "97f831ddf886e1339bf9cf92ef6e5e2e249880a4a24715bb9071ae78a3f8ab56",
+      "bytes": 1064
+    },
+    {
+      "file": "019-unit-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/unit-tests.log",
+      "sourceSHA256": "f2697c118f5227cf1d26ac1ac9c09e52c8e8f204a5916d01daeaeadb86c330e2",
+      "compressedSHA256": "81cf04dca9fa4c205af1a52ea9999d1cd522d0e8bdb33b4a78365da45ba29d12",
+      "bytes": 614
+    },
+    {
+      "file": "020-plan-index.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plan-index.json",
+      "sourceSHA256": "d0237af9209c2e7feae5f6f906d7722d9c71a78a7d23b585be6e341790c785c6",
+      "compressedSHA256": "1785411048b46f1309accb1d598100884cb124f9acd0fb7d26e567b2b582baf8",
+      "bytes": 398
+    },
+    {
+      "file": "021-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/REPRISE.md",
+      "sourceSHA256": "5bbaa2aaac885f9dbac59e9f12656e8454d3b3dbbde628b421f538cafa9e179b",
+      "compressedSHA256": "528f9355587f447aacd17e3506f100fbcd9b8b051bd7f20cb4a739f886f20c56",
+      "bytes": 2420
+    },
+    {
+      "file": "022-grindelwald.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plans/grindelwald.json",
+      "sourceSHA256": "e4bdff1cb62a50ace74f24e58c1e54877135e94b7ee472cbb36028bed6845ea7",
+      "compressedSHA256": "3df48c41e0554ae60660e420c2434f9200042b8e52065fb1cef850bb9e24c2c5",
+      "bytes": 14725
+    },
+    {
+      "file": "023-zurich.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plans/zurich.json",
+      "sourceSHA256": "108f07473aa8a3dae56ed6af6a4a236ac86f6358cdb3b705bcb643826c73a53c",
+      "compressedSHA256": "b46d200a12a0c555312e2772582e6d68b760742f5c70b185a3ef36d1a5e8cb96",
+      "bytes": 14720
+    },
+    {
+      "file": "024-zermatt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-active-demand-guard-local-2026-10-31/plans/zermatt.json",
+      "sourceSHA256": "b871a19106e3e5db1b7ed01faf4531b9dbe3ddebed807fc07aa26b6004ddacd9",
+      "compressedSHA256": "d4316a29364ebe3e9ebf404354ee49dd22ca906197b8f825610f28abec2ecf0b",
+      "bytes": 14721
+    }
+  ]
+}
