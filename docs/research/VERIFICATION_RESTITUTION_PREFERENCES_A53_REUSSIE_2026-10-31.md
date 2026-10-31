@@ -1,5 +1,9 @@
 # A53 — restitution des quinze préférences vérifiée
 
+Suite locale préparée : [pauses et nouvelle procédure de restitution](SONDE_SOLAIRE_M_REFROIDISSEMENT_ET_RESTITUTION_PREPARES_2026-10-31.md).
+Ce nouveau lot ne modifie pas la réussite native décrite ici ; son nouveau
+mécanisme d'écriture doit encore être qualifié séparément sur le téléphone.
+
 Le 31 octobre 2026, après changement de port USB, la tentative unique
 `prefs-a53-20261031-three` **réussit**. Les quinze préférences correspondent
 exactement au snapshot d'origine sur deux processus neufs de SunTrail Diagnostic,
