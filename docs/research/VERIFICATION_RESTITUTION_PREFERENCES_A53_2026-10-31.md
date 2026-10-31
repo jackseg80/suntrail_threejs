@@ -1,5 +1,10 @@
 # Restitution A53 — vérification arrêtée avant accès au téléphone
 
+**Clôture ultérieure du point de restitution :** la troisième tentative, avec
+accord distinct après rétablissement de l'USB, réussit sur deux processus neufs.
+Voir le [bilan de réussite](VERIFICATION_RESTITUTION_PREFERENCES_A53_REUSSIE_2026-10-31.md).
+Les refus historiques décrits ci-dessous restent inchangés.
+
 Le 31 octobre 2026, l'unique vérification autorisée est close sur le premier
 refus : ADB indique que l'A53 attendu est introuvable. La première commande
 visait seulement la lecture de l'identifiant de démarrage Android ; aucune

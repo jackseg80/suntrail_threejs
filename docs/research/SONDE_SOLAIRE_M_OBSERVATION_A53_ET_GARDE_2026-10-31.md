@@ -1,5 +1,10 @@
 # Sonde solaire M — observations A53 et garde de validité du scénario
 
+Actualisation de la restitution de la série gardée : les quinze préférences
+sont maintenant vérifiées sur deux processus neufs lors d'un contrôle distinct.
+Voir le [bilan](VERIFICATION_RESTITUTION_PREFERENCES_A53_REUSSIE_2026-10-31.md).
+La série solaire reste limitée à quatre paires acceptées sur cinq.
+
 Mise à jour après la série gardée : quatre paires acceptées, arrêt thermique
 sur la cinquième, restitution des préférences encore non vérifiée. Voir le
 [rapport de cette tentative](SONDE_SOLAIRE_M_GRINDELWALD_GARDE_A53_2026-10-31.md).

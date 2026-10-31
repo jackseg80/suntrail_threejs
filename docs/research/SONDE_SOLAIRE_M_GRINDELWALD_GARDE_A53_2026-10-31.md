@@ -1,5 +1,11 @@
 # Grindelwald A53 — série avec garde de navigation, arrêt thermique
 
+**Mise à jour distincte :** la restitution des quinze préférences est désormais
+vérifiée sur deux processus neufs de l'APK entrant, après rétablissement de la
+connexion USB. Voir le [bilan](VERIFICATION_RESTITUTION_PREFERENCES_A53_REUSSIE_2026-10-31.md).
+La série historique reste incomplète et son échec de restitution initial reste
+conservé ; les mentions d'attente ci-dessous décrivent son état à la clôture.
+
 Le 31 octobre 2026, la tentative autorisée est close : **quatre paires sur cinq
 sont acceptées**, puis le passage A de la cinquième paire est refusé pour état
 thermique 1, au lieu de l'état normal 0 exigé. Aucun remplacement ni réessai.

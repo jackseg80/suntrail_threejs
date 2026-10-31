@@ -1,5 +1,10 @@
 # Restitution des préférences A53 — vérification seule préparée
 
+**Exécution native réussie ultérieurement :** après changement de port USB,
+les quinze valeurs sont exactes sur deux processus neufs, ressources fermées.
+Voir le [bilan de réussite](VERIFICATION_RESTITUTION_PREFERENCES_A53_REUSSIE_2026-10-31.md).
+Les mentions d'attente ci-dessous décrivent l'état de préparation antérieur.
+
 Tentative native ultérieure close avant tout accès au téléphone : A53 introuvable
 dès la première commande. Voir le [bilan](VERIFICATION_RESTITUTION_PREFERENCES_A53_2026-10-31.md).
 La validation locale ci-dessous reste distincte ; la restitution native reste en attente.
