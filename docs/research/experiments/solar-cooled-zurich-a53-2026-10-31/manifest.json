@@ -1,0 +1,58 @@
+{
+  "kind": "A53-Zurich-cooled-solar-series",
+  "date": "2026-10-31",
+  "phoneAccess": true,
+  "nativeAttemptClosed": true,
+  "completeSolarSeries": true,
+  "matchedPairs": 5,
+  "restorationPassed": true,
+  "restorationPending": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "rawPreferencesConsentAndPhoneDataExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-status.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-zurich-a53-2026-10-31/status.mjs",
+      "sourceSHA256": "960015382ebb7c4878d617796d356fa687e887b4f13f4fa1d9ad174861718b4e",
+      "compressedSHA256": "f26dea8abe10d505a40e9b3218ec4d9f79a20963149c68372dae67de504a6cb8",
+      "bytes": 670
+    },
+    {
+      "file": "002-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-zurich-a53-2026-10-31/audit.mjs",
+      "sourceSHA256": "f2d14bd9805ab8d431d7fbe97693975863c373b91ec3e33a8152f1495d5cc1c8",
+      "compressedSHA256": "b6dcd0a9b8f1cf9b4da88dbe96696404e560f0d7b09de6985140ac6a850b41d9",
+      "bytes": 2796
+    },
+    {
+      "file": "003-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-zurich-a53-2026-10-31/finish.mjs",
+      "sourceSHA256": "5ef2ed94a3376f3512fe0019f8fb6bb0d9c7ec79bda650f9a4a09cb3a88da2b2",
+      "compressedSHA256": "6cac7aa1b409769ef1cc63f4e2e1beef9cca26fb825afeb39c6b96f45f5132dd",
+      "bytes": 2279
+    },
+    {
+      "file": "004-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-zurich-a53-2026-10-31/report.json",
+      "sourceSHA256": "5d3cb2b0bc2d195b6609d7bd844d0189ff957eb95ebaa28e6cb6c14dc4e522d2",
+      "compressedSHA256": "f881249d32d1df82c4e8a96304e5d64961bd1191c3fd7092ce69bf4b2da17d2d",
+      "bytes": 3202
+    },
+    {
+      "file": "005-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-zurich-a53-2026-10-31/quality.json",
+      "sourceSHA256": "8cf5df6fb8ae8b78af468162d9f47a5bac1dc2f982882b6949f27d812705b706",
+      "compressedSHA256": "6ea5c6a9b25bbcdd05fba4301dccb20da9e6a3f9d296db159e85228a0ffbb5e9",
+      "bytes": 250
+    },
+    {
+      "file": "006-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-zurich-a53-2026-10-31/REPRISE.md",
+      "sourceSHA256": "c05bcdf111a24ec6b234d8e6785315609a35bf7e75014d5fef9c64a87f3d40b6",
+      "compressedSHA256": "365f3406647ac8b9ae70ab38fa4aab5592dbe6b8eedb8b3f68b596500af1f861",
+      "bytes": 1552
+    }
+  ]
+}
