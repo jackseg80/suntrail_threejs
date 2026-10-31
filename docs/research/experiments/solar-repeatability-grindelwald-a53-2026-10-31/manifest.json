@@ -1,0 +1,65 @@
+{
+  "kind": "Grindelwald-warm-solar-repeatability-bounded-attempt-A53-v1",
+  "date": "2026-10-31",
+  "phoneAccess": true,
+  "nativeAttemptClosed": true,
+  "completeSolarSeries": false,
+  "matchedPairs": 1,
+  "restorationPassed": true,
+  "restorationPending": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "privatePreferencesRawPhoneEvidenceAndConsentExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/audit.mjs",
+      "sourceSHA256": "b4947a07c8c3f4bd1e527f4835e9b7a3d92e4b6d4979b27551e04aa2ce3425d6",
+      "compressedSHA256": "42cbfbc78287d987853ced637c35618eae78d88dc551883f1af1e1cf3f548a52",
+      "bytes": 2376
+    },
+    {
+      "file": "002-diagnose.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/diagnose.mjs",
+      "sourceSHA256": "343e111c5a7dd207006bdab0d80cd04c0a2f84c44cf619690092e19edbfea882",
+      "compressedSHA256": "c4b25d834986a920f3f01926f2b6632a2edc920afe89cec3eeb1b773a70dfc18",
+      "bytes": 2110
+    },
+    {
+      "file": "003-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/finish.mjs",
+      "sourceSHA256": "b87f32b1e0fce935e9093f842336e1968160c0850208266bbc54cd8733a81620",
+      "compressedSHA256": "d296619cf614d7ec0a3a11370515572a0ff9fe792e857c7a78a076615cdd908d",
+      "bytes": 2245
+    },
+    {
+      "file": "004-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/report.json",
+      "sourceSHA256": "77e1f720cc5d9e8d9ee16a780cb6697afd9f0ddc962affac96ce70624e321163",
+      "compressedSHA256": "f96f817e6979e932a27b0541789e6c94ec8c817391cb135e23961305abcb0000",
+      "bytes": 3218
+    },
+    {
+      "file": "005-diagnosis.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/diagnosis.json",
+      "sourceSHA256": "e839ef22b5129e1d67f3fe83c2538e37eb88daf8cbbfa8d8285559e8fb88ab78",
+      "compressedSHA256": "cc59184357c34574aabc7417d92907bec54a2d7ca683b9621bb13bb2439c3e7d",
+      "bytes": 1924
+    },
+    {
+      "file": "006-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/quality.json",
+      "sourceSHA256": "90b72d09d397d591aecf465a9fde5f7f17541262bda2b38b1e36bc1c167d62f9",
+      "compressedSHA256": "67d3f46f9c50f35d9ae63127815c34520c118bf8720b947d6279b7bc868c0c82",
+      "bytes": 444
+    },
+    {
+      "file": "007-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-repeatability-grindelwald-a53-2026-10-31/REPRISE.md",
+      "sourceSHA256": "450c9e1f320ee9461b4ba4eb119bf8e9159bdbf971d64afb206edaccccf72167",
+      "compressedSHA256": "6b92b4d266d019762a66414ee9673e876476d4007e5a09c64a1b1e34dc239c13",
+      "bytes": 2077
+    }
+  ]
+}

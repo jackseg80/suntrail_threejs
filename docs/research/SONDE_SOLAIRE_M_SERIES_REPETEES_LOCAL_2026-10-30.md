@@ -86,3 +86,12 @@ Capsule `outputs/progressive-terrain/solar-repeatability-local-2026-10-30/` :
 `run-series.mjs`, trois plans dans `plans/`, hashes dans `plan-index.json`, relais
 `REPRISE.md`. Les [sources et contrôles compactés](experiments/solar-repeatability-local-2026-10-30/manifest.json)
 excluent les préférences, consentements réels et preuves natives brutes.
+
+## Première exécution native, 31 octobre
+
+La [session Grindelwald autorisée](SONDE_SOLAIRE_M_GRINDELWALD_REPETABILITE_A53_2026-10-31.md)
+s'arrête au contrôle d'appariement de la deuxième paire : une paire acceptée,
+quatre passages conservés, population finale A 71/M 86. Les valeurs solaires
+restent exactes, les compteurs et populations diffèrent. Restauration complète,
+aucune relance ou autre scène. Les cinq paires ne sont pas qualifiées ; la suite
+utile est une analyse locale de la décision de chargement avant un nouvel essai long.
