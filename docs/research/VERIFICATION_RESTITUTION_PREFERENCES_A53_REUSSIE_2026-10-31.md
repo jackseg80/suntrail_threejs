@@ -1,5 +1,10 @@
 # A53 — restitution des quinze préférences vérifiée
 
+Le [nouveau pilote d'écriture](SONDE_SOLAIRE_M_PILOTE_RESTITUTION_A53_ET_PLANS_QUALIFIES_2026-10-31.md)
+réussit ensuite séparément : quinze valeurs actuelles sauvegardées/réécrites,
+puis deux démarrages exacts. Les preuves de cette vérification initiale restent
+conservées sans modification.
+
 Suite locale préparée : [pauses et nouvelle procédure de restitution](SONDE_SOLAIRE_M_REFROIDISSEMENT_ET_RESTITUTION_PREPARES_2026-10-31.md).
 Ce nouveau lot ne modifie pas la réussite native décrite ici ; son nouveau
 mécanisme d'écriture doit encore être qualifié séparément sur le téléphone.

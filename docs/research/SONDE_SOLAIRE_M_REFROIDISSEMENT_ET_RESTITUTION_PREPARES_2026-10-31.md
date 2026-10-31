@@ -1,5 +1,11 @@
 # Sonde solaire M — pauses et restitution préparées en local
 
+**Mise à jour native distincte :** le pilote de la nouvelle écriture réussit
+sur l'A53, avec deux démarrages exacts et ressources fermées. De nouveaux plans
+sont liés à cette preuve, sans modifier les plans préparatoires historiques.
+Voir le [bilan du pilote et les plans qualifiés](SONDE_SOLAIRE_M_PILOTE_RESTITUTION_A53_ET_PLANS_QUALIFIES_2026-10-31.md).
+Les mentions « non qualifiée » ci-dessous décrivent l'état de préparation.
+
 Le lot du 31 octobre 2026 prépare le prochain protocole sans utiliser l'A53.
 La restitution antérieure reste clôturée et les quatre paires solaires
 acceptées restent descriptives. Aucun APK, pack ou fichier produit n'est

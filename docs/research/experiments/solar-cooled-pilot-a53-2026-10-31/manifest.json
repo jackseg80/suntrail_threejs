@@ -1,0 +1,150 @@
+{
+  "kind": "A53-scheduled-restoration-pilot-success-and-qualified-cooled-plans",
+  "date": "2026-10-31",
+  "nativePilotCompleted": true,
+  "restorationPending": false,
+  "measuredSolarPasses": 0,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "privatePhoneValuesRealConsentAndRawPhoneEvidenceExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "qualification": {
+    "file": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/qualified-pilot.json",
+    "sha256": "ea264ae25bf92c3223293a18c05b4a509fb7337725aab506969bdf1184caeca4"
+  },
+  "plans": [
+    {
+      "scene": "grindelwald",
+      "file": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plans/grindelwald.json",
+      "sha256": "fc5c3e22a304597bfbe07f598550c90b25ba536487fd242b1ba8cedc8f418b90",
+      "globalMs": 3300000,
+      "pairs": 5,
+      "passes": 10,
+      "installationsMax": 7,
+      "coolingBeforeEveryPassMs": 60000,
+      "nativeApprovalRequired": true
+    },
+    {
+      "scene": "zurich",
+      "file": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plans/zurich.json",
+      "sha256": "aae1151c8efacd9418886448c2640b9131e1d0319cb9bb8e3d65b904db5c567e",
+      "globalMs": 3300000,
+      "pairs": 5,
+      "passes": 10,
+      "installationsMax": 7,
+      "coolingBeforeEveryPassMs": 60000,
+      "nativeApprovalRequired": true
+    },
+    {
+      "scene": "zermatt",
+      "file": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plans/zermatt.json",
+      "sha256": "de3a6829e4cfa29043223be8509c18fe8559a622d162d78a0932016479b6aabb",
+      "globalMs": 3300000,
+      "pairs": 5,
+      "passes": 10,
+      "installationsMax": 7,
+      "coolingBeforeEveryPassMs": 60000,
+      "nativeApprovalRequired": true
+    }
+  ],
+  "entries": [
+    {
+      "file": "001-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/audit.mjs",
+      "sourceSHA256": "d921615661d0167906d3d1035a01fdc8d490af1f4d477594819285fab7bf5e78",
+      "compressedSHA256": "44515e01cfade8d1bab7d552c9975d1e0def326254377aa995085e5caee1631e",
+      "bytes": 2377
+    },
+    {
+      "file": "002-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/finish.mjs",
+      "sourceSHA256": "e26a1fa904af2c30aed9afead2bcedfbb5b30c7bf1ea8d31f1d199181e8d0740",
+      "compressedSHA256": "0f8cc67dbcd5708741e00672049a0960a974808bce97c9aa41a3ed1b86a1236e",
+      "bytes": 2508
+    },
+    {
+      "file": "003-prepare.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/prepare.mjs",
+      "sourceSHA256": "e0ccb7ea17a0a3898f20ee9522acf9e55f4ebc021e30297286af4b90cff30b62",
+      "compressedSHA256": "410efd918e6eb615a446279d171ef9298e4bd686fde117fc97b8e97064b7ccc0",
+      "bytes": 1027
+    },
+    {
+      "file": "004-qualified.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/qualified.test.mjs",
+      "sourceSHA256": "2053dce8a0f85a4f67ef8eebb9a99c694e9fb4debb79afe25ff03f1adfe4b9fb",
+      "compressedSHA256": "cc5fcdb4cc1bfd75ef38d5ef348dabcbc08aecccd8acbfcd07323d29a7288d6f",
+      "bytes": 1592
+    },
+    {
+      "file": "005-run-series.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/run-series.mjs",
+      "sourceSHA256": "045f8b0cab61ac7ff9ce8a72e864c551cf84cce8d0ffdc1bbcb59f4f0cdd64c0",
+      "compressedSHA256": "6d699eb175b18a6aaa5f5ddbf2f01d7d7eb74c200c33a87ce6e45158e70529f3",
+      "bytes": 1550
+    },
+    {
+      "file": "006-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/report.json",
+      "sourceSHA256": "ea264ae25bf92c3223293a18c05b4a509fb7337725aab506969bdf1184caeca4",
+      "compressedSHA256": "a74b0836f0690ea21e01f29d8daf225f7af67e9cd4b2f3e4a7a461e056771373",
+      "bytes": 742
+    },
+    {
+      "file": "007-qualified-pilot.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/qualified-pilot.json",
+      "sourceSHA256": "ea264ae25bf92c3223293a18c05b4a509fb7337725aab506969bdf1184caeca4",
+      "compressedSHA256": "a74b0836f0690ea21e01f29d8daf225f7af67e9cd4b2f3e4a7a461e056771373",
+      "bytes": 742
+    },
+    {
+      "file": "008-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/quality.json",
+      "sourceSHA256": "dcbee241f1295fffbe41e4ea6e33fe5aa851dde4c28536f164c19dffa70b1c1e",
+      "compressedSHA256": "f642bcab6cdcc996ba0bb1f29b0b13b8079c01f72ca03e7c505e5532590cb88a",
+      "bytes": 238
+    },
+    {
+      "file": "009-unit-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/unit-tests.log",
+      "sourceSHA256": "5bebec1abdbdb5238a18c748ac85e30397e70c6dc6d7a5378abbd1a3b6b9dfa2",
+      "compressedSHA256": "28196a1c7622c65274e8d6d3ea970aa6863c01dda3d09d1dcb730d1d0719e940",
+      "bytes": 502
+    },
+    {
+      "file": "010-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-pilot-a53-2026-10-31/REPRISE.md",
+      "sourceSHA256": "7349f57fd73a56f6afb0d7ec66141839a43afe09cd42672fae3bbe5b7bd5bdef",
+      "compressedSHA256": "5df3065cd5e1ec2cccfe32a6a00bc9acc44a32b7288122fe76a526f9462c74cd",
+      "bytes": 1489
+    },
+    {
+      "file": "011-plan-index.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plan-index.json",
+      "sourceSHA256": "bb71592b37023099e5c6e838f8765a84d60a06e284408ac1273f93e9cf3876c3",
+      "compressedSHA256": "1663af9144e6ff8ba4aa96b7bf7233baab91f350e39d8f2093679d67cf547409",
+      "bytes": 576
+    },
+    {
+      "file": "012-grindelwald.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plans/grindelwald.json",
+      "sourceSHA256": "fc5c3e22a304597bfbe07f598550c90b25ba536487fd242b1ba8cedc8f418b90",
+      "compressedSHA256": "3958223f8f2d2d7b4039f8ebc73049d923a36f590ab905383b4f315d595724f1",
+      "bytes": 17126
+    },
+    {
+      "file": "013-zurich.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plans/zurich.json",
+      "sourceSHA256": "aae1151c8efacd9418886448c2640b9131e1d0319cb9bb8e3d65b904db5c567e",
+      "compressedSHA256": "42e515b89dd191fd0c1a435c7abcbc1f2f012a4fc1a970e88898c2dcc238ac0d",
+      "bytes": 17128
+    },
+    {
+      "file": "014-zermatt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-cooled-qualified-local-2026-10-31/plans/zermatt.json",
+      "sourceSHA256": "de3a6829e4cfa29043223be8509c18fe8559a622d162d78a0932016479b6aabb",
+      "compressedSHA256": "494cdee11bcd2da488c96319cd0ebcc73d63a98d6565c3cfdf1de75ac282963c",
+      "bytes": 17128
+    }
+  ]
+}
