@@ -2,8 +2,11 @@
 
 **Zurich réussit ensuite ses cinq paires**, avec gain favorable à M dans chaque
 paire et restitution complète. Voir le [bilan Zurich](SONDE_SOLAIRE_M_ZURICH_REFROIDI_A53_2026-10-31.md).
-Deux scènes solaires A53 sont complètes (Grindelwald et Zurich) ; Zermatt reste
-non exécuté et nécessite son propre accord. Les bilans précédents restent intacts.
+Deux scènes solaires A53 sont complètes (Grindelwald et Zurich). La tentative
+Zermatt du 1 novembre s'arrête pendant la préparation de la référence A,
+sans paire mesurée ni installation M, avec restitution complète vérifiée.
+Voir le [bilan du refus Zermatt](SONDE_SOLAIRE_M_ZERMATT_REFROIDI_A53_2026-11-01.md).
+Cet essai est clos sans réessai ; les bilans précédents restent intacts.
 
 **Exécution ultérieure de Grindelwald réussie :** cinq paires solaires exactes,
 gain favorable à M dans chaque paire, restitution complète et connexions fermées.
