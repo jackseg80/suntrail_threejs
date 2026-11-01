@@ -7,6 +7,8 @@ Zermatt du 1 novembre s'arrête pendant la préparation de la référence A,
 sans paire mesurée ni installation M, avec restitution complète vérifiée.
 Voir le [bilan du refus Zermatt](SONDE_SOLAIRE_M_ZERMATT_REFROIDI_A53_2026-11-01.md).
 Cet essai est clos sans réessai ; les bilans précédents restent intacts.
+La [capture détaillée du refus est ensuite préparée localement](SONDE_SOLAIRE_M_CAPTURE_REFUS_POPULATION_LOCAL_2026-11-01.md),
+sans nouvelle opération appareil ni changement du contrôle de stabilité.
 
 **Exécution ultérieure de Grindelwald réussie :** cinq paires solaires exactes,
 gain favorable à M dans chaque paire, restitution complète et connexions fermées.

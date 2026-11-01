@@ -1,0 +1,113 @@
+{
+  "kind": "local-population-refusal-capture-preparation",
+  "date": "2026-11-01",
+  "phoneAccess": false,
+  "nativeRunStarted": false,
+  "nativeApprovalGranted": false,
+  "nativeCaptureQualified": false,
+  "unitTests": 26,
+  "syntheticChromiumCases": 2,
+  "planSHA256": "96c8af7166ad52bb784ad90b9603f7b371e4aab9aa7b76e808fc5267e8e2f576",
+  "privatePhoneEvidenceAndRealConsentExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-browser-proof.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/browser-proof.mjs",
+      "sourceSHA256": "ec92df2c4c758e9495a7a8fcb512a9936180f76ed50cf8e11dd952340402c088",
+      "compressedSHA256": "9c04cea174d6dc7f626567f67c76d9cfef212d1e77667925516bf2121045108f",
+      "bytes": 1239
+    },
+    {
+      "file": "002-capture.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/capture.mjs",
+      "sourceSHA256": "1eb3023919c03ce80bbc9db601da0ddf6e01964ed57988e069fb68c856711253",
+      "compressedSHA256": "c4b4cdb10a12163e677de9a1164dc60bd6f07c0905c8fb9a48d10d2bb9f73df7",
+      "bytes": 2071
+    },
+    {
+      "file": "003-capture.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/capture.test.mjs",
+      "sourceSHA256": "15eef439f0bd0d795b47f1b38d7379611cf3ba407339ca120922fd106fc06345",
+      "compressedSHA256": "eafe78b38a08591835a8c83b33c4269f6acc3d35e8e96073350970609f11b5da",
+      "bytes": 3119
+    },
+    {
+      "file": "004-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/finish.mjs",
+      "sourceSHA256": "c45a6dfe214b1dab20540a23a475bef35c428cd268046facd483eff2a0abb09c",
+      "compressedSHA256": "903036bfe20cfca398922d9a345d412a30ed53121208daf3e04ca70d0c2052f1",
+      "bytes": 2307
+    },
+    {
+      "file": "005-native-port.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/native-port.mjs",
+      "sourceSHA256": "f4d3aac9b15472db454f06b995debe74c531f8357fe70da9f4af08e63c591ee7",
+      "compressedSHA256": "a35d73f731c0f4f653ae943016854acbe12ac78468d5eef047a2aebfbf6d31da",
+      "bytes": 204
+    },
+    {
+      "file": "006-plan.test.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/plan.test.mjs",
+      "sourceSHA256": "4210584523ebb1843102df07fba264bffb06a69bac19b1029ea6c6ddccb0db8b",
+      "compressedSHA256": "f3bc4cf8d9c14e43a5bdee51895798476a49379083c7ff67231a2512acf49f12",
+      "bytes": 1610
+    },
+    {
+      "file": "007-prepare-plan.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/prepare-plan.mjs",
+      "sourceSHA256": "7fd84ff6fd0e4e2049e899d2b9e45bc44816a914f698055b3f4878c0757bb238",
+      "compressedSHA256": "b7fefbecfd7bfa5d826ccaec1f0633fa0cbe862f6724c2bb56f3b15dabbb8c5b",
+      "bytes": 1045
+    },
+    {
+      "file": "008-run-series.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/run-series.mjs",
+      "sourceSHA256": "f6d3a0f066a297d02b22d7f44c01f0a4ade2f635aa3a983d40e84fc09a63b648",
+      "compressedSHA256": "5b82f220d3e040744c1198dd77eaff77ba96a5ed45bf36bc45302abe186d793b",
+      "bytes": 1538
+    },
+    {
+      "file": "009-zermatt.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/plans/zermatt.json",
+      "sourceSHA256": "96c8af7166ad52bb784ad90b9603f7b371e4aab9aa7b76e808fc5267e8e2f576",
+      "compressedSHA256": "e6d16e741dbd4be11968404533a61eba58a0a37947c64a6da85f2b33817ac687",
+      "bytes": 17540
+    },
+    {
+      "file": "010-plan-index.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/plan-index.json",
+      "sourceSHA256": "acc980b7275c9f8f3e97d56ff00f296b49d573eadfbbb42e331e300dd6520730",
+      "compressedSHA256": "51889a25d471606cd70c4690f96d44cc31e5a2a1f35bf52d327ce4c88e449876",
+      "bytes": 309
+    },
+    {
+      "file": "011-unit-tests.log.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/unit-tests.log",
+      "sourceSHA256": "8f537280d1c17368e1c62b6b4de2b3f37103eef3c3245b57224f8018eb8bd323",
+      "compressedSHA256": "1650507d0ae20b919f4499729342b49550b7cafbb58a1054523597d3d8d40024",
+      "bytes": 1312
+    },
+    {
+      "file": "012-browser-proof.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/browser-proof.json",
+      "sourceSHA256": "7959e4b85b38c138056ce03ae7556c68936cda20cb65dae90a16e7467cf4a460",
+      "compressedSHA256": "e3ed680b0df5f107e359e1f1a1292c53eb8c2ee80fe51f3b51bb25bb8884691e",
+      "bytes": 638
+    },
+    {
+      "file": "013-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/quality.json",
+      "sourceSHA256": "866a52adef7e21ddd080adc76f003f153df55f4f8b67023905abba2a804e2415",
+      "compressedSHA256": "969afa0b778bc0bf5d68ec7604b0214c34aba98bf9efbcfc7894e956d289f771",
+      "bytes": 372
+    },
+    {
+      "file": "014-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-local-2026-11-01/REPRISE.md",
+      "sourceSHA256": "c443b7c2210a8d88b6b0726ce0beb36ad3d0456dae777dae5d486160562a2445",
+      "compressedSHA256": "8b8ea35c7c871c5f4ed1f9864b82076394d0297b06373cfdbe840d451fe78a46",
+      "bytes": 1393
+    }
+  ]
+}
