@@ -58,7 +58,17 @@ la restitution ; aucun remplacement n'est conservé dans la session.
   nouvelle capture. Les 2 033 tests produit précédents restent pertinents,
   leurs sources et dépendances n'ayant pas changé.
 
-## Plan prêt, non exécuté
+## Tentative Zermatt suivante
+
+Une unique tentative avec cette capture est ensuite autorisée, puis close après
+le refus initial et la restitution complète. Elle identifie les deux clés
+`swisstopo_8552_5831_14` et `swisstopo_8553_5831_14` au zoom 14. Les tuiles sont
+marquées chargées et ont un mesh, mais leur taille raster est absente du snapshot;
+la file globale est inactive. Les valeurs d'origine ne fournissent pas la cause
+de cette incohérence. La mesure est refusée ; M n'est pas installé. Voir le
+[rapport de cette tentative](SONDE_SOLAIRE_M_ZERMATT_CAPTURE_A53_2026-11-01.md).
+
+## Plan prêt, lors de sa préparation
 
 Capsule :
 `outputs/progressive-terrain/solar-population-capture-local-2026-11-01`.

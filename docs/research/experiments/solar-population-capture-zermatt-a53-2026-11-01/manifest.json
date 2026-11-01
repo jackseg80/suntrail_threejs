@@ -1,0 +1,65 @@
+{
+  "kind": "A53-Zermatt-cooled-solar-series",
+  "date": "2026-11-01",
+  "phoneAccess": true,
+  "nativeAttemptClosed": true,
+  "completeSolarSeries": false,
+  "matchedPairs": 0,
+  "restorationPassed": true,
+  "restorationPending": false,
+  "globalQualification": false,
+  "defaultMActivation": false,
+  "rawPreferencesConsentAndPhoneDataExcluded": true,
+  "binaryAPKOrPackArchived": false,
+  "entries": [
+    {
+      "file": "001-status.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-zermatt-a53-2026-11-01/status.mjs",
+      "sourceSHA256": "aab99e5596e4ab464def6bdd4606a55cf8d11775d8a347369340cc45aeed504b",
+      "compressedSHA256": "3eee7fda48b7a4fe2a2b61d908e7e90f4aa5dfad359777163b7d06f9188f805f",
+      "bytes": 674
+    },
+    {
+      "file": "002-audit.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-zermatt-a53-2026-11-01/audit.mjs",
+      "sourceSHA256": "9d81cc426cb3c719c67f9d0a19f871df55644e2d40b0ceed4551e0d52cecf733",
+      "compressedSHA256": "64538f5eb88dea099ed90e8d6efc87db5f2a29ec15d43bd14826653266ca6cb4",
+      "bytes": 3105
+    },
+    {
+      "file": "003-finish.mjs.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-zermatt-a53-2026-11-01/finish.mjs",
+      "sourceSHA256": "45f677dd1ff3ccb51a00115b78ccf7a3d75b339c74864d31a93554b57c5aa4be",
+      "compressedSHA256": "1639bf068e7ca362e069e82fcdeda91bd3bccc0eb40173fee92de6c7c229822b",
+      "bytes": 2372
+    },
+    {
+      "file": "004-report.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-zermatt-a53-2026-11-01/report.json",
+      "sourceSHA256": "a51f2049e59b850cb77cb8d9242844f8058ded87b8315943c73bb11ec50caf68",
+      "compressedSHA256": "be953a9ff92476bebc23a6dc19c15df53f937c470242dde0277f8fdf4abd58d7",
+      "bytes": 1585
+    },
+    {
+      "file": "005-quality.json.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-zermatt-a53-2026-11-01/quality.json",
+      "sourceSHA256": "e928e475c17af8682d4a788e6d0b2c1cc13f7c6bf073b7f958932cc996ab2806",
+      "compressedSHA256": "44d166f28050ba3fe1a262a7b32ee0e47a58d6fb7adbe67600df13e8fe745540",
+      "bytes": 263
+    },
+    {
+      "file": "006-SONDE_SOLAIRE_M_CAPTURE_REFUS_POPULATION_LOCAL_2026-11-01.md.gz",
+      "sourceFile": "docs/research/SONDE_SOLAIRE_M_CAPTURE_REFUS_POPULATION_LOCAL_2026-11-01.md",
+      "sourceSHA256": "19b201060739471d2fc2808656e3753c2eac36746d5cd2917c8b3cdc3472d76d",
+      "compressedSHA256": "7649d1c24222d25cd223ac245475b52c85021e557cc0a7d333fab288cc553911",
+      "bytes": 2676
+    },
+    {
+      "file": "007-REPRISE.md.gz",
+      "sourceFile": "outputs/progressive-terrain/solar-population-capture-zermatt-a53-2026-11-01/REPRISE.md",
+      "sourceSHA256": "c76b1f781fcf84b31987aba949782e2b2a301ef5eee600e6568c859ddc2e42c3",
+      "compressedSHA256": "5741b88772a7962e8ac87a250f44f83e6d2e28da7a2041e978e025c4292ee9c9",
+      "bytes": 1142
+    }
+  ]
+}
