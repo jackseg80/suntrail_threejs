@@ -4,18 +4,19 @@
 >
 > Point d'entrée unique pour les agents IA et les contributeurs.
 
-Les autres fichiers d'entrée (`CLAUDE.md`, `GEMINI.md`) renvoient ici. Ce document décrit l'état
-présent et les règles ; la chronologie des versions est dans [CHANGELOG.md](CHANGELOG.md).
+Les autres fichiers d'entrée (`CLAUDE.md`, `GEMINI.md`) importent ce guide. Ce document décrit
+l'état présent et les règles ; la chronologie des versions est dans [CHANGELOG.md](CHANGELOG.md).
 
 ## État vérifié au 2026-12-17
 
-- **Source** : `package.json` `5.92.2` ; Android `versionName 5.92.2`, `versionCode 920`,
-  minSdk 24, compile/target SDK 36.
-- **Release GitHub `v5.92.2`** publiée depuis `986886f1` : CI qualité (1 979 tests) et six smoke
-  Chromium verts, CI Android verte, AAB signé de 28 809 410 octets (manifeste 5.92.2/920, certificat
-  identique à 5.92.1). Aucun pack diagnostic embarqué.
-- **Play** : le propriétaire a confirmé 919 comme maximum consommé avant de préparer 5.92.2 ; l'envoi
-  de l'AAB 920 dans Play Console reste une action manuelle du propriétaire, non réalisée ici.
+- **Version source** : `package.json` `5.92.2` ; Android `versionName 5.92.2`, `versionCode 920`,
+  minSdk 24, compile/target SDK 36. La ligne d'en-tête est contrôlée par `check:docs` contre
+  `package.json` et `android/app/build.gradle`.
+- **Release et dépôt** : le tag `v5.92.2` (`986886f1`, 2026-09-30) est la dernière release publiée ;
+  `HEAD` le dépasse de commits de recherche et de preuves (sonde solaire) sans changement de
+  version. Ne pas déduire le contenu du worktree du seul tag : vérifier `git describe --tags
+  --always` et `package.json`. Preuves CI/AAB de la release : GitHub Releases et
+  [CHANGELOG.md](CHANGELOG.md) ; l'envoi Play reste une action manuelle du propriétaire, hors dépôt.
 - **Catalogue des packs** : le catalogue public (`catalog.json` sur R2) annonce la Suisse v6 (592 Mo)
   depuis le 2026-09-29 ; le fallback embarqué et la migration de cache sont alignés depuis 5.92.1.
 - **Sonde solaire M** : intégration locale du 2026-10-30 derrière `VITE_SOLAR_TERRAIN_ENVELOPE=1`
@@ -191,14 +192,45 @@ Constantes, budgets et méthode : [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
 courant et ne doivent pas être utilisés comme consigne. Un plan terminé est déplacé dans
 `docs/archives/plans/` ; `docs/plans/` ne contient que les plans en cours.
 
+## Routage par tâche
+
+| Si tu touches… | À lire avant | Contrôles spécifiques |
+| :--- | :--- | :--- |
+| texte visible, écrans, UI | [NAVIGATION_UX.md](docs/NAVIGATION_UX.md), [UI_STYLE_GUIDE.md](docs/UI_STYLE_GUIDE.md) | quatre locales + `npm run audit:i18n` |
+| carte, rendu, tuiles, cache | [PERFORMANCE.md](docs/PERFORMANCE.md), [ARCHITECTURE.md](docs/ARCHITECTURE.md) | `npm test`, budget bundle ; ne pas généraliser une mesure |
+| stockage, traces, itinéraires | [TRACK_STORAGE.md](docs/TRACK_STORAGE.md), [READINESS_OFFLINE.md](docs/READINESS_OFFLINE.md) | préserver les données existantes |
+| guidage Android, REC natif | [GUIDANCE_ANDROID.md](docs/GUIDANCE_ANDROID.md), [ANDROID_LINT.md](docs/ANDROID_LINT.md) | `npm run cap:sync`, contrôles Gradle |
+| readiness, hors ligne, corridors | [READINESS_OFFLINE.md](docs/READINESS_OFFLINE.md) | tests ciblés, lecture locale réelle |
+| monétisation, flags | [MONETIZATION.md](docs/MONETIZATION.md), `releaseFlags.ts` | distinguer flag de release et droit Pro |
+| packs, catalogue | [READINESS_OFFLINE.md](docs/READINESS_OFFLINE.md), section « Sources et packs » | `build-pack` / `validate:pack`, accord distinct pour R2 |
+| documentation | [docs/README.md](docs/README.md) | `npm run check:docs` |
+| release, publication | [RELEASE.md](docs/RELEASE.md) | protocole complet, autorisations distinctes |
+
+## Commandes utiles
+
+| Besoin | Commande |
+| :--- | :--- |
+| Vérification complète (TS, Prettier, ESLint, docs) | `npm run check` |
+| Suite unitaire complète | `npm test` |
+| Un seul fichier de test | `npx vitest run <fichier>` |
+| Build web puis budget bundle | `npm run build && npm run check:bundle` |
+| Audit i18n | `npm run audit:i18n` |
+| Sync Android et contrôle des assets | `npm run cap:sync` |
+| E2E smoke Chromium | `npm run test:e2e:smoke` |
+
+`npm run check` inclut `npm run check:docs`. Un test dépendant du timing (ex.
+`recordingService.test.ts`) peut expirer sous charge : relancer le fichier isolé avant de conclure à
+une régression. Aucune commande ci-dessus n'autorise une installation, un upload ou une publication.
+
 ## Règles de travail
 
 1. Inspecter `git status` et préserver toutes les modifications qui ne concernent pas la tâche.
 2. Ne jamais supprimer une donnée utilisateur, un cache terrain ou une session native pour
    simplifier un test sans autorisation explicite.
 3. Séparer preuve automatisée, mesure appareil, témoignage utilisateur et hypothèse.
-4. Sur Windows, écrire en UTF-8 sans BOM ; éviter les commandes PowerShell qui réencodent les
-   fichiers Android.
+4. Sur Windows, écrire en UTF-8 sans BOM et laisser les fins de ligne LF dans `src/`
+   (`.gitattributes` les impose ; Prettier échoue sur CRLF) ; éviter les commandes PowerShell qui
+   réencodent les fichiers Android.
 5. Après un changement de code : `npm run check`, `npm test`, puis les contrôles ciblés adaptés.
 6. Après un changement de texte visible : modifier les quatre locales (`src/i18n/locales/`) et
    lancer `npm run audit:i18n`.
@@ -206,6 +238,8 @@ courant et ne doivent pas être utilisés comme consigne. Un plan terminé est d
    assets. Une synchronisation ou un build n'autorise aucune installation ni publication.
 8. Toute modification documentaire suit la règle de cycle de vie de
    [docs/README.md](docs/README.md) et passe `npm run check:docs`.
+9. Ne jamais committer, afficher ni téléverser `.env`, keystores, `keystore.properties` ou secrets ;
+   ils sont ignorés par git.
 
 ## Protocole de release
 
@@ -227,3 +261,9 @@ Le détail opérationnel est dans [docs/RELEASE.md](docs/RELEASE.md). En résum�
 - lissage : moyenne mobile 5 points ;
 - épaisseur GPX : adaptation exponentielle au zoom ;
 - deep sleep : cadence très réduite après inactivité, avec réveil sur interaction ou session.
+
+## Compte rendu
+
+Terminer chaque tâche par : fichiers modifiés, commandes exécutées et leurs résultats, éléments non
+vérifiés (notamment sur appareil) et actions externes non effectuées. Ne jamais présenter une
+validation locale comme une publication.

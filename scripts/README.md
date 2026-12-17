@@ -23,7 +23,7 @@ This directory contains utility scripts for data ingestion, processing, and main
 | `audit_i18n.py` | Audits translation files (`src/i18n/locales/*.json`) for missing keys, extra keys, or encoding issues. | `python scripts/audit_i18n.py` |
 | `check-bundle-budget.mjs` | Checks the production PWA precache against the configured size budget. Run after `npm run build`. | `node scripts/check-bundle-budget.mjs` |
 | `check-capacitor-assets.mjs` | Rejects missing assets and absolute GitHub Pages URLs before Capacitor sync. | `node scripts/check-capacitor-assets.mjs` |
-| `check-docs.mjs` | Anti-rot check for the active documentation: status headers, byte budgets, relative links, reachability from `docs/README.md`, archive-link policy and evidence-file ban. Wired into `npm run check`. | `node scripts/check-docs.mjs` |
+| `check-docs.mjs` | Anti-rot check for the active documentation: status headers, byte budgets, relative links, reachability from `docs/README.md`, archive-link policy, evidence-file ban, version coherence (`AGENTS.md` vs `package.json`/Android Gradle) and `@AGENTS.md` imports. Wired into `npm run check`. | `node scripts/check-docs.mjs` |
 
 ## Environment Setup
 Most scripts require environment variables (API keys, R2 credentials). Ensure `.env` is populated before running.

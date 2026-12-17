@@ -61,8 +61,10 @@ Ces dossiers ne décrivent **pas** l'état courant et ne servent jamais de consi
 - Chaque document actif porte un en-tête `> Statut : actif — Dernière revue : AAAA-MM-JJ`.
 - Lorsqu'une fonction change : mettre à jour `FEATURES.md`, le document du domaine concerné, les
   quatre locales si le texte est visible, et `README.md` si la promesse utilisateur change.
-- Une release ne modifie que `CHANGELOG.md`, la ligne d'état de `AGENTS.md`, le document du domaine
-  touché et les versions npm/Android (`TODO.md`, `ROADMAP.md`, `README.md` seulement si nécessaire).
+- Une release ne modifie que `CHANGELOG.md`, l'en-tête de version d'`AGENTS.md`, le document du
+  domaine touché et les versions npm/Android (`TODO.md`, `ROADMAP.md`, `README.md` seulement si
+  nécessaire).
 - Un plan terminé est déplacé dans `archives/plans/` ; `plans/` ne contient que les plans en cours.
 - `npm run check:docs` vérifie les liens, la couverture de cet index, l'absence de preuves et de
-  fichiers datés hors `reports/`/`archives/`, et les budgets de taille.
+  fichiers datés hors `reports/`/`archives/`, les budgets de taille, la cohérence de version
+  d'`AGENTS.md` avec `package.json`/`build.gradle` et l'import `@AGENTS.md` des pointeurs.

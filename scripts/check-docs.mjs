@@ -153,6 +153,42 @@ for (const doc of activeDocs) {
     }
 }
 
+// 1bis. Cohérence de version : AGENTS.md est la ligne d'état de référence.
+const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
+const gradle = readFileSync(join(ROOT, 'android/app/build.gradle'), 'utf8');
+const gradleVersionName = gradle.match(/versionName\s+"([^"]+)"/)?.[1];
+const gradleVersionCode = gradle.match(/versionCode\s+(\d+)/)?.[1];
+if (gradleVersionName !== pkg.version) {
+    fail(
+        `android/app/build.gradle: versionName ${gradleVersionName} ≠ package.json ${pkg.version}`
+    );
+}
+const agentsContent = existsSync(join(ROOT, 'AGENTS.md'))
+    ? readFileSync(join(ROOT, 'AGENTS.md'), 'utf8')
+    : '';
+const agentsVersion = agentsContent.match(
+    /Version source\s*:\s*`([^`]+)`\s*\/\s*Android\s*`(\d+)`/
+);
+if (!agentsVersion) {
+    fail('AGENTS.md: ligne « Version source : `x.y.z` / Android `code` » introuvable');
+} else {
+    if (agentsVersion[1] !== pkg.version) {
+        fail(`AGENTS.md: version source ${agentsVersion[1]} ≠ package.json ${pkg.version}`);
+    }
+    if (agentsVersion[2] !== gradleVersionCode) {
+        fail(
+            `AGENTS.md: versionCode Android ${agentsVersion[2]} ≠ android/app/build.gradle ${gradleVersionCode}`
+        );
+    }
+}
+for (const pointer of ['CLAUDE.md', 'GEMINI.md']) {
+    const pointerPath = join(ROOT, pointer);
+    if (!existsSync(pointerPath)) continue;
+    if (!/^\s*@AGENTS\.md\s*$/m.test(readFileSync(pointerPath, 'utf8'))) {
+        fail(`${pointer}: import \`@AGENTS.md\` manquant`);
+    }
+}
+
 // 2. Liens relatifs des documents actifs.
 const linkGraph = new Map();
 for (const doc of activeDocs) {

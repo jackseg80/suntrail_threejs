@@ -17,6 +17,11 @@ gradlew.bat text eol=crlf
 *.css       text
 *.xml       text
 
+# Sources web : LF stable pour Prettier même avec core.autocrlf=true (Windows)
+src/**/*.ts  text eol=lf
+src/**/*.tsx text eol=lf
+src/**/*.js  text eol=lf
+
 # Binaires — ne jamais modifier les line endings
 *.png       binary
 *.jpg       binary
