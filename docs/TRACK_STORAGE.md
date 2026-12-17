@@ -1,7 +1,8 @@
-# Stockage des traces pleine fidélité (livré en v5.87, actif en v5.90.1)
+# SunTrail — Stockage des traces pleine fidélité
 
-> Contrat toujours actif dans la version source 5.90.1. L'état de publication historique de 5.87
-> est conservé dans `CHANGELOG.md` et n'affecte pas les garanties de stockage décrites ici.
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
+> Contrat toujours actif. L'état de publication historique de 5.87 est conservé dans
+> `CHANGELOG.md` et n'affecte pas les garanties de stockage décrites ici.
 
 ## Responsabilités séparées
 

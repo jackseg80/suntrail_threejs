@@ -1,7 +1,0 @@
-{
-  "timeOrigin": 1791709810105.6,
-  "startMs": 2441.5999999940395,
-  "handledAfterMs": 2465.0999999940395,
-  "selector": "#nav-2d-toggle",
-  "kind": "DOM click capture before application handler"
-}

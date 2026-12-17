@@ -1,0 +1,70 @@
+{
+  "checkedOn": "2026-10-01",
+  "project": "MapLibre GL JS",
+  "tag": "v6.11.2",
+  "releaseCommitShort": "acb7b72",
+  "license": "BSD-3-Clause (file notices apply)",
+  "method": "Sources read without installing dependency; SHA-256 of downloaded UTF-8 files",
+  "files": [
+    {
+      "file": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/LICENSE.txt",
+      "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
+      "lines": 117
+    },
+    {
+      "file": "src/render/painter.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/render/painter.ts",
+      "sha256": "cdce353fc10e48931b996025efc9eeab84ccc20175b31d172c2973164165c4f4",
+      "lines": 969
+    },
+    {
+      "file": "src/render/terrain.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/render/terrain.ts",
+      "sha256": "63c6f0a2aa281912e070c1a36e20ad44d7cde58bbaa6ef290bf2336a7dc09911",
+      "lines": 615
+    },
+    {
+      "file": "src/source/raster_dem_tile_source.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/source/raster_dem_tile_source.ts",
+      "sha256": "7d4646b757cdad6db9ef07cdcba890047370c9d47bfdae4665bb60709f8db4f3",
+      "lines": 175
+    },
+    {
+      "file": "src/data/dem_data.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/data/dem_data.ts",
+      "sha256": "2f37d12fcac3c3d0e0bbe173e8b437994faf6b313ef299f7d44e6cc5ec2219e2",
+      "lines": 221
+    },
+    {
+      "file": "src/webgl/texture.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/webgl/texture.ts",
+      "sha256": "670e078bf4a07c35deee437c97d9a4f7a0a0cef86eaf01ebb892d784f555890d",
+      "lines": 199
+    },
+    {
+      "file": "src/webgl/projection_uniform_buffer.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/webgl/projection_uniform_buffer.ts",
+      "sha256": "6be930cfb3a34d772468bc959f84f9796ee6135fe39bea236db6d6954b1a0ed0",
+      "lines": 66
+    },
+    {
+      "file": "src/webgl/frame_uniform_buffer.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/webgl/frame_uniform_buffer.ts",
+      "sha256": "9781595898c3c7436494b996b4418ed1290625bd2cbeb6de7567bf9887b814f9",
+      "lines": 46
+    },
+    {
+      "file": "src/render/render_context.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/render/render_context.ts",
+      "sha256": "8b149184e8f23730431ff3d824a1c3729120449aaff5b6308fb55e0ff30fc834",
+      "lines": 63
+    },
+    {
+      "file": "src/tile/tile_manager.ts",
+      "url": "https://raw.githubusercontent.com/maplibre/maplibre-gl-js/v6.11.2/src/tile/tile_manager.ts",
+      "sha256": "3d803d32facf1e29aa73e6ece7dfe7371e3e54b9c8aa03fa8ab9c58f7252d20b",
+      "lines": 1046
+    }
+  ]
+}

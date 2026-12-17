@@ -1,7 +1,8 @@
-# SunTrail v5.85 — Guidage Android natif
+# SunTrail — Guidage Android natif
 
-> Socle livré en v5.85 et utilisé dans la version source 5.90.1. Le flag `nativeGuidance` est
-> activé par défaut sur Android ; le moteur TypeScript reste le fallback Web ou de désactivation.
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
+> Socle livré en v5.85, actif dans la version courante. Le flag `nativeGuidance` est activé par
+> défaut sur Android ; le moteur TypeScript reste le fallback Web ou de désactivation.
 
 ## Architecture et invariants
 
@@ -139,5 +140,6 @@ de notification ne demande plus qu'un seul snapshot au moteur.
   WakeLock et Room maintiennent/reprennent la session. Le protocole physique v5.85 est conservé
   comme référence ; v5.85.1 doit requalifier l'autonomie après ses changements de cadence.
 
-Les validations physiques et leurs gates sont définies dans
-[`V5_85_A53_S23_FIELD_VALIDATION.md`](plans/V5_85_A53_S23_FIELD_VALIDATION.md).
+Les validations physiques et leurs gates sont conservées dans l'archive figée des plans de
+validation (`docs/archives/plans/`). Elles documentent un état daté et ne constituent pas un
+contrat actuel.

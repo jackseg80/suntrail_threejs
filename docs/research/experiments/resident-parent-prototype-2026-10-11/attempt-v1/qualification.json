@@ -1,8 +1,0 @@
-{
-  "decision": "REJECTED_TEST_FIXTURE_FLOAT_LITERAL",
-  "passed": 14,
-  "failed": 2,
-  "cause": "ABA ownership test expected decimal literal 3107.1, whereas current Terrain-RGB decoding gives 3107.1000000000004. The final metrics guard then found 12 instead of 13 completed lifecycle cases.",
-  "correction": "Compare exactly with the actual current decodeTerrainRGB function; retain strict equality. No store implementation or tolerance changed.",
-  "applicationChanges": false
-}

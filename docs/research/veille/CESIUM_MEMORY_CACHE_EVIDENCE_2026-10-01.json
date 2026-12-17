@@ -1,0 +1,81 @@
+{
+  "source": "D:/Python/suntrail_cesium_lab/outputs/android/A53/2026-09-30T20-42-37.388Z/runs.json",
+  "path": "snapshot.tiles.cache",
+  "runs": [
+    {
+      "repeat": 0,
+      "engine": "threejs",
+      "cache": {
+        "entries": 80,
+        "maxEntries": 80,
+        "activeKeys": 86,
+        "cachedActiveEntries": 80,
+        "cachedInactiveEntries": 0,
+        "cachedTextures": 240,
+        "estimatedTextureBytes": 188743680,
+        "pixelDataBytes": 83886080,
+        "maxBackgroundPrefetchEntries": 8
+      }
+    },
+    {
+      "repeat": 1,
+      "engine": "threejs",
+      "cache": {
+        "entries": 80,
+        "maxEntries": 80,
+        "activeKeys": 86,
+        "cachedActiveEntries": 80,
+        "cachedInactiveEntries": 0,
+        "cachedTextures": 240,
+        "estimatedTextureBytes": 188743680,
+        "pixelDataBytes": 83886080,
+        "maxBackgroundPrefetchEntries": 8
+      }
+    },
+    {
+      "repeat": 2,
+      "engine": "threejs",
+      "cache": {
+        "entries": 80,
+        "maxEntries": 80,
+        "activeKeys": 86,
+        "cachedActiveEntries": 80,
+        "cachedInactiveEntries": 0,
+        "cachedTextures": 240,
+        "estimatedTextureBytes": 188743680,
+        "pixelDataBytes": 83886080,
+        "maxBackgroundPrefetchEntries": 8
+      }
+    },
+    {
+      "repeat": 3,
+      "engine": "threejs",
+      "cache": {
+        "entries": 80,
+        "maxEntries": 80,
+        "activeKeys": 86,
+        "cachedActiveEntries": 80,
+        "cachedInactiveEntries": 0,
+        "cachedTextures": 240,
+        "estimatedTextureBytes": 188743680,
+        "pixelDataBytes": 83886080,
+        "maxBackgroundPrefetchEntries": 8
+      }
+    },
+    {
+      "repeat": 4,
+      "engine": "threejs",
+      "cache": {
+        "entries": 80,
+        "maxEntries": 80,
+        "activeKeys": 86,
+        "cachedActiveEntries": 80,
+        "cachedInactiveEntries": 0,
+        "cachedTextures": 240,
+        "estimatedTextureBytes": 188743680,
+        "pixelDataBytes": 83886080,
+        "maxBackgroundPrefetchEntries": 8
+      }
+    }
+  ]
+}

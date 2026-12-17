@@ -640,7 +640,7 @@ Cette passe documentaire ne change pas la version 5.88.0 ni l'état de publicati
   téléphone restant provient des apps/fond (GMS, Samsung, Garmin, Bluetooth), hors périmètre.
 - Premier relevé par UID (2026-08-19) : SunTrail ≈ 66 % du drain mesuré, dominé par le CPU
   (WebView/WebGL) puis GNSS. Protocole `dumpsys batterystats` et historique : voir
-  [docs/plans/V5_86_BATTERY_VALIDATION.md](docs/plans/V5_86_BATTERY_VALIDATION.md).
+  [docs/archives/plans/V5_86_BATTERY_VALIDATION.md](docs/archives/plans/V5_86_BATTERY_VALIDATION.md).
 
 ### Validation du lot edge-to-edge/R8 précédent
 

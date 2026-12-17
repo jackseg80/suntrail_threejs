@@ -1,4 +1,6 @@
-# Android 15/16, R8 et avertissements lint (actif en v5.90.1)
+# SunTrail — Android 15/16, R8 et avertissements lint
+
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
 
 Le lint de l'application ne masque que des faux positifs liés à Capacitor/Cordova :
 

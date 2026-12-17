@@ -1,9 +1,0 @@
-{
-  "name": "suntrail-prefilter-attribution-local",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "check": "node --check early-gate.mjs && node --check native-run.mjs && node --check prepare.mjs && node ../../../node_modules/prettier/bin/prettier.cjs --ignore-path .formatignore --check early-gate.mjs gate.test.mjs authorization.test.mjs && node ../../../node_modules/eslint/bin/eslint.js --config eslint.config.mjs early-gate.mjs gate.test.mjs authorization.test.mjs",
-    "test": "node test-local.mjs"
-  }
-}

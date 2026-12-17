@@ -1,1 +1,0 @@
-SELECT p.pid,p.uid,t.tid,substr(t.name,1,128) AS thread_name,count(s.id) AS sched_rows FROM thread t JOIN process p USING(upid) LEFT JOIN sched s USING(utid) WHERE p.name='com.suntrail.threejs.diagnostic' GROUP BY t.utid ORDER BY t.utid LIMIT 65

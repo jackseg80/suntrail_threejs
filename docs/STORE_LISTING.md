@@ -1,5 +1,6 @@
-# SunTrail 3D — Play Store Listing (version source 5.90.1)
+# SunTrail 3D — Play Store Listing
 
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
 > Texte de travail aligné sur les fonctions actives. Vérifier les limites de caractères et la
 > fiche réellement publiée dans Play Console avant chaque mise à jour.
 

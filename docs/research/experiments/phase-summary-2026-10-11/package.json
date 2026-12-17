@@ -1,9 +1,0 @@
-{
-  "name": "suntrail-phase-summary-local-lab",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "check": "node ../../../node_modules/typescript/bin/tsc --noEmit -p tsconfig.json && node ../../../node_modules/prettier/bin/prettier.cjs --ignore-path .formatignore --check lab && node ../../../node_modules/eslint/bin/eslint.js --config eslint.config.mjs lab && node project-types.mjs",
-    "test": "node ../../../node_modules/vitest/vitest.mjs run --config vitest.config.mts --reporter=json --outputFile=module-tests-final.json"
-  }
-}

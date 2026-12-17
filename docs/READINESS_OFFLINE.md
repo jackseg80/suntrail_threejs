@@ -1,8 +1,9 @@
-# Readiness et corridor hors ligne (livré en v5.86, actif en v5.90.1)
+# SunTrail — Readiness et corridor hors ligne
 
-> Contrat actif dans la version source 5.90.1. Readiness local, planification/mesure,
-> téléchargement et registre persistant des corridors sont disponibles dans la Bibliothèque. Les
-> enrichissements réseau/appareil restent optionnels et inconnus sans preuve fraîche.
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
+> Readiness local, planification/mesure, téléchargement et registre persistant des corridors sont
+> disponibles dans la Bibliothèque. Les enrichissements réseau/appareil restent optionnels et
+> inconnus sans preuve fraîche.
 
 ## Contrat du rapport
 
@@ -35,7 +36,7 @@ Le corridor doit prolonger les stockages existants, sans cache parallèle :
 | CacheStorage normal                  | Cache réseau opportuniste.                                          |
 | `suntrail-offline-zones`             | Blobs demandés explicitement pour zones et corridors.               |
 | OPFS / PMTiles                       | Packs pays volumineux.                                              |
-| IndexedDB `suntrail-routes`          | Contrat et bibliothèque des Prepared Routes, inchangés.             |
+| IndexedDB `suntrail-prepared-routes` | Contrat et bibliothèque des Prepared Routes, inchangés.             |
 | IndexedDB `suntrail-route-corridors` | Manifestes versionnés, état, propriété et activation des corridors. |
 
 Une bbox de zone ou un simple état `installed` ne suffit pas à annoncer une couverture complète.
@@ -63,11 +64,13 @@ canaux RGB doivent être préservés bit à bit. Le constructeur utilise donc du
 l'élévation. `scripts/validate-country-pack.ts` compare l'archive au cache source et signale les
 rasters illisibles, valeurs impossibles, gradients anormaux, ruptures entre voisines et incohérences
 inter-zooms. Le rapport Suisse détaillé est conservé dans
-`docs/research/SWITZERLAND_PACK_DIAGNOSTIC_2026-09-20.md`.
+`docs/research/syntheses/SWITZERLAND_PACK_DIAGNOSTIC_2026-09-20.md`.
 
-Le pack Suisse v5 validé reste un candidat local : sa taille de 1,99 Go interdit sa publication
-prudente tant qu'une stratégie de réduction et le vrai trajet téléchargement/import OPFS sur
-appareil n'ont pas été validés. Aucun catalogue de production n'est modifié par ce diagnostic.
+Le pack Suisse v6 (592 Mo) est le pack publié dans le catalogue public depuis le 2026-09-29 ; le
+fallback embarqué et la migration de cache sont alignés depuis 5.92.1. Un pack n'est déclaré
+disponible qu'après lecture runtime du catalogue, validation de l'archive et téléchargement réussi
+sur l'appareil. La réduction et les preuves de construction sont dans
+[docs/reports/SWITZERLAND_PACK_REDUCTION.md](reports/SWITZERLAND_PACK_REDUCTION.md).
 
 La mesure est bornée à huit inspections simultanées et les routes sont traitées en série. Son cache
 de cinq minutes est invalidé si la route, la source cartographique, MapTiler, les sentiers ou les

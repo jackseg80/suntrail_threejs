@@ -1,5 +1,6 @@
-# SunTrail 3D — Protocole de test complet (v5.90.1)
+# SunTrail 3D — Protocole de test complet
 
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
 > Durée indicative : 1 h 30 à 2 h hors marche terrain. Ce protocole couvre les fonctions actuelles
 > sans supprimer les données existantes. Les achats et actions de publication ne font pas partie du
 > test fonctionnel.

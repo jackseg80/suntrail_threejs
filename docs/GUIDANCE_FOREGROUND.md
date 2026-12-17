@@ -1,10 +1,11 @@
-# SunTrail v5.84 — Moteur de suivi au premier plan
+# SunTrail — Moteur de guidage au premier plan
 
-> Jalon interne/fermé clôturé. Le suivi fonctionne tant que l'application reste ouverte et visible.
-> Il ne fournit ni notification de guidage, ni fonctionnement écran éteint, ni reprise après
-> kill/swipe-away. Le REC natif conserve son comportement indépendant existant.
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
+> Le suivi fonctionne tant que l'application reste ouverte et visible. Il ne fournit ni
+> notification de guidage, ni fonctionnement écran éteint, ni reprise après kill/swipe-away. Le REC
+> natif conserve son comportement indépendant existant.
 >
-> Successeur v5.85 : [GUIDANCE_ANDROID.md](GUIDANCE_ANDROID.md). Le moteur décrit ici reste le
+> Successeur Android : [GUIDANCE_ANDROID.md](GUIDANCE_ANDROID.md). Le moteur décrit ici reste le
 > fallback inchangé lorsque `nativeGuidance` est désactivé ou hors Android.
 
 ## Architecture
@@ -151,4 +152,6 @@ interface GuidanceSnapshot {
 Fixtures partagées : `src/modules/guidance/fixtures/guidance-fixtures.json` (droite, boucle,
 aller-retour, épingles proches, croisement, bruit, saut GPS, récupération et arrivée).
 
-Protocole terrain : [V5_84_S23_FIELD_VALIDATION.md](plans/V5_84_S23_FIELD_VALIDATION.md).
+Protocole terrain historique : l'archive figée des plans (`docs/archives/plans/`) conserve la
+validation S23 v5.84. Pour un nouveau contrôle, utiliser
+[PROTOCOL_TEST_COMPLET.md](protocols/PROTOCOL_TEST_COMPLET.md).

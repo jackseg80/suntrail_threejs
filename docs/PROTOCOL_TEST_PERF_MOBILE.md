@@ -1,5 +1,6 @@
-# SunTrail — Protocole de performance mobile (v5.90.1)
+# SunTrail — Protocole de performance mobile
 
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
 > Cibles de référence : Galaxy A53 en Équilibré et Galaxy S23 en Performance. Une impression de
 > fluidité ne remplace pas une mesure, et une fenêtre courte ne prouve pas l'autonomie.
 

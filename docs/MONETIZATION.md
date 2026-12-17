@@ -1,5 +1,6 @@
-# SunTrail 3D — Stratégie de monétisation (v5.90.1)
+# SunTrail — Stratégie de monétisation
 
+> Statut : actif — Dernière revue : 2026-12-17. Source `5.92.2` / Android `920`.
 > Objectif : offrir une valeur terrain gratuite indispensable tout en réservant à Pro les
 > fonctions d'analyse, d'export et de confort. [FEATURES.md](FEATURES.md) fait foi pour la présence
 > d'une fonction ; ce document fait foi pour son droit Free/Pro.
@@ -113,7 +114,7 @@ dans l'interface ou la fiche Play sans vérification live.
 Le compte optionnel et la synchronisation PC–Android sont planifiés au plus tôt en v6.2. Les
 propositions de cinq routes cloud Free, sync Pro illimitée et règles de downgrade restent des
 décisions de conception futures ; elles ne doivent apparaître ni dans la matrice actuelle, ni dans
-la fiche Store, ni dans l'interface 5.88.
+la fiche Store, ni dans l'interface 5.92.2.
 
 Les comparaisons concurrentielles et tarifaires vieillissent rapidement. Elles doivent être
 recherchées et datées au moment d'une décision marketing, à partir des pages officielles, plutôt

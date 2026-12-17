@@ -77,3 +77,8 @@ test-results/
 
 # Preuves locales d'appareil, matrices visuelles et profils de diagnostic
 outputs/
+
+# Expériences et fixtures de recherche : hors dépôt courant, conservées dans
+# l'historique git (voir docs/research/README.md).
+docs/research/experiments/
+docs/research/fixtures/
